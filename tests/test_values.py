@@ -117,3 +117,32 @@ def test_aucune_resolution_de_mib_et_aucun_moteur_jetable():
     assert "lookupMib=False" in source
     assert "self._engine" in source
     assert "SnmpEngine()" not in source
+
+
+def test_registres_bruts_reintegres():
+    """Les registres rendus au tableau de bord de diagnostic (15/10/2026).
+
+    Ce sont les seize registres bruts qui alimentaient les cartes muettes :
+    onze analogiques, le compteur de minutes et quatre digitaux. Les deux
+    anciens `integer27`/`integer28` n'en font pas partie : c'étaient des
+    doublons d'OID de la température extérieure et de la consigne.
+    """
+    lents = {v.key for v in const.variables_for_tier(const.TIER_SLOW)}
+    attendus = {f"analog_{n}" for n in (8, 11, 14, 25, 26, 30, 32, 33, 34, 35, 36)}
+    attendus |= {"integer_13", "digital_46", "digital_79", "digital_90", "digital_92"}
+    assert attendus <= lents
+    assert len(attendus) == 16
+    # aucun ne doit voler un OID déjà utilisé
+    oids = [const.VARIABLES_BY_KEY[k].oid for k in attendus]
+    autres = [v.oid for v in const.VARIABLES if v.key not in attendus]
+    assert not set(oids) & set(autres)
+
+
+def test_conversion_registres_bruts():
+    assert const.VARIABLES_BY_KEY["analog_8"].convert("123") == 12.3
+    assert const.VARIABLES_BY_KEY["analog_36"].convert("-55") == -5.5
+    assert const.VARIABLES_BY_KEY["integer_13"].convert("42") == 42
+    assert const.VARIABLES_BY_KEY["integer_13"].unit == "min"
+    assert const.VARIABLES_BY_KEY["digital_79"].is_on("1") is True
+    assert const.VARIABLES_BY_KEY["digital_79"].is_on("0") is False
+    assert const.VARIABLES_BY_KEY["digital_79"].binary is True

@@ -41,7 +41,19 @@
       "fan_runtime": {"name": "Heures ventilateur"},
       "fuelbackup_runtime": {"name": "Heures chauffage fuel"},
       "heatpump_runtime": {"name": "Heures pompe à chaleur"},
-      "controller_uptime": {"name": "Démarrage contrôleur"}
+      "controller_uptime": {"name": "Démarrage contrôleur"},
+      "analog_8": {"name": "Entrée analogique 8"},
+      "analog_11": {"name": "Entrée analogique 11"},
+      "analog_14": {"name": "Entrée analogique 14"},
+      "analog_25": {"name": "Entrée analogique 25"},
+      "analog_26": {"name": "Entrée analogique 26"},
+      "analog_30": {"name": "Entrée analogique 30"},
+      "analog_32": {"name": "Entrée analogique 32"},
+      "analog_33": {"name": "Entrée analogique 33"},
+      "analog_34": {"name": "Entrée analogique 34"},
+      "analog_35": {"name": "Entrée analogique 35"},
+      "analog_36": {"name": "Entrée analogique 36"},
+      "integer_13": {"name": "Entier 13 (minutes)"}
     },
     "binary_sensor": {
       "heatpump": {"name": "Compresseur"},
@@ -49,7 +61,11 @@
       "fuelbackup": {"name": "Chaudière fuel"},
       "highpressure": {"name": "Alarme haute pression"},
       "lowpressure": {"name": "Alarme basse pression"},
-      "evu": {"name": "Blocage réseau (EVU)"}
+      "evu": {"name": "Blocage réseau (EVU)"},
+      "digital_46": {"name": "Digital 46"},
+      "digital_79": {"name": "Digital 79"},
+      "digital_90": {"name": "Digital 90"},
+      "digital_92": {"name": "Digital 92"}
     }
   }
 }
