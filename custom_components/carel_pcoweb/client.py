@@ -75,6 +75,22 @@ class CarelPcoWebClient:
         self.timeout = timeout
         self.retries = retries
         self._lock = asyncio.Lock()
+        self._engine: SnmpEngine | None = None
+
+    async def async_setup(self) -> None:
+        """Prépare le moteur SNMP, une fois, hors de la boucle d'événements.
+
+        Construire un moteur pysnmp (et faire le tout premier échange) fait
+        scanner ses répertoires de MIB : 38 accès disque au total, mesurés le
+        15/10/2026. C'est de l'E/S bloquante, que Home Assistant refuse dans
+        la boucle d'événements. On la fait donc dans un thread, une seule
+        fois. Le moteur est ensuite réutilisé pour tous les échanges : en
+        créer un par requête rejouerait ces 38 accès à chaque cycle.
+        """
+        if self._engine is None:
+            self._engine = await asyncio.get_running_loop().run_in_executor(
+                None, SnmpEngine
+            )
 
     async def async_get(self, oids: list[str]) -> dict[str, Any]:
         """Lit une liste d'OID. Renvoie {oid: valeur brute ou None}."""
@@ -89,15 +105,19 @@ class CarelPcoWebClient:
             return result
 
     async def _async_get_group(self, oids: list[str]) -> dict[str, Any]:
+        if self._engine is None:
+            await self.async_setup()
         transport = await UdpTransportTarget.create(
             (self.host, self.port), timeout=self.timeout, retries=self.retries
         )
         error_indication, error_status, error_index, var_binds = await get_cmd(
-            SnmpEngine(),
+            self._engine,
             CommunityData(self.community, mpModel=1),
             transport,
             ContextData(),
             *[ObjectType(ObjectIdentity(oid)) for oid in oids],
+            # Tous les OID sont numériques : aucune résolution de MIB.
+            lookupMib=False,
         )
         if error_indication:
             raise CarelPcoWebConnectionError(

@@ -53,6 +53,9 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         entry.options.get(CONF_SCAN_FAST, DEFAULT_SCAN_FAST),
         entry.options.get(CONF_SCAN_SLOW, DEFAULT_SCAN_SLOW),
     )
+    # Moteur SNMP prêt avant la première lecture (les MIB pysnmp se chargent
+    # hors de la boucle d'événements, une seule fois).
+    await client.async_setup()
     await coordinators.async_config_entry_first_refresh()
     hass.data.setdefault(DOMAIN, {})[entry.entry_id] = CarelPcoWebRuntime(
         client=client,
