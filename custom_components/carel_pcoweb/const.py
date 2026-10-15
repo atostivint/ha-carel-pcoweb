@@ -301,6 +301,32 @@ VARIABLES: tuple[CarelVariable, ...] = (
 VARIABLES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in VARIABLES}
 VARIABLES_BY_OID: dict[str, CarelVariable] = {v.oid: v for v in VARIABLES}
 
+# Anciennes clés → clés actuelles (renommages de la 0.3.0).
+#
+# Renommer une clé change l'identifiant interne de l'entité (`unique_id`), et
+# Home Assistant crée alors une entité en double : l'ancienne reste inscrite au
+# registre sans plus être alimentée, et son historique reste attaché à elle.
+# `_async_migrate_renamed_entities()` (§ __init__.py) réutilise donc l'entité
+# existante : elle lui donne la clé actuelle et garde son `entity_id`, donc son
+# historique. Voir DECISIONS.md § 10.
+RENAMED_KEYS: dict[str, str] = {
+    "heatpump": "fan_primary_pump",
+    "circuit_pump": "additional_pump",
+    "digital_90": "heating_pump_circuit2",
+    "digital_92": "mixing_valve_circuit2",
+    "integer_13": "fault_code",
+    "analog_14": "status_code",
+    "circuit_temperature": "return_temperature",
+    "analog_30": "hotwater_temperature",
+    "heatpump_temperature": "flow_temperature",
+    "analog_32": "circuit2_setpoint",
+    "analog_33": "circuit2_temperature",
+    "analog_34": "circuit3_setpoint",
+    "analog_35": "circuit3_temperature",
+    "analog_36": "room_temperature",
+    "heatpump_runtime": "heatingpump_runtime",
+}
+
 
 def variables_for_tier(tier: str) -> tuple[CarelVariable, ...]:
     """Variables d'un étage de rafraîchissement."""

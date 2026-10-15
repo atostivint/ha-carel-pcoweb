@@ -73,6 +73,10 @@ Toutes les adresses sont vérifiées en lecture sur un contrôleur réel
 `custom_components/carel_pcoweb/const.py`, avec le facteur d'échelle
 (les températures sont renvoyées multipliées par 10).
 
+Un renommage de clé ne laisse jamais d'entité orpheline : au démarrage,
+l'intégration donne la clé actuelle à l'entité déjà enregistrée (`RENAMED_KEYS`),
+donc l'entité et son historique suivent le renommage au lieu d'être dupliquées.
+
 ## Sécurité et limites
 
 - **Aucune écriture.** Seules des opérations SNMP `GET` sont implémentées ; aucune

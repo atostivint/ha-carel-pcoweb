@@ -218,3 +218,18 @@ def test_etage_rapide_tient_dans_une_requete():
     cles = {v.key for v in rapides}
     assert {"status_code", "fault_code", "lock_code"} <= cles
     assert {"compressor", "heating_pump", "additional_pump"} <= cles
+
+
+def test_migration_des_cles_renommees():
+    """Chaque ancienne clé renommée désigne une variable qui existe aujourd'hui.
+
+    L'ancienne clé ne doit plus être utilisée (sinon l'entité serait recréée) et
+    aucune clé actuelle ne doit être visée deux fois (sinon la reprise sauterait
+    une entité au second passage).
+    """
+    cles = {v.key for v in const.VARIABLES}
+    assert const.RENAMED_KEYS
+    for ancienne, actuelle in const.RENAMED_KEYS.items():
+        assert ancienne not in cles, ancienne
+        assert actuelle in cles, actuelle
+    assert len(set(const.RENAMED_KEYS.values())) == len(const.RENAMED_KEYS)
