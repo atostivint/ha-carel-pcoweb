@@ -13,13 +13,13 @@ une seule configuration, des entités nommées, deux cadences de lecture, et auc
 Le contrôleur est une carte **ARM 16 Mo** (Linux 2.4, gcc 2.95, build 2006). En YAML,
 Home Assistant relisait chaque capteur toutes les 10 secondes, soit environ
 **666 lectures par minute** — mesuré à environ 11 % du CPU de la carte.
-L'intégration garde seulement les variables utiles (16 rapides, 19 lentes), groupées par cadence, et lit
+L'intégration garde seulement les variables utiles (16 rapides, 25 lentes), groupées par cadence, et lit
 chaque étage **en une seule requête** :
 
 | Étage | Contenu | Cadence par défaut | Requêtes/minute |
 |---|---|---|---|
 | `fast` | températures, mode, codes d'état / défaut / blocage, alarmes (16 variables) | 30 s | ~2 |
-| `slow` | compteurs d'heures, démarrage contrôleur, registres bruts (19 variables) | 300 s | ~0,2 |
+| `slow` | compteurs d'heures, démarrage contrôleur, registres bruts, entrées et sorties numériques (25 variables) | 300 s | ~0,2 |
 
 Débit réellement reçu par le contrôleur, mesuré sur son propre compteur `snmpInPkts`
 avant/après la réduction : **~28 requêtes/minute** (contre 666), soit **−96 %**.

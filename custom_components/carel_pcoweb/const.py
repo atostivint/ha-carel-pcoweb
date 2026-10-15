@@ -296,7 +296,97 @@ VARIABLES: tuple[CarelVariable, ...] = (
        tier=TIER_SLOW, binary=True, enums={"0": "off", "1": "on"}),
     _v("digital_79", "1.3.6.1.4.1.9839.2.1.1.79.0", "Digital 79 (unlabelled)",
        tier=TIER_SLOW, binary=True, enums={"0": "off", "1": "on"}),
+
+    # --- Entrées numériques du WPM 2006 plus (0.4.0, 16/10/2026) ------------
+    # Sources concordantes : liste de points 08/2023 § 6.6 (colonne WPM_H) et
+    # page `h_inputs.html` du régulateur, qui nomme chaque `var(0,1,INDEX)` —
+    # plus l'affectation des bornes de l'annexe A-XII du manuel WPM 2006/2007
+    # et le sens de commutation du § 6.3 (ce que signifie contact ouvert/fermé).
+    #
+    # Le sens de commutation décide de `on_values` : pour ces entrées, HA est
+    # « allumé » quand la grandeur surveillée est vraie, pas quand le contact
+    # est ouvert. C'est la seule lecture qui ne produise pas d'alarme inversée.
+    #
+    # Écarté volontairement : `.1[57]` (thermostat ECS B3), `.1[58]` (thermostat
+    # piscine B4), `.1[59]` (antigel F6), `.1[62]` (contrôle du débit, réservé
+    # aux PAC eau), `.1[64]` (thermostat gaz chaud F7), `.1[65]` (point de
+    # rosée N5) et `.1[66]` (basse pression eau glycolée B2) : le § 6.3 du
+    # manuel les conditionne à une configuration absente ici, et les sept
+    # lisent 1 à l'état flottant — les exposer produirait sept alarmes fausses.
+    _v("defrost_end_pressostat", "1.3.6.1.4.1.9839.2.1.1.55.0",
+       "Defrost end pressostat (E3)", tier=TIER_SLOW, binary=True,
+       on_values=("0",), enums={"0": "closed", "1": "open"}),
+    _v("compressor_motor_protection", "1.3.6.1.4.1.9839.2.1.1.60.0",
+       "Compressor motor protection (M1/M3)", tier=TIER_SLOW, binary=True,
+       binary_class="problem", enums={"0": "no fault", "1": "FAULT"}),
+    _v("fan_motor_protection", "1.3.6.1.4.1.9839.2.1.1.61.0",
+       "Fan motor protection (M2)", tier=TIER_SLOW, binary=True,
+       binary_class="problem", enums={"0": "no fault", "1": "FAULT"}),
+    _v("external_lock", "1.3.6.1.4.1.9839.2.1.1.63.0",
+       "External lock", tier=TIER_SLOW, binary=True,
+       binary_class="problem", enums={"0": "no lock", "1": "LOCKED"}),
+
+    # --- Sorties numériques du 2e générateur (0.4.0, 16/10/2026) ----------
+    # `86` et `87` portent la vanne mélangeuse du 2e générateur de chaleur
+    # (chaudière fioul ici : `.1[163]` = 1). La liste de points 08/2023 § 6.7
+    # la nomme « Mischer (M21) », la page `h_outputs.html` écrit
+    # « Mischer 2.Wärmeerzeuger » ; l'annexe A-XII du manuel imprime le même
+    # bornier (J14-NO7 / J15-NO8) avec un autre repère, M14 — le repère du
+    # moteur de vanne sur le schéma de raccordement. Deux sources nomment le
+    # registre, la troisième nomme le bornier : voir DECISIONS.md § 11.
+    #
+    # Écarté volontairement : `.1[85]` (pompe ECS M18, `.1[42]` = 0), `.1[89]`
+    # (thermoplongeur E9, même condition), `.1[91]` (vanne M22 ouverture, dont
+    # la fermeture `92` est exposée depuis la 0.2.0 comme témoin), `.1[93]`
+    # et `.1[97]` (vanne 4 voies et vanne d'inversion, rafraîchissement),
+    # `.1[94]`, `.1[96]` (variante N2 du WPM 2006 R), `.1[95]`, `.1[98]`,
+    # `.1[99]` (piscine et rafraîchissement). Aucune de ces fonctions n'est
+    # installée. Attention : `.1[163]` = 1 et `.1[52]` = 0, donc le registre 86
+    # est bien la vanne du 2e générateur, pas celle d'un 3e circuit.
+    _v("mixing_valve_generator2_open", "1.3.6.1.4.1.9839.2.1.1.86.0",
+       "Mixing valve 2nd generator — opening (M21)", tier=TIER_SLOW, binary=True,
+       binary_class="opening", enums={"0": "off", "1": "on"}),
+    _v("mixing_valve_generator2_close", "1.3.6.1.4.1.9839.2.1.1.87.0",
+       "Mixing valve 2nd generator — closing (M21)", tier=TIER_SLOW, binary=True,
+       enums={"0": "off", "1": "on"}),
 )
+
+# --- Affectation des bornes du bornier N1 (0.4.0, 16/10/2026) --------------
+# Le bornier du WPM 2006 plus : `J5`, `J7` et `J8` portent les entrées
+# numériques `ID<n>` ; `J12` à `J18` portent les sorties à relais `NO<n>`.
+#
+# Sources : annexe A-XII § 3.4 « Klemmenbelegung Wärmepumpenmanager » du manuel
+# WPM 2006/2007 (trilingue), recoupée avec la liste de points 08/2023 (§ 6.6 et
+# § 6.7, colonne `WPM_H`) et les pages `h_inputs.html` / `h_outputs.html` du
+# régulateur. La borne est une donnée de câblage : elle dit où le régulateur
+# pilote, indépendamment du nom que le logiciel donne au registre.
+#
+# Index de la table 1 → (borne du bornier, repère du schéma de raccordement).
+# Les deux repères divergents de `86`/`87` sont conservés tels quels : l'annexe
+# imprime le bornier avec un repère (M14), la liste de points nomme le registre
+# avec un autre (M21). Voir DECISIONS.md § 11.
+TERMINALS: dict[str, tuple[str, str]] = {
+    "53": ("N1-J8-ID14", "F5"),
+    "54": ("N1-J8-ID13", "F4"),
+    "55": ("N1-J5-ID7", "E3"),
+    "56": ("N1-J5-ID3", "EVU-Sperre"),
+    "60": ("N1-J5-ID6", "M1 / M3"),
+    "61": ("N1-J5-ID5", "M2"),
+    "63": ("N1-J5-ID4", "Sperre Extern"),
+    "80": ("N1-J12-NO1", "M1"),
+    "81": ("N1-J13-NO2", "M3"),
+    "82": ("N1-J13-NO3", "M11 / M2"),
+    "83": ("N1-J13-NO4", "E10"),
+    "84": ("N1-J13-NO5", "M13"),
+    "85": ("N1-J13-NO6", "M18"),
+    "86": ("N1-J14-NO7", "M14 (annexe) / M21 (liste de points)"),
+    "87": ("N1-J15-NO8", "M14 (annexe) / M21 (liste de points)"),
+    "88": ("N1-J16-NO9", "M16"),
+    "89": ("N1-J16-NO10", "E9"),
+    "90": ("N1-J16-NO11", "M15"),
+    "91": ("N1-J17-NO12", "M22"),
+    "92": ("N1-J18-NO13", "M22"),
+}
 
 VARIABLES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in VARIABLES}
 VARIABLES_BY_OID: dict[str, CarelVariable] = {v.oid: v for v in VARIABLES}

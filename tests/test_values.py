@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import importlib
+import re
 import sys
 import types
 from pathlib import Path
@@ -218,6 +219,79 @@ def test_etage_rapide_tient_dans_une_requete():
     cles = {v.key for v in rapides}
     assert {"status_code", "fault_code", "lock_code"} <= cles
     assert {"compressor", "heating_pump", "additional_pump"} <= cles
+
+
+def test_entrees_et_sorties_numeriques_du_wpm_2006_plus():
+    """Indice SNMP, borne de l'annexe A-XII, et sens de commutation (16/10/2026).
+
+    Deux sources nomment chaque indice : la liste de points 08/2023 (§ 6.6 pour
+    les entrées, § 6.7 pour les sorties, colonne `WPM_H`) et les pages
+    `h_inputs.html` / `h_outputs.html` du régulateur lui-même. L'annexe A-XII du
+    manuel WPM 2006/2007 donne la borne physique, et le § 6.3 le sens de
+    commutation — c'est lui qui décide de `on_values`, sans quoi une entrée
+    d'alarme se lit à l'envers.
+    """
+    attendus = {
+        # clé : (indice, borne du bornier, valeur brute « surveillée »)
+        "evu": ("56", "N1-J5-ID3", "1"),                       # ouvert = blocage
+        "defrost_end_pressostat": ("55", "N1-J5-ID7", "0"),     # fermé = fin de dégivrage
+        "compressor_motor_protection": ("60", "N1-J5-ID6", "1"),
+        "fan_motor_protection": ("61", "N1-J5-ID5", "1"),
+        "external_lock": ("63", "N1-J5-ID4", "1"),
+        "lowpressure": ("53", "N1-J8-ID14", "1"),
+        "highpressure": ("54", "N1-J8-ID13", "1"),
+        "compressor": ("80", "N1-J12-NO1", "1"),
+        "mixing_valve_generator2_open": ("86", "N1-J14-NO7", "1"),
+        "mixing_valve_generator2_close": ("87", "N1-J15-NO8", "1"),
+    }
+    for cle, (index, borne, allume) in attendus.items():
+        variable = const.VARIABLES_BY_KEY[cle]
+        assert variable.oid == f"1.3.6.1.4.1.9839.2.1.1.{index}.0", cle
+        assert variable.on_values == (allume,), cle
+        assert const.TERMINALS[index][0] == borne, cle
+    # le sens de commutation se vérifie dans le résultat, pas seulement en commentaire
+    fin_degivrage = const.VARIABLES_BY_KEY["defrost_end_pressostat"]
+    assert fin_degivrage.is_on("0") is True   # contact fermé : dégivrage terminé
+    assert fin_degivrage.is_on("1") is False  # contact ouvert : pas en fin de dégivrage
+    assert const.VARIABLES_BY_KEY["compressor_motor_protection"].is_on("1") is True
+    assert const.VARIABLES_BY_KEY["external_lock"].is_on("1") is True
+
+
+def test_fonctions_non_installees_non_exposees():
+    """Un registre conditionné à une configuration absente ne devient pas une entité.
+
+    Ces fonctions (thermostat ECS, piscine, antigel, contrôle du débit réservé aux
+    PAC eau, gaz chaud, point de rosée, basse pression eau glycolée, thermoplongeur,
+    piscine, rafraîchissement, variante N2 du WPM 2006 R) ne sont pas installées —
+    et elles lisent 1 à l'état flottant : les exposer produirait de fausses alarmes.
+    """
+    ecartes = {"57", "58", "59", "62", "64", "65", "66", "85", "89",
+               "91", "93", "94", "95", "96", "97", "98", "99"}
+    exposes = set()
+    for variable in const.VARIABLES:
+        trouve = re.search(r"\.9839\.2\.1\.1\.(\d+)\.0$", variable.oid)
+        if trouve:
+            exposes.add(trouve.group(1))
+    assert not (ecartes & exposes), sorted(ecartes & exposes)
+
+
+def test_tout_registre_numerique_nomme_a_une_borne():
+    """Un registre numérique nommé doit avoir sa borne documentée.
+
+    Le bornier est la seule donnée qui dise *où* le régulateur agit : un registre
+    nommé sans borne est un nom sans câblage. Seuls les emplacements que personne
+    ne nomme y échappent (`digital_46`, `digital_79`).
+    """
+    sans_borne = []
+    for variable in const.VARIABLES:
+        trouve = re.search(r"\.9839\.2\.1\.1\.(\d+)\.0$", variable.oid)
+        if not trouve or "unlabelled" in variable.name:
+            continue
+        if trouve.group(1) not in const.TERMINALS:
+            sans_borne.append(variable.key)
+    assert sans_borne == [], sans_borne
+    # le bornier ne documente que des indices de la table 1
+    assert all(i.isdigit() for i in const.TERMINALS)
 
 
 def test_migration_des_cles_renommees():
