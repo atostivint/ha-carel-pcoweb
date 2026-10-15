@@ -317,13 +317,22 @@ libellé descriptif terminé par « sans libellé ». Ce n'est pas un oubli : c'
 honnête de ce que la documentation ne dit pas.
 
 **Effet sur Home Assistant** : le renommage ne casse pas les `entity_id` déjà créés.
-Sept entités gardent donc un identifiant hérité (`entree_analogique_8/11/25/26`,
-`consigne_circuit_de_chauffage`, `digital_46`, `digital_79`) avec leur nouveau nom, et
-quinze anciens identifiants restent inscrits au registre sans être alimentés par
-l'intégration (orphelins, à nettoyer manuellement si on le souhaite). Les tableaux de
-bord `dashboard-chauffage` et `dashboard-kiosk` ont été réécrits vers les entités
-actives, et l'automation « Alarme HP Dimplex » doit être repointée (elle vise encore
-l'ancien `binary_sensor.carel_pcoweb_circulateur_chauffage`, désormais orphelin).
+Sept entités gardent un identifiant hérité (`entree_analogique_8/11/25/26`,
+`consigne_circuit_de_chauffage`, `digital_46`, `digital_79`) avec leur nouveau nom.
+Les quinze entités dont la clé a réellement changé ont d'abord laissé quinze
+doublons orphelins (50 lignes au registre pour 35 registres) : la 0.3.0 a créé les
+nouvelles entités, l'ancienne restant inscrite sans alimentation. Nettoyage fait le
+15/10/2026 sur l'installation de référence — `ha_remove_entity` (15 identifiants),
+registre sauvegardé avant dans `/config/core.entity_registry.bak-20261015-0030` —
+registre ramené à 35 entités, 0 orpheline. Les deux tableaux de bord
+`dashboard-chauffage` et `dashboard-kiosk` ont été réécrits vers les entités
+actives (35 et 7 entités citées, aucune manquante) et l'automation « Alarme HP
+Dimplex » repointée de `binary_sensor.carel_pcoweb_circulateur_chauffage` vers
+`binary_sensor.carel_pcoweb_pompe_de_chauffage_m13`. Les statistiques des anciennes
+entités restent dans la base de l'enregistreur, simplement plus rattachées à une
+entité. Les versions suivantes n'auront plus ce problème : `RENAMED_KEYS` +
+`_async_migrate_renamed_entities()` donnent l'identifiant interne actuel à l'entité
+existante au lieu d'en créer une seconde.
 
 **Aucune écriture sur le régulateur** : l'ensemble de ces relevés, tables et décodages
 provient de lectures SNMP `GET` et de copies FTP en lecture seule.
