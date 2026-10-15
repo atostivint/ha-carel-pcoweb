@@ -93,3 +93,27 @@ def test_agregation_des_lectures():
     resultat = asyncio.run(faux.async_get(oids))
     assert len(resultat) == 45
     assert set(resultat) == set(oids)
+
+
+def test_moteur_snmp_cree_une_seule_fois():
+    """Un moteur par client : le construire par requête rescannerait les MIB.
+
+    Mesure du 15/10/2026 : 38 accès disque à la construction d'un moteur
+    pysnmp, 0 ensuite. Un moteur neuf à chaque lecture bloquait donc la
+    boucle d'événements de Home Assistant à chaque cycle.
+    """
+    c = client.CarelPcoWebClient("127.0.0.1", "public")
+    assert c._engine is None
+    asyncio.run(c.async_setup())
+    premier = c._engine
+    assert premier is not None
+    asyncio.run(c.async_setup())
+    assert c._engine is premier
+
+
+def test_aucune_resolution_de_mib_et_aucun_moteur_jetable():
+    """Les OID sont numériques : pas de résolution de MIB, pas de moteur jetable."""
+    source = (PKG_DIR / "client.py").read_text(encoding="utf-8")
+    assert "lookupMib=False" in source
+    assert "self._engine" in source
+    assert "SnmpEngine()" not in source

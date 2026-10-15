@@ -69,6 +69,8 @@ class CarelPcoWebConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 host, user_input.get(CONF_COMMUNITY, DEFAULT_COMMUNITY), user_input.get(CONF_PORT, DEFAULT_PORT)
             )
             try:
+                # Le moteur SNMP se prépare hors de la boucle d'événements.
+                await client.async_setup()
                 description, mac = await client.async_probe()
             except CarelPcoWebConnectionError as err:
                 _LOGGER.debug("Sonde pCOWeb sur %s : %s", host, err)
