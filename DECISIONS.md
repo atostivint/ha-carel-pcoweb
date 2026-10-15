@@ -14,10 +14,23 @@ Dernière mise à jour : 15/10/2026.
 Le miroir analogique `…2.1.2.28.0` lit `180`, soit **18,0 °C** : c'est bien la
 consigne réellement appliquée par la pompe.
 
-**Pourquoi on ne peut pas deviner.** Les libellés des 621 registres ne sont pas dans
-le firmware du pCOWeb : `cbg.dat` (passerelle BACnet) ne contient que des noms
-génériques (`A001`…`A207`). Les noms applicatifs appartiennent au programme pCO de
-la carte, que nous n'avons pas.
+**Pourquoi on ne peut pas deviner — recherche épuisée le 15/10/2026.** La table des
+noms n'existe sur aucune portion du système : `cbg.dat` (passerelle BACnet) ne contient
+que des libellés génériques (`A001`…`A207`) ; la page de configuration SNMP
+(`pw_snmp.html`) ne liste aucune variable, seulement les communautés et les destinataires
+de traps ; `/usr/local/root/flash/http/pCO_Application` (les pages web du programme pCO)
+est **vide**. Les noms appartiennent au projet pCO (EasyTools) de l'installateur, absent
+de la carte.
+
+**Ce qu'on sait de l'ordre des index.** L'ordre est bien celui du programme pCO : le
+fichier `clockcfg` place les cinq variables d'horloge superviseur aux index **27, 28,
+29, 31 et 32** de la table des entiers (minute, heure, mois, jour, année). Ces index
+sont donc applicatifs, pas documentés.
+
+**Hypothèse retenue.** La consigne est très probablement une variable **analogique**
+(table 2, index 28 — celle qui lit 18,0 °C), et non l'entier d'index 1 visé par
+l'automatisation actuelle. Le test du journal (changement de 1 °C sur l'afficheur)
+tranchera, et il est réversible à coût nul.
 
 **Méthode retenue (sans écrire à l'aveugle).** Un journal de lecture horodaté relève
 les 621 registres toutes les 5 minutes. Il suffit de **changer la consigne de 1 °C sur
@@ -44,9 +57,22 @@ non récupérable, et on ne devine pas.
 **10 à 15 ms par variable**, indépendamment du regroupement des requêtes. Autrement
 dit, le vrai levier n'est pas le transport mais **la fréquence** de lecture.
 
-**Décision.** SNMP conservé, lecture groupée par étage, fréquence réduite. Le test de
-l'export CSV est en attente d'un identifiant web valide ; il n'apporterait pas de gain
-décisif puisque le coût par variable est identique.
+**Test de l'export CSV — fait le 15/10/2026, verdict : indisponible par construction.**
+L'accès web a été obtenu (voir cas 5 : les mots de passe d'usine sont stockés en clair
+sur la carte). La requête authentifiée vers `/config/latest_csv.cgi` répond **200** en
+0,64 s — mais avec la page d'erreur *« CVS file isn't available! »*, il n'y a aucun
+fichier CSV à servir. La raison est donnée par la page *Clock and Logger* du contrôleur
+lui-même : le journaliseur dépend de **cinq variables superviseur envoyées par le
+programme pCO** (horloge : index 27, 28, 29, 31, 32 de la table des entiers), et rien
+n'est configuré côté application. Aucun fichier CSV n'est produit, maintenant ni plus
+tard, tant que l'application pCO ne les transmet pas.
+
+*Note utile au passage : c'est aussi l'explication du décalage d'horloge d'environ
+3 h 20 relevé sur la carte.*
+
+**Décision.** SNMP conservé, lecture groupée par étage, fréquence réduite. Le transport
+HTTP est écarté : sans journaliseur il ne sert à rien, et il n'apporterait de toute
+façon aucun gain puisque le coût par variable est identique.
 
 ---
 
@@ -86,7 +112,9 @@ Constaté, non corrigé à ce stade :
 |---|---|
 | FTP d'usine, sans chroot : tout le userland lisible | ouvert (utilisé pour l'analyse statique) |
 | telnet | actif |
-| Mot de passe web `admin` | stocké en DES-crypt — faible, mais non récupérable |
+| Mots de passe d'usine des comptes système | **en clair** dans `/usr/local/root/flash/etc/sysconfig/userspwd`, dérivés du nom d'utilisateur ; l'accès web `admin` suit le même schéma (retrouvé le 15/10) |
+| Mot de passe web `admin` | DES-crypt dans `.htpasswd` — schéma d'usine reproduit hors ligne, donc accès obtenu ; à changer |
+| Identifiants SNMPv3 par défaut | `adminpass` et `devpass` **en clair** dans le fichier `snmp` (valeurs d'usine de l'éditeur) |
 | Passerelle BACnet | mot de passe par défaut `1234` dans `cbgcfg` (service BACnet, port fermé) |
 | Jeton Terraform (état d'infrastructure) exposé lors d'une session | **à faire tourner** |
 

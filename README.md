@@ -71,6 +71,11 @@ Toutes les adresses sont vérifiées en lecture sur un contrôleur réel
   de publier une valeur fausse.
 - Le contrôleur expose par ailleurs FTP et telnet : voir `DECISIONS.md` (durcissement
   volontairement reporté).
+- L'export CSV du contrôleur (`/config/latest_csv.cgi`) est **indisponible par
+  construction** : il dépend du journaliseur, lui-même dépendant de cinq variables
+  superviseur que le programme pCO n'envoie pas. Ce n'est pas un problème de droits.
+- L'horloge du contrôleur dérive (environ 3 h 20) pour la même raison : voir
+  `clockcfg` dans `DECISIONS.md`.
 
 ## Développement
 
