@@ -1,0 +1,51 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Carel pCOWeb",
+        "description": "Address of the pCOWeb controller. The SNMP community is used read-only: this integration never writes.",
+        "data": {"host": "Address (IP or hostname)", "port": "SNMP port", "community": "SNMP community (read-only)"}
+      }
+    },
+    "error": {
+      "cannot_connect": "The controller did not answer. Check address, port and SNMP community.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {"already_configured": "This controller is already configured."}
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Read intervals",
+        "description": "This is a small ARM controller: live values and hour counters do not need the same interval.",
+        "data": {
+          "scan_interval_fast": "Live values interval (seconds)",
+          "scan_interval_slow": "Counters interval (seconds)",
+          "community": "SNMP community (read-only)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "outside_temperature": {"name": "Outside temperature"},
+      "circuit_setpoint": {"name": "Heating circuit setpoint"},
+      "circuit_temperature": {"name": "Heating circuit temperature"},
+      "heatpump_temperature": {"name": "Heat pump temperature"},
+      "mode": {"name": "Operating mode"},
+      "compressor_runtime": {"name": "Compressor hours"},
+      "fan_runtime": {"name": "Fan hours"},
+      "fuelbackup_runtime": {"name": "Fuel backup hours"},
+      "heatpump_runtime": {"name": "Heat pump hours"},
+      "controller_uptime": {"name": "Controller uptime"}
+    },
+    "binary_sensor": {
+      "heatpump": {"name": "Compressor"},
+      "circuit_pump": {"name": "Heating pump"},
+      "fuelbackup": {"name": "Fuel boiler"},
+      "highpressure": {"name": "High pressure alarm"},
+      "lowpressure": {"name": "Low pressure alarm"},
+      "evu": {"name": "Utility lock (EVU)"}
+    }
+  }
+}
