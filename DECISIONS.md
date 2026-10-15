@@ -76,7 +76,7 @@ façon aucun gain puisque le coût par variable est identique.
 
 ---
 
-## 3. Identifiants d'entités (`entity_id`) — OUVERT
+## 3. Identifiants d'entités (`entity_id`) — TRANCHÉ (15/10/2026)
 
 L'intégration crée ses entités sous l'appareil *Carel pCOWeb*, donc
 `sensor.carel_pcoweb_*` — et non `sensor.dimplex_outside_temperature` comme les
@@ -87,13 +87,10 @@ capteurs YAML actuels. Deux options :
 2. garder les nouveaux noms, plus lisibles, et mettre à jour tableaux de bord et
    automatisation (travail unique, historique perdu pour ces entités).
 
-Non tranché. Depuis le 15/10/2026 les deux jeux d'entités tournent **en parallèle** :
-les capteurs YAML et ceux de l'intégration lisent les mêmes registres et donnent les
-mêmes valeurs (vérifié une à une). La bascule touche deux tableaux de bord et quatre
-automatisations (détail au cas 8) : l'option 1 est la plus économe, l'option 2 la plus
-propre.
-
----
+**Tranché le 15/10/2026 : les noms français restent.** Elektro a préféré mettre à jour
+les automatisations et les tableaux de bord plutôt que d'imiter les anciens noms. Les
+deux jeux d'entités ont tourné en parallèle quelques heures et rendaient les mêmes
+valeurs. Détail de la bascule au cas 8.
 
 ## 4. Nommage des variables — EN COURS DE VÉRIFICATION
 
@@ -196,3 +193,60 @@ accord explicite ; tout ce qu'elle touche est listé ci-dessus et ci-dessous.
 
 Entités créées par l'intégration (noms français, l'interface étant en français) :
 `sensor.carel_pcoweb_*` (10) et `binary_sensor.carel_pcoweb_*` (6).
+## 8. Nettoyage du YAML et bascule — FAIT (15/10/2026)
+
+Décision d'Elektro : **garder les noms d'entités en français** et mettre à jour les
+automatisations et les tableaux de bord, plutôt que d'imiter les anciens noms.
+
+**1. Doublon retiré.** `dimplex.other.integer28` (lignes 226-233) était un double exact de
+`circuit.setpoint` (même OID `…2.1.2.28.0`) : supprimé, `sensors.yaml` 233 → 225 lignes.
+Sauvegarde `sensors.yaml.bak-20261015-preNettoyage`.
+
+**2. Intégration installée.** `/config/custom_components/carel_pcoweb`, entrée `loaded`,
+identifiant unique = adresse MAC du contrôleur. **16 entités** ; valeurs comparées une à
+une avec les capteurs YAML avant leur retrait : identiques.
+
+**3. Automatisations repointées** (4 références dans 3 automatisations) :
+
+| Automatisation | Avant | Après | État |
+|---|---|---|---|
+| Alarme HP Dimplex | `sensor.dimplex_heatpump_highpressure`, `OK` → `ALARM` | `binary_sensor.carel_pcoweb_alarme_haute_pression` | `off` → `on` |
+| Alarme HP Dimplex (condition) | `sensor.dimplex_circuit_pump` = `ON` | `binary_sensor.carel_pcoweb_circulateur_chauffage` | = `on` |
+| Fuel Backup issue | `sensor.dimplex_fuelbackup` → `ON` | `binary_sensor.carel_pcoweb_chaudiere_fuel` | → `on` |
+| Alerte EVU | `sensor.dimplex_controller_evu`, `NO` → `YES` | `binary_sensor.carel_pcoweb_blocage_reseau_evu` | `off` → `on` |
+
+**4. Tableaux de bord repointés** par l'API WebSocket (`lovelace/config/save`, la voie
+qu'utilise l'interface) : `dashboard-chauffage` 34 références, `dashboard-kiosk` 5
+gabarits. Dans les gabarits du kiosque les comparaisons `== "ON"` sont devenues `== 'on'`
+pour les entités binaires. Effet de bord favorable : le gabarit d'icône testait
+`lowpressure == 'ON'`, comparaison qui ne pouvait jamais être vraie (les états étaient
+`OK`/`ALARM`) ; il teste désormais la vraie alarme. Sauvegardes
+`lovelace.dashboard_*.bak-20261015`.
+
+**5. Capteurs YAML retirés** : `sensors.yaml` 225 → 26 lignes ; seul `dimplex.setpoint`
+(registre `9839.2.1.3.1.0`) reste. Il lit 0 en permanence et n'a pas d'équivalent dans
+l'intégration ; il est conservé comme **témoin** jusqu'à identification du vrai registre
+de consigne (cas 1), parce que le tableau de bord du kiosque l'affiche. Les deux
+interrupteurs restent dans `switch.yaml` : eux écrivent sur le contrôleur.
+
+**6. Charge après bascule** : **9 requêtes/minute** au lieu de ~45-75 (compteur
+`snmpInPkts`, échantillon de 120 s). Le reste se répartit entre les 2 interrupteurs et le
+témoin de consigne (3 entités YAML à 30 s, ~6/min) et l'intégration (~2/min).
+
+**7. Laissé en l'état, signalé :**
+
+- **18 références mortes** dans `dashboard-chauffage` vers des capteurs
+  `sensor.dimplex_other_*` archivés : ces cartes sont muettes depuis la réduction du
+  nombre de capteurs, indépendamment de la bascule.
+- `dashboard-kiosk` cite 6 entités absentes sans rapport avec la PAC
+  (`binary_sensor.p1s_*_erreurs_hms`, `binary_sensor.p1s_*_etat`,
+  `sensor.freebox_missed_calls`, `sensor.rouedad_joueurs_en_ligne`,
+  `sensor.upcoming_bin_collection`, `switch.ventilateur`).
+- `/config/dimplex_digital.yaml` **n'est inclus par aucun fichier** : orphelin.
+- **Trois automatisations sont désactivées par Home Assistant** parce que leur action de
+  notification vise un appareil `mobile_app` disparu (`3bcda44c…`) :
+  `alerte_electrique`, `alerte_evu`, `fuel_backup_issue`. C'est **antérieur à la
+  bascule** : leurs déclencheurs viennent d'être repointés, leurs actions restent cassées.
+  Services disponibles : `notify.mobile_app_iphone_13`,
+  `notify.mobile_app_lenovo_starview`, `notify.mobile_app_macbook_pro_de_elektro`,
+  `notify.persistent_notification`. Réparation proposée, en attente du choix de la cible.
