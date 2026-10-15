@@ -281,3 +281,49 @@ requêtes/minute** au total, contre ~45-75 avant la bascule.
 grandeur typiques d'une entrée NTC non raccordée. `digital90` est à 1, les trois autres
 à 0. Les libellés restent donc descriptifs (« Entrée analogique 8 ») : la table des noms
 du projet pCO appartient à EasyTools, elle n'est pas dans le firmware.
+
+## 10. Libellés du dictionnaire WPM_H_55 — 0.3.0 (15/10/2026)
+
+**Règle retenue pour renommer un registre** : deux sources concordantes, ou rien.
+
+1. la liste de points officielle Glen Dimplex « Modbus RTU Anbindung », édition 08/2023
+   (colonne `WPM_H`), valable pour les WPM à partir de la version H50 — ce contrôleur
+   tourne en `WPM_H_55`, donc dans le domaine de validité ;
+2. les pages HTML du plugin web NWPM du régulateur (`h_outputs.html`, `h_inputs.html`),
+   qui affichent le libellé allemand à côté de chaque `var(0,TYPE,INDEX)` — mêmes
+   `(TYPE, INDEX)` que la table SNMP `1.3.6.1.4.1.9839.2.1.<TYPE>.<INDEX>.0`.
+
+**Trois erreurs d'interprétation corrigées** (elles venaient d'anciennes tables d'alias
+JavaScript du plugin H12 A149 de 2013, dont les pages `j_*.html` travaillent dans
+l'espace d'adresses **J/L**, pas H) :
+
+| OID | Ancien libellé | Libellé retenu (08/2023 + plugin NWPM) |
+|---|---|---|
+| `2.1.1.82` | Heat pump | Ventilateur / pompe primaire (**M11**) |
+| `2.1.1.88` | Heating circuit pump | Circulateur additionnel (**M16**) |
+| `2.1.1.90` | Digital 90 | Pompe de chauffage circuit 2 (**M15**) |
+| `2.1.1.92` | Digital 92 | Vanne mélangeuse circuit 2 — fermeture (**M22**) |
+
+La pompe de chauffage principale est `2.1.1.84` (**M13**) et le compresseur `2.1.1.80` :
+les deux ont été ajoutés à la table en 0.3.0, avec le code de blocage `2.1.2.94`.
+
+**Codes décodés** (mêmes valeurs que le § 6.5 du manuel d'installation) :
+`2.1.2.13` = défaut (Störmeldungen, 19 valeurs, 0 = aucun), `2.1.2.14` = état
+(Statusmeldungen, 30 valeurs, 0 = arrêt), `2.1.2.94` = blocage (Wärmepumpe Sperre,
+7 valeurs nommées + « aucun blocage »).
+
+**Registres réellement muets** (aucune des deux sources ne les nomme) : ils gardent un
+libellé descriptif terminé par « sans libellé ». Ce n'est pas un oubli : c'est la trace
+honnête de ce que la documentation ne dit pas.
+
+**Effet sur Home Assistant** : le renommage ne casse pas les `entity_id` déjà créés.
+Sept entités gardent donc un identifiant hérité (`entree_analogique_8/11/25/26`,
+`consigne_circuit_de_chauffage`, `digital_46`, `digital_79`) avec leur nouveau nom, et
+quinze anciens identifiants restent inscrits au registre sans être alimentés par
+l'intégration (orphelins, à nettoyer manuellement si on le souhaite). Les tableaux de
+bord `dashboard-chauffage` et `dashboard-kiosk` ont été réécrits vers les entités
+actives, et l'automation « Alarme HP Dimplex » doit être repointée (elle vise encore
+l'ancien `binary_sensor.carel_pcoweb_circulateur_chauffage`, désormais orphelin).
+
+**Aucune écriture sur le régulateur** : l'ensemble de ces relevés, tables et décodages
+provient de lectures SNMP `GET` et de copies FTP en lecture seule.

@@ -3,69 +3,68 @@
     "step": {
       "user": {
         "title": "Carel pCOWeb",
-        "description": "Adresse du contrôleur pCOWeb. La communauté SNMP est utilisée en lecture seule : cette intégration n'écrit jamais.",
-        "data": {
-          "host": "Adresse (IP ou nom)",
-          "port": "Port SNMP",
-          "community": "Communauté SNMP (lecture seule)"
-        }
+        "description": "Address of the pCOWeb controller. The SNMP community is used read-only: this integration never writes.",
+        "data": {"host": "Address (IP or hostname)", "port": "SNMP port", "community": "SNMP community (read-only)"}
       }
     },
     "error": {
-      "cannot_connect": "Le contrôleur ne répond pas. Vérifier l'adresse, le port et la communauté SNMP.",
-      "unknown": "Erreur inattendue."
+      "cannot_connect": "The controller did not answer. Check address, port and SNMP community.",
+      "unknown": "Unexpected error."
     },
-    "abort": {"already_configured": "Ce contrôleur est déjà configuré."}
+    "abort": {"already_configured": "This controller is already configured."}
   },
   "options": {
     "step": {
       "init": {
-        "title": "Cadences de lecture",
-        "description": "Le contrôleur est un petit ARM : les valeurs vivantes et les compteurs d'heures n'ont pas besoin de la même cadence.",
+        "title": "Read intervals",
+        "description": "This is a small ARM controller: live values and hour counters do not need the same interval.",
         "data": {
-          "scan_interval_fast": "Cadence des valeurs vivantes (secondes)",
-          "scan_interval_slow": "Cadence des compteurs (secondes)",
-          "community": "Communauté SNMP (lecture seule)"
+          "scan_interval_fast": "Live values interval (seconds)",
+          "scan_interval_slow": "Counters interval (seconds)",
+          "community": "SNMP community (read-only)"
         }
       }
     }
   },
   "entity": {
     "sensor": {
-      "outside_temperature": {"name": "Température extérieure"},
-      "circuit_setpoint": {"name": "Consigne circuit de chauffage"},
-      "circuit_temperature": {"name": "Température circuit de chauffage"},
-      "heatpump_temperature": {"name": "Température pompe à chaleur"},
-      "mode": {"name": "Mode de fonctionnement"},
-      "compressor_runtime": {"name": "Heures compresseur"},
-      "fan_runtime": {"name": "Heures ventilateur"},
-      "fuelbackup_runtime": {"name": "Heures chauffage fuel"},
-      "heatpump_runtime": {"name": "Heures pompe à chaleur"},
-      "controller_uptime": {"name": "Démarrage contrôleur"},
-      "analog_8": {"name": "Entrée analogique 8"},
-      "analog_11": {"name": "Entrée analogique 11"},
-      "analog_14": {"name": "Entrée analogique 14"},
-      "analog_25": {"name": "Entrée analogique 25"},
-      "analog_26": {"name": "Entrée analogique 26"},
-      "analog_30": {"name": "Entrée analogique 30"},
-      "analog_32": {"name": "Entrée analogique 32"},
-      "analog_33": {"name": "Entrée analogique 33"},
-      "analog_34": {"name": "Entrée analogique 34"},
-      "analog_35": {"name": "Entrée analogique 35"},
-      "analog_36": {"name": "Entrée analogique 36"},
-      "integer_13": {"name": "Entier 13 (minutes)"}
+      "outside_temperature": {"name": "Outside temperature"},
+      "circuit_setpoint": {"name": "Heating circuit 1 return setpoint"},
+      "return_temperature": {"name": "Heating circuit 1 return temperature (R2)"},
+      "flow_temperature": {"name": "Heat pump flow temperature (R9)"},
+      "mode": {"name": "Operating mode"},
+      "status_code": {"name": "Status code"},
+      "fault_code": {"name": "Fault code"},
+      "lock_code": {"name": "Lock code"},
+      "compressor_runtime": {"name": "Compressor hours"},
+      "fan_runtime": {"name": "Fan hours"},
+      "fuelbackup_runtime": {"name": "Fuel backup hours"},
+      "heatingpump_runtime": {"name": "Heating pump hours (M13)"},
+      "controller_uptime": {"name": "Controller uptime"},
+      "hotwater_temperature": {"name": "Hot water temperature (R3)"},
+      "circuit2_setpoint": {"name": "Heating circuit 2 setpoint"},
+      "circuit2_temperature": {"name": "Heating circuit 2 temperature (R5)"},
+      "circuit3_setpoint": {"name": "Heating circuit 3 setpoint"},
+      "circuit3_temperature": {"name": "Heating circuit 3 temperature (R13)"},
+      "room_temperature": {"name": "Room temperature (RT/RTH Econ)"},
+      "analog_8": {"name": "Analog input 8 (unlabelled)"},
+      "analog_11": {"name": "Analog input 11 (unlabelled)"},
+      "analog_25": {"name": "Analog input 25 (unlabelled)"},
+      "analog_26": {"name": "Analog input 26 (unlabelled)"}
     },
     "binary_sensor": {
-      "heatpump": {"name": "Compresseur"},
-      "circuit_pump": {"name": "Circulateur chauffage"},
-      "fuelbackup": {"name": "Chaudière fuel"},
-      "highpressure": {"name": "Alarme haute pression"},
-      "lowpressure": {"name": "Alarme basse pression"},
-      "evu": {"name": "Blocage réseau (EVU)"},
-      "digital_46": {"name": "Digital 46"},
-      "digital_79": {"name": "Digital 79"},
-      "digital_90": {"name": "Digital 90"},
-      "digital_92": {"name": "Digital 92"}
+      "compressor": {"name": "Compressor 1 running"},
+      "fan_primary_pump": {"name": "Fan / primary pump (M11)"},
+      "heating_pump": {"name": "Heating pump (M13)"},
+      "additional_pump": {"name": "Additional circulator (M16)"},
+      "heating_pump_circuit2": {"name": "Heating pump circuit 2 (M15)"},
+      "mixing_valve_circuit2": {"name": "Mixing valve circuit 2 (M22)"},
+      "fuelbackup": {"name": "Fuel boiler"},
+      "highpressure": {"name": "High pressure alarm"},
+      "lowpressure": {"name": "Low pressure alarm"},
+      "evu": {"name": "Utility lock (EVU)"},
+      "digital_46": {"name": "Digital 46 (unlabelled)"},
+      "digital_79": {"name": "Digital 79 (unlabelled)"}
     }
   }
 }
