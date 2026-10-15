@@ -87,8 +87,11 @@ capteurs YAML actuels. Deux options :
 2. garder les nouveaux noms, plus lisibles, et mettre à jour tableaux de bord et
    automatisation (travail unique, historique perdu pour ces entités).
 
-Non tranché : la migration (cut-over) se fera quand les deux jeux d'entités auront
-tourné en parallèle quelques jours.
+Non tranché. Depuis le 15/10/2026 les deux jeux d'entités tournent **en parallèle** :
+les capteurs YAML et ceux de l'intégration lisent les mêmes registres et donnent les
+mêmes valeurs (vérifié une à une). La bascule touche deux tableaux de bord et quatre
+automatisations (détail au cas 8) : l'option 1 est la plus économe, l'option 2 la plus
+propre.
 
 ---
 
@@ -98,9 +101,9 @@ Le journal de 48 h (toutes les 5 minutes, 621 registres) doit confirmer les libe
 des 16 variables retenues. Les noms publiés par l'intégration sont ceux des registres
 **déjà vérifiés** ; toute autre variable reste hors du périmètre jusqu'à preuve.
 
-Le capteur `dimplex.other.integer28` de la configuration YAML est un **doublon** exact
-de `circuit.setpoint` (même OID `…2.1.2.28.0`) : il disparaît dans l'intégration. Le
-YAML en place doit être nettoyé au prochain redémarrage.
+Le capteur `dimplex.other.integer28` de la configuration YAML était un **doublon** exact
+de `circuit.setpoint` (même OID `…2.1.2.28.0`) : il est **retiré** du YAML le 15/10/2026
+et n'existe pas dans l'intégration (voir cas 8).
 
 ---
 
@@ -128,3 +131,68 @@ de miroir du firmware. La lecture du contrôleur n'en dépend pas.
 Version 1 **lecture seule** : aucune écriture n'est implémentée. Les écritures
 (commutation des deux interrupteurs, puis consigne) viendront dans une version
 ultérieure, chacune après identification du registre et validation explicite.
+
+---
+
+## 7. Charge du contrôleur et moteur SNMP — MESURÉ, CORRIGÉ
+
+**Mesure du 15/10/2026**, compteur `snmpInPkts` du contrôleur échantillonné toutes les
+2 secondes :
+
+| Source | Requêtes reçues |
+|---|---|
+| 12 capteurs `platform: snmp` de `sensors.yaml` (étage 30 s) | 13 à 15 **par rafale de 30 s** |
+| 2 interrupteurs de `switch.yaml` | dans la même rafale (mêmes instants) |
+| intégration `carel_pcoweb`, étage rapide | **1 par 30 s** (une requête groupée) |
+| étages lents (YAML et intégration) | 1 toutes les 5 minutes chacun |
+
+Autrement dit la rafale vient du **YAML**, pas de l'intégration : la plateforme SNMP
+historique interroge chaque entité séparément, là où l'intégration groupe toutes les
+variables d'un étage en **une** requête. Après bascule, la même information coûte environ
+un dixième des requêtes. C'est le seul levier réel : le coût par variable, lui, ne
+change pas (cas 2).
+
+**Défaut trouvé dans l'intégration et corrigé le même jour.** Le client construisait un
+`SnmpEngine()` **à chaque requête**. Or construire un moteur pysnmp fait scanner ses
+répertoires de MIB : 38 accès disque (29 à la construction, 9 au premier échange),
+puis **0** pour les échanges suivants du même moteur. Un moteur jetable par requête
+rejouait donc ces 38 accès à chaque cycle, dans la boucle d'événements — ce que Home
+Assistant signalait par un « blocking call to listdir ».
+
+Correction : **un seul moteur par client**, construit dans un thread à la préparation de
+l'entrée (donc hors boucle d'événements), réutilisé ensuite, et `lookupMib=False`
+puisque tous les OID sont numériques. Vérifié sur le contrôleur : valeurs identiques,
+29 accès disque à la préparation, **0 par lecture** au lieu de 38.
+
+---
+
+## 8. Nettoyage du YAML et bascule — À MOITIÉ FAIT, FIN À TRANCHER
+
+**Fait le 15/10/2026.**
+
+- Le doublon `dimplex.other.integer28` (lignes 226-233) est retiré de `sensors.yaml` :
+  233 → 225 lignes, 17 capteurs. Sauvegarde
+  `sensors.yaml.bak-20261015-preNettoyage`. Configuration validée (`ha core check`) et
+  redémarrage effectué : les 17 capteurs répondent tous.
+- L'intégration est installée dans `/config/custom_components/carel_pcoweb` et son
+  entrée de configuration existe (`state: loaded`, identifiant unique = adresse MAC du
+  contrôleur). **16 entités** sont créées ; valeurs comparées une à une avec les capteurs
+  YAML : identiques.
+
+**Découvert à cette occasion.**
+
+- `/config/dimplex_digital.yaml` **n'est inclus par aucun fichier** : orphelin.
+- Les tableaux de bord `lovelace.dashboard_chauffage` et `lovelace.dashboard_kiosk`
+  référencent des entités **déjà retirées** lors de la réduction du nombre de capteurs
+  (`sensor.dimplex_other_analog`, `_other_digital`, `_other_integer`, 19 références) :
+  ces cartes sont muettes depuis, indépendamment de la bascule.
+- Quatre automatisations utilisent des capteurs YAML :
+  `sensor.dimplex_heatpump_highpressure`, `sensor.dimplex_circuit_pump`,
+  `sensor.dimplex_fuelbackup`, `sensor.dimplex_controller_evu`.
+
+**Conséquence.** Retirer les 17 capteurs YAML n'est pas un simple nettoyage : cela touche
+deux tableaux de bord en mode stockage et quatre automatisations. La bascule attend un
+accord explicite ; tout ce qu'elle touche est listé ci-dessus et ci-dessous.
+
+Entités créées par l'intégration (noms français, l'interface étant en français) :
+`sensor.carel_pcoweb_*` (10) et `binary_sensor.carel_pcoweb_*` (6).
