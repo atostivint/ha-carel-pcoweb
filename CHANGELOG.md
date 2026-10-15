@@ -1,5 +1,41 @@
 # Journal des changements
 
+## 0.3.0 — 2026-10-15
+
+**Libellés issus du dictionnaire des registres du WPM_H_55**, et trois registres en plus.
+
+- 35 variables (23 capteurs, 12 capteurs binaires) au lieu de 31.
+- Trois registres ajoutés : `compressor` (`2.1.1.80.0`, compresseur 1 en marche),
+  `heating_pump` (`2.1.1.84.0`, pompe de chauffage M13) et `lock_code` (`2.1.2.94.0`,
+  code de blocage, 8 valeurs nommées).
+- 22 libellés corrigés, dont trois erreurs d'interprétation :
+  `2.1.1.82` n'est pas « Heat pump » mais le **ventilateur / pompe primaire (M11)** ;
+  `2.1.1.88` n'est pas le circulateur de chauffage mais le **circulateur additionnel
+  (M16)** ; `2.1.1.90` et `2.1.1.92` sont la **pompe de chauffage du circuit 2 (M15)**
+  et la **vanne mélangeuse du circuit 2 (M22)**.
+- `2.13` devient **Code de défaut** (Störmeldungen, 19 valeurs), `2.14` **Code d'état**
+  (Statusmeldungen, 30 valeurs, 0 = arrêt) et `2.94` **Code de blocage**
+  (Wärmepumpe Sperre).
+- Libellés français et anglais revus (`translations/fr.json`, `translations/en.json`,
+  `strings.json`) ; la provenance de chaque libellé est documentée en tête de `const.py`.
+- Tests : 18, dont un nouveau qui vérifie que chaque registre de la table est
+  identifiable dans la liste de points.
+- **Aucune écriture** sur le contrôleur : la version a été déployée et vérifiée en
+  lecture seule (lectures SNMP `GET` uniquement).
+
+> Après ce changement de libellés, Home Assistant conserve les `entity_id` déjà créés :
+> sept entités gardent donc leur ancien identifiant (`entree_analogique_8`,
+> `consigne_circuit_de_chauffage`, `digital_46`, `digital_79`, `entree_analogique_11`,
+> `_25`, `_26`) avec le nouveau nom. Les quinze entités dont le registre a réellement
+> changé gardent aussi leur ancien identifiant, désormais inactif, jusqu'à nettoyage
+> manuel du registre.
+
+## 0.2.0 — 2026-10-15
+
+Seize registres bruts réintégrés dans un étage lent : les cartes du tableau de bord
+« registres » retrouvent leurs entités, sans requête supplémentaire (un seul `GET`
+groupé toutes les 5 min). Voir `DECISIONS.md` § 9.
+
 ## 0.1.0 — 2026-10-15
 
 Première version, **lecture seule**.
