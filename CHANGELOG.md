@@ -32,8 +32,10 @@
 > sept entités gardent donc leur ancien identifiant (`entree_analogique_8`,
 > `consigne_circuit_de_chauffage`, `digital_46`, `digital_79`, `entree_analogique_11`,
 > `_25`, `_26`) avec le nouveau nom. Les quinze entités dont le registre a réellement
-> changé gardent aussi leur ancien identifiant, désormais inactif, jusqu'à nettoyage
-> manuel du registre.
+> changé ont d'abord laissé quinze doublons orphelins (50 lignes au registre pour 35
+> registres) ; ils ont été retirés et les tableaux de bord réécrits (voir
+> `DECISIONS.md` § 10). Les mises à jour suivantes sont couvertes par la reprise
+> automatique ci-dessus.
 
 ## 0.2.0 — 2026-10-15
 
