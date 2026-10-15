@@ -133,6 +133,49 @@ VARIABLES: tuple[CarelVariable, ...] = (
        tier=TIER_SLOW, unit="h", state_class="total_increasing"),
     _v("controller_uptime", OID_SYS_UPTIME, "Controller uptime", tier=TIER_SLOW,
        scale=0.01, unit="s", device_class="duration", state_class="total_increasing"),
+
+    # --- Registres bruts, pour le tableau de bord de diagnostic ------------
+    # Série issue du contrôleur lui-même, remise à disposition après la
+    # réduction du nombre de capteurs. Ce sont des variables du projet pCO
+    # dont la table des noms appartient à EasyTools : les libellés restent
+    # donc descriptifs (index dans la table), pas sémantiques.
+    # Coût : étage lent, un seul GET groupé toutes les 5 min pour les seize.
+    # Attention : 2.1.2.27.0 (température extérieure) et 2.1.2.28.0 (consigne
+    # de circuit) sont déjà ci-dessus ; l'ancien YAML les reprenait sous les
+    # noms `integer27` et `integer28`, un doublon d'OID qui n'existe plus.
+    # La table `ang` stocke ses valeurs multipliées par 10 (d'où scale=0.1).
+    _v("analog_8", "1.3.6.1.4.1.9839.2.1.2.8.0", "Analog input 8",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_11", "1.3.6.1.4.1.9839.2.1.2.11.0", "Analog input 11",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_14", "1.3.6.1.4.1.9839.2.1.2.14.0", "Analog input 14",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_25", "1.3.6.1.4.1.9839.2.1.2.25.0", "Analog input 25",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_26", "1.3.6.1.4.1.9839.2.1.2.26.0", "Analog input 26",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_30", "1.3.6.1.4.1.9839.2.1.2.30.0", "Analog input 30",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_32", "1.3.6.1.4.1.9839.2.1.2.32.0", "Analog input 32",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_33", "1.3.6.1.4.1.9839.2.1.2.33.0", "Analog input 33",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_34", "1.3.6.1.4.1.9839.2.1.2.34.0", "Analog input 34",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_35", "1.3.6.1.4.1.9839.2.1.2.35.0", "Analog input 35",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("analog_36", "1.3.6.1.4.1.9839.2.1.2.36.0", "Analog input 36",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("integer_13", "1.3.6.1.4.1.9839.2.1.2.13.0", "Integer 13 (minutes)",
+       tier=TIER_SLOW, unit="min", state_class="measurement"),
+    _v("digital_46", "1.3.6.1.4.1.9839.2.1.1.46.0", "Digital 46",
+       tier=TIER_SLOW, binary=True, enums={"0": "off", "1": "on"}),
+    _v("digital_79", "1.3.6.1.4.1.9839.2.1.1.79.0", "Digital 79",
+       tier=TIER_SLOW, binary=True, enums={"0": "off", "1": "on"}),
+    _v("digital_90", "1.3.6.1.4.1.9839.2.1.1.90.0", "Digital 90",
+       tier=TIER_SLOW, binary=True, enums={"0": "off", "1": "on"}),
+    _v("digital_92", "1.3.6.1.4.1.9839.2.1.1.92.0", "Digital 92",
+       tier=TIER_SLOW, binary=True, enums={"0": "off", "1": "on"}),
 )
 
 VARIABLES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in VARIABLES}

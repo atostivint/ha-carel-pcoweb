@@ -37,7 +37,19 @@
       "fan_runtime": {"name": "Fan hours"},
       "fuelbackup_runtime": {"name": "Fuel backup hours"},
       "heatpump_runtime": {"name": "Heat pump hours"},
-      "controller_uptime": {"name": "Controller uptime"}
+      "controller_uptime": {"name": "Controller uptime"},
+      "analog_8": {"name": "Analog input 8"},
+      "analog_11": {"name": "Analog input 11"},
+      "analog_14": {"name": "Analog input 14"},
+      "analog_25": {"name": "Analog input 25"},
+      "analog_26": {"name": "Analog input 26"},
+      "analog_30": {"name": "Analog input 30"},
+      "analog_32": {"name": "Analog input 32"},
+      "analog_33": {"name": "Analog input 33"},
+      "analog_34": {"name": "Analog input 34"},
+      "analog_35": {"name": "Analog input 35"},
+      "analog_36": {"name": "Analog input 36"},
+      "integer_13": {"name": "Integer 13 (minutes)"}
     },
     "binary_sensor": {
       "heatpump": {"name": "Compressor"},
@@ -45,7 +57,11 @@
       "fuelbackup": {"name": "Fuel boiler"},
       "highpressure": {"name": "High pressure alarm"},
       "lowpressure": {"name": "Low pressure alarm"},
-      "evu": {"name": "Utility lock (EVU)"}
+      "evu": {"name": "Utility lock (EVU)"},
+      "digital_46": {"name": "Digital 46"},
+      "digital_79": {"name": "Digital 79"},
+      "digital_90": {"name": "Digital 90"},
+      "digital_92": {"name": "Digital 92"}
     }
   }
 }
