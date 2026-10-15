@@ -18,6 +18,11 @@
   (Wärmepumpe Sperre).
 - Libellés français et anglais revus (`translations/fr.json`, `translations/en.json`,
   `strings.json`) ; la provenance de chaque libellé est documentée en tête de `const.py`.
+- **Reprise des entités existantes** : `RENAMED_KEYS` liste les anciennes clés, et
+  `_async_migrate_renamed_entities()` (appelée au démarrage, avant toute création
+  d'entité) donne la clé actuelle à l'entité déjà enregistrée. Un renommage ne crée
+  donc plus de doublon ni d'entité orpheline, et l'historique reste attaché à la
+  même entité lorsqu'on passe de la 0.2.0 à cette version.
 - Tests : 18, dont un nouveau qui vérifie que chaque registre de la table est
   identifiable dans la liste de points.
 - **Aucune écriture** sur le contrôleur : la version a été déployée et vérifiée en
