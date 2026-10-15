@@ -233,20 +233,51 @@ interrupteurs restent dans `switch.yaml` : eux écrivent sur le contrôleur.
 `snmpInPkts`, échantillon de 120 s). Le reste se répartit entre les 2 interrupteurs et le
 témoin de consigne (3 entités YAML à 30 s, ~6/min) et l'intégration (~2/min).
 
-**7. Laissé en l'état, signalé :**
+**7. Signalé, puis traité dans la foulée :**
 
-- **18 références mortes** dans `dashboard-chauffage` vers des capteurs
-  `sensor.dimplex_other_*` archivés : ces cartes sont muettes depuis la réduction du
-  nombre de capteurs, indépendamment de la bascule.
-- `dashboard-kiosk` cite 6 entités absentes sans rapport avec la PAC
-  (`binary_sensor.p1s_*_erreurs_hms`, `binary_sensor.p1s_*_etat`,
+- Les **18 références mortes** de `dashboard-chauffage` vers les capteurs
+  `sensor.dimplex_other_*` sont repointées : seize vers les registres réintégrés
+  (cas 9, version 0.2.0), deux vers les entités existantes dont ils étaient des doublons
+  d'OID. Le tableau de bord chauffage ne cite plus **aucune** entité absente.
+- Les **trois automatisations désactivées** par Home Assistant — leur action de
+  notification visait un appareil `mobile_app` disparu (`3bcda44c…`) — sont réparées :
+  l'action passe par `notify.mobile_app_iphone_13` **et**
+  `notify.mobile_app_lenovo_starview`. C'était **antérieur à la bascule** : le
+  déclencheur de `fuel_backup_issue` ne pouvait prévenir personne. Les trois sont `on`.
+
+**8. Laissé en l'état :**
+
+- `dashboard-kiosk` cite 6 entités absentes **sans rapport avec la PAC** :
+  `binary_sensor.p1s_01p00c471500613_erreurs_hms`, `binary_sensor.p1s_01p00c471500613_etat`,
   `sensor.freebox_missed_calls`, `sensor.rouedad_joueurs_en_ligne`,
-  `sensor.upcoming_bin_collection`, `switch.ventilateur`).
-- `/config/dimplex_digital.yaml` **n'est inclus par aucun fichier** : orphelin.
-- **Trois automatisations sont désactivées par Home Assistant** parce que leur action de
-  notification vise un appareil `mobile_app` disparu (`3bcda44c…`) :
-  `alerte_electrique`, `alerte_evu`, `fuel_backup_issue`. C'est **antérieur à la
-  bascule** : leurs déclencheurs viennent d'être repointés, leurs actions restent cassées.
-  Services disponibles : `notify.mobile_app_iphone_13`,
-  `notify.mobile_app_lenovo_starview`, `notify.mobile_app_macbook_pro_de_elektro`,
-  `notify.persistent_notification`. Réparation proposée, en attente du choix de la cible.
+  `sensor.upcoming_bin_collection`, `switch.ventilateur`.
+- `/config/dimplex_digital.yaml` **n'est inclus par aucun fichier** (0 octet) : orphelin.
+
+## 9. Registres bruts réintégrés — 0.2.0 (15/10/2026)
+
+Les cartes muettes du tableau de bord chauffage citaient seize registres bruts du
+contrôleur. Ils reviennent **dans l'intégration**, pas en YAML :
+
+| Groupe | OID | Traitement |
+|---|---|---|
+| 11 analogiques | `2.1.2.{8,11,14,25,26,30,32,33,34,35,36}.0` | capteurs, valeur ÷ 10 |
+| 1 entier | `2.1.2.13.0` | capteur, en minutes |
+| 4 digitaux | `2.1.1.{46,79,90,92}.0` | capteurs binaires on/off |
+
+Deux des dix-huit références n'ont pas été recréées : `2.1.2.27.0` et `2.1.2.28.0` sont
+déjà lus par `outside_temperature` et `circuit_setpoint`. L'ancien YAML les reprenait sous
+les noms `integer27`/`integer28` — **même OID, deux capteurs** : c'est le doublon
+d'origine. Le test `test_oids_et_cles_uniques` interdit désormais ce cas. Les deux cartes
+sont renommées « Température extérieure (registre 27) » et « Consigne de circuit
+(registre 28) ».
+
+**Coût : nul en requêtes.** Les seize variables vivent dans l'étage lent, donc un seul GET
+groupé toutes les 5 min (21 OID au lieu de 5). Mesure après déploiement : **9,5
+requêtes/minute** au total, contre ~45-75 avant la bascule.
+
+**Ce que les valeurs racontent** (relevé du 15/10/2026) : `analog32` et `analog34` valent
+21,0 — deux sondes réellement raccordées. Les autres sont muettes : 0 pour
+`analog8/14/25/26`, -19 pour `analog11`, ≈ -49,5 pour `analog30/33/35/36`, ordres de
+grandeur typiques d'une entrée NTC non raccordée. `digital90` est à 1, les trois autres
+à 0. Les libellés restent donc descriptifs (« Entrée analogique 8 ») : la table des noms
+du projet pCO appartient à EasyTools, elle n'est pas dans le firmware.
