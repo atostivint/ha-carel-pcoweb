@@ -1,5 +1,39 @@
 # Journal des changements
 
+## 0.4.0 — 2026-10-16
+
+**Entrées et sorties numériques identifiées, borne par borne.** Six entités en plus,
+et une règle nouvelle pour décider ce qui a le droit d'en devenir une.
+
+- **Six registres ajoutés**, tous dans l'étage lent (aucune requête en plus : le GET
+  groupé de 5 min passe de 21 à 27 OID) :
+  `2.1.1.55` fin de dégivrage (pressostat E3, borne `N1-J5-ID7`),
+  `2.1.1.60` protection moteur compresseur (M1/M3, `N1-J5-ID6`),
+  `2.1.1.61` protection moteur ventilateur (M2, `N1-J5-ID5`),
+  `2.1.1.63` blocage externe (`N1-J5-ID4`),
+  `2.1.1.86` et `2.1.1.87` vanne mélangeuse du 2e générateur (`N1-J14-NO7`,
+  `N1-J15-NO8`).
+- **`TERMINALS`** (dans `const.py`) : la table indice SNMP → borne du bornier →
+  repère du schéma, tirée de l'annexe A-XII du manuel WPM 2006/2007 et recoupée
+  avec la liste de points 08/2023 et les pages `h_inputs.html` / `h_outputs.html`.
+  Un test refuse désormais tout registre numérique nommé qui n'aurait pas de borne.
+- **Sens de commutation respecté** : la fin de dégivrage s'allume sur contact
+  **fermé** (`0`) et les défauts sur contact **ouvert** (`1`), conformément au § 6.3
+  du manuel. Une entrée d'alarme ne peut donc plus se lire à l'envers.
+- **Libellés précisés** : haute et basse pression deviennent des *pressostats*
+  (F4, `N1-J8-ID13` ; F5, `N1-J8-ID14`), `2.1.1.83` devient le **2e générateur de
+  chaleur (E10)**, `2.1.1.84` la **pompe de chauffage du circuit 1 (M13)**.
+- **Ce qui n'entre pas** (dix-sept registres) : les fonctions non installées sur
+  cette machine — thermostat ECS, piscine, antigel F6, contrôle du débit (réservé
+  aux PAC eau), gaz chaud F7, point de rosée N5, basse pression eau glycolée B2,
+  pompe ECS M18, thermoplongeur E9, vanne M22 en ouverture, vanne 4 voies, vanne
+  d'inversion, variante N2 du WPM 2006 R, piscine et rafraîchissement. Le § 6.3 du
+  manuel les conditionne à une configuration absente, et les sept entrées
+  concernées lisent `1` à l'état flottant : les exposer produirait de fausses
+  alarmes. Un test interdit leur retour par inadvertance.
+- Tests : 22 au lieu de 18. **Aucune écriture** sur le contrôleur : les valeurs
+  citées viennent de `GET` SNMP en lecture seule.
+
 ## 0.3.0 — 2026-10-15
 
 **Libellés issus du dictionnaire des registres du WPM_H_55**, et trois registres en plus.

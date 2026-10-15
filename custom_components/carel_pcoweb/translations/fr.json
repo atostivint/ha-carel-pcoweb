@@ -57,18 +57,24 @@
       "analog_26": {"name": "Entrée analogique 26 (sans libellé)"}
     },
     "binary_sensor": {
-      "compressor": {"name": "Compresseur 1"},
-      "fan_primary_pump": {"name": "Ventilateur / pompe primaire (M11)"},
-      "heating_pump": {"name": "Pompe de chauffage (M13)"},
+      "compressor": {"name": "Compresseur 1 (M1)"},
+      "fan_primary_pump": {"name": "Ventilateur / pompe primaire (M11/M2)"},
+      "heating_pump": {"name": "Pompe de chauffage circuit 1 (M13)"},
       "additional_pump": {"name": "Circulateur additionnel (M16)"},
       "heating_pump_circuit2": {"name": "Pompe de chauffage circuit 2 (M15)"},
-      "mixing_valve_circuit2": {"name": "Mélangeur circuit 2 — fermeture (M22)"},
-      "fuelbackup": {"name": "Chaudière fuel"},
-      "highpressure": {"name": "Alarme haute pression"},
-      "lowpressure": {"name": "Alarme basse pression"},
-      "evu": {"name": "Blocage réseau (EVU)"},
+      "mixing_valve_circuit2": {"name": "Vanne mélangeuse circuit 2 — fermeture (M22)"},
+      "fuelbackup": {"name": "2e générateur de chaleur (E10)"},
+      "highpressure": {"name": "Pressostat haute pression (F4)"},
+      "lowpressure": {"name": "Pressostat basse pression (F5)"},
+      "evu": {"name": "Blocage réseau fournisseur (EVU)"},
       "digital_46": {"name": "Digital 46 (sans libellé)"},
-      "digital_79": {"name": "Digital 79 (sans libellé)"}
+      "digital_79": {"name": "Digital 79 (sans libellé)"},
+      "defrost_end_pressostat": {"name": "Fin de dégivrage (pressostat E3)"},
+      "compressor_motor_protection": {"name": "Défaut protection moteur compresseur (M1/M3)"},
+      "fan_motor_protection": {"name": "Défaut protection moteur ventilateur (M2)"},
+      "external_lock": {"name": "Blocage externe (Sperre Extern)"},
+      "mixing_valve_generator2_open": {"name": "Vanne mélangeuse 2e générateur — ouverture (M21)"},
+      "mixing_valve_generator2_close": {"name": "Vanne mélangeuse 2e générateur — fermeture (M21)"}
     }
   }
 }

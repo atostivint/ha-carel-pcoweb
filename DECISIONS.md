@@ -3,7 +3,7 @@
 Fichier suivi volontairement en public : il liste ce qui est **tranché**, ce qui
 **reste ouvert**, la preuve disponible, et la méthode prévue pour trancher.
 
-Dernière mise à jour : 15/10/2026.
+Dernière mise à jour : 16/10/2026.
 
 ---
 
@@ -336,3 +336,67 @@ existante au lieu d'en créer une seconde.
 
 **Aucune écriture sur le régulateur** : l'ensemble de ces relevés, tables et décodages
 provient de lectures SNMP `GET` et de copies FTP en lecture seule.
+
+## 11. Entrées et sorties numériques : borne, nom, sens de commutation — 0.4.0 (16/10/2026)
+
+**Question.** Les entrées et sorties de la table 1 ont un libellé, mais un libellé ne dit
+pas où le régulateur agit. L'annexe **A-XII** du manuel d'installation donne, borne par
+borne, la fonction de chaque connexion du bornier — de quoi recoller les deux.
+
+**Sources.** Trois, et il faudrait les trois :
+
+1. liste de points Glen Dimplex 08/2023, **§ 6.6 (Eingänge) et § 6.7 (Ausgänge)**, colonne
+   `WPM_H` : 4 entrées nommées (56, 57, 58, 63) et **18 sorties** (80 à 92, 94 à 99) ;
+2. pages **`h_inputs.html` / `h_outputs.html`** du régulateur : chaque
+   `var(0,1,INDEX)` y porte son libellé allemand, y compris les entrées que la liste de
+   points ne nomme pas (53, 54, 55, 59, 60, 61, 62, 64, 65, 66) ;
+3. annexe **A-XII § 3.4** du manuel WPM 2006/2007 : le bornier. `J5`, `J7`, `J8` portent
+   les entrées `ID<n>`, `J12` à `J18` les sorties `NO<n>`.
+
+Le § 6.3 du manuel ajoute le **sens de commutation** de chaque entrée (ce que signifie
+contact ouvert, contact fermé) : c'est ce qui décide de `on_values` côté Home Assistant.
+
+**Tranché : la borne entre dans le code.** `TERMINALS` (`const.py`) associe l'indice SNMP,
+la borne et le repère. Un test refuse un registre numérique nommé sans borne : un nom sans
+câblage n'est pas une preuve.
+
+**Le conflit de repère `86`/`87` — résolu, et non caché.** L'annexe imprime le bornier
+`N1-J14-NO7` / `N1-J15-NO8` avec la fonction « Mischer 1. Heizkreis » et le repère **M14** ;
+la liste de points 08/2023 nomme les registres 86/87 « Mischer (**M21**) Auf/Zu ». La page
+du régulateur, elle, affiche deux libellés **selon la configuration** : « Mischer
+2.Wärmeerzeuger » si `.1[163]` = 1, « Mischer 3.Heizkreis » si `.1[52]` = 1. Sur cette
+machine `.1[163]` = 1 et `.1[52]` = 0 : le même relais commande la vanne du **2e
+générateur**. Les deux repères sont donc conservés dans `TERMINALS` (M14 pour le bornier,
+M21 pour le registre) au lieu d'en sacrifier un.
+
+**Ce qui n'entre pas dans l'intégration — décidé, pas oublié.** Dix-sept registres de la
+table 1 restent dehors : 57 (thermostat ECS B3), 58 (piscine B4), 59 (antigel F6), 62
+(contrôle du débit — le § 6.3 réserve cette entrée aux **PAC eau**, et le `R7` de cette
+machine la déclare PAC air), 64 (gaz chaud F7), 65 (point de rosée N5), 66 (basse pression
+eau glycolée B2), 85 (pompe ECS M18), 89 (thermoplongeur E9), 91 (même vanne M22 en
+ouverture), 93/97 (vanne 4 voies et vanne d'inversion, rafraîchissement), 94/96 (variante
+N2 du WPM 2006 **R**), 95/98/99 (piscine, primaire et pompe de rafraîchissement).
+
+Deux raisons, et la seconde est la vraie : ces fonctions ne sont pas installées, **et leurs
+entrées lisent `1` à l'état flottant** — « contact ouvert » sur un bornier nu. Les exposer
+aurait créé sept alarmes fausses et neuf sorties qui n'existent pas. Un test interdit leur
+retour par inadvertance (`test_fonctions_non_installees_non_exposees`).
+
+**Le seul défaut de lecture retenu comme tel :** le § 6.3 dit « contact fermé signifie fin
+de dégivrage ». Le registre 55 s'allume donc en Home Assistant quand la valeur brute vaut
+`0`, pas `1` — sans quoi le capteur annoncerait exactement le contraire.
+
+**Point ouvert, non tranché.** `.1[90]` (pompe M15 du circuit 2) et `.1[91]` (vanne M22 en
+ouverture) lisent `1` alors que le régulateur masque les deux fonctions (`.1[171]` = 0,
+`.1[184]` = 0), et `.1[87]` (vanne du 2e générateur en fermeture) lit `1` de façon stable.
+Trois hypothèses, aucune écartée : sorties réellement câblées mais masquées dans l'interface
+web, `.1[171]`/`.1[184]` qui signifient autre chose que « fonction absente », ou libellés
+80-92 décalés d'un cran dans cette version logicielle. L'expérience qui tranche est décrite
+dans `chauffage-dimplex/prompt-claude/resultats/experiences-a-faire.md` : relever ces trois
+indices toutes les minutes pendant un cycle de chauffe du 2e générateur. **Aucune de ces
+trois entités n'a été modifiée en attendant** — `heating_pump_circuit2` (`90`) et
+`mixing_valve_circuit2` (`92`) restent les témoins installés depuis la 0.2.0.
+
+**Relevés de contrôle** (lecture seule, `snmpget`, 16/10/2026 01:04) : `.1[55]` = 1 (pas en
+fin de dégivrage), `.1[60]` = 0, `.1[61]` = 0 (aucun défaut moteur), `.1[63]` = 0 (aucun
+blocage externe), `.1[86]` = 0, `.1[87]` = 1.
