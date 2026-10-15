@@ -1,0 +1,55 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Carel pCOWeb",
+        "description": "Adresse du contrôleur pCOWeb. La communauté SNMP est utilisée en lecture seule : cette intégration n'écrit jamais.",
+        "data": {
+          "host": "Adresse (IP ou nom)",
+          "port": "Port SNMP",
+          "community": "Communauté SNMP (lecture seule)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Le contrôleur ne répond pas. Vérifier l'adresse, le port et la communauté SNMP.",
+      "unknown": "Erreur inattendue."
+    },
+    "abort": {"already_configured": "Ce contrôleur est déjà configuré."}
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Cadences de lecture",
+        "description": "Le contrôleur est un petit ARM : les valeurs vivantes et les compteurs d'heures n'ont pas besoin de la même cadence.",
+        "data": {
+          "scan_interval_fast": "Cadence des valeurs vivantes (secondes)",
+          "scan_interval_slow": "Cadence des compteurs (secondes)",
+          "community": "Communauté SNMP (lecture seule)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "outside_temperature": {"name": "Température extérieure"},
+      "circuit_setpoint": {"name": "Consigne circuit de chauffage"},
+      "circuit_temperature": {"name": "Température circuit de chauffage"},
+      "heatpump_temperature": {"name": "Température pompe à chaleur"},
+      "mode": {"name": "Mode de fonctionnement"},
+      "compressor_runtime": {"name": "Heures compresseur"},
+      "fan_runtime": {"name": "Heures ventilateur"},
+      "fuelbackup_runtime": {"name": "Heures chauffage fuel"},
+      "heatpump_runtime": {"name": "Heures pompe à chaleur"},
+      "controller_uptime": {"name": "Démarrage contrôleur"}
+    },
+    "binary_sensor": {
+      "heatpump": {"name": "Compresseur"},
+      "circuit_pump": {"name": "Circulateur chauffage"},
+      "fuelbackup": {"name": "Chaudière fuel"},
+      "highpressure": {"name": "Alarme haute pression"},
+      "lowpressure": {"name": "Alarme basse pression"},
+      "evu": {"name": "Blocage réseau (EVU)"}
+    }
+  }
+}
