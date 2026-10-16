@@ -70,9 +70,12 @@ et les pages HTML du plugin web NWPM du régulateur lui-même, qui affichent le 
 allemand à côté de chaque indice. Une **troisième source** est venue s'y ajouter le
 16/10/2026 : les menus de l'**afficheur mural** (élément de commande N14), photographiés
 écran par écran et recoupés avec une lecture SNMP du même instant. C'est elle qui a
-tranché les quatre compteurs d'heures — et qui a révélé la mémoire des alarmes. Un
-registre que ces sources laissent sans libellé garde un nom descriptif
-(« sans libellé ») : c'est un choix documenté dans `DECISIONS.md` (§ 10), pas un oubli.
+tranché les quatre compteurs d'heures — et qui a révélé la mémoire des alarmes. Depuis
+le 16/10/2026, ses écrans sont photographiés **avec leur heure de prise** et recoupés
+avec le journal du même instant : c'est ce qui a confirmé, sans ambiguïté, que « Contact
+fermé » vaut `0` et « Contact ouvert » vaut `1`. Un registre que ces sources laissent
+sans libellé garde un nom descriptif (« sans libellé ») : c'est un choix documenté dans
+`DECISIONS.md` (§ 10), pas un oubli.
 
 Toutes les adresses sont vérifiées en lecture sur un contrôleur réel
 (Carell pCOWeb, firmware A1.3.4 / B1.2.1) ; elles sont documentées dans
@@ -100,6 +103,23 @@ Le manuel d'utilisation (§ 8.1) écrit « env. 5 secondes », le guide rapide r
 écrit « MENU ou ESC, 2 secondes » : les deux valeurs sont reproduites telles quelles. Deux gestes
 utiles de plus, d'après le guide rapide : ESC tenue 3 s ramène à l'affichage standard, et une touche
 tenue 5 s active ou coupe le verrouillage du clavier.
+
+Le menu `Choix` **numérote** ses entrées, et le niveau professionnel en ajoute quatre — la notice les
+décrit sans jamais les numéroter, les relevés du 16/10/2026 les donnent tels quels :
+`1 REGLAGES`, `2 CARACT.EXPLOIT`, `3 HISTORIQUE`, `4 SORTIES`, `5 ENTREES`, `6 FONC. SPECIALE`,
+`7 MODEM`.
+
+Deux conséquences pratiques :
+
+- les menus **`SORTIES`** et **`ENTREES`** affichent « Arrêt / Marche » et « Contact ouvert / fermé »
+  en face de chaque organe. Les deux pressostats `F4` (haute pression) et `F5` (basse pression) sont
+  donc lisibles **sur l'écran, sans SNMP** — le moyen le plus direct de voir si une entrée décroche
+  pendant qu'on est devant la machine.
+- le menu **`MODEM`** de cette installation est **renseigné** : `Protocole` = `Local`,
+  `Adresse` = `001`, `Débit en bauds` = `19200`, `Mode selection` = `TONALITE`, `Nombre sonneries
+  avant réponse` = `1`, `Mot de passe` = `1234`. La notice (§ 9) prévoit exactement cette adresse
+  `001` et un code dans la plage `0…1234…9999` : le **télédiagnostic est armé**. Un technicien peut
+  donc lire la mémoire de défauts à distance, sans se déplacer.
 
 ## Ce que le constructeur ne fournit plus (16/10/2026)
 

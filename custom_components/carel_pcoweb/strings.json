@@ -52,7 +52,9 @@
       "analog_25": {"name": "Analog input 25 (unlabelled)"},
       "analog_26": {"name": "Analog input 26 (unlabelled)"},
       "alarm_memory_1": {"name": "Alarm memory 1"},
-      "alarm_memory_2": {"name": "Alarm memory 2"}
+      "alarm_memory_2": {"name": "Alarm memory 2"},
+      "hysteresis_return_setpoint": {"name": "Return setpoint hysteresis (circuit 1)"},
+      "heating_pump_optimisation": {"name": "Heating pump optimisation"}
     },
     "binary_sensor": {
       "compressor": {"name": "Compressor 1 (M1)"},

@@ -314,14 +314,23 @@ def test_fonctions_non_installees_non_exposees():
 def test_tout_registre_numerique_nomme_a_une_borne():
     """Un registre numérique nommé doit avoir sa borne documentée.
 
-    Le bornier est la seule donnée qui dise *où* le régulateur agit : un registre
-    nommé sans borne est un nom sans câblage. Seuls les emplacements que personne
-    ne nomme y échappent (`digital_46`, `digital_79`).
+    Le bornier est la seule donnée qui dise *où* le régulateur agit : une entrée ou
+    une sortie nommée sans borne est un nom sans câblage. Trois cas échappent à
+    cette exigence, et chacun pour une raison différente :
+
+    * les emplacements que personne ne nomme (`digital_46`, `digital_79`) ;
+    * les RÉGLAGES de la table digitale à partir de `FIRST_SETTING_INDEX` — un
+      paramètre comme l'optimisation de la pompe (`…1.106.0`) n'a pas de borne,
+      et lui en demander une reviendrait à inventer un câblage.
     """
     sans_borne = []
     for variable in const.VARIABLES:
         trouve = re.search(r"\.9839\.2\.1\.1\.(\d+)\.0$", variable.oid)
         if not trouve or "unlabelled" in variable.name:
+            continue
+        index = int(trouve.group(1))
+        if index >= const.FIRST_SETTING_INDEX:
+            assert variable.tier == const.TIER_SLOW, variable.key
             continue
         if trouve.group(1) not in const.TERMINALS:
             sans_borne.append(variable.key)
@@ -417,3 +426,24 @@ def test_memoire_des_alarmes_remplace_les_libelles_de_l_espace_j():
     couverts = {oid for cle in ("alarm_memory_1", "alarm_memory_2")
                 for oid in const.VARIABLES_BY_KEY[cle].oids}
     assert couverts == {f"1.3.6.1.4.1.9839.2.1.2.{i}.0" for i in range(73, 85)}
+
+
+def test_reglages_confirmes_par_l_afficheur():
+    """Les deux réglages vérifiés le 16/10/2026, écran et registre face à face.
+
+    Les deux valeurs ci-dessous sont celles observées simultanément : l'écran
+    affichait « 2.0 K » et « Non », et le contrôleur lisait 20 et 1 sur ces deux
+    registres pendant la prise de vue (écart ≤ 3 s, vérifié photo par photo).
+    """
+    hysteresis = const.VARIABLES_BY_KEY["hysteresis_return_setpoint"]
+    assert hysteresis.oid == "1.3.6.1.4.1.9839.2.1.2.22.0"
+    assert hysteresis.convert("20") == 2.0, "20 dixièmes de kelvin = 2,0 K"
+    assert hysteresis.unit == "K"
+    assert hysteresis.tier == const.TIER_SLOW
+
+    optimisation = const.VARIABLES_BY_KEY["heating_pump_optimisation"]
+    assert optimisation.oid == "1.3.6.1.4.1.9839.2.1.1.106.0"
+    # l'écran répondait « Non » alors que le registre valait 1
+    assert optimisation.convert("1") == "désactivée"
+    assert optimisation.convert("0") == "activée"
+    assert optimisation.tier == const.TIER_SLOW

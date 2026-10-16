@@ -56,7 +56,9 @@
       "analog_25": {"name": "Entrée analogique 25 (sans libellé)"},
       "analog_26": {"name": "Entrée analogique 26 (sans libellé)"},
       "alarm_memory_1": {"name": "Mémoire alarmes n°1"},
-      "alarm_memory_2": {"name": "Mémoire alarmes n°2"}
+      "alarm_memory_2": {"name": "Mémoire alarmes n°2"},
+      "hysteresis_return_setpoint": {"name": "Hystérésis consigne retour circuit 1"},
+      "heating_pump_optimisation": {"name": "Optimisation pompe de chauffage"}
     },
     "binary_sensor": {
       "compressor": {"name": "Compresseur 1 (M1)"},

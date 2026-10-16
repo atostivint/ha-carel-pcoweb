@@ -554,3 +554,88 @@ canal. Ne pas rouvrir cette demande sans un motif neuf.
 qui est déjà dans le dossier : les deux notices qui répondaient aux questions d'aujourd'hui y
 dormaient depuis le premier jour. Et une réponse de constructeur se cite **mot pour mot** : le
 « L20.7 » annoncé n'a de sens qu'avec la lignée logicielle en face.
+
+---
+
+## 15. Le niveau professionnel de l'afficheur, et une corrélation horodatée — 0.6.0 (16/10/2026)
+
+**Question.** Le lot de photos du 16/10/2026 avait couvert le menu utilisateur ; restaient les quatre
+menus que la notice annonce sans les décrire, et deux questions laissées ouvertes : le sens de
+commutation des entrées numériques reposait sur une **déduction** (0 = fermé), et deux écrans du lot
+précédent ne collaient pas avec un relevé du soir.
+
+**Ce qui a changé la méthode : les photos portent leur heure de prise.** Les métadonnées EXIF sont
+complètes (iPhone 14 Pro, `2026:10:16 15:00:51` → `15:03:35`, GPS de la maison). Le service de veille
+`chauffage-hp-monitor` échantillonnait le contrôleur **toutes les 10 s** précisément pendant ces
+2 min 44 s. Chaque écran a donc été rapproché de l'échantillon le plus proche, **écart maximal 3 s**.
+
+**Résultat : vingt écrans sur vingt concordent.**
+
+| Écran de l'afficheur | Registre | Valeur lue | Lecture |
+|---|---|---|---|
+| `Haute pression / Pressostat` = Contact fermé | `.1[54]` | 0 | fermé ✅ |
+| `Basse pression / Pressostat` = Contact fermé | `.1[53]` | 0 | fermé ✅ |
+| `Fin degivrage / Pressostat` = Contact ouvert | `.1[55]` | 1 | ouvert ✅ |
+| `Protection moteur / Compresseur` = Contact fermé | `.1[60]` | 0 | fermé ✅ |
+| `Protection moteur / Ventilateur` = Contact fermé | `.1[61]` | 0 | fermé ✅ |
+| `Blocage distrib.` = Contact fermé | `.1[56]` | 0 | fermé ✅ |
+| `Contact ext. bloque` = Contact fermé | `.1[63]` | 0 | fermé ✅ |
+| `Compresseur 1` = Arrêt | `.1[80]` | 0 | arrêt ✅ |
+| `Ventilateur` = Arrêt | `.1[82]` | 0 | arrêt ✅ |
+| `2e generat. chal.` = Arrêt | `.1[83]` | 0 | arrêt ✅ |
+| `Melangeur ouvert` = Arrêt | `.1[86]` | 0 | arrêt ✅ |
+| `Melangeur ferme` = Marche | `.1[87]` | 1 | marche ✅ |
+| `Pompe chauffage` = Marche | `.1[84]` | 1 | marche ✅ |
+| `Pompe supplément.` = Arrêt | `.1[88]` | 0 | arrêt ✅ |
+| `Temp. extérieure` = 15.3 °C | `.2[27]` | 153 | ✅ |
+| `Temp. consig. ret.` = 18.0 °C | `.2[28]` | 180 | ✅ |
+| `Temp. retour` = 21.3 °C | `.2[29]` | 213 | ✅ |
+| `Temperature depart` = 20.7 °C | `.2[31]` | 207 | ✅ |
+| `Hysteresis circ.1` = 2.0 K | `.2[22]` | 20 | ✅ |
+| `Optim. Installation / Pompe chauffage` = Non | `.1[106]` | 1 | ✅ |
+
+**Décisions.**
+- Le **sens de commutation est vérifié**, pas déduit : `0 = contact fermé`, `1 = contact ouvert` pour
+  les entrées ; `0 = arrêt`, `1 = marche` pour les sorties. `on_values` reste donc ce qu'il est, et
+  `.1[55]` (fin de dégivrage) est bien « allumé » quand le contact est **fermé** — c'est-à-dire
+  quand le dégivrage est terminé.
+- **Le faux désaccord est clos, et la cause est nommée.** Le relevé du soir donnait `.1[56]` à `1`
+  quand l'écran de 15:02:25 disait « Contact fermé ». Il n'y avait pas de contradiction : à
+  l'instant de la photo le registre valait `0`, et l'entrée de blocage a changé d'état plus tard.
+  **Règle retenue : une corrélation se fait à l'instant, jamais à la journée.** Comparer deux
+  instants différents fabrique des contradictions qui n'existent pas — et avait déjà produit ici
+  une alerte écrite avant d'être vérifiée.
+- **Deux réglages ajoutés**, avec des niveaux de preuve différents et assumés comme tels :
+  - `.2[22]` **Hystérésis consigne retour circuit 1** — preuve solide : liste de points 08/2023
+    (`P_HK_HYST`, « Hysterese Rücklaufsolltemperatur », bornes 5…50 en dixièmes de K), page
+    `h_settings_hkone.html` du plugin NWPM, et l'écran qui affiche `2.0 K` face au `20` lu. Trois
+    sources.
+  - `.1[106]` **Optimisation pompe de chauffage** — preuve **plus faible**, et c'est écrit dans le
+    code : le libellé vient d'un relevé de **voisinage de ligne** (`ui-flag`) sur les pages h13/h12,
+    pas d'une source constructeur directe. Il est corroboré par l'écran `Optim. Installation >
+    Pompe chauffage = Non` et par la valeur `1`, cohérente avec le `1 = Nein` du libellé. Deux
+    indices, aucun document constructeur : si un jour ce libellé est démenti, c'est ici qu'il faut
+    corriger d'abord.
+- **Le menu `MODEM` est renseigné** sur cette installation — `Local`, adresse `001`, 19200 bauds,
+  tonalité, 1 sonnerie, code `1234`. La notice § 9 prévoit exactement cette adresse et cette plage
+  de code. **Le télédiagnostic est donc armé** : c'est un moyen d'obtenir une lecture de la mémoire
+  de défauts par un professionnel sans se déplacer. Le code appartient à l'appareil, il est consigné
+  comme n'importe quel réglage.
+- **Les menus `SORTIES` et `ENTREES` sont un instrument de mesure à eux seuls** : ils affichent
+  « Arrêt / Marche » et « Contact ouvert / fermé » en face de chaque organe. Les deux pressostats
+  `F4` et `F5` sont donc lisibles **sans SNMP**, sur place. Pour un défaut intermittent comme
+  l'alarme haute pression, c'est le contrôle le plus direct qui existe.
+
+**Ce qui reste ouvert, et pourquoi.**
+- Deux pages de l'afficheur ne figurent dans aucune notice : `Fonctions spéciales > Service MD` et
+  `CHAU/POSU retardent = 005 s`. Elles ne sont pas nommées ici — une page inconnue décrite à
+  l'impression est une page inventée.
+- Un écran de test interne montre des **mnémoniques allemands** du régulateur (`VD1 ZWE MAU FH`,
+  `VD2 HUP* MZU* HU2*`, `VEN WUP ZUP M2A*`, `WW SP* AE HG HD*`…) : c'est la propre nomenclature de
+  la machine, et elle servira de contrôle aux libellés retenus. Elle n'est pas encore transcrite
+  assez sûrement pour entrer dans le code — une seule photo dense, lue deux fois de façon concordante
+  mais non vérifiée lettre à lettre.
+- La liste `0:65 … 11:65` du même écran de test n'est pas identifiée.
+- La grille des alarmes reste brute, comme en § 13 : le sixième champ vaut `6` pour deux défauts
+  affichés « Haute pression », alors que la table place « Hochdruck » à `17`.
+
