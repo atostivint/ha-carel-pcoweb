@@ -72,9 +72,29 @@ def test_conversion_uptime_en_secondes():
 
 
 def test_conversion_etats():
-    assert const.VARIABLES_BY_KEY["mode"].convert("1") == "Auto"
-    assert const.VARIABLES_BY_KEY["mode"].convert("4") == "Fuel"
+    """Libellés du mode de fonctionnement, repris de la notice utilisateur (§ 5)."""
+    assert const.VARIABLES_BY_KEY["mode"].convert("1") == "Automatique"
+    assert const.VARIABLES_BY_KEY["mode"].convert("4") == "2e générateur de chaleur"
     assert const.VARIABLES_BY_KEY["mode"].convert("9") is None
+
+
+def test_sixieme_mode_non_code():
+    """Le sixième mode de la notice n'est PAS associé à un code deviné.
+
+    La notice utilisateur § 5 annonce six modes (Refroidissement, Été, Automatique,
+    Vacances, Fête, 2e générateur de chaleur), mais l'ordre du cycle diffère entre
+    la notice et le guide rapide : il ne donne pas le codage. Le mode
+    Refroidissement ne s'active qu'avec un régulateur de rafraîchissement raccordé,
+    absent de cette installation, et le code 5 n'a jamais été observé : l'inscrire
+    publierait une supposition comme un fait.
+    """
+    table = const.VARIABLES_BY_KEY["mode"].enums
+    assert len(table) == 5
+    # ancrage mesuré : l'écran « Réglages > Mode de fonct. » affichait « Auto »
+    # le 16/10/2026 alors que le registre valait 1
+    assert table["1"] == "Automatique"
+    assert "Refroidissement" not in table.values()
+    assert "5" not in table
 
 
 def test_valeur_absente():

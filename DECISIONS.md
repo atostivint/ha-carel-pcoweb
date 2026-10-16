@@ -504,3 +504,53 @@ comme une seule dérive « d'environ 3 h 20 à 5 h » mélange deux appareils.
 **Leçon générale retenue.** Une troisième source locale (l'appareil lui-même, photographié) peut
 trancher ce que deux documents se contredisent à nommer — à condition d'horodater la photo, car
 c'est l'instant qui relie la valeur affichée au registre.
+
+---
+
+## 14. Les notices de l'appareil comme source, et ce que le constructeur ne fournit plus — 0.5.1 (16/10/2026)
+
+**Question.** Deux registres restaient mal assurés : le mode de fonctionnement (libellés anglais,
+codage non prouvé) et l'accès aux menus de l'afficheur, qu'Alexandre se rappelait avoir atteint sans
+retrouver comment. Et la demande de firmware déposée auprès du constructeur en 2023 puis relancée le
+16/10/2026 attendait une réponse.
+
+**Sources trouvées.** Les deux notices de l'appareil étaient **déjà dans le dépôt de recherche** et
+n'avaient pas été ouvertes sous cet angle :
+
+| Document | Ce qu'il tranche |
+|---|---|
+| Manuel d'utilisation « WärmepumpenManager », § 8.1/8.2/8.3 et § 9.2 | accès aux menus, contenu de l'Historique, deux mémoires d'alarmes (« dernier » et « avant-dernier dysfonctionnement avec date, heure et cause »), les six modes (§ 5) |
+| Instructions de montage et de mise en service, § 5.1 et § 6.1 | pré-configuration : ECHAP + MENU (5 s) ; niveau étendu professionnels : MENU + ENTREE (5 s) |
+
+**Décisions.**
+- Les notices deviennent une **troisième source de libellés**, citée par chapitre dans `const.py`.
+- Le **mode de fonctionnement** prend la lettre de la notice (§ 5) : Été, Automatique, Vacances,
+  Fête, 2e générateur de chaleur. Les **codes restent inchangés** : ni l'ordre du § 5 ni celui du
+  guide rapide ne donnent le codage (les deux listes diffèrent), et le seul ancrage est mesuré —
+  l'écran « Réglages > Mode de fonct. » affichait « Auto » quand le registre valait 1.
+- Le **sixième mode** (Refroidissement) n'est **pas** inscrit : il demande un régulateur de
+  rafraîchissement absent ici, et son code n'a jamais été observé. Un test empêche de l'ajouter à
+  l'estime. C'est la règle de la maison : un code non observé reste dehors.
+- La **mémoire des alarmes** gagne sa source documentaire ; son sixième champ (la « cause ») reste
+  brut, l'accord entre les deux tables de défauts n'étant pas tranché.
+- L'item laissé ouvert le 16/10/2026 est **fermé** : l'écran « Chauffage charp… » est le programme de
+  **chauffage séchage de chape** (§ 8.3) — le mot tronqué était « chape », et la question méritait
+  une source, pas une impression.
+
+**Réponse du constructeur (même jour, 11:09).** Glen Dimplex Thermal Solutions : la carte réseau NWPM
+est obsolète, **plus aucun fichier de mise à jour n'existe** ; une mise à jour du régulateur existe
+mais elle est citée « en L20.7 », ce qui **ne correspond pas à la lignée H** de ce régulateur
+(`WPM_H_55`) — à faire préciser avant toute commande ; plus de cartes d'échange KNX/Modbus, les
+cartes actuelles étant incompatibles avec un WPM 2006 ; les questions sur la table des symboles et
+sur la relecture de l'application sont restées sans réponse.
+
+**Ce que cela ferme, et ce que cela laisse.** La voie officielle du firmware est fermée pour la
+carte. Le seul paquet disponible reste `A1.4.9 / B1.2.4`, que le wiki déconseille sur les cartes
+Rev. 3.00 — celle-ci est une **Rev. 1** : ni exclu, ni confirmé. La table des symboles du logiciel H
+ne viendra pas du constructeur ; les emplacements internes encore inconnus le resteront par ce
+canal. Ne pas rouvrir cette demande sans un motif neuf.
+
+**Leçon générale retenue.** Avant d'écrire à un fabricant pour obtenir une documentation, relire ce
+qui est déjà dans le dossier : les deux notices qui répondaient aux questions d'aujourd'hui y
+dormaient depuis le premier jour. Et une réponse de constructeur se cite **mot pour mot** : le
+« L20.7 » annoncé n'a de sens qu'avec la lignée logicielle en face.
