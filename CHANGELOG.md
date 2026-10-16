@@ -1,5 +1,28 @@
 # Journal des changements
 
+## 0.5.1 — 2026-10-16
+
+**Les notices de l'appareil deviennent une source : libellés du mode de fonctionnement et accès aux
+menus de l'afficheur.**
+
+- **Une troisième source entre dans la liste** : les deux notices constructeur de l'appareil — le
+  manuel d'utilisation « WärmepumpenManager » et les instructions de montage et de mise en service —
+  qui documentent l'afficheur mural N14 de cette installation. Elles rejoignent la liste de points
+  08/2023 et les pages du plugin NWPM, et leurs numéros de chapitre sont cités là où elles tranchent.
+- **Mode de fonctionnement** : les cinq libellés passent à la lettre de la notice (§ 5) — *Été,
+  Automatique, Vacances, Fête, 2e générateur de chaleur* — au lieu des mots anglais. Les codes sont
+  inchangés : le seul ancrage mesuré reste l'écran « Réglages > Mode de fonct. » qui affichait
+  « Auto » le 16/10/2026 alors que le registre valait 1. Le **sixième mode** annoncé par la notice
+  (Refroidissement) n'est pas inscrit : il ne s'active qu'avec un régulateur de rafraîchissement
+  absent ici, et son code n'a jamais été observé. Un test empêche qu'on l'ajoute à l'estime.
+- **Mémoire des alarmes** : sa source documentaire est citée (manuel § 8.3 : « dernier » et
+  « avant-dernier dysfonctionnement avec date, heure et cause »). Le sixième champ est donc bien la
+  cause — il reste brut, l'accord entre les deux tables de défauts n'étant toujours pas tranché.
+- **README** : deux sections ajoutées — comment atteindre les trois niveaux de menu de l'afficheur,
+  et ce que le constructeur ne fournit plus (réponse écrite du 16/10/2026 : plus aucun fichier pour
+  la carte NWPM, mise à jour du régulateur citée en « L20.7 » sans rapport avec la lignée H).
+- Tests : 27.
+
 ## 0.5.0 — 2026-10-16
 
 **L'afficheur mural devient une source : la mémoire des alarmes est lue par SNMP.**

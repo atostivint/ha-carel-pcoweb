@@ -6,17 +6,40 @@ en lecture seule. Aucune écriture n'est implémentée dans cette version.
 
 D'où viennent les libellés
 --------------------------
-Deux sources concordantes quand elles existent :
+Trois sources concordantes quand elles existent :
 
 * la liste de points officielle Dimplex / Glen Dimplex « Modbus RTU Anbindung »,
   édition 08/2023 (colonne `WPM_H`), valable pour les régulateurs WPM à partir de
   la version H50 — le contrôleur de cette installation tourne en `WPM_H_55` ;
 * les pages HTML du plugin web NWPM du régulateur lui-même (`h_outputs.html`,
   `h_inputs.html`), qui affichent chaque variable avec son libellé allemand à côté
-  de son indice (`var(0,TYPE,INDEX)`, mêmes indices que la table SNMP).
+  de son indice (`var(0,TYPE,INDEX)`, mêmes indices que la table SNMP) ;
+* les **notices constructeur de l'appareil**, ajoutées le 16/10/2026 : le manuel
+  d'utilisation « WärmepumpenManager » (§ 8.1 Réglages, § 8.2 Caractéristiques
+  d'exploitation, § 8.3 Historique, § 9.2 Messages de dysfonctionnements) et les
+  instructions de montage et de mise en service (§ 5 Pré-configuration, § 6
+  Configuration, § 5.5.3 table des défauts). Les deux décrivent l'afficheur mural
+  N14 « für WPM 2007 » de cette installation, dont les menus ont été photographiés
+  écran par écran et recoupés avec une lecture SNMP le même jour.
 
-Un registre que les deux sources laissent sans libellé garde un nom descriptif
-(« sans libellé ») : c'est un choix, pas un oubli. Voir `DECISIONS.md` (§ 4 et § 10).
+Un registre que ces sources laissent sans libellé garde un nom descriptif
+(« sans libellé ») : c'est un choix, pas un oubli. Voir `DECISIONS.md` (§ 4, § 10
+et § 14).
+
+Lire l'appareil depuis son afficheur
+------------------------------------
+Trois niveaux de menu, atteints uniquement par des combinaisons de touches — il
+n'existe aucun code d'accès (le seul code du manuel est celui du télédiagnostic) :
+
+* **menu utilisateur** (`Choix` → Réglages / Caract. exploitation / Historique) :
+  tenir MENU appuyée quelques secondes — le manuel § 8.1 écrit « env. 5 secondes »,
+  le guide rapide relié au même document écrit « MENU ou ESC, 2 secondes » ;
+* **pré-configuration** (mise en service) : ECHAP + MENU simultanément, env. 5 s ;
+* **niveau étendu, réservé aux professionnels** (ajoute Sorties, Entrées, Fonctions
+  spéciales, Modem) : MENU + ENTREE simultanément, env. 5 s.
+
+Le guide rapide ajoute deux gestes utiles : ESC tenue 3 s ramène à l'affichage
+standard, et une touche tenue 5 s active ou coupe le verrouillage du clavier.
 """
 
 from __future__ import annotations
@@ -259,9 +282,21 @@ VARIABLES: tuple[CarelVariable, ...] = (
        scale=0.1, unit="\u00b0C", device_class="temperature", state_class="measurement"),
     _v("flow_temperature", "1.3.6.1.4.1.9839.2.1.2.31.0", "Heat pump flow temperature (R9)",
        scale=0.1, unit="\u00b0C", device_class="temperature", state_class="measurement"),
+    # L'appareil propose SIX modes de fonctionnement (notice utilisateur § 5 :
+    # Refroidissement, Été, Automatique, Vacances, Fête, 2e générateur de chaleur).
+    # L'ordre du cycle affiché diffère d'un document à l'autre — § 5 du manuel et
+    # guide rapide ne listent pas les modes dans le même ordre — il ne donne donc PAS
+    # le codage. Le seul ancrage est mesuré : le 16/10/2026, l'écran « Réglages >
+    # Mode de fonct. » affichait « Auto » alors que ce registre valait 1.
+    # Les libellés reprennent la lettre de la notice ; les codes sont ceux exposés
+    # jusqu'ici, inchangés. Le sixième mode (Refroidissement) ne s'active qu'avec un
+    # régulateur de rafraîchissement raccordé, absent ici : son code n'est pas
+    # vérifié et n'est donc PAS inscrit ci-dessous — un code deviné ferait passer
+    # une supposition pour un fait.
     _v("mode", "1.3.6.1.4.1.9839.2.1.3.6.0", "Operating mode",
        device_class="enum",
-       enums={"0": "Summer", "1": "Auto", "2": "Vacations", "3": "Party", "4": "Fuel"}),
+       enums={"0": "Été", "1": "Automatique", "2": "Vacances", "3": "Fête",
+              "4": "2e générateur de chaleur"}),
     _v("status_code", "1.3.6.1.4.1.9839.2.1.2.14.0", "Status code",
        device_class="enum", enums=STATUS_CODES),
     _v("fault_code", "1.3.6.1.4.1.9839.2.1.2.13.0", "Fault code",
@@ -425,6 +460,12 @@ VARIABLES: tuple[CarelVariable, ...] = (
     # composites : l'écran « Historique > Mém. alarmes No.1 / No.2 » affiche une
     # date, une heure et un défaut, et les six valeurs du registre les
     # reproduisent exactement.
+    #
+    # Le manuel d'utilisation § 8.3 nomme les deux entrées : « affichage du dernier
+    # dysfonctionnement apparu avec DATE, HEURE et CAUSE » puis « affichage de
+    # l'avant-dernier dysfonctionnement ». Le champ « cause » est donc bien le
+    # sixième emplacement — mais il reste brut, voir l'avertissement ci-dessus
+    # `FAULT_CODES`.
     #
     # `.2[73..78]` = mémoire n°1 (écran : 09:00, 05/04/26) ;
     # `.2[79..84]` = mémoire n°2 (écran : 01:40, 06/04/26).

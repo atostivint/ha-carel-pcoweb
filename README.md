@@ -83,6 +83,40 @@ Un renommage de clé ne laisse jamais d'entité orpheline : au démarrage,
 l'intégration donne la clé actuelle à l'entité déjà enregistrée (`RENAMED_KEYS`),
 donc l'entité et son historique suivent le renommage au lieu d'être dupliquées.
 
+## Lire l'appareil sur son afficheur
+
+L'élément de commande mural (N14, « für WPM 2007 ») est la référence pour les noms : il affiche le
+libellé constructeur et la valeur au même instant. Ses menus ne s'ouvrent **que par des
+combinaisons de touches** — il n'existe aucun code d'accès (le seul code des notices est celui du
+télédiagnostic) :
+
+| Niveau | Combinaison | Contenu |
+|---|---|---|
+| Utilisateur | tenir **MENU** appuyée quelques secondes | `Choix` → Réglages / Caract. exploitation / Historique |
+| Pré-configuration (mise en service) | **ECHAP + MENU** ensemble, env. 5 s (sortie : ECHAP) | loi d'exploitation, circuits, ECS, piscine, codage |
+| Étendu, réservé aux professionnels | **MENU + ENTREE (↵)** ensemble, env. 5 s | ajoute Sorties, Entrées, Fonctions spéciales, Modem |
+
+Le manuel d'utilisation (§ 8.1) écrit « env. 5 secondes », le guide rapide relié au même document
+écrit « MENU ou ESC, 2 secondes » : les deux valeurs sont reproduites telles quelles. Deux gestes
+utiles de plus, d'après le guide rapide : ESC tenue 3 s ramène à l'affichage standard, et une touche
+tenue 5 s active ou coupe le verrouillage du clavier.
+
+## Ce que le constructeur ne fournit plus (16/10/2026)
+
+Interrogé par écrit, Glen Dimplex Thermal Solutions répond que la **carte réseau NWPM est obsolète
+et n'est plus maintenue** : aucun fichier de mise à jour n'existe plus chez eux. Une mise à jour du
+régulateur existe (« la plus récente est en L20.7 »), mais **ce numéro ne correspond pas à la lignée
+H de ce régulateur** (`WPM_H_55`) et le constructeur la juge sans intérêt tant que la régulation
+fonctionne. Il n'y a plus de cartes d'échange KNX/Modbus, et les cartes actuelles sont
+incompatibles avec un WPM 2006. Les questions sur la table des symboles du logiciel H et sur la
+relecture de l'application du régulateur sont restées sans réponse.
+
+Conséquence pratique : la seule mise à jour de la carte dont on dispose est le paquet
+`A1.4.9 / B1.2.4` déjà présent, que le wiki du constructeur déconseille sur les cartes **Rev. 3.00**
+— celle-ci est une **Rev. 1**, ce qui n'exclut rien mais ne confirme rien. Un flash reste un geste
+risqué, à décider explicitement. C'est aussi pourquoi cette intégration documente l'appareil
+elle-même plutôt que d'attendre une source constructeur.
+
 ## Sécurité et limites
 
 - **Aucune écriture.** Seules des opérations SNMP `GET` sont implémentées ; aucune
@@ -103,7 +137,7 @@ donc l'entité et son historique suivent le renommage au lieu d'être dupliquée
 ## Développement
 
 ```bash
-# logique pure : 26 tests, aucun accès réseau, aucun Home Assistant requis
+# logique pure : 27 tests, aucun accès réseau, aucun Home Assistant requis
 python -m pytest tests/test_values.py -q
 
 # sonde manuelle en lecture seule sur un contrôleur réel
