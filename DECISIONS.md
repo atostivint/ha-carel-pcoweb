@@ -7,7 +7,24 @@ Dernière mise à jour : 16/10/2026.
 
 ---
 
-## 1. Registre d'écriture de la consigne — OUVERT
+## 1. Registre d'écriture de la consigne — OUVERT, requalifié le 16/10/2026
+
+**Correction d'Alexandre (16/10/2026).** Le registre `…2.1.3.1.0` qui lit `0` n'est pas un
+registre inconnu : c'est la **consigne externe**, et elle lit `0` parce qu'Alexandre l'a
+**mise à zéro sur l'afficheur**, volontairement — la machine reste pilotable de son côté.
+L'observation « lit 0 en permanence » n'était donc pas la preuve d'un registre non identifié :
+elle décrivait une valeur choisie. La leçon vaut pour tout ce dossier : une valeur constante
+n'est pas un défaut, c'est parfois une consigne.
+
+Conséquence pour l'automatisation : écrire dans `…3.1.0` revient à écrire la **consigne
+externe**, pas la consigne de la courbe de chauffe. Avant de réactiver cette écriture, il faut
+savoir laquelle des deux Alexandre veut piloter. Le doute porte désormais sur ce point précis,
+plus sur l'identité du registre.
+
+*Réserve honnête : le dictionnaire du corpus donnait pour cet indice le libellé « Mode de
+fonctionnement » (0…4), et la liste de points 08/2023 ne nomme aucun indice H de 1 à 20. Le
+témoignage de l'opérateur prime : c'est lui qui voit le menu de la machine. Contradiction
+consignée, pas masquée.*
 
 **Constat.** L'automatisation Home Assistant qui écrit la consigne cible
 `1.3.6.1.4.1.9839.2.1.3.1.0` (table des entiers, index 1). Cette adresse **lit `0`**.
@@ -400,3 +417,36 @@ trois entités n'a été modifiée en attendant** — `heating_pump_circuit2` (`
 **Relevés de contrôle** (lecture seule, `snmpget`, 16/10/2026 01:04) : `.1[55]` = 1 (pas en
 fin de dégivrage), `.1[60]` = 0, `.1[61]` = 0 (aucun défaut moteur), `.1[63]` = 0 (aucun
 blocage externe), `.1[86]` = 0, `.1[87]` = 1.
+
+## 12. `sysUpTime` SNMP ne date pas l'allumage de la carte — TRANCHÉ (16/10/2026)
+
+**Ce qui a été fait, puis défait.** La 0.4.1 exposait un capteur « Contrôleur — démarré le »,
+calculé en retranchant `sysUpTime` de l'instant de lecture (361 jours → 20/10/2025). Alexandre a
+objecté : le contrôleur a été allumé la veille. Il avait raison, et la vérification est sans
+appel.
+
+**Mesures (lecture seule).**
+
+| Source | Ce qu'elle dit |
+|---|---|
+| SNMP `1.3.6.1.2.1.1.3.0` | 312 194 694 centièmes = **361,3 jours** |
+| pente mesurée du même compteur | **98,04 unités/s** — l'unité est bien le centième de seconde, le compteur avance normalement |
+| FTP `/proc/uptime` de la carte | **83 810 s = 23,3 h** |
+| FTP `/proc/stat` (`btime`) | démarrage au **15/10/2026 15:53** (horloge de la carte) |
+| Écart d'horloge de la carte | **+5,47 h** sur l'heure réelle → allumage réel vers **10:25** |
+
+**Conclusion.** L'agent SNMP de cette carte calcule `sysUpTime` sur une base fausse : il annonce
+361 jours quand le noyau en déclare 23 heures. Le compteur *avance* correctement — c'est son
+**point de départ** qui est faux. Aucune date d'allumage ne peut donc venir de SNMP.
+
+**Décisions.**
+- Le capteur « démarré le » est **retiré** (0.4.2), et un test empêche son retour.
+- Le compteur brut reste exposé comme **témoin du défaut**, nommé « pCOWeb — compteur de marche
+  SNMP (non fiable) ». Un nom qui ne prétend rien vaut mieux qu'une date inventée.
+- Pour dater une mise sous tension de cette carte, la seule source fiable est **FTP**
+  (`/proc/uptime`, et `btime` dans `/proc/stat`) — en lecture seule. À ne pas confondre avec
+  l'horloge de la carte, en avance de plus de cinq heures, qui reste à corriger sur l'afficheur.
+
+**Leçon générale retenue.** Un compteur qui avance au bon rythme n'est pas pour autant un
+compteur qui part du bon endroit. Mesurer la **pente** prouve l'unité ; elle ne prouve pas
+l'origine.
