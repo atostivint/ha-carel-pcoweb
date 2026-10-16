@@ -1,0 +1,28 @@
+#!/bin/bash
+
+if [ ! -f /tmp/.enable_bacnet ]; then exit 1; fi
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+	echo -n "Starting cbg     "
+	(su -c cbg &) >/dev/null
+	showStatus "$?"
+	;;
+    stop)
+	echo -n "Stopping cbg     "
+	kill $(pidof cbg)
+	showStatus "$?"
+        ;;
+    restart)
+	$0 stop
+	$0 start
+	;;
+    status)
+	echo "cbg: " $(pidof cbg)
+	;;
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

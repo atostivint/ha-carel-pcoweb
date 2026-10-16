@@ -1,0 +1,39 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+</head>
+
+<body>
+
+<h1 style="text-align: center">pCOWeb Rescue page</h1>
+
+<div id="list-menu">
+<ul>
+  <li><a href="clearflashdisk.cgi">Restore pCOWeb to factory default configuration</a></li>
+</ul>
+
+<form style="padding-left: 20px" method="POST" action="/config/result_wh.html">
+  <input type="hidden" name="?script:rccmd('reboot')" value="0">
+  <input type="submit" value="Reboot System">
+</form>
+
+<pre style="padding-left: 20px">
+In Emergency Mode all pCOWeb services will be shutdown,
+use carefully.
+</pre>
+<form style="padding-left: 20px" method="POST" action="/config/result_wh.html">
+  <input type="hidden" name="?script:rccmd('emergency')" value="0">
+  <input type="submit" value="STOP SYSTEM - put into Emergency Mode">
+</form>
+</div>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+</body>
+</html>
+

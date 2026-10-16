@@ -1,0 +1,17 @@
+div.zentral_unter div.inhalt {
+	height: 256px;
+}
+div.untermenue2 {
+	height: 255px;
+}
+
+/* --- Kasten rechts --- */
+div.zentral_unter div.inhalt div.kasten_re {
+	left: 22px;
+
+}
+
+/* --- Kasten rechts: Weitere Links --- */
+div.zentral_unter div.inhalt div.kasten_re div.kasten {
+	height: 257px;
+}

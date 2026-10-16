@@ -1,0 +1,682 @@
+Jan  1 00:01:03 localhost syslogd 1.4.1: restart.
+Jan  1 00:01:04 localhost kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Jan  1 00:01:04 localhost kernel: Cannot find map file.
+Jan  1 00:01:04 localhost kernel: No module symbols loaded - kernel modules not enabled. 
+Jan  1 00:01:04 localhost kernel: Linux version 2.4.21-rmk1 (morpheusz@linuxmorph) (gcc version 2.95.3 20010315 (release)) #1 lun lug 31 10:18:18 CEST 2006
+Jan  1 00:01:04 localhost kernel: CPU: ARM720T revision 2
+Jan  1 00:01:04 localhost kernel: Machine: CAREL PCOETH
+Jan  1 00:01:04 localhost kernel: Starting up pCOWeb Linux Kernel
+Jan  1 00:01:04 localhost kernel: Architecture porting by DVE Progettazione Elettronica - Varese - Italy
+Jan  1 00:01:04 localhost kernel: Warning: bad configuration page, trying to continue
+Jan  1 00:01:04 localhost kernel: Security risk: creating user accessible mapping for 0x50000000 at 0xf9000000
+Jan  1 00:01:04 localhost kernel: Security risk: creating user accessible mapping for 0x00000000 at 0xfa000000
+Jan  1 00:01:04 localhost kernel: FSROM virtual address=FA07F400
+Jan  1 00:01:04 localhost kernel: FSROM size = 0x26C000
+Jan  1 00:01:04 localhost kernel: initrd virtual address=FA07A9D0
+Jan  1 00:01:04 localhost kernel: initrd size = 0x493C
+Jan  1 00:01:04 localhost kernel: ** Factory data initialized **
+Jan  1 00:01:04 localhost kernel: On node 0 totalpages: 4096
+Jan  1 00:01:04 localhost kernel: zone(0): 4096 pages.
+Jan  1 00:01:04 localhost kernel: zone(1): 0 pages.
+Jan  1 00:01:04 localhost kernel: zone(2): 0 pages.
+Jan  1 00:01:04 localhost kernel: Kernel command line: console=ttyAM0,115200n8 keepinitrd rdfstype=minix root=/dev/mtdblock1 rootfstype=cramfs pRF=0 rootflags=offset=XXXXXXXX
+Jan  1 00:01:04 localhost kernel: Calibrating delay loop... 36.65 BogoMIPS
+Jan  1 00:01:04 localhost kernel: Memory: 16MB = 16MB total
+Jan  1 00:01:04 localhost kernel: Memory: 14804KB available (951K code, 225K data, 56K init)
+Jan  1 00:01:04 localhost kernel: Dentry cache hash table entries: 2048 (order: 2, 16384 bytes)
+Jan  1 00:01:04 localhost kernel: Inode cache hash table entries: 1024 (order: 1, 8192 bytes)
+Jan  1 00:01:04 localhost kernel: Mount cache hash table entries: 512 (order: 0, 4096 bytes)
+Jan  1 00:01:04 localhost kernel: Buffer-cache hash table entries: 1024 (order: 0, 4096 bytes)
+Jan  1 00:01:04 localhost kernel: Page-cache hash table entries: 4096 (order: 2, 16384 bytes)
+Jan  1 00:01:04 localhost kernel: POSIX conformance testing by UNIFIX
+Jan  1 00:01:04 localhost kernel: Linux NET4.0 for Linux 2.4
+Jan  1 00:01:04 localhost kernel: Based upon Swansea University Computer Society NET3.039
+Jan  1 00:01:04 localhost kernel: Initializing RT netlink socket
+Jan  1 00:01:04 localhost kernel: Starting kswapd
+Jan  1 00:01:04 localhost kernel: JFFS2 version 2.1. (C) 2001 Red Hat, Inc., designed by Axis Communications AB.
+Jan  1 00:01:04 localhost kernel: Serial: CLPS711x driver
+Jan  1 00:01:04 localhost kernel: ttyAM0 at I/O 0x100 (irq = 12) is a CLPS711x
+Jan  1 00:01:04 localhost kernel: ttyAM1 at I/O 0x1100 (irq = 28) is a CLPS711x
+Jan  1 00:01:04 localhost kernel: pty: 256 Unix98 ptys configured
+Jan  1 00:01:04 localhost kernel: PP_addr=0x3000
+Jan  1 00:01:04 localhost kernel: eth0: cs8900 rev K found at 0x300 
+Jan  1 00:01:04 localhost kernel: cs89x0: Extended EEPROM checksum bad and no Cirrus EEPROM, relying on command line
+Jan  1 00:01:04 localhost kernel: cs89x0 media RJ-45, IRQ 7, programmed I/O, MAC 00:0a:5c:10:20:b6
+Jan  1 00:01:04 localhost kernel: RAMDISK driver initialized: 16 RAM disks of 8192K size 1024 blocksize
+Jan  1 00:01:04 localhost kernel: loop: loaded (max 8 devices)
+Jan  1 00:01:04 localhost kernel: pCOWeb Flash device: 1000000 at 0
+Jan  1 00:01:04 localhost kernel: cfi_cmdset_0001: Erase suspend on write enabled
+Jan  1 00:01:04 localhost kernel: Using buffer write method
+Jan  1 00:01:04 localhost kernel: Using pCOWeb Flash partition definition
+Jan  1 00:01:04 localhost kernel: Creating 3 MTD partitions on "PCO mapped Flash":
+Jan  1 00:01:04 localhost kernel: 0x00000000-0x00320000 : "Block0"
+Jan  1 00:01:04 localhost kernel: 0x00320000-0x00340000 : "Backup"
+Jan  1 00:01:04 localhost kernel: 0x00340000-0x00800000 : "Disk JFFS2"
+Jan  1 00:01:04 localhost kernel: NET4: Linux TCP/IP 1.0 for NET4.0
+Jan  1 00:01:04 localhost kernel: IP Protocols: ICMP, UDP, TCP
+Jan  1 00:01:04 localhost kernel: IP: routing cache hash table of 512 buckets, 4Kbytes
+Jan  1 00:01:04 localhost kernel: TCP: Hash tables configured (established 1024 bind 1024)
+Jan  1 00:01:04 localhost kernel: NET4: Unix domain sockets 1.0/SMP for Linux NET4.0.
+Jan  1 00:01:04 localhost kernel: NetWinder Floating Point Emulator V0.97 (double precision)
+Jan  1 00:01:04 localhost kernel: RAMDISK: Compressed image found at block 0
+Jan  1 00:01:04 localhost kernel: VFS: Mounted root (minix filesystem).
+Jan  1 00:01:04 localhost kernel: cramfs: offset on device set to 0x7F400
+Jan  1 00:01:04 localhost kernel: VFS: Mounted root (cramfs filesystem) readonly.
+Jan  1 00:01:04 localhost kernel: Trying to move old root to /initrd ... okay
+Jan  1 00:01:04 localhost kernel: Freeing init memory: 56K
+Jan  1 00:01:04 localhost kernel: eth0: using half-duplex 10Base-T (RJ-45)
+Oct 15 13:55:11 localhost init: no more processes left in this runlevel
+Oct 15 14:14:12 localhost -- MARK --
+Oct 15 14:15:46 localhost in.ftpd[788]: in.ftpd@[192.168.59.230] 
+Oct 15 14:15:46 localhost in.telnetd[787]: in.telnetd@[192.168.59.230] 
+Oct 15 14:15:46 localhost in.ftpd[788]: @[192.168.59.211] 
+Oct 15 14:15:46 localhost in.ftpd[788]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 14:15:46 localhost in.telnetd[787]: @[192.168.59.211] 
+Oct 15 14:15:46 localhost in.telnetd[787]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 14:15:46 localhost in.ftpd[788]: allowed connect from [192.168.59.211] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 14:15:46 localhost in.telnetd[787]: allowed connect from [192.168.59.211] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 15 14:15:47 localhost telnetd[787]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 15 14:34:45 localhost -- MARK --
+Oct 15 14:54:13 localhost -- MARK --
+Oct 15 15:14:44 localhost -- MARK --
+Oct 15 15:24:57 localhost in.ftpd[1023]: in.ftpd@[192.168.59.230] 
+Oct 15 15:24:57 localhost in.ftpd[1023]: @[192.168.59.225] 
+Oct 15 15:24:57 localhost in.ftpd[1023]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:24:57 localhost in.ftpd[1023]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:24:57 localhost in.telnetd[1024]: in.telnetd@[192.168.59.230] 
+Oct 15 15:24:57 localhost in.telnetd[1024]: @[192.168.59.225] 
+Oct 15 15:24:57 localhost in.telnetd[1024]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:24:57 localhost in.telnetd[1024]: allowed connect from [192.168.59.225] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 15 15:24:57 localhost telnetd[1024]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 15 15:26:59 localhost in.ftpd[1031]: in.ftpd@[192.168.59.230] 
+Oct 15 15:26:59 localhost in.ftpd[1031]: @[192.168.59.225] 
+Oct 15 15:26:59 localhost in.ftpd[1031]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:26:59 localhost in.ftpd[1031]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:27:01 localhost in.ftpd[1032]: in.ftpd@[192.168.59.230] 
+Oct 15 15:27:01 localhost in.ftpd[1032]: @[192.168.59.225] 
+Oct 15 15:27:01 localhost in.ftpd[1032]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:27:01 localhost in.ftpd[1032]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:27:01 localhost in.telnetd[1033]: in.telnetd@[192.168.59.230] 
+Oct 15 15:27:01 localhost in.telnetd[1033]: @[192.168.59.225] 
+Oct 15 15:27:01 localhost in.telnetd[1033]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:27:01 localhost in.telnetd[1033]: allowed connect from [192.168.59.225] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 15 15:27:02 localhost telnetd[1033]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 15 15:36:14 localhost in.ftpd[1080]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:14 localhost in.ftpd[1080]: @[192.168.59.225] 
+Oct 15 15:36:14 localhost in.ftpd[1080]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:14 localhost in.ftpd[1080]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:16 localhost in.ftpd[1081]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:16 localhost in.ftpd[1081]: @[192.168.59.225] 
+Oct 15 15:36:16 localhost in.ftpd[1081]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:17 localhost in.ftpd[1081]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:40 localhost in.ftpd[1090]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:40 localhost in.ftpd[1090]: @[192.168.59.225] 
+Oct 15 15:36:40 localhost in.ftpd[1090]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:40 localhost in.ftpd[1090]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:42 localhost in.ftpd[1092]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:42 localhost in.ftpd[1092]: @[192.168.59.225] 
+Oct 15 15:36:42 localhost in.ftpd[1092]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:42 localhost in.ftpd[1092]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:43 localhost in.ftpd[1094]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:44 localhost in.ftpd[1094]: @[192.168.59.225] 
+Oct 15 15:36:44 localhost in.ftpd[1094]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:44 localhost in.ftpd[1094]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:46 localhost in.ftpd[1096]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:46 localhost in.ftpd[1096]: @[192.168.59.225] 
+Oct 15 15:36:46 localhost in.ftpd[1096]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:46 localhost in.ftpd[1096]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:48 localhost in.ftpd[1098]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:48 localhost in.ftpd[1098]: @[192.168.59.225] 
+Oct 15 15:36:48 localhost in.ftpd[1098]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:48 localhost in.ftpd[1098]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:50 localhost in.ftpd[1100]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:50 localhost in.ftpd[1100]: @[192.168.59.225] 
+Oct 15 15:36:50 localhost in.ftpd[1100]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:50 localhost in.ftpd[1100]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:51 localhost in.ftpd[1102]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:51 localhost in.ftpd[1102]: @[192.168.59.225] 
+Oct 15 15:36:51 localhost in.ftpd[1102]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:51 localhost in.ftpd[1102]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:53 localhost in.ftpd[1103]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:53 localhost in.ftpd[1103]: @[192.168.59.225] 
+Oct 15 15:36:53 localhost in.ftpd[1103]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:53 localhost in.ftpd[1103]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:55 localhost in.ftpd[1104]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:55 localhost in.ftpd[1104]: @[192.168.59.225] 
+Oct 15 15:36:55 localhost in.ftpd[1104]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:55 localhost in.ftpd[1104]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:57 localhost in.ftpd[1105]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:57 localhost in.ftpd[1105]: @[192.168.59.225] 
+Oct 15 15:36:57 localhost in.ftpd[1105]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:57 localhost in.ftpd[1105]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:36:59 localhost in.ftpd[1106]: in.ftpd@[192.168.59.230] 
+Oct 15 15:36:59 localhost in.ftpd[1106]: @[192.168.59.225] 
+Oct 15 15:36:59 localhost in.ftpd[1106]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:36:59 localhost in.ftpd[1106]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:00 localhost in.ftpd[1107]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:00 localhost in.ftpd[1107]: @[192.168.59.225] 
+Oct 15 15:37:00 localhost in.ftpd[1107]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:00 localhost in.ftpd[1107]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:02 localhost in.ftpd[1108]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:02 localhost in.ftpd[1108]: @[192.168.59.225] 
+Oct 15 15:37:02 localhost in.ftpd[1108]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:02 localhost in.ftpd[1108]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:01 localhost in.ftpd[1109]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:01 localhost in.ftpd[1109]: @[192.168.59.225] 
+Oct 15 15:37:01 localhost in.ftpd[1109]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:01 localhost in.ftpd[1109]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:21 localhost in.ftpd[1110]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:21 localhost in.ftpd[1110]: @[192.168.59.225] 
+Oct 15 15:37:21 localhost in.ftpd[1110]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:21 localhost in.ftpd[1110]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:24 localhost in.ftpd[1111]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:24 localhost in.ftpd[1111]: @[192.168.59.225] 
+Oct 15 15:37:24 localhost in.ftpd[1111]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:24 localhost in.ftpd[1111]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:26 localhost in.ftpd[1112]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:26 localhost in.ftpd[1112]: @[192.168.59.225] 
+Oct 15 15:37:26 localhost in.ftpd[1112]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:26 localhost in.ftpd[1112]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:28 localhost in.ftpd[1113]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:28 localhost in.ftpd[1113]: @[192.168.59.225] 
+Oct 15 15:37:28 localhost in.ftpd[1113]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:28 localhost in.ftpd[1113]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:29 localhost in.ftpd[1114]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:29 localhost in.ftpd[1114]: @[192.168.59.225] 
+Oct 15 15:37:29 localhost in.ftpd[1114]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:29 localhost in.ftpd[1114]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:32 localhost in.ftpd[1115]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:32 localhost in.ftpd[1115]: @[192.168.59.225] 
+Oct 15 15:37:32 localhost in.ftpd[1115]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:32 localhost in.ftpd[1115]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:34 localhost in.ftpd[1116]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:34 localhost in.ftpd[1116]: @[192.168.59.225] 
+Oct 15 15:37:34 localhost in.ftpd[1116]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:34 localhost in.ftpd[1116]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:36 localhost in.ftpd[1117]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:36 localhost in.ftpd[1117]: @[192.168.59.225] 
+Oct 15 15:37:36 localhost in.ftpd[1117]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:36 localhost in.ftpd[1117]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:37 localhost in.ftpd[1118]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:37 localhost in.ftpd[1118]: @[192.168.59.225] 
+Oct 15 15:37:37 localhost in.ftpd[1118]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:37 localhost in.ftpd[1118]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:39 localhost in.ftpd[1119]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:39 localhost in.ftpd[1119]: @[192.168.59.225] 
+Oct 15 15:37:39 localhost in.ftpd[1119]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:39 localhost in.ftpd[1119]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:41 localhost in.ftpd[1120]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:41 localhost in.ftpd[1120]: @[192.168.59.225] 
+Oct 15 15:37:41 localhost in.ftpd[1120]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:41 localhost in.ftpd[1120]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:43 localhost in.ftpd[1121]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:43 localhost in.ftpd[1121]: @[192.168.59.225] 
+Oct 15 15:37:43 localhost in.ftpd[1121]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:43 localhost in.ftpd[1121]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:45 localhost in.ftpd[1122]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:45 localhost in.ftpd[1122]: @[192.168.59.225] 
+Oct 15 15:37:45 localhost in.ftpd[1122]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:45 localhost in.ftpd[1122]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:47 localhost in.ftpd[1123]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:47 localhost in.ftpd[1123]: @[192.168.59.225] 
+Oct 15 15:37:47 localhost in.ftpd[1123]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:47 localhost in.ftpd[1123]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:48 localhost in.ftpd[1124]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:48 localhost in.ftpd[1124]: @[192.168.59.225] 
+Oct 15 15:37:48 localhost in.ftpd[1124]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:48 localhost in.ftpd[1124]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:50 localhost in.ftpd[1125]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:50 localhost in.ftpd[1125]: @[192.168.59.225] 
+Oct 15 15:37:50 localhost in.ftpd[1125]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:50 localhost in.ftpd[1125]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:52 localhost in.ftpd[1126]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:52 localhost in.ftpd[1126]: @[192.168.59.225] 
+Oct 15 15:37:52 localhost in.ftpd[1126]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:52 localhost in.ftpd[1126]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:54 localhost in.ftpd[1127]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:54 localhost in.ftpd[1127]: @[192.168.59.225] 
+Oct 15 15:37:54 localhost in.ftpd[1127]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:54 localhost in.ftpd[1127]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:56 localhost in.ftpd[1128]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:56 localhost in.ftpd[1128]: @[192.168.59.225] 
+Oct 15 15:37:56 localhost in.ftpd[1128]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:56 localhost in.ftpd[1128]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:57 localhost in.ftpd[1129]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:57 localhost in.ftpd[1129]: @[192.168.59.225] 
+Oct 15 15:37:57 localhost in.ftpd[1129]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:57 localhost in.ftpd[1129]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:37:59 localhost in.ftpd[1130]: in.ftpd@[192.168.59.230] 
+Oct 15 15:37:59 localhost in.ftpd[1130]: @[192.168.59.225] 
+Oct 15 15:37:59 localhost in.ftpd[1130]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:37:59 localhost in.ftpd[1130]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:00 localhost in.ftpd[1131]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:00 localhost in.ftpd[1131]: @[192.168.59.225] 
+Oct 15 15:38:00 localhost in.ftpd[1131]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:00 localhost in.ftpd[1131]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:02 localhost in.ftpd[1132]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:02 localhost in.ftpd[1132]: @[192.168.59.225] 
+Oct 15 15:38:02 localhost in.ftpd[1132]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:02 localhost in.ftpd[1132]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:04 localhost in.ftpd[1139]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:04 localhost in.ftpd[1139]: @[192.168.59.225] 
+Oct 15 15:38:04 localhost in.ftpd[1139]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:04 localhost in.ftpd[1139]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:06 localhost in.ftpd[1140]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:06 localhost in.ftpd[1140]: @[192.168.59.225] 
+Oct 15 15:38:06 localhost in.ftpd[1140]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:06 localhost in.ftpd[1140]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:07 localhost in.ftpd[1141]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:07 localhost in.ftpd[1141]: @[192.168.59.225] 
+Oct 15 15:38:07 localhost in.ftpd[1141]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:07 localhost in.ftpd[1141]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:09 localhost in.ftpd[1142]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:09 localhost in.ftpd[1142]: @[192.168.59.225] 
+Oct 15 15:38:09 localhost in.ftpd[1142]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:09 localhost in.ftpd[1142]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:11 localhost in.ftpd[1143]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:11 localhost in.ftpd[1143]: @[192.168.59.225] 
+Oct 15 15:38:11 localhost in.ftpd[1143]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:11 localhost in.ftpd[1143]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:13 localhost in.ftpd[1144]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:13 localhost in.ftpd[1144]: @[192.168.59.225] 
+Oct 15 15:38:13 localhost in.ftpd[1144]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:13 localhost in.ftpd[1144]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:15 localhost in.ftpd[1145]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:15 localhost in.ftpd[1145]: @[192.168.59.225] 
+Oct 15 15:38:15 localhost in.ftpd[1145]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:15 localhost in.ftpd[1145]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:16 localhost in.ftpd[1146]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:16 localhost in.ftpd[1146]: @[192.168.59.225] 
+Oct 15 15:38:16 localhost in.ftpd[1146]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:16 localhost in.ftpd[1146]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:18 localhost in.ftpd[1147]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:18 localhost in.ftpd[1147]: @[192.168.59.225] 
+Oct 15 15:38:18 localhost in.ftpd[1147]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:18 localhost in.ftpd[1147]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:20 localhost in.ftpd[1148]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:20 localhost in.ftpd[1148]: @[192.168.59.225] 
+Oct 15 15:38:20 localhost in.ftpd[1148]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:20 localhost in.ftpd[1148]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:22 localhost in.ftpd[1149]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:22 localhost in.ftpd[1149]: @[192.168.59.225] 
+Oct 15 15:38:22 localhost in.ftpd[1149]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:22 localhost in.ftpd[1149]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:25 localhost in.ftpd[1150]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:25 localhost in.ftpd[1150]: @[192.168.59.225] 
+Oct 15 15:38:25 localhost in.ftpd[1150]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:25 localhost in.ftpd[1150]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:27 localhost in.ftpd[1151]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:27 localhost in.ftpd[1151]: @[192.168.59.225] 
+Oct 15 15:38:27 localhost in.ftpd[1151]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:27 localhost in.ftpd[1151]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:38:29 localhost in.ftpd[1152]: in.ftpd@[192.168.59.230] 
+Oct 15 15:38:29 localhost in.ftpd[1152]: @[192.168.59.225] 
+Oct 15 15:38:29 localhost in.ftpd[1152]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:38:29 localhost in.ftpd[1152]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:00 localhost in.ftpd[1153]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:00 localhost in.ftpd[1153]: @[192.168.59.225] 
+Oct 15 15:39:00 localhost in.ftpd[1153]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:00 localhost in.ftpd[1153]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:01 localhost in.ftpd[1154]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:01 localhost in.ftpd[1154]: @[192.168.59.225] 
+Oct 15 15:39:01 localhost in.ftpd[1154]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:01 localhost in.ftpd[1154]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:03 localhost in.ftpd[1155]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:03 localhost in.ftpd[1155]: @[192.168.59.225] 
+Oct 15 15:39:03 localhost in.ftpd[1155]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:03 localhost in.ftpd[1155]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:05 localhost in.ftpd[1156]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:05 localhost in.ftpd[1156]: @[192.168.59.225] 
+Oct 15 15:39:05 localhost in.ftpd[1156]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:05 localhost in.ftpd[1156]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:07 localhost in.ftpd[1157]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:07 localhost in.ftpd[1157]: @[192.168.59.225] 
+Oct 15 15:39:07 localhost in.ftpd[1157]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:07 localhost in.ftpd[1157]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:09 localhost in.ftpd[1158]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:09 localhost in.ftpd[1158]: @[192.168.59.225] 
+Oct 15 15:39:09 localhost in.ftpd[1158]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:09 localhost in.ftpd[1158]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:10 localhost in.ftpd[1159]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:10 localhost in.ftpd[1159]: @[192.168.59.225] 
+Oct 15 15:39:10 localhost in.ftpd[1159]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:10 localhost in.ftpd[1159]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:12 localhost in.ftpd[1160]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:12 localhost in.ftpd[1160]: @[192.168.59.225] 
+Oct 15 15:39:12 localhost in.ftpd[1160]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:12 localhost in.ftpd[1160]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:14 localhost in.ftpd[1161]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:14 localhost in.ftpd[1161]: @[192.168.59.225] 
+Oct 15 15:39:14 localhost in.ftpd[1161]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:14 localhost in.ftpd[1161]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:16 localhost in.ftpd[1162]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:16 localhost in.ftpd[1162]: @[192.168.59.225] 
+Oct 15 15:39:16 localhost in.ftpd[1162]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:16 localhost in.ftpd[1162]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:18 localhost in.ftpd[1163]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:18 localhost in.ftpd[1163]: @[192.168.59.225] 
+Oct 15 15:39:18 localhost in.ftpd[1163]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:18 localhost in.ftpd[1163]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:19 localhost in.ftpd[1164]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:19 localhost in.ftpd[1164]: @[192.168.59.225] 
+Oct 15 15:39:19 localhost in.ftpd[1164]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:19 localhost in.ftpd[1164]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:22 localhost in.ftpd[1165]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:22 localhost in.ftpd[1165]: @[192.168.59.225] 
+Oct 15 15:39:22 localhost in.ftpd[1165]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:22 localhost in.ftpd[1165]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:24 localhost in.ftpd[1166]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:24 localhost in.ftpd[1166]: @[192.168.59.225] 
+Oct 15 15:39:24 localhost in.ftpd[1166]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:24 localhost in.ftpd[1166]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:25 localhost in.ftpd[1167]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:25 localhost in.ftpd[1167]: @[192.168.59.225] 
+Oct 15 15:39:25 localhost in.ftpd[1167]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:25 localhost in.ftpd[1167]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:28 localhost in.ftpd[1168]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:28 localhost in.ftpd[1168]: @[192.168.59.225] 
+Oct 15 15:39:28 localhost in.ftpd[1168]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:28 localhost in.ftpd[1168]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:31 localhost in.ftpd[1169]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:31 localhost in.ftpd[1169]: @[192.168.59.225] 
+Oct 15 15:39:31 localhost in.ftpd[1169]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:31 localhost in.ftpd[1169]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:33 localhost in.ftpd[1170]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:33 localhost in.ftpd[1170]: @[192.168.59.225] 
+Oct 15 15:39:33 localhost in.ftpd[1170]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:33 localhost in.ftpd[1170]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:34 localhost in.ftpd[1171]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:34 localhost in.ftpd[1171]: @[192.168.59.225] 
+Oct 15 15:39:34 localhost in.ftpd[1171]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:34 localhost in.ftpd[1171]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:36 localhost in.ftpd[1172]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:36 localhost in.ftpd[1172]: @[192.168.59.225] 
+Oct 15 15:39:36 localhost in.ftpd[1172]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:36 localhost in.ftpd[1172]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:38 localhost in.ftpd[1173]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:38 localhost in.ftpd[1173]: @[192.168.59.225] 
+Oct 15 15:39:38 localhost in.ftpd[1173]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:38 localhost in.ftpd[1173]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:41 localhost in.ftpd[1174]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:41 localhost in.ftpd[1174]: @[192.168.59.225] 
+Oct 15 15:39:41 localhost in.ftpd[1174]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:41 localhost in.ftpd[1174]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:43 localhost in.ftpd[1175]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:43 localhost in.ftpd[1175]: @[192.168.59.225] 
+Oct 15 15:39:43 localhost in.ftpd[1175]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:43 localhost in.ftpd[1175]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:45 localhost in.ftpd[1176]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:45 localhost in.ftpd[1176]: @[192.168.59.225] 
+Oct 15 15:39:45 localhost in.ftpd[1176]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:45 localhost in.ftpd[1176]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:46 localhost in.ftpd[1177]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:46 localhost in.ftpd[1177]: @[192.168.59.225] 
+Oct 15 15:39:46 localhost in.ftpd[1177]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:46 localhost in.ftpd[1177]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:48 localhost in.ftpd[1178]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:48 localhost in.ftpd[1178]: @[192.168.59.225] 
+Oct 15 15:39:48 localhost in.ftpd[1178]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:48 localhost in.ftpd[1178]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:50 localhost in.ftpd[1179]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:50 localhost in.ftpd[1179]: @[192.168.59.225] 
+Oct 15 15:39:50 localhost in.ftpd[1179]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:50 localhost in.ftpd[1179]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:52 localhost in.ftpd[1180]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:52 localhost in.ftpd[1180]: @[192.168.59.225] 
+Oct 15 15:39:52 localhost in.ftpd[1180]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:52 localhost in.ftpd[1180]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:54 localhost in.ftpd[1181]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:54 localhost in.ftpd[1181]: @[192.168.59.225] 
+Oct 15 15:39:54 localhost in.ftpd[1181]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:54 localhost in.ftpd[1181]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:56 localhost in.ftpd[1182]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:56 localhost in.ftpd[1182]: @[192.168.59.225] 
+Oct 15 15:39:56 localhost in.ftpd[1182]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:56 localhost in.ftpd[1182]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:39:58 localhost in.ftpd[1183]: in.ftpd@[192.168.59.230] 
+Oct 15 15:39:58 localhost in.ftpd[1183]: @[192.168.59.225] 
+Oct 15 15:39:58 localhost in.ftpd[1183]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:39:58 localhost in.ftpd[1183]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:40:00 localhost in.ftpd[1184]: in.ftpd@[192.168.59.230] 
+Oct 15 15:40:00 localhost in.ftpd[1184]: @[192.168.59.225] 
+Oct 15 15:40:00 localhost in.ftpd[1184]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:40:00 localhost in.ftpd[1184]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:40:02 localhost in.ftpd[1185]: in.ftpd@[192.168.59.230] 
+Oct 15 15:40:02 localhost in.ftpd[1185]: @[192.168.59.225] 
+Oct 15 15:40:02 localhost in.ftpd[1185]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:40:02 localhost in.ftpd[1185]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:40:01 localhost in.ftpd[1191]: in.ftpd@[192.168.59.230] 
+Oct 15 15:40:01 localhost in.ftpd[1191]: @[192.168.59.225] 
+Oct 15 15:40:01 localhost in.ftpd[1191]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:40:02 localhost in.ftpd[1191]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:40:03 localhost in.ftpd[1193]: in.ftpd@[192.168.59.230] 
+Oct 15 15:40:03 localhost in.ftpd[1193]: @[192.168.59.225] 
+Oct 15 15:40:03 localhost in.ftpd[1193]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:40:03 localhost in.ftpd[1193]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:40:41 localhost in.ftpd[1194]: in.ftpd@[192.168.59.230] 
+Oct 15 15:40:41 localhost in.ftpd[1194]: @[192.168.59.225] 
+Oct 15 15:40:41 localhost in.ftpd[1194]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:40:41 localhost in.ftpd[1194]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:41:20 localhost in.ftpd[1206]: in.ftpd@[192.168.59.230] 
+Oct 15 15:41:20 localhost in.ftpd[1206]: @[192.168.59.225] 
+Oct 15 15:41:20 localhost in.ftpd[1206]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:41:20 localhost in.ftpd[1206]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:42:44 localhost in.ftpd[1226]: in.ftpd@[192.168.59.230] 
+Oct 15 15:42:44 localhost in.ftpd[1226]: @[192.168.59.225] 
+Oct 15 15:42:44 localhost in.ftpd[1226]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:42:44 localhost in.ftpd[1226]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:43:58 localhost in.ftpd[1239]: in.ftpd@[192.168.59.230] 
+Oct 15 15:43:58 localhost in.ftpd[1239]: @[192.168.59.225] 
+Oct 15 15:43:58 localhost in.ftpd[1239]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:43:58 localhost in.ftpd[1239]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:44:43 localhost in.ftpd[1244]: in.ftpd@[192.168.59.230] 
+Oct 15 15:44:43 localhost in.ftpd[1244]: @[192.168.59.225] 
+Oct 15 15:44:43 localhost in.ftpd[1244]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:44:43 localhost in.ftpd[1244]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 15:53:55 localhost in.telnetd[1289]: in.telnetd@[192.168.59.230] 
+Oct 15 15:53:55 localhost in.telnetd[1289]: @[192.168.59.211] 
+Oct 15 15:53:55 localhost in.telnetd[1289]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:53:55 localhost in.telnetd[1289]: allowed connect from [192.168.59.211] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 15 15:53:56 localhost telnetd[1289]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 15 15:53:57 localhost in.ftpd[1290]: in.ftpd@[192.168.59.230] 
+Oct 15 15:53:57 localhost in.ftpd[1290]: @[192.168.59.211] 
+Oct 15 15:53:57 localhost in.ftpd[1290]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 15:53:57 localhost in.ftpd[1290]: allowed connect from [192.168.59.211] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 16:15:00 localhost -- MARK --
+Oct 15 16:34:27 localhost -- MARK --
+Oct 15 16:54:18 localhost in.ftpd[1465]: in.ftpd@[192.168.59.230] 
+Oct 15 16:54:18 localhost in.ftpd[1465]: @[192.168.59.211] 
+Oct 15 16:54:18 localhost in.ftpd[1465]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 16:54:18 localhost in.ftpd[1465]: allowed connect from [192.168.59.211] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 16:54:20 localhost in.telnetd[1466]: in.telnetd@[192.168.59.230] 
+Oct 15 16:54:20 localhost in.telnetd[1466]: @[192.168.59.211] 
+Oct 15 16:54:20 localhost in.telnetd[1466]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 16:54:20 localhost in.telnetd[1466]: allowed connect from [192.168.59.211] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 15 16:54:20 localhost telnetd[1466]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 15 17:14:27 localhost -- MARK --
+Oct 15 17:18:27 localhost in.ftpd[1555]: in.ftpd@[192.168.59.230] 
+Oct 15 17:18:27 localhost in.ftpd[1555]: @[192.168.59.225] 
+Oct 15 17:18:27 localhost in.ftpd[1555]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 17:18:27 localhost in.ftpd[1555]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 17:18:31 localhost in.ftpd[1556]: in.ftpd@[192.168.59.230] 
+Oct 15 17:18:31 localhost in.ftpd[1556]: @[192.168.59.225] 
+Oct 15 17:18:31 localhost in.ftpd[1556]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 17:18:31 localhost in.ftpd[1556]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 17:18:40 localhost in.ftpd[1557]: in.ftpd@[192.168.59.230] 
+Oct 15 17:18:40 localhost in.ftpd[1557]: @[192.168.59.225] 
+Oct 15 17:18:40 localhost in.ftpd[1557]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 17:18:40 localhost in.ftpd[1557]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 17:19:03 localhost in.ftpd[1558]: in.ftpd@[192.168.59.230] 
+Oct 15 17:19:03 localhost in.ftpd[1558]: @[192.168.59.225] 
+Oct 15 17:19:03 localhost in.ftpd[1558]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 17:19:03 localhost in.ftpd[1558]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 17:19:07 localhost in.ftpd[1559]: in.ftpd@[192.168.59.230] 
+Oct 15 17:19:07 localhost in.ftpd[1559]: @[192.168.59.225] 
+Oct 15 17:19:07 localhost in.ftpd[1559]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 17:19:07 localhost in.ftpd[1559]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 17:19:11 localhost in.ftpd[1560]: in.ftpd@[192.168.59.230] 
+Oct 15 17:19:12 localhost in.ftpd[1560]: @[192.168.59.225] 
+Oct 15 17:19:12 localhost in.ftpd[1560]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 17:19:12 localhost in.ftpd[1560]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 17:34:48 localhost -- MARK --
+Oct 15 17:54:19 localhost kernel: eth0: using half-duplex 10Base-T (RJ-45)
+Oct 15 17:54:19 localhost dhcpcd[416]: MAC address = 00:0a:5c:10:20:b6
+Oct 15 17:54:20 localhost dhcpcd[416]: verified 192.168.0.55 address is not in use
+Oct 15 17:54:20 localhost dhcpcd[416]: your IP address = 192.168.0.55
+Oct 15 18:04:03 localhost in.ftpd[1725]: in.ftpd@[192.168.59.230] 
+Oct 15 18:04:03 localhost in.ftpd[1725]: @[192.168.59.225] 
+Oct 15 18:04:03 localhost in.ftpd[1725]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:04:03 localhost in.ftpd[1725]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 18:04:21 localhost in.ftpd[1728]: in.ftpd@[192.168.59.230] 
+Oct 15 18:04:21 localhost in.ftpd[1728]: @[192.168.59.225] 
+Oct 15 18:04:21 localhost in.ftpd[1728]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:04:21 localhost in.ftpd[1728]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 18:04:37 localhost in.ftpd[1733]: in.ftpd@[192.168.59.230] 
+Oct 15 18:04:37 localhost in.ftpd[1733]: @[192.168.59.225] 
+Oct 15 18:04:37 localhost in.ftpd[1733]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:04:37 localhost in.ftpd[1733]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 18:04:53 localhost in.ftpd[1744]: in.ftpd@[192.168.59.230] 
+Oct 15 18:04:53 localhost in.ftpd[1744]: @[192.168.59.225] 
+Oct 15 18:04:53 localhost in.ftpd[1744]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:04:53 localhost in.ftpd[1744]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 18:05:03 localhost in.ftpd[1745]: in.ftpd@[192.168.59.230] 
+Oct 15 18:05:03 localhost in.ftpd[1745]: @[192.168.59.225] 
+Oct 15 18:05:03 localhost in.ftpd[1745]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:05:03 localhost in.ftpd[1745]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 18:05:13 localhost in.ftpd[1746]: in.ftpd@[192.168.59.230] 
+Oct 15 18:05:13 localhost in.ftpd[1746]: @[192.168.59.225] 
+Oct 15 18:05:13 localhost in.ftpd[1746]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:05:13 localhost in.ftpd[1746]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 18:06:34 localhost in.ftpd[1747]: in.ftpd@[192.168.59.230] 
+Oct 15 18:06:34 localhost in.ftpd[1747]: @[192.168.59.225] 
+Oct 15 18:06:34 localhost in.ftpd[1747]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:06:34 localhost in.ftpd[1747]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 18:07:51 localhost in.ftpd[1755]: in.ftpd@[192.168.59.230] 
+Oct 15 18:07:51 localhost in.ftpd[1755]: @[192.168.59.225] 
+Oct 15 18:07:51 localhost in.ftpd[1755]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:07:51 localhost in.ftpd[1755]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 18:34:16 localhost -- MARK --
+Oct 15 18:50:06 localhost in.telnetd[1885]: in.telnetd@[192.168.59.230] 
+Oct 15 18:50:06 localhost in.telnetd[1885]: @[192.168.59.211] 
+Oct 15 18:50:06 localhost in.telnetd[1885]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:50:06 localhost in.ftpd[1886]: in.ftpd@[192.168.59.230] 
+Oct 15 18:50:06 localhost in.ftpd[1886]: @[192.168.59.211] 
+Oct 15 18:50:06 localhost in.ftpd[1886]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 18:50:06 localhost in.ftpd[1886]: allowed connect from [192.168.59.211] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 18:50:06 localhost in.telnetd[1885]: allowed connect from [192.168.59.211] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 15 18:50:06 localhost telnetd[1885]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 15 19:14:18 localhost -- MARK --
+Oct 15 19:34:44 localhost -- MARK --
+Oct 15 19:49:35 localhost in.telnetd[2067]: in.telnetd@[192.168.59.230] 
+Oct 15 19:49:35 localhost in.telnetd[2067]: @[192.168.59.211] 
+Oct 15 19:49:35 localhost in.telnetd[2067]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 19:49:35 localhost in.telnetd[2067]: allowed connect from [192.168.59.211] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 15 19:49:35 localhost in.ftpd[2068]: in.ftpd@[192.168.59.230] 
+Oct 15 19:49:35 localhost in.ftpd[2068]: @[192.168.59.211] 
+Oct 15 19:49:35 localhost in.ftpd[2068]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 19:49:35 localhost in.ftpd[2068]: allowed connect from [192.168.59.211] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 19:49:35 localhost telnetd[2067]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 15 20:14:30 localhost -- MARK --
+Oct 15 20:34:56 localhost -- MARK --
+Oct 15 20:49:53 localhost in.telnetd[2249]: in.telnetd@[192.168.59.230] 
+Oct 15 20:49:53 localhost in.telnetd[2249]: @[192.168.59.211] 
+Oct 15 20:49:53 localhost in.telnetd[2249]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 20:49:53 localhost in.telnetd[2249]: allowed connect from [192.168.59.211] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 15 20:49:53 localhost in.ftpd[2250]: in.ftpd@[192.168.59.230] 
+Oct 15 20:49:53 localhost in.ftpd[2250]: @[192.168.59.211] 
+Oct 15 20:49:53 localhost in.ftpd[2250]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 20:49:53 localhost in.ftpd[2250]: allowed connect from [192.168.59.211] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 20:49:54 localhost telnetd[2249]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 15 21:14:51 localhost -- MARK --
+Oct 15 21:34:24 localhost -- MARK --
+Oct 15 21:50:28 localhost in.ftpd[2431]: in.ftpd@[192.168.59.230] 
+Oct 15 21:50:28 localhost in.ftpd[2431]: @[192.168.59.211] 
+Oct 15 21:50:28 localhost in.ftpd[2431]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 21:50:28 localhost in.ftpd[2431]: allowed connect from [192.168.59.211] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 15 21:50:30 localhost in.telnetd[2432]: in.telnetd@[192.168.59.230] 
+Oct 15 21:50:30 localhost in.telnetd[2432]: @[192.168.59.211] 
+Oct 15 21:50:30 localhost in.telnetd[2432]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 15 21:50:30 localhost in.telnetd[2432]: allowed connect from [192.168.59.211] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 15 21:50:30 localhost telnetd[2432]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 15 22:14:27 localhost -- MARK --
+Oct 15 22:35:02 localhost -- MARK --
+Oct 15 22:54:29 localhost -- MARK --
+Oct 15 23:15:02 localhost -- MARK --
+Oct 15 23:34:38 localhost -- MARK --
+Oct 15 23:55:05 localhost -- MARK --
+Oct 16 00:14:37 localhost -- MARK --
+Oct 16 00:15:50 localhost in.telnetd[2865]: in.telnetd@[192.168.59.230] 
+Oct 16 00:15:50 localhost in.telnetd[2865]: @[192.168.59.211] 
+Oct 16 00:15:50 localhost in.telnetd[2865]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:15:50 localhost in.telnetd[2865]: allowed connect from [192.168.59.211] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 16 00:15:50 localhost telnetd[2865]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 16 00:15:52 localhost in.ftpd[2866]: in.ftpd@[192.168.59.230] 
+Oct 16 00:15:52 localhost in.ftpd[2866]: @[192.168.59.211] 
+Oct 16 00:15:52 localhost in.ftpd[2866]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:15:52 localhost in.ftpd[2866]: allowed connect from [192.168.59.211] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:35:03 localhost -- MARK --
+Oct 16 00:38:33 localhost in.ftpd[2943]: in.ftpd@[192.168.59.230] 
+Oct 16 00:38:33 localhost in.ftpd[2943]: @[192.168.59.225] 
+Oct 16 00:38:33 localhost in.ftpd[2943]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:38:33 localhost in.ftpd[2943]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:38:33 localhost in.telnetd[2944]: in.telnetd@[192.168.59.230] 
+Oct 16 00:38:33 localhost in.telnetd[2944]: @[192.168.59.225] 
+Oct 16 00:38:33 localhost in.telnetd[2944]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:38:33 localhost in.telnetd[2944]: allowed connect from [192.168.59.225] to in.telnetd@[192.168.59.230] by default configuration 
+Oct 16 00:38:34 localhost telnetd[2944]: ttloop:  peer died: Invalid or incomplete multibyte or wide character 
+Oct 16 00:41:23 localhost in.ftpd[2951]: in.ftpd@[192.168.59.230] 
+Oct 16 00:41:23 localhost in.ftpd[2951]: @[192.168.59.225] 
+Oct 16 00:41:23 localhost in.ftpd[2951]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:41:23 localhost in.ftpd[2951]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:48:06 localhost in.ftpd[2970]: in.ftpd@[192.168.59.230] 
+Oct 16 00:48:06 localhost in.ftpd[2970]: @[192.168.59.225] 
+Oct 16 00:48:06 localhost in.ftpd[2970]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:48:06 localhost in.ftpd[2970]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:48:22 localhost in.ftpd[2977]: in.ftpd@[192.168.59.230] 
+Oct 16 00:48:22 localhost in.ftpd[2977]: @[192.168.59.225] 
+Oct 16 00:48:22 localhost in.ftpd[2977]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:48:22 localhost in.ftpd[2977]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:49:21 localhost in.ftpd[2978]: in.ftpd@[192.168.59.230] 
+Oct 16 00:49:21 localhost in.ftpd[2978]: @[192.168.59.225] 
+Oct 16 00:49:21 localhost in.ftpd[2978]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:49:21 localhost in.ftpd[2978]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:49:23 localhost in.ftpd[2979]: in.ftpd@[192.168.59.230] 
+Oct 16 00:49:23 localhost in.ftpd[2979]: @[192.168.59.225] 
+Oct 16 00:49:23 localhost in.ftpd[2979]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:49:23 localhost in.ftpd[2979]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:49:26 localhost in.ftpd[2980]: in.ftpd@[192.168.59.230] 
+Oct 16 00:49:26 localhost in.ftpd[2980]: @[192.168.59.225] 
+Oct 16 00:49:26 localhost in.ftpd[2980]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:49:26 localhost in.ftpd[2980]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:49:37 localhost in.ftpd[2981]: in.ftpd@[192.168.59.230] 
+Oct 16 00:49:37 localhost in.ftpd[2981]: @[192.168.59.225] 
+Oct 16 00:49:37 localhost in.ftpd[2981]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:49:37 localhost in.ftpd[2981]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:49:44 localhost in.ftpd[2992]: in.ftpd@[192.168.59.230] 
+Oct 16 00:49:44 localhost in.ftpd[2992]: @[192.168.59.225] 
+Oct 16 00:49:44 localhost in.ftpd[2992]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:49:44 localhost in.ftpd[2992]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:49:55 localhost in.ftpd[2996]: in.ftpd@[192.168.59.230] 
+Oct 16 00:49:55 localhost in.ftpd[2996]: @[192.168.59.225] 
+Oct 16 00:49:55 localhost in.ftpd[2996]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:49:55 localhost in.ftpd[2996]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:50:03 localhost in.ftpd[3001]: in.ftpd@[192.168.59.230] 
+Oct 16 00:50:03 localhost in.ftpd[3001]: @[192.168.59.225] 
+Oct 16 00:50:03 localhost in.ftpd[3001]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:50:03 localhost in.ftpd[3001]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:50:16 localhost in.ftpd[3012]: in.ftpd@[192.168.59.230] 
+Oct 16 00:50:16 localhost in.ftpd[3012]: @[192.168.59.225] 
+Oct 16 00:50:16 localhost in.ftpd[3012]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:50:16 localhost in.ftpd[3012]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:50:20 localhost in.ftpd[3022]: in.ftpd@[192.168.59.230] 
+Oct 16 00:50:20 localhost in.ftpd[3022]: @[192.168.59.225] 
+Oct 16 00:50:20 localhost in.ftpd[3022]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:50:20 localhost in.ftpd[3022]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:50:24 localhost in.ftpd[3023]: in.ftpd@[192.168.59.230] 
+Oct 16 00:50:24 localhost in.ftpd[3023]: @[192.168.59.225] 
+Oct 16 00:50:24 localhost in.ftpd[3023]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:50:24 localhost in.ftpd[3023]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 
+Oct 16 00:50:33 localhost in.ftpd[3033]: in.ftpd@[192.168.59.230] 
+Oct 16 00:50:33 localhost in.ftpd[3033]: @[192.168.59.225] 
+Oct 16 00:50:33 localhost in.ftpd[3033]: allow lineno=-1 error=0 syslog=01d/01d command=[] 
+Oct 16 00:50:33 localhost in.ftpd[3033]: allowed connect from [192.168.59.225] to in.ftpd@[192.168.59.230] by default configuration 

@@ -1,0 +1,200 @@
+/* --- Hauptmenü --- */
+div.hauptmenue {
+        padding: 82px 0px 0px 10px; height: 16px; overflow: hidden; margin: 0px 0px 2px 0px;
+        font-family: verdana, helvetica, sans-serif; font-size: 70%; font-weight: bold;
+}
+div.hauptmenue a {
+        color: #FFFFFF; text-decoration: none; margin-right: 1.5em;
+}
+div.hauptmenue a:hover {
+        color: #B1B1B1;
+}
+div.hauptmenue a.aktiv {
+        color: #B1B1B1; text-decoration: none; margin-right: 1.5em;
+}
+div.hauptmenue a.aktiv:hover {
+        color: #FFFFFF;
+}
+
+/* --- Formatierung der Rootline --- */
+div.zentral_unter p.rootline { font-size:80%; }
+
+/* --- Untermenü oben --- */
+div.untermenue1 {
+        position: relative; left: -51px; top: 0px; height: 20px; width: 900px; overflow: hidden;
+        padding: 4px 0px 0px 60px; margin: 0px 0px 0px 0px;
+        background-image: url(../index_img/untermenue.gif); background-repeat: no-repeat;
+        font-family: verdana, helvetica, sans-serif; font-size: 65%; font-weight: bold;
+}
+div.untermenue1 a {
+        color: #FFFFFF; text-decoration: none; margin-right: 1.5em;
+}
+div.untermenue1 a:hover {
+        color: #B1B1B1;
+}
+div.untermenue1 a.aktiv {
+        color: #B1B1B1; text-decoration: none; margin-right: 1.5em;
+}
+div.untermenue1 a.aktiv:hover {
+        color: #FFFFFF;
+}
+
+
+/* --- Untermenü links --- */
+div.untermenue2 {
+        float: left;
+        min-height: 276px; width: 126px; margin: 0px 2px 2px 0px; padding: 10px;
+        border: 1px solid #D8D8D8; border-top-width: 0px;
+        background-color: #B1B1B1;
+        font-family: verdana, helvetica, sans-serif; font-size: 65%;
+}
+div.untermenue2innen {
+        width: 126px; overflow: hidden;
+}
+div.untermenue2 h1 {
+        font-size: 100%; margin: 1em 0px 0.5em 0px;
+}
+div.untermenue2 ul {
+        margin: 0px 0px 0px 12px; padding: 0px;
+        list-style-image: url(../index_img/li_rot.gif);
+}
+div.untermenue2 li {
+        margin: 0.3em 0px 0px 0px;
+}
+div.untermenue2 ul ul {
+        font-size: 90%;
+        margin-left:8px; list-style-image: url(../index_img/li_pfeil_rot.gif);
+}
+div.untermenue2 a {
+        color: #000000; text-decoration: none;
+}
+div.untermenue2 a:hover {
+        color: #CF3030;
+}
+div.untermenue2 a.aktiv {
+        color: #000000; font-weight: bold;
+}
+div.untermenue2 li.aktiv {
+        color: #000000; font-weight: bold;
+}
+div.untermenue2 ul ul li {
+        color: #000000; font-weight: normal;
+}
+div.untermenue2 ul ul li.aktiv  {
+        color: #000000; font-weight: bold;
+}
+
+div.untermenue2 li.ueberschrift {
+        color: #666666;
+        font-weight: bold;
+        list-style: none;
+        list-style-image: none;
+        margin-left: -10px;
+}
+
+ul.csc-bulletlist-3 {
+        text-align: center;
+        font-size: 80%;
+}
+ul.csc-bulletlist-3 li {
+        display: inline;
+        margin: 0px 0.3em;
+        padding: 2px 5px;
+        border: 3px double #666666;
+        background-color: white;
+}
+ul.csc-bulletlist-3 li a {
+        font-weight: bold;
+        text-decoration: none;
+}
+
+/* --- Unterseiten dieser Seite - SPACER --- */
+
+div.zentral_unter div.csc-menu-1 li.spacer {
+        list-style-type: none;
+        list-style-image: none;
+        margin-top: 5px;
+        margin-bottom: 3px;
+        font-weight: normal;
+}
+
+div.zentral_unter div.csc-menu-4 li.spacer {
+        list-style-type: none;
+        list-style-image: none;
+        margin-top: 5px;
+        margin-bottom: 3px;
+        font-weight: bold;
+        font-size: 120%;
+}
+
+input[type=submit] {
+    -webkit-appearance: none;
+    -webkit-border-radius: 0;
+}
+
+input.knopf {
+  -webkit-appearance: none;
+  -webkit-border-radius: 0;
+  font-family: verdana, helvetica, sans-serif;
+  text-align: left;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+  border-style: none;
+  border: 0px;
+  border-right: none;
+  border-left: none;
+  font-size: 10px;
+  background-color: #b1b1b1;
+  cursor: pointer;
+  word-wrap: soft;
+  width: 190px;
+}
+
+input.aktiv {
+  font-family: verdana, helvetica, sans-serif;
+  font-weight: bold;
+  text-align: left;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+  border-style: none;
+  border: 0px;
+  border-right: none;
+  border-left: none;
+  font-size: 10px;
+  background-color: #b1b1b1;
+  cursor: pointer;
+  word-wrap: soft;
+  width: 190px;
+}
+
+input.knopf:hover {
+  -webkit-appearance: none;
+  -webkit-border-radius: 0;	
+  font-family: verdana, helvetica, sans-serif;
+  text-align: left;
+  padding-top: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+  border-style: none;
+  border: 0px;
+  border-right: none;
+  border-left: none;
+  font-size: 10px;
+  background-color: #b1b1b1;
+  cursor: pointer;
+  word-wrap: soft;
+  width: 190px;
+}
+
+form {
+  margin-left: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  padding-left: 0px;
+  height: 13px;
+  width: 190px;
+  text-align: right;
+  background-color: #b1b1b1;
+}

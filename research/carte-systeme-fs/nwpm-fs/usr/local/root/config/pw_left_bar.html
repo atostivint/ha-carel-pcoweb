@@ -1,0 +1,50 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="leftbar.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+</head>
+<body bgcolor='#f1f1f1' style="border: 0px; margin: 0px; padding: 0px;">
+
+<div id="list-menu">
+<ul>
+<li><a href="pw_main.html" target="pw_main_frame">Information </a></li>
+<li><a href="pw_administrator.html" target="pw_main_frame">Configuration </a></li>
+<li><a href="pw_clockcfg.html" target="pw_main_frame">Clock and Logger </a></li>
+<li><a href="pw_events.html" target="pw_main_frame">Events </a></li>
+<!--<li><a href="/config/pw_rescue.html" target="pw_main_frame">Rescue </a></li>-->
+<li><a href="pw_test.html" target="pw_main_frame">Tests </a></li>
+<li><a href="/http/index.html" target="_blank">Customer Site </a></li>
+<li><a href="pw_contact.html" target="pw_main_frame">Info &amp; Contact </a></li>
+</ul>
+</div>
+
+<div id="left-bottom" style="text-align: center">
+
+<form style="padding-top: 10px" method="POST" action="result_wh.html" target="pw_main_frame">
+  <input type="hidden" name="?script:rccmd('reboot')" value="0">
+  <input type="submit" value="Reboot">
+</form>
+
+<div style="padding: 5px">System is using:<br>
+<b><%bootvalues%> parameters</b></div>
+
+<div style="padding: 5px">Firmware Release:<br>
+<b><%fw_release%></b></div>
+
+<div style="padding: 5px">Mac Address:<br>
+<b><%macaddress%></b></div>
+
+<div style="padding: 5px">pCOWeb's date:<br>
+<b><%date%></b></div>
+
+<br>
+
+<img style="width: 88px; height: 31px;" alt="Valid Html 4.01" src="img/valid-html401.png">
+<br>
+<a style="padding: 10px; border: 0px" href="http://www.bacnetinternational.org/btl/Listings/Carel/" target="_blank"><img style="width: 99px; height: 100px; border: 0px" alt="BTL Listed" src="img/btl.jpg"></a>
+</div>
+</body>
+</html>

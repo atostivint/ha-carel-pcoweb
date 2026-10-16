@@ -1,0 +1,971 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- The tag filter musb be specified in the first 10 lines,
+     after the '<html>' statment, with the sintax: -->
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+  <style type="text/css">
+    td { text-align: '.' }
+  </style>
+
+  <script type="text/javascript">
+  function mouseOnOver(myId) {
+      //alert("cambio sfondo"+myId);
+      document.getElementById(myId).style.backgroundColor="red";
+      document.getElementById(myId).style.color="white";
+  }
+
+  function mouseOnOut(myId) {
+      //alert("cambio sfondo"+myId);
+      document.getElementById(myId).style.backgroundColor="#f1f1f1";
+      document.getElementById(myId).style.color="black";
+  }
+
+  function getVariables() {
+    var digVars = new Array();
+    var angVars = new Array();
+    var intVars = new Array();
+
+    digVars[0]="";
+    digVars[1]="<%var(0,1,1)%>";
+    digVars[2]="<%var(0,1,2)%>";
+    digVars[3]="<%var(0,1,3)%>";
+    digVars[4]="<%var(0,1,4)%>";
+    digVars[5]="<%var(0,1,5)%>";
+    digVars[6]="<%var(0,1,6)%>";
+    digVars[7]="<%var(0,1,7)%>";
+    digVars[8]="<%var(0,1,8)%>";
+    digVars[9]="<%var(0,1,9)%>";
+    digVars[10]="<%var(0,1,10)%>";
+    digVars[11]="<%var(0,1,11)%>";
+    digVars[12]="<%var(0,1,12)%>";
+    digVars[13]="<%var(0,1,13)%>";
+    digVars[14]="<%var(0,1,14)%>";
+    digVars[15]="<%var(0,1,15)%>";
+    digVars[16]="<%var(0,1,16)%>";
+    digVars[17]="<%var(0,1,17)%>";
+    digVars[18]="<%var(0,1,18)%>";
+    digVars[19]="<%var(0,1,19)%>";
+    digVars[20]="<%var(0,1,20)%>";
+    digVars[21]="<%var(0,1,21)%>";
+    digVars[22]="<%var(0,1,22)%>";
+    digVars[23]="<%var(0,1,23)%>";
+    digVars[24]="<%var(0,1,24)%>";
+    digVars[25]="<%var(0,1,25)%>";
+    digVars[26]="<%var(0,1,26)%>";
+    digVars[27]="<%var(0,1,27)%>";
+    digVars[28]="<%var(0,1,28)%>";
+    digVars[29]="<%var(0,1,29)%>";
+    digVars[30]="<%var(0,1,30)%>";
+    digVars[31]="<%var(0,1,31)%>";
+    digVars[32]="<%var(0,1,32)%>";
+    digVars[33]="<%var(0,1,33)%>";
+    digVars[34]="<%var(0,1,34)%>";
+    digVars[35]="<%var(0,1,35)%>";
+    digVars[36]="<%var(0,1,36)%>";
+    digVars[37]="<%var(0,1,37)%>";
+    digVars[38]="<%var(0,1,38)%>";
+    digVars[39]="<%var(0,1,39)%>";
+    digVars[40]="<%var(0,1,40)%>";
+    digVars[41]="<%var(0,1,41)%>";
+    digVars[42]="<%var(0,1,42)%>";
+    digVars[43]="<%var(0,1,43)%>";
+    digVars[44]="<%var(0,1,44)%>";
+    digVars[45]="<%var(0,1,45)%>";
+    digVars[46]="<%var(0,1,46)%>";
+    digVars[47]="<%var(0,1,47)%>";
+    digVars[48]="<%var(0,1,48)%>";
+    digVars[49]="<%var(0,1,49)%>";
+    digVars[50]="<%var(0,1,50)%>";
+    digVars[51]="<%var(0,1,51)%>";
+    digVars[52]="<%var(0,1,52)%>";
+    digVars[53]="<%var(0,1,53)%>";
+    digVars[54]="<%var(0,1,54)%>";
+    digVars[55]="<%var(0,1,55)%>";
+    digVars[56]="<%var(0,1,56)%>";
+    digVars[57]="<%var(0,1,57)%>";
+    digVars[58]="<%var(0,1,58)%>";
+    digVars[59]="<%var(0,1,59)%>";
+    digVars[60]="<%var(0,1,60)%>";
+    digVars[61]="<%var(0,1,61)%>";
+    digVars[62]="<%var(0,1,62)%>";
+    digVars[63]="<%var(0,1,63)%>";
+    digVars[64]="<%var(0,1,64)%>";
+    digVars[65]="<%var(0,1,65)%>";
+    digVars[66]="<%var(0,1,66)%>";
+    digVars[67]="<%var(0,1,67)%>";
+    digVars[68]="<%var(0,1,68)%>";
+    digVars[69]="<%var(0,1,69)%>";
+    digVars[70]="<%var(0,1,70)%>";
+    digVars[71]="<%var(0,1,71)%>";
+    digVars[72]="<%var(0,1,72)%>";
+    digVars[73]="<%var(0,1,73)%>";
+    digVars[74]="<%var(0,1,74)%>";
+    digVars[75]="<%var(0,1,75)%>";
+    digVars[76]="<%var(0,1,76)%>";
+    digVars[77]="<%var(0,1,77)%>";
+    digVars[78]="<%var(0,1,78)%>";
+    digVars[79]="<%var(0,1,79)%>";
+    digVars[80]="<%var(0,1,80)%>";
+    digVars[81]="<%var(0,1,81)%>";
+    digVars[82]="<%var(0,1,82)%>";
+    digVars[83]="<%var(0,1,83)%>";
+    digVars[84]="<%var(0,1,84)%>";
+    digVars[85]="<%var(0,1,85)%>";
+    digVars[86]="<%var(0,1,86)%>";
+    digVars[87]="<%var(0,1,87)%>";
+    digVars[88]="<%var(0,1,88)%>";
+    digVars[89]="<%var(0,1,89)%>";
+    digVars[90]="<%var(0,1,90)%>";
+    digVars[91]="<%var(0,1,91)%>";
+    digVars[92]="<%var(0,1,92)%>";
+    digVars[93]="<%var(0,1,93)%>";
+    digVars[94]="<%var(0,1,94)%>";
+    digVars[95]="<%var(0,1,95)%>";
+    digVars[96]="<%var(0,1,96)%>";
+    digVars[97]="<%var(0,1,97)%>";
+    digVars[98]="<%var(0,1,98)%>";
+    digVars[99]="<%var(0,1,99)%>";
+    digVars[100]="<%var(0,1,100)%>";
+    digVars[101]="<%var(0,1,101)%>";
+    digVars[102]="<%var(0,1,102)%>";
+    digVars[103]="<%var(0,1,103)%>";
+    digVars[104]="<%var(0,1,104)%>";
+    digVars[105]="<%var(0,1,105)%>";
+    digVars[106]="<%var(0,1,106)%>";
+    digVars[107]="<%var(0,1,107)%>";
+    digVars[108]="<%var(0,1,108)%>";
+    digVars[109]="<%var(0,1,109)%>";
+    digVars[110]="<%var(0,1,110)%>";
+    digVars[111]="<%var(0,1,111)%>";
+    digVars[112]="<%var(0,1,112)%>";
+    digVars[113]="<%var(0,1,113)%>";
+    digVars[114]="<%var(0,1,114)%>";
+    digVars[115]="<%var(0,1,115)%>";
+    digVars[116]="<%var(0,1,116)%>";
+    digVars[117]="<%var(0,1,117)%>";
+    digVars[118]="<%var(0,1,118)%>";
+    digVars[119]="<%var(0,1,119)%>";
+    digVars[120]="<%var(0,1,120)%>";
+    digVars[121]="<%var(0,1,121)%>";
+    digVars[122]="<%var(0,1,122)%>";
+    digVars[123]="<%var(0,1,123)%>";
+    digVars[124]="<%var(0,1,124)%>";
+    digVars[125]="<%var(0,1,125)%>";
+    digVars[126]="<%var(0,1,126)%>";
+    digVars[127]="<%var(0,1,127)%>";
+    digVars[128]="<%var(0,1,128)%>";
+    digVars[129]="<%var(0,1,129)%>";
+    digVars[130]="<%var(0,1,130)%>";
+    digVars[131]="<%var(0,1,131)%>";
+    digVars[132]="<%var(0,1,132)%>";
+    digVars[133]="<%var(0,1,133)%>";
+    digVars[134]="<%var(0,1,134)%>";
+    digVars[135]="<%var(0,1,135)%>";
+    digVars[136]="<%var(0,1,136)%>";
+    digVars[137]="<%var(0,1,137)%>";
+    digVars[138]="<%var(0,1,138)%>";
+    digVars[139]="<%var(0,1,139)%>";
+    digVars[140]="<%var(0,1,140)%>";
+    digVars[141]="<%var(0,1,141)%>";
+    digVars[142]="<%var(0,1,142)%>";
+    digVars[143]="<%var(0,1,143)%>";
+    digVars[144]="<%var(0,1,144)%>";
+    digVars[145]="<%var(0,1,145)%>";
+    digVars[146]="<%var(0,1,146)%>";
+    digVars[147]="<%var(0,1,147)%>";
+    digVars[148]="<%var(0,1,148)%>";
+    digVars[149]="<%var(0,1,149)%>";
+    digVars[150]="<%var(0,1,150)%>";
+    digVars[151]="<%var(0,1,151)%>";
+    digVars[152]="<%var(0,1,152)%>";
+    digVars[153]="<%var(0,1,153)%>";
+    digVars[154]="<%var(0,1,154)%>";
+    digVars[155]="<%var(0,1,155)%>";
+    digVars[156]="<%var(0,1,156)%>";
+    digVars[157]="<%var(0,1,157)%>";
+    digVars[158]="<%var(0,1,158)%>";
+    digVars[159]="<%var(0,1,159)%>";
+    digVars[160]="<%var(0,1,160)%>";
+    digVars[161]="<%var(0,1,161)%>";
+    digVars[162]="<%var(0,1,162)%>";
+    digVars[163]="<%var(0,1,163)%>";
+    digVars[164]="<%var(0,1,164)%>";
+    digVars[165]="<%var(0,1,165)%>";
+    digVars[166]="<%var(0,1,166)%>";
+    digVars[167]="<%var(0,1,167)%>";
+    digVars[168]="<%var(0,1,168)%>";
+    digVars[169]="<%var(0,1,169)%>";
+    digVars[170]="<%var(0,1,170)%>";
+    digVars[171]="<%var(0,1,171)%>";
+    digVars[172]="<%var(0,1,172)%>";
+    digVars[173]="<%var(0,1,173)%>";
+    digVars[174]="<%var(0,1,174)%>";
+    digVars[175]="<%var(0,1,175)%>";
+    digVars[176]="<%var(0,1,176)%>";
+    digVars[177]="<%var(0,1,177)%>";
+    digVars[178]="<%var(0,1,178)%>";
+    digVars[179]="<%var(0,1,179)%>";
+    digVars[180]="<%var(0,1,180)%>";
+    digVars[181]="<%var(0,1,181)%>";
+    digVars[182]="<%var(0,1,182)%>";
+    digVars[183]="<%var(0,1,183)%>";
+    digVars[184]="<%var(0,1,184)%>";
+    digVars[185]="<%var(0,1,185)%>";
+    digVars[186]="<%var(0,1,186)%>";
+    digVars[187]="<%var(0,1,187)%>";
+    digVars[188]="<%var(0,1,188)%>";
+    digVars[189]="<%var(0,1,189)%>";
+    digVars[190]="<%var(0,1,190)%>";
+    digVars[191]="<%var(0,1,191)%>";
+    digVars[192]="<%var(0,1,192)%>";
+    digVars[193]="<%var(0,1,193)%>";
+    digVars[194]="<%var(0,1,194)%>";
+    digVars[195]="<%var(0,1,195)%>";
+    digVars[196]="<%var(0,1,196)%>";
+    digVars[197]="<%var(0,1,197)%>";
+    digVars[198]="<%var(0,1,198)%>";
+    digVars[199]="<%var(0,1,199)%>";
+    digVars[200]="<%var(0,1,200)%>";
+    digVars[201]="<%var(0,1,201)%>";
+    digVars[202]="<%var(0,1,202)%>";
+    digVars[203]="<%var(0,1,203)%>";
+    digVars[204]="<%var(0,1,204)%>";
+    digVars[205]="<%var(0,1,205)%>";
+    digVars[206]="<%var(0,1,206)%>";
+    digVars[207]="<%var(0,1,207)%>";
+
+    angVars[1]="<%var(0,2,1)%>";
+    angVars[2]="<%var(0,2,2)%>";
+    angVars[3]="<%var(0,2,3)%>";
+    angVars[4]="<%var(0,2,4)%>";
+    angVars[5]="<%var(0,2,5)%>";
+    angVars[6]="<%var(0,2,6)%>";
+    angVars[7]="<%var(0,2,7)%>";
+    angVars[8]="<%var(0,2,8)%>";
+    angVars[9]="<%var(0,2,9)%>";
+    angVars[10]="<%var(0,2,10)%>";
+    angVars[11]="<%var(0,2,11)%>";
+    angVars[12]="<%var(0,2,12)%>";
+    angVars[13]="<%var(0,2,13)%>";
+    angVars[14]="<%var(0,2,14)%>";
+    angVars[15]="<%var(0,2,15)%>";
+    angVars[16]="<%var(0,2,16)%>";
+    angVars[17]="<%var(0,2,17)%>";
+    angVars[18]="<%var(0,2,18)%>";
+    angVars[19]="<%var(0,2,19)%>";
+    angVars[20]="<%var(0,2,20)%>";
+    angVars[21]="<%var(0,2,21)%>";
+    angVars[22]="<%var(0,2,22)%>";
+    angVars[23]="<%var(0,2,23)%>";
+    angVars[24]="<%var(0,2,24)%>";
+    angVars[25]="<%var(0,2,25)%>";
+    angVars[26]="<%var(0,2,26)%>";
+    angVars[27]="<%var(0,2,27)%>";
+    angVars[28]="<%var(0,2,28)%>";
+    angVars[29]="<%var(0,2,29)%>";
+    angVars[30]="<%var(0,2,30)%>";
+    angVars[31]="<%var(0,2,31)%>";
+    angVars[32]="<%var(0,2,32)%>";
+    angVars[33]="<%var(0,2,33)%>";
+    angVars[34]="<%var(0,2,34)%>";
+    angVars[35]="<%var(0,2,35)%>";
+    angVars[36]="<%var(0,2,36)%>";
+    angVars[37]="<%var(0,2,37)%>";
+    angVars[38]="<%var(0,2,38)%>";
+    angVars[39]="<%var(0,2,39)%>";
+    angVars[40]="<%var(0,2,40)%>";
+    angVars[41]="<%var(0,2,41)%>";
+    angVars[42]="<%var(0,2,42)%>";
+    angVars[43]="<%var(0,2,43)%>";
+    angVars[44]="<%var(0,2,44)%>";
+    angVars[45]="<%var(0,2,45)%>";
+    angVars[46]="<%var(0,2,46)%>";
+    angVars[47]="<%var(0,2,47)%>";
+    angVars[48]="<%var(0,2,48)%>";
+    angVars[49]="<%var(0,2,49)%>";
+    angVars[50]="<%var(0,2,50)%>";
+    angVars[51]="<%var(0,2,51)%>";
+    angVars[52]="<%var(0,2,52)%>";
+    angVars[53]="<%var(0,2,53)%>";
+    angVars[54]="<%var(0,2,54)%>";
+    angVars[55]="<%var(0,2,55)%>";
+    angVars[56]="<%var(0,2,56)%>";
+    angVars[57]="<%var(0,2,57)%>";
+    angVars[58]="<%var(0,2,58)%>";
+    angVars[59]="<%var(0,2,59)%>";
+    angVars[60]="<%var(0,2,60)%>";
+    angVars[61]="<%var(0,2,61)%>";
+    angVars[62]="<%var(0,2,62)%>";
+    angVars[63]="<%var(0,2,63)%>";
+    angVars[64]="<%var(0,2,64)%>";
+    angVars[65]="<%var(0,2,65)%>";
+    angVars[66]="<%var(0,2,66)%>";
+    angVars[67]="<%var(0,2,67)%>";
+    angVars[68]="<%var(0,2,68)%>";
+    angVars[69]="<%var(0,2,69)%>";
+    angVars[70]="<%var(0,2,70)%>";
+    angVars[71]="<%var(0,2,71)%>";
+    angVars[72]="<%var(0,2,72)%>";
+    angVars[73]="<%var(0,2,73)%>";
+    angVars[74]="<%var(0,2,74)%>";
+    angVars[75]="<%var(0,2,75)%>";
+    angVars[76]="<%var(0,2,76)%>";
+    angVars[77]="<%var(0,2,77)%>";
+    angVars[78]="<%var(0,2,78)%>";
+    angVars[79]="<%var(0,2,79)%>";
+    angVars[80]="<%var(0,2,80)%>";
+    angVars[81]="<%var(0,2,81)%>";
+    angVars[82]="<%var(0,2,82)%>";
+    angVars[83]="<%var(0,2,83)%>";
+    angVars[84]="<%var(0,2,84)%>";
+    angVars[85]="<%var(0,2,85)%>";
+    angVars[86]="<%var(0,2,86)%>";
+    angVars[87]="<%var(0,2,87)%>";
+    angVars[88]="<%var(0,2,88)%>";
+    angVars[89]="<%var(0,2,89)%>";
+    angVars[90]="<%var(0,2,90)%>";
+    angVars[91]="<%var(0,2,91)%>";
+    angVars[92]="<%var(0,2,92)%>";
+    angVars[93]="<%var(0,2,93)%>";
+    angVars[94]="<%var(0,2,94)%>";
+    angVars[95]="<%var(0,2,95)%>";
+    angVars[96]="<%var(0,2,96)%>";
+    angVars[97]="<%var(0,2,97)%>";
+    angVars[98]="<%var(0,2,98)%>";
+    angVars[99]="<%var(0,2,99)%>";
+    angVars[100]="<%var(0,2,100)%>";
+    angVars[101]="<%var(0,2,101)%>";
+    angVars[102]="<%var(0,2,102)%>";
+    angVars[103]="<%var(0,2,103)%>";
+    angVars[104]="<%var(0,2,104)%>";
+    angVars[105]="<%var(0,2,105)%>";
+    angVars[106]="<%var(0,2,106)%>";
+    angVars[107]="<%var(0,2,107)%>";
+    angVars[108]="<%var(0,2,108)%>";
+    angVars[109]="<%var(0,2,109)%>";
+    angVars[110]="<%var(0,2,110)%>";
+    angVars[111]="<%var(0,2,111)%>";
+    angVars[112]="<%var(0,2,112)%>";
+    angVars[113]="<%var(0,2,113)%>";
+    angVars[114]="<%var(0,2,114)%>";
+    angVars[115]="<%var(0,2,115)%>";
+    angVars[116]="<%var(0,2,116)%>";
+    angVars[117]="<%var(0,2,117)%>";
+    angVars[118]="<%var(0,2,118)%>";
+    angVars[119]="<%var(0,2,119)%>";
+    angVars[120]="<%var(0,2,120)%>";
+    angVars[121]="<%var(0,2,121)%>";
+    angVars[122]="<%var(0,2,122)%>";
+    angVars[123]="<%var(0,2,123)%>";
+    angVars[124]="<%var(0,2,124)%>";
+    angVars[125]="<%var(0,2,125)%>";
+    angVars[126]="<%var(0,2,126)%>";
+    angVars[127]="<%var(0,2,127)%>";
+    angVars[128]="<%var(0,2,128)%>";
+    angVars[129]="<%var(0,2,129)%>";
+    angVars[130]="<%var(0,2,130)%>";
+    angVars[131]="<%var(0,2,131)%>";
+    angVars[132]="<%var(0,2,132)%>";
+    angVars[133]="<%var(0,2,133)%>";
+    angVars[134]="<%var(0,2,134)%>";
+    angVars[135]="<%var(0,2,135)%>";
+    angVars[136]="<%var(0,2,136)%>";
+    angVars[137]="<%var(0,2,137)%>";
+    angVars[138]="<%var(0,2,138)%>";
+    angVars[139]="<%var(0,2,139)%>";
+    angVars[140]="<%var(0,2,140)%>";
+    angVars[141]="<%var(0,2,141)%>";
+    angVars[142]="<%var(0,2,142)%>";
+    angVars[143]="<%var(0,2,143)%>";
+    angVars[144]="<%var(0,2,144)%>";
+    angVars[145]="<%var(0,2,145)%>";
+    angVars[146]="<%var(0,2,146)%>";
+    angVars[147]="<%var(0,2,147)%>";
+    angVars[148]="<%var(0,2,148)%>";
+    angVars[149]="<%var(0,2,149)%>";
+    angVars[150]="<%var(0,2,150)%>";
+    angVars[151]="<%var(0,2,151)%>";
+    angVars[152]="<%var(0,2,152)%>";
+    angVars[153]="<%var(0,2,153)%>";
+    angVars[154]="<%var(0,2,154)%>";
+    angVars[155]="<%var(0,2,155)%>";
+    angVars[156]="<%var(0,2,156)%>";
+    angVars[157]="<%var(0,2,157)%>";
+    angVars[158]="<%var(0,2,158)%>";
+    angVars[159]="<%var(0,2,159)%>";
+    angVars[160]="<%var(0,2,160)%>";
+    angVars[161]="<%var(0,2,161)%>";
+    angVars[162]="<%var(0,2,162)%>";
+    angVars[163]="<%var(0,2,163)%>";
+    angVars[164]="<%var(0,2,164)%>";
+    angVars[165]="<%var(0,2,165)%>";
+    angVars[166]="<%var(0,2,166)%>";
+    angVars[167]="<%var(0,2,167)%>";
+    angVars[168]="<%var(0,2,168)%>";
+    angVars[169]="<%var(0,2,169)%>";
+    angVars[170]="<%var(0,2,170)%>";
+    angVars[171]="<%var(0,2,171)%>";
+    angVars[172]="<%var(0,2,172)%>";
+    angVars[173]="<%var(0,2,173)%>";
+    angVars[174]="<%var(0,2,174)%>";
+    angVars[175]="<%var(0,2,175)%>";
+    angVars[176]="<%var(0,2,176)%>";
+    angVars[177]="<%var(0,2,177)%>";
+    angVars[178]="<%var(0,2,178)%>";
+    angVars[179]="<%var(0,2,179)%>";
+    angVars[180]="<%var(0,2,180)%>";
+    angVars[181]="<%var(0,2,181)%>";
+    angVars[182]="<%var(0,2,182)%>";
+    angVars[183]="<%var(0,2,183)%>";
+    angVars[184]="<%var(0,2,184)%>";
+    angVars[185]="<%var(0,2,185)%>";
+    angVars[186]="<%var(0,2,186)%>";
+    angVars[187]="<%var(0,2,187)%>";
+    angVars[188]="<%var(0,2,188)%>";
+    angVars[189]="<%var(0,2,189)%>";
+    angVars[190]="<%var(0,2,190)%>";
+    angVars[191]="<%var(0,2,191)%>";
+    angVars[192]="<%var(0,2,192)%>";
+    angVars[193]="<%var(0,2,193)%>";
+    angVars[194]="<%var(0,2,194)%>";
+    angVars[195]="<%var(0,2,195)%>";
+    angVars[196]="<%var(0,2,196)%>";
+    angVars[197]="<%var(0,2,197)%>";
+    angVars[198]="<%var(0,2,198)%>";
+    angVars[199]="<%var(0,2,199)%>";
+    angVars[200]="<%var(0,2,200)%>";
+    angVars[201]="<%var(0,2,201)%>";
+    angVars[202]="<%var(0,2,202)%>";
+    angVars[203]="<%var(0,2,203)%>";
+    angVars[204]="<%var(0,2,204)%>";
+    angVars[205]="<%var(0,2,205)%>";
+    angVars[206]="<%var(0,2,206)%>";
+    angVars[207]="<%var(0,2,207)%>";
+
+    intVars[1]="<%var(0,3,1)%>";
+    intVars[2]="<%var(0,3,2)%>";
+    intVars[3]="<%var(0,3,3)%>";
+    intVars[4]="<%var(0,3,4)%>";
+    intVars[5]="<%var(0,3,5)%>";
+    intVars[6]="<%var(0,3,6)%>";
+    intVars[7]="<%var(0,3,7)%>";
+    intVars[8]="<%var(0,3,8)%>";
+    intVars[9]="<%var(0,3,9)%>";
+    intVars[10]="<%var(0,3,10)%>";
+    intVars[11]="<%var(0,3,11)%>";
+    intVars[12]="<%var(0,3,12)%>";
+    intVars[13]="<%var(0,3,13)%>";
+    intVars[14]="<%var(0,3,14)%>";
+    intVars[15]="<%var(0,3,15)%>";
+    intVars[16]="<%var(0,3,16)%>";
+    intVars[17]="<%var(0,3,17)%>";
+    intVars[18]="<%var(0,3,18)%>";
+    intVars[19]="<%var(0,3,19)%>";
+    intVars[20]="<%var(0,3,20)%>";
+    intVars[21]="<%var(0,3,21)%>";
+    intVars[22]="<%var(0,3,22)%>";
+    intVars[23]="<%var(0,3,23)%>";
+    intVars[24]="<%var(0,3,24)%>";
+    intVars[25]="<%var(0,3,25)%>";
+    intVars[26]="<%var(0,3,26)%>";
+    intVars[27]="<%var(0,3,27)%>";
+    intVars[28]="<%var(0,3,28)%>";
+    intVars[29]="<%var(0,3,29)%>";
+    intVars[30]="<%var(0,3,30)%>";
+    intVars[31]="<%var(0,3,31)%>";
+    intVars[32]="<%var(0,3,32)%>";
+    intVars[33]="<%var(0,3,33)%>";
+    intVars[34]="<%var(0,3,34)%>";
+    intVars[35]="<%var(0,3,35)%>";
+    intVars[36]="<%var(0,3,36)%>";
+    intVars[37]="<%var(0,3,37)%>";
+    intVars[38]="<%var(0,3,38)%>";
+    intVars[39]="<%var(0,3,39)%>";
+    intVars[40]="<%var(0,3,40)%>";
+    intVars[41]="<%var(0,3,41)%>";
+    intVars[42]="<%var(0,3,42)%>";
+    intVars[43]="<%var(0,3,43)%>";
+    intVars[44]="<%var(0,3,44)%>";
+    intVars[45]="<%var(0,3,45)%>";
+    intVars[46]="<%var(0,3,46)%>";
+    intVars[47]="<%var(0,3,47)%>";
+    intVars[48]="<%var(0,3,48)%>";
+    intVars[49]="<%var(0,3,49)%>";
+    intVars[50]="<%var(0,3,50)%>";
+    intVars[51]="<%var(0,3,51)%>";
+    intVars[52]="<%var(0,3,52)%>";
+    intVars[53]="<%var(0,3,53)%>";
+    intVars[54]="<%var(0,3,54)%>";
+    intVars[55]="<%var(0,3,55)%>";
+    intVars[56]="<%var(0,3,56)%>";
+    intVars[57]="<%var(0,3,57)%>";
+    intVars[58]="<%var(0,3,58)%>";
+    intVars[59]="<%var(0,3,59)%>";
+    intVars[60]="<%var(0,3,60)%>";
+    intVars[61]="<%var(0,3,61)%>";
+    intVars[62]="<%var(0,3,62)%>";
+    intVars[63]="<%var(0,3,63)%>";
+    intVars[64]="<%var(0,3,64)%>";
+    intVars[65]="<%var(0,3,65)%>";
+    intVars[66]="<%var(0,3,66)%>";
+    intVars[67]="<%var(0,3,67)%>";
+    intVars[68]="<%var(0,3,68)%>";
+    intVars[69]="<%var(0,3,69)%>";
+    intVars[70]="<%var(0,3,70)%>";
+    intVars[71]="<%var(0,3,71)%>";
+    intVars[72]="<%var(0,3,72)%>";
+    intVars[73]="<%var(0,3,73)%>";
+    intVars[74]="<%var(0,3,74)%>";
+    intVars[75]="<%var(0,3,75)%>";
+    intVars[76]="<%var(0,3,76)%>";
+    intVars[77]="<%var(0,3,77)%>";
+    intVars[78]="<%var(0,3,78)%>";
+    intVars[79]="<%var(0,3,79)%>";
+    intVars[80]="<%var(0,3,80)%>";
+    intVars[81]="<%var(0,3,81)%>";
+    intVars[82]="<%var(0,3,82)%>";
+    intVars[83]="<%var(0,3,83)%>";
+    intVars[84]="<%var(0,3,84)%>";
+    intVars[85]="<%var(0,3,85)%>";
+    intVars[86]="<%var(0,3,86)%>";
+    intVars[87]="<%var(0,3,87)%>";
+    intVars[88]="<%var(0,3,88)%>";
+    intVars[89]="<%var(0,3,89)%>";
+    intVars[90]="<%var(0,3,90)%>";
+    intVars[91]="<%var(0,3,91)%>";
+    intVars[92]="<%var(0,3,92)%>";
+    intVars[93]="<%var(0,3,93)%>";
+    intVars[94]="<%var(0,3,94)%>";
+    intVars[95]="<%var(0,3,95)%>";
+    intVars[96]="<%var(0,3,96)%>";
+    intVars[97]="<%var(0,3,97)%>";
+    intVars[98]="<%var(0,3,98)%>";
+    intVars[99]="<%var(0,3,99)%>";
+    intVars[100]="<%var(0,3,100)%>";
+    intVars[101]="<%var(0,3,101)%>";
+    intVars[102]="<%var(0,3,102)%>";
+    intVars[103]="<%var(0,3,103)%>";
+    intVars[104]="<%var(0,3,104)%>";
+    intVars[105]="<%var(0,3,105)%>";
+    intVars[106]="<%var(0,3,106)%>";
+    intVars[107]="<%var(0,3,107)%>";
+    intVars[108]="<%var(0,3,108)%>";
+    intVars[109]="<%var(0,3,109)%>";
+    intVars[110]="<%var(0,3,110)%>";
+    intVars[111]="<%var(0,3,111)%>";
+    intVars[112]="<%var(0,3,112)%>";
+    intVars[113]="<%var(0,3,113)%>";
+    intVars[114]="<%var(0,3,114)%>";
+    intVars[115]="<%var(0,3,115)%>";
+    intVars[116]="<%var(0,3,116)%>";
+    intVars[117]="<%var(0,3,117)%>";
+    intVars[118]="<%var(0,3,118)%>";
+    intVars[119]="<%var(0,3,119)%>";
+    intVars[120]="<%var(0,3,120)%>";
+    intVars[121]="<%var(0,3,121)%>";
+    intVars[122]="<%var(0,3,122)%>";
+    intVars[123]="<%var(0,3,123)%>";
+    intVars[124]="<%var(0,3,124)%>";
+    intVars[125]="<%var(0,3,125)%>";
+    intVars[126]="<%var(0,3,126)%>";
+    intVars[127]="<%var(0,3,127)%>";
+    intVars[128]="<%var(0,3,128)%>";
+    intVars[129]="<%var(0,3,129)%>";
+    intVars[130]="<%var(0,3,130)%>";
+    intVars[131]="<%var(0,3,131)%>";
+    intVars[132]="<%var(0,3,132)%>";
+    intVars[133]="<%var(0,3,133)%>";
+    intVars[134]="<%var(0,3,134)%>";
+    intVars[135]="<%var(0,3,135)%>";
+    intVars[136]="<%var(0,3,136)%>";
+    intVars[137]="<%var(0,3,137)%>";
+    intVars[138]="<%var(0,3,138)%>";
+    intVars[139]="<%var(0,3,139)%>";
+    intVars[140]="<%var(0,3,140)%>";
+    intVars[141]="<%var(0,3,141)%>";
+    intVars[142]="<%var(0,3,142)%>";
+    intVars[143]="<%var(0,3,143)%>";
+    intVars[144]="<%var(0,3,144)%>";
+    intVars[145]="<%var(0,3,145)%>";
+    intVars[146]="<%var(0,3,146)%>";
+    intVars[147]="<%var(0,3,147)%>";
+    intVars[148]="<%var(0,3,148)%>";
+    intVars[149]="<%var(0,3,149)%>";
+    intVars[150]="<%var(0,3,150)%>";
+    intVars[151]="<%var(0,3,151)%>";
+    intVars[152]="<%var(0,3,152)%>";
+    intVars[153]="<%var(0,3,153)%>";
+    intVars[154]="<%var(0,3,154)%>";
+    intVars[155]="<%var(0,3,155)%>";
+    intVars[156]="<%var(0,3,156)%>";
+    intVars[157]="<%var(0,3,157)%>";
+    intVars[158]="<%var(0,3,158)%>";
+    intVars[159]="<%var(0,3,159)%>";
+    intVars[160]="<%var(0,3,160)%>";
+    intVars[161]="<%var(0,3,161)%>";
+    intVars[162]="<%var(0,3,162)%>";
+    intVars[163]="<%var(0,3,163)%>";
+    intVars[164]="<%var(0,3,164)%>";
+    intVars[165]="<%var(0,3,165)%>";
+    intVars[166]="<%var(0,3,166)%>";
+    intVars[167]="<%var(0,3,167)%>";
+    intVars[168]="<%var(0,3,168)%>";
+    intVars[169]="<%var(0,3,169)%>";
+    intVars[170]="<%var(0,3,170)%>";
+    intVars[171]="<%var(0,3,171)%>";
+    intVars[172]="<%var(0,3,172)%>";
+    intVars[173]="<%var(0,3,173)%>";
+    intVars[174]="<%var(0,3,174)%>";
+    intVars[175]="<%var(0,3,175)%>";
+    intVars[176]="<%var(0,3,176)%>";
+    intVars[177]="<%var(0,3,177)%>";
+    intVars[178]="<%var(0,3,178)%>";
+    intVars[179]="<%var(0,3,179)%>";
+    intVars[180]="<%var(0,3,180)%>";
+    intVars[181]="<%var(0,3,181)%>";
+    intVars[182]="<%var(0,3,182)%>";
+    intVars[183]="<%var(0,3,183)%>";
+    intVars[184]="<%var(0,3,184)%>";
+    intVars[185]="<%var(0,3,185)%>";
+    intVars[186]="<%var(0,3,186)%>";
+    intVars[187]="<%var(0,3,187)%>";
+    intVars[188]="<%var(0,3,188)%>";
+    intVars[189]="<%var(0,3,189)%>";
+    intVars[190]="<%var(0,3,190)%>";
+    intVars[191]="<%var(0,3,191)%>";
+    intVars[192]="<%var(0,3,192)%>";
+    intVars[193]="<%var(0,3,193)%>";
+    intVars[194]="<%var(0,3,194)%>";
+    intVars[195]="<%var(0,3,195)%>";
+    intVars[196]="<%var(0,3,196)%>";
+    intVars[197]="<%var(0,3,197)%>";
+    intVars[198]="<%var(0,3,198)%>";
+    intVars[199]="<%var(0,3,199)%>";
+    intVars[200]="<%var(0,3,200)%>";
+    intVars[201]="<%var(0,3,201)%>";
+    intVars[202]="<%var(0,3,202)%>";
+    intVars[203]="<%var(0,3,203)%>";
+    intVars[204]="<%var(0,3,204)%>";
+    intVars[205]="<%var(0,3,205)%>";
+    intVars[206]="<%var(0,3,206)%>";
+    intVars[207]="<%var(0,3,207)%>";
+
+
+    for ( i=1; i<=207; i++ ) {
+      if ( digVars[i] == "E" )
+        digVars[i] == "-"
+      if ( angVars[i] == "E" )
+        angVars[i] == "-"
+      if ( intVars[i] == "E" )
+        intVars[i] == "-"
+      document.getElementById("dvar"+i).innerHTML=digVars[i];
+      document.getElementById("avar"+i).innerHTML=angVars[i];
+      document.getElementById("ivar"+i).innerHTML=intVars[i];
+    }
+  }
+
+  function generateTable(idname,start,end) {
+  for (a=start;a<=end;a++) {
+        if (idname=="dvar") text="Digital"
+        if (idname=="avar") text="Analog"
+        if (idname=="ivar") text="Integer"
+                
+        document.write('<td class=Col2><span id='+idname+a+' onMouseOver=\"Tip(\''+text+' Variable '+a+'\');mouseOnOver(\''+idname+a+'\');" onMouseOut="mouseOnOut(\''+idname+a+'\');\"></span></td>\n')
+//        document.write('<td class=Col2><span id='+idname+a+' onMouseOver="Tip(\'Some text\');"></span></td>\n')
+  }
+  }
+
+  </script>
+</head>
+
+<body bgcolor='#ffffff' onLoad="getVariables();">
+  <script type="text/javascript" src="wz_tooltip.js"></script>
+<h1 style="text-align: center">pCOWeb information page</h1>
+<br>
+
+<center>
+<table class=var1 cellpadding="0" cellspacing="0">
+<tbody>
+  <tr class=Head1>
+    <td class=Head1>Var Idx</td><td class=Head2 colspan="15">Digital Variables</td>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>1-15</td>
+    <script type="text/javascript">
+        generateTable("dvar",1,15)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>16-30</td>
+    <script type="text/javascript">
+        generateTable("dvar",16,30)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>31-45</td>
+    <script type="text/javascript">
+        generateTable("dvar",31,45)
+    </script>  </tr>
+  <tr class=Row2>
+    <td class=Col1>46-60</td>
+    <script type="text/javascript">
+        generateTable("dvar",46,60)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>61-75</td>
+    <script type="text/javascript">
+        generateTable("dvar",61,75)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>76-90</td>
+    <script type="text/javascript">
+        generateTable("dvar",76,90)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>91-105</td>
+    <script type="text/javascript">
+        generateTable("dvar",91,105)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>106-120</td>
+    <script type="text/javascript">
+        generateTable("dvar",106,120)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>121-135</td>
+    <script type="text/javascript">
+        generateTable("dvar",121,135)
+    </script>    
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>136-150</td>
+    <script type="text/javascript">
+        generateTable("dvar",136,150)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>151-165</td>
+    <script type="text/javascript">
+        generateTable("dvar",151,165)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>166-180</td>
+    <script type="text/javascript">
+        generateTable("dvar",166,180)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>181-195</td>
+    <script type="text/javascript">
+        generateTable("dvar",181,195)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>196-207</td>
+    <script type="text/javascript">
+        generateTable("dvar",196,207)
+    </script>
+  </tr>
+</tbody>
+</table>
+
+<br>
+<table class=var1 cellpadding="0" cellspacing="0">
+<tbody>
+  <tr class=Head1>
+    <td class=Head1>Var Idx</td><td class=Head2 colspan="15">Analog Variables</td>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>1-15</td>
+    <script type="text/javascript">
+        generateTable("avar",1,15)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>16-30</td>
+    <script type="text/javascript">
+        generateTable("avar",16,30)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>31-45</td>
+    <script type="text/javascript">
+        generateTable("avar",31,45)
+    </script>  </tr>
+  <tr class=Row2>
+    <td class=Col1>46-60</td>
+    <script type="text/javascript">
+        generateTable("avar",46,60)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>61-75</td>
+    <script type="text/javascript">
+        generateTable("avar",61,75)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>76-90</td>
+    <script type="text/javascript">
+        generateTable("avar",76,90)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>91-105</td>
+    <script type="text/javascript">
+        generateTable("avar",91,105)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>106-120</td>
+    <script type="text/javascript">
+        generateTable("avar",106,120)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>121-135</td>
+    <script type="text/javascript">
+        generateTable("avar",121,135)
+    </script>    
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>136-150</td>
+    <script type="text/javascript">
+        generateTable("avar",136,150)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>151-165</td>
+    <script type="text/javascript">
+        generateTable("avar",151,165)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>166-180</td>
+    <script type="text/javascript">
+        generateTable("avar",166,180)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>181-195</td>
+    <script type="text/javascript">
+        generateTable("avar",181,195)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>196-207</td>
+    <script type="text/javascript">
+        generateTable("avar",196,207)
+    </script>
+  </tr>
+</tbody>
+</table>
+
+<br>
+<table class=var1 cellpadding="0" cellspacing="0">
+<tbody>
+  <tr class=Head1>
+    <td class=Head1>Var Idx</td><td class=Head2 colspan="15">Integer Variables</td>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>1-15</td>
+    <script type="text/javascript">
+        generateTable("ivar",1,15)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>16-30</td>
+    <script type="text/javascript">
+        generateTable("ivar",16,30)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>31-45</td>
+    <script type="text/javascript">
+        generateTable("ivar",31,45)
+    </script>  </tr>
+  <tr class=Row2>
+    <td class=Col1>46-60</td>
+    <script type="text/javascript">
+        generateTable("ivar",46,60)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>61-75</td>
+    <script type="text/javascript">
+        generateTable("ivar",61,75)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>76-90</td>
+    <script type="text/javascript">
+        generateTable("ivar",76,90)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>91-105</td>
+    <script type="text/javascript">
+        generateTable("ivar",91,105)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>106-120</td>
+    <script type="text/javascript">
+        generateTable("ivar",106,120)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>121-135</td>
+    <script type="text/javascript">
+        generateTable("ivar",121,135)
+    </script>    
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>136-150</td>
+    <script type="text/javascript">
+        generateTable("ivar",136,150)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>151-165</td>
+    <script type="text/javascript">
+        generateTable("ivar",151,165)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>166-180</td>
+    <script type="text/javascript">
+        generateTable("ivar",166,180)
+    </script>
+  </tr>
+  <tr class=Row1>
+    <td class=Col1>181-195</td>
+    <script type="text/javascript">
+        generateTable("ivar",181,195)
+    </script>
+  </tr>
+  <tr class=Row2>
+    <td class=Col1>196-207</td>
+    <script type="text/javascript">
+        generateTable("ivar",196,207)
+    </script>
+  </tr>
+</tbody>
+</table>
+</center>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+</body>
+</html>

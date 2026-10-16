@@ -1,0 +1,54 @@
+#!/bin/bash
+
+PATH=$PATH:/usr/net-snmp-arm/bin:/usr/net-snmp-arm/sbin
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+		if test ! -f /root/this-is-nfs; then
+			showMsg "Starting network..."
+		. /etc/sysconfig/network
+		showStatus "$?"
+		else 
+			showMsg "Network already started.. NFS!"
+			showStatus "$?"
+			showMsg "Starting loopback!"
+			ifconfig lo 127.0.0.1 up
+			showStatus "$?"
+		fi
+		echo
+		echo "Interfaces"
+		ifconfig | grep -1 -e "inet addr:"
+		echo
+		route -n
+		;;
+    stop)
+		showMsg "Stopping network..."
+		if test ! -f /root/this-is-nfs; then
+			ifconfig lo > /dev/null 2>&1 && ifconfig lo down
+			ifconfig eth0 > /dev/null 2>&1 && ifconfig eth0 down
+			ifconfig eth0:1 > /dev/null 2>&1 && ifconfig eth0:1 down
+			ifconfig eth0:2 > /dev/null 2>&1 && ifconfig eth0:2 down
+			ifconfig eth0:3 > /dev/null 2>&1 && ifconfig eth0:3 down
+			pid_dhcp=$(pidof dhcpcd)
+			test "$pid_dhcp" != "" && kill $pid_dhcp
+			showStatus "ok"
+		else
+			showStatus "[NFS]"
+		fi
+        ;;
+    restart)
+		$0 stop
+		$0 start
+		;;
+    status)
+		ifconfig | grep -1 -e "inet addr:"
+		route -n
+		;;
+    *)
+		echo $"Usage: $0 {start|stop|restart|status}"
+		exit 1
+		;;
+esac

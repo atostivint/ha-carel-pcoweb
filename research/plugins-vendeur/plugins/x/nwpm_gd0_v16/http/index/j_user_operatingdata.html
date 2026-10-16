@@ -1,0 +1,712 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- v15 11.12.2018 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/logger.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body onLoad='getEnabled()'>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=''><img id="logo" src="../index_img/logo.gif" border="0" height='' width='' alt=''></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,9)%>;
+            date[1]=<%var(0,3,7)%>;
+            date[2]=<%var(0,3,10)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,5)%>;
+            time[1]=<%var(0,3,6)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id="hilfe" class="oben" rel="nofollow" target="_blank" href=''><script>document.write(Hilfe);</script></a>
+<a id="mail" class="oben" rel="nofollow" href=''><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+var oem = <%getdb('userpage','user_oem')%>;
+var tempreg = '<%getdb('userpage','variable_reg_temp')%>';
+var tempsw = '<%getdb('userpage','variable_sw_temp')%>';
+var tempsol = '<%getdb('userpage','variable_sol_temp')%>';
+var tempvl = '<%getdb('userpage','variable_vl_temp')%>';
+var temprl = '<%getdb('userpage','variable_rl_temp')%>';
+var enabled1 = '<%getdb('userpage','variable_1_enabled')%>';
+var enabled2 = '<%getdb('userpage','variable_2_enabled')%>';
+var enabled3 = '<%getdb('userpage','variable_3_enabled')%>';
+var enabled4 = '<%getdb('userpage','variable_4_enabled')%>';
+var enabled5 = '<%getdb('userpage','variable_5_enabled')%>';
+var D174 = <%var(0,1,174)%>; <!-- pCOLarge -->
+var A65 = <%var(0,2,65)%>;
+var A66 = <%var(0,2,66)%>;
+var A67 = <%var(0,2,67)%>;
+var A68 = <%var(0,2,68)%>;
+var sw = ((A65*10000000)+(A66*100000)+(A67*1000)+(A68*10));
+var A2 = <%var(0,2,2)%>.toFixed(1);
+var A3 = <%var(0,2,3)%>.toFixed(1);
+var A4 = <%var(0,2,4)%>.toFixed(1);
+var A5 = <%var(0,2,5)%>.toFixed(1);
+var A6 = <%var(0,2,6)%>.toFixed(1);
+var A7 = <%var(0,2,7)%>.toFixed(1);
+var A8 = <%var(0,2,8)%>.toFixed(1);
+var A9 = <%var(0,2,9)%>.toFixed(1);
+var A10 = <%var(0,2,10)%>.toFixed(1);
+var A18 = <%var(0,2,18)%>.toFixed(1);
+var A19 = <%var(0,2,19)%>.toFixed(1);
+var A20 = <%var(0,2,20)%>.toFixed(1);
+var A21 = <%var(0,2,21)%>.toFixed(1);
+var A22 = <%var(0,2,22)%>.toFixed(1);
+var A23 = <%var(0,2,23)%>.toFixed(1);
+var A24 = <%var(0,2,24)%>.toFixed(1);
+var A25 = <%var(0,2,25)%>.toFixed(1);
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="j_index.html" id="startseite" title=''><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="j_clock.html" id="einstellungen" class="aktiv" title=''><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="j_operatingdata.html" id="betriebsdaten" title=''><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="j_history.html" id="historie" title=''><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="j_settings.html" id="service" title=''><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="j_contact.html" id="AZKontakt" title=''><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+ document.getElementById('AZKontakt').title=Kontakt;
+ if (oem == 1)
+ document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+ else
+ document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<a href="j_network.html" id="systemeinstellungen" class="aktiv" title=''><script>document.write(Systemeinstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('systemeinstellungen').title=Systemeinstellungen;
+</script>
+</div><!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+<li>
+<a href="j_network.html" id="network" title=''><script>document.write(Network);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('network').title=Network;
+</script>
+<li>
+<a href="j_remote.html" id="remote" title=''><script>document.writeln(Remote);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('remote').title=Remote;
+</script>
+<li>
+<a href="j_email.html" id="email" title=''><script>document.write(Email);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('email').title=Email;
+</script>
+<li id='anz_pco2'>
+<a href="#" id="stoerm" target="result" onclick="window.open('/usr-cgi/notifycfg.cgi?type=1&var=32','Result','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;"><script>document.write(Stoermeldung);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('stoerm').title=Stoermeldung;
+ if (D174 == 0)
+ document.getElementById('anz_pco2').value = "<%CurrUnit.anz_pco2%>";
+ else
+ document.getElementById('anz_pco2').style.display = 'none';
+</script>
+<li id='anz_pco3'>
+<a href="#" id="stoerm" target="result" onclick="window.open('/usr-cgi/notifycfg.cgi?type=0&var=57','Result','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;"><script>document.write(Stoermeldung);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('stoerm').title=Stoermeldung;
+ if (D174 == 1)
+ document.getElementById('anz_pco3').value = "<%CurrUnit.anz_pco3%>";
+ else
+ document.getElementById('anz_pco3').style.display = 'none';
+</script>
+<li>
+<a href="j_logger.html" id="logger" title=''><script>document.write(Logger);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('logger').title=Logger;
+</script>
+<li>
+<a href="j_users.html" id="users" title=''><script>document.writeln(Users);document.write(Einstellungen);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('users').title=Users;
+</script>
+<ul>
+<li class="aktiv">
+<a href="j_user_operatingdata.html" id="user_operatingdata" title=''><script>document.writeln(Betriebsdaten);document.write(Konfiguration);</script></a>
+</li>
+</ul>
+<script type="text/javascript">
+ document.getElementById('user_operatingdata').title=Betriebsdaten;
+</script>
+<li>
+<a href="#" target="Changepassword" onclick="window.open('/config/changepassword.cgi','Changepassword','height=500, width=600,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">Web Page Passwords</a>
+</li>
+<li>
+<a href="#" target="ChangeUsers" onclick="window.open('pw_changeusers.html','ChangeUsers','height=350, width=700,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">FTP Password</a>
+</li>
+<p>
+<li>
+ <form method='POST' action="j_result.html" name="ParamsForm">
+ <input type="hidden" name="?script:rccmd('reboot')" value='0' style='display:none'>
+ <input id='restart' type="submit" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" title= value=>
+ </form>
+</li>
+<script type="text/javascript">
+document.getElementById('restart').value=Restart;
+document.getElementById('restart').title=Restart;
+</script>
+<p>
+<li>
+<a href="#" id="firmware" target="firmware" onclick="window.open('/config/pw_firmware.html','Firmware','height=500, width=850, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;">Firmware</a>
+<br>
+<%fw_release%>
+</li>
+<li>
+<script>document.write(Software);</script><br>
+<script>document.write(Version);</script><br>
+<script>document.write(sw);</script>
+</li>
+<li>
+Mac Address<br>
+<%macaddress%>
+</li>
+<li>
+IP address (Eth0)<br>
+<%ipaddr,eth0%>
+</li>
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1><script>document.writeln(Betriebsdaten);document.write(Konfiguration);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+<form method=post action="j_user_operatingdata.html" name="ParamsForm">
+  <tbody>
+    <tr class="header">
+      <td bgcolor="#dddddd" width="50%">
+      <h3>
+      <script>document.writeln(Beschreibung);document.write(NeuerWert);</script></h3>
+      </td>
+      <td align="right" bgcolor="#dddddd" width="30%">
+      <h3>
+      <script>document.writeln(AktuelleEinstellungen);</script></h3>
+      </td>
+      <td bgcolor="#dddddd" width="15%"></td>
+      <td bgcolor="#dddddd" width="5%"></td>
+    </tr>
+<!-- -->
+
+<!-- Analogwert Regenerativ -->
+<tr>
+ <td><script>document.writeln(Regenerativ);document.write(Temperatur);</script></td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('userpage','variable_1_enabled')" value="1" id='en1a' onclick="Check_EnVar('1')" <%checkdbradio('userpage','variable_1_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('userpage','variable_1_enabled')" value="0" id='en1b' onclick="Check_EnVar('1')" <%checkdbradio('userpage','variable_1_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+  <td align='right'><select class='inputline2' id='type_var_reg_temp' name="?script:setdb('userpage','variable_reg_temp')">
+     <option value=3 <%checkdbsel('userpage','variable_reg_temp','3')%>><script>document.write(A3);</script></option>
+     <option value=4 <%checkdbsel('userpage','variable_reg_temp','4')%>><script>document.write(A4);</script></option>
+     <option value=5 <%checkdbsel('userpage','variable_reg_temp','5')%>><script>document.write(A5);</script></option>
+     <option value=6 <%checkdbsel('userpage','variable_reg_temp','6')%>><script>document.write(A6);</script></option>
+     <option value=7 <%checkdbsel('userpage','variable_reg_temp','7')%>><script>document.write(A7);</script></option>
+	 <option value=8 <%checkdbsel('userpage','variable_reg_temp','8')%>><script>document.write(A8);</script></option>
+	 <option value=9 <%checkdbsel('userpage','variable_reg_temp','9')%>><script>document.write(A9);</script></option>
+	 <option value=10 <%checkdbsel('userpage','variable_reg_temp','10')%>><script>document.write(A10);</script></option>
+	 <option value=18 <%checkdbsel('userpage','variable_reg_temp','18')%>><script>document.write(A18);</script></option>
+	 <option value=19 <%checkdbsel('userpage','variable_reg_temp','19')%>><script>document.write(A19);</script></option>
+	 <option value=20 <%checkdbsel('userpage','variable_reg_temp','20')%>><script>document.write(A20);</script></option>
+	 <option value=21 <%checkdbsel('userpage','variable_reg_temp','21')%>><script>document.write(A21);</script></option>
+	 <option value=22 <%checkdbsel('userpage','variable_reg_temp','22')%>><script>document.write(A22);</script></option>
+	 <option value=23 <%checkdbsel('userpage','variable_reg_temp','23')%>><script>document.write(A23);</script></option>	
+	 <option value=24 <%checkdbsel('userpage','variable_reg_temp','24')%>><script>document.write(A24);</script></option>
+	 <option value=25 <%checkdbsel('userpage','variable_reg_temp','25')%>><script>document.write(A25);</script></option>	 
+     </select>
+ </td>
+<script type="text/javascript">
+    if ( enabled1 == "") {
+    enabled1="1";
+    document.getElementById("en1a").checked=true;
+    }
+    Check_EnVar('1');
+</script>
+</tr>
+
+
+<!-- Analogwert Schwimmbad -->
+<tr>
+ <td><script>document.writeln(Schwimmbad);document.write(Temperatur);</script></td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('userpage','variable_2_enabled')" value="1" id='en2b' onclick="Check_EnVar('2')" <%checkdbradio('userpage','variable_2_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('userpage','variable_2_enabled')" value="0" id='en2a' onclick="Check_EnVar('2')" <%checkdbradio('userpage','variable_2_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+  <td align='right'><select class='inputline2' id='type_var_sw_temp' name="?script:setdb('userpage','variable_sw_temp')">
+     <option value=3 <%checkdbsel('userpage','variable_sw_temp','3')%>><script>document.write(A3);</script></option>
+     <option value=4 <%checkdbsel('userpage','variable_sw_temp','4')%>><script>document.write(A4);</script></option>
+     <option value=5 <%checkdbsel('userpage','variable_sw_temp','5')%>><script>document.write(A5);</script></option>
+     <option value=6 <%checkdbsel('userpage','variable_sw_temp','6')%>><script>document.write(A6);</script></option>
+     <option value=7 <%checkdbsel('userpage','variable_sw_temp','7')%>><script>document.write(A7);</script></option>
+	 <option value=8 <%checkdbsel('userpage','variable_sw_temp','8')%>><script>document.write(A8);</script></option>
+	 <option value=9 <%checkdbsel('userpage','variable_sw_temp','9')%>><script>document.write(A9);</script></option>
+	 <option value=10 <%checkdbsel('userpage','variable_sw_temp','10')%>><script>document.write(A10);</script></option>
+	 <option value=18 <%checkdbsel('userpage','variable_sw_temp','18')%>><script>document.write(A18);</script></option>
+	 <option value=19 <%checkdbsel('userpage','variable_sw_temp','19')%>><script>document.write(A19);</script></option>
+	 <option value=20 <%checkdbsel('userpage','variable_sw_temp','20')%>><script>document.write(A20);</script></option>
+	 <option value=21 <%checkdbsel('userpage','variable_sw_temp','21')%>><script>document.write(A21);</script></option>
+	 <option value=22 <%checkdbsel('userpage','variable_sw_temp','22')%>><script>document.write(A22);</script></option>
+	 <option value=23 <%checkdbsel('userpage','variable_sw_temp','23')%>><script>document.write(A23);</script></option>	
+	 <option value=24 <%checkdbsel('userpage','variable_sw_temp','24')%>><script>document.write(A24);</script></option>
+	 <option value=25 <%checkdbsel('userpage','variable_sw_temp','25')%>><script>document.write(A25);</script></option>	 
+     </select>
+  </td>
+<script type="text/javascript">
+    if ( enabled2 == "") {
+    enabled2="1";
+    document.getElementById("en2a").checked=true;
+    }
+    Check_EnVar('2');
+</script>
+</tr>
+
+<!-- Anlogwert Solarspeicher -->
+<tr>
+ <td><script>document.writeln(Solarspeicher);document.write(Temperatur);</script></td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('userpage','variable_3_enabled')" value="1" id='en3b' onclick="Check_EnVar('3')" <%checkdbradio('userpage','variable_3_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('userpage','variable_3_enabled')" value="0" id='en3a' onclick="Check_EnVar('3')" <%checkdbradio('userpage','variable_3_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+  <td align='right'><select class='inputline2' id='type_var_sol_temp' name="?script:setdb('userpage','variable_sol_temp')">
+     <option value=3 <%checkdbsel('userpage','variable_sol_temp','3')%>><script>document.write(A3);</script></option>
+     <option value=4 <%checkdbsel('userpage','variable_sol_temp','4')%>><script>document.write(A4);</script></option>
+     <option value=5 <%checkdbsel('userpage','variable_sol_temp','5')%>><script>document.write(A5);</script></option>
+     <option value=6 <%checkdbsel('userpage','variable_sol_temp','6')%>><script>document.write(A6);</script></option>
+     <option value=7 <%checkdbsel('userpage','variable_sol_temp','7')%>><script>document.write(A7);</script></option>
+	 <option value=8 <%checkdbsel('userpage','variable_sol_temp','8')%>><script>document.write(A8);</script></option>
+	 <option value=9 <%checkdbsel('userpage','variable_sol_temp','9')%>><script>document.write(A9);</script></option>
+	 <option value=10 <%checkdbsel('userpage','variable_sol_temp','10')%>><script>document.write(A10);</script></option>
+	 <option value=18 <%checkdbsel('userpage','variable_sol_temp','18')%>><script>document.write(A18);</script></option>
+	 <option value=19 <%checkdbsel('userpage','variable_sol_temp','19')%>><script>document.write(A19);</script></option>
+	 <option value=20 <%checkdbsel('userpage','variable_sol_temp','20')%>><script>document.write(A20);</script></option>
+	 <option value=21 <%checkdbsel('userpage','variable_sol_temp','21')%>><script>document.write(A21);</script></option>
+	 <option value=22 <%checkdbsel('userpage','variable_sol_temp','22')%>><script>document.write(A22);</script></option>
+	 <option value=23 <%checkdbsel('userpage','variable_sol_temp','23')%>><script>document.write(A23);</script></option>	
+	 <option value=24 <%checkdbsel('userpage','variable_sol_temp','24')%>><script>document.write(A24);</script></option>
+	 <option value=25 <%checkdbsel('userpage','variable_sol_temp','25')%>><script>document.write(A25);</script></option>	 
+     </select>
+  </td>
+<script type="text/javascript">
+    if ( enabled3 == "") {
+    enabled3="1";
+    document.getElementById("en3a").checked=true;
+    }
+    Check_EnVar('3');
+</script>
+</tr>
+
+<!-- Anlogwert Vorlauftemperatur -->
+<tr>
+ <td><script>document.writeln(Vorlauf);document.write(Temperatur);</script></td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('userpage','variable_4_enabled')" value="1" id='en4b' onclick="Check_EnVar('4')" <%checkdbradio('userpage','variable_4_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('userpage','variable_4_enabled')" value="0" id='en4a' onclick="Check_EnVar('4')" <%checkdbradio('userpage','variable_4_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+  <td align='right'><select class='inputline2' id='type_var_vl_temp' name="?script:setdb('userpage','variable_vl_temp')">
+     <option value=2 <%checkdbsel('userpage','variable_vl_temp','2')%>><script>document.write(A2);</script></option>
+	 <option value=3 <%checkdbsel('userpage','variable_vl_temp','3')%>><script>document.write(A3);</script></option>
+     <option value=4 <%checkdbsel('userpage','variable_vl_temp','4')%>><script>document.write(A4);</script></option>
+     <option value=5 <%checkdbsel('userpage','variable_vl_temp','5')%>><script>document.write(A5);</script></option>
+     <option value=6 <%checkdbsel('userpage','variable_vl_temp','6')%>><script>document.write(A6);</script></option>
+     <option value=7 <%checkdbsel('userpage','variable_vl_temp','7')%>><script>document.write(A7);</script></option>
+	 <option value=8 <%checkdbsel('userpage','variable_vl_temp','8')%>><script>document.write(A8);</script></option>
+	 <option value=9 <%checkdbsel('userpage','variable_vl_temp','9')%>><script>document.write(A9);</script></option>
+	 <option value=10 <%checkdbsel('userpage','variable_vl_temp','10')%>><script>document.write(A10);</script></option>
+	 <option value=18 <%checkdbsel('userpage','variable_vl_temp','18')%>><script>document.write(A18);</script></option>
+	 <option value=19 <%checkdbsel('userpage','variable_vl_temp','19')%>><script>document.write(A19);</script></option>
+	 <option value=20 <%checkdbsel('userpage','variable_vl_temp','20')%>><script>document.write(A20);</script></option>
+	 <option value=21 <%checkdbsel('userpage','variable_vl_temp','21')%>><script>document.write(A21);</script></option>
+	 <option value=22 <%checkdbsel('userpage','variable_vl_temp','22')%>><script>document.write(A22);</script></option>
+	 <option value=23 <%checkdbsel('userpage','variable_vl_temp','23')%>><script>document.write(A23);</script></option>	
+	 <option value=24 <%checkdbsel('userpage','variable_vl_temp','24')%>><script>document.write(A24);</script></option>
+	 <option value=25 <%checkdbsel('userpage','variable_vl_temp','25')%>><script>document.write(A25);</script></option>	 
+     </select>
+  </td>
+<script type="text/javascript">
+    if ( enabled4 == "") {
+    enabled4="1";
+    document.getElementById("en4a").checked=true;
+    }
+    Check_EnVar('4');
+</script>
+</tr>
+
+<!-- Anlogwert Rücklauftemperatur -->
+<tr>
+ <td><script>document.writeln(Ruecklauf);document.write(Temperatur);</script></td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('userpage','variable_5_enabled')" value="1" id='en5b' onclick="Check_EnVar('5')" <%checkdbradio('userpage','variable_5_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('userpage','variable_5_enabled')" value="0" id='en5a' onclick="Check_EnVar('5')" <%checkdbradio('userpage','variable_5_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+  <td align='right'><select class='inputline2' id='type_var_rl_temp' name="?script:setdb('userpage','variable_rl_temp')">
+     <option value=2 <%checkdbsel('userpage','variable_rl_temp','2')%>><script>document.write(A2);</script></option>
+	 <option value=3 <%checkdbsel('userpage','variable_rl_temp','3')%>><script>document.write(A3);</script></option>
+     <option value=4 <%checkdbsel('userpage','variable_rl_temp','4')%>><script>document.write(A4);</script></option>
+     <option value=5 <%checkdbsel('userpage','variable_rl_temp','5')%>><script>document.write(A5);</script></option>
+     <option value=6 <%checkdbsel('userpage','variable_rl_temp','6')%>><script>document.write(A6);</script></option>
+     <option value=7 <%checkdbsel('userpage','variable_rl_temp','7')%>><script>document.write(A7);</script></option>
+	 <option value=8 <%checkdbsel('userpage','variable_rl_temp','8')%>><script>document.write(A8);</script></option>
+	 <option value=9 <%checkdbsel('userpage','variable_rl_temp','9')%>><script>document.write(A9);</script></option>
+	 <option value=10 <%checkdbsel('userpage','variable_rl_temp','10')%>><script>document.write(A10);</script></option>
+	 <option value=18 <%checkdbsel('userpage','variable_rl_temp','18')%>><script>document.write(A18);</script></option>
+	 <option value=19 <%checkdbsel('userpage','variable_rl_temp','19')%>><script>document.write(A19);</script></option>
+	 <option value=20 <%checkdbsel('userpage','variable_rl_temp','20')%>><script>document.write(A20);</script></option>
+	 <option value=21 <%checkdbsel('userpage','variable_rl_temp','21')%>><script>document.write(A21);</script></option>
+	 <option value=22 <%checkdbsel('userpage','variable_rl_temp','22')%>><script>document.write(A22);</script></option>
+	 <option value=23 <%checkdbsel('userpage','variable_rl_temp','23')%>><script>document.write(A23);</script></option>	
+	 <option value=24 <%checkdbsel('userpage','variable_rl_temp','24')%>><script>document.write(A24);</script></option>
+	 <option value=25 <%checkdbsel('userpage','variable_rl_temp','25')%>><script>document.write(A25);</script></option>	 
+     </select>
+  </td>
+<script type="text/javascript">
+    if ( enabled5 == "") {
+    enabled5="1";
+    document.getElementById("en5a").checked=true;
+    }
+    Check_EnVar('5');
+</script>
+</tr>
+
+<tr>
+ <td>&nbsp;</td>
+</tr>
+
+<tr id=anz_variable_1_enabled>
+ <td><script>document.writeln(Regenerativ);document.write(Temperatur);</script></td>
+ <td align='right'><script>if (tempreg == 3)
+						document.write(A3);
+						if (tempreg == 4)
+						document.write(A4);
+						if (tempreg == 5)
+						document.write(A5);
+						if (tempreg == 6)
+						document.write(A6);
+						if (tempreg == 7)
+						document.write(A7);
+						if (tempreg == 8)
+						document.write(A8);
+						if (tempreg == 9)
+						document.write(A9);
+						if (tempreg == 10)
+						document.write(A10);
+						if (tempreg == 18)
+						document.write(A18);
+						if (tempreg == 19)
+						document.write(A19);
+						if (tempreg == 20)
+						document.write(A20);
+						if (tempreg == 21)
+						document.write(A21);
+						if (tempreg == 22)
+						document.write(A22);
+						if (tempreg == 23)
+						document.write(A23);
+						if (tempreg == 24)
+						document.write(A24);
+						if (tempreg == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (enabled1 == 1)
+ document.getElementById('anz_variable_1_enabled').value = "<%CurrUnit.anz_variable_1_enabled%>";
+ else
+ document.getElementById('anz_variable_1_enabled').style.display = 'none';
+</script>
+
+<tr id=anz_variable_2_enabled>
+ <td><script>document.writeln(Schwimmbad);document.write(Temperatur);</script></td>
+ <td align='right'><script>if (tempsw == 3)
+						document.write(A3);
+						if (tempsw == 4)
+						document.write(A4);
+						if (tempsw == 5)
+						document.write(A5);
+						if (tempsw == 6)
+						document.write(A6);
+						if (tempsw == 7)
+						document.write(A7);
+						if (tempsw == 8)
+						document.write(A8);
+						if (tempsw == 9)
+						document.write(A9);
+						if (tempsw == 10)
+						document.write(A10);
+						if (tempsw == 18)
+						document.write(A18);
+						if (tempsw == 19)
+						document.write(A19);
+						if (tempsw == 20)
+						document.write(A20);
+						if (tempsw == 21)
+						document.write(A21);
+						if (tempsw == 22)
+						document.write(A22);
+						if (tempsw == 23)
+						document.write(A23);
+						if (tempsw == 24)
+						document.write(A24);
+						if (tempsw == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (enabled2 == 1)
+ document.getElementById('anz_variable_2_enabled').value = "<%CurrUnit.anz_variable_2_enabled%>";
+ else
+ document.getElementById('anz_variable_2_enabled').style.display = 'none';
+</script>
+
+<tr id=anz_variable_3_enabled>
+ <td><script>document.writeln(Solarspeicher);document.write(Temperatur);</script></td>
+ <td align='right'><script>if (tempsol == 3)
+						document.write(A3);
+						if (tempsol == 4)
+						document.write(A4);
+						if (tempsol == 5)
+						document.write(A5);
+						if (tempsol == 6)
+						document.write(A6);
+						if (tempsol == 7)
+						document.write(A7);
+						if (tempsol == 8)
+						document.write(A8);
+						if (tempsol == 9)
+						document.write(A9);
+						if (tempsol == 10)
+						document.write(A10);
+						if (tempsol == 18)
+						document.write(A18);
+						if (tempsol == 19)
+						document.write(A19);
+						if (tempsol == 20)
+						document.write(A20);
+						if (tempsol == 21)
+						document.write(A21);
+						if (tempsol == 22)
+						document.write(A22);
+						if (tempsol == 23)
+						document.write(A23);
+						if (tempsol == 24)
+						document.write(A24);
+						if (tempsol == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (enabled3 == 1)
+ document.getElementById('anz_variable_3_enabled').value = "<%CurrUnit.anz_variable_3_enabled%>";
+ else
+ document.getElementById('anz_variable_3_enabled').style.display = 'none';
+</script>
+
+<tr id=anz_variable_4_enabled>
+ <td><script>document.writeln(Vorlauf);document.write(Temperatur);</script></td>
+ <td align='right'><script>if (tempvl == 2)
+						document.write(A2);
+						if (tempvl == 3)
+						document.write(A3);
+						if (tempvl == 4)
+						document.write(A4);
+						if (tempvl == 5)
+						document.write(A5);
+						if (tempvl == 6)
+						document.write(A6);
+						if (tempvl == 7)
+						document.write(A7);
+						if (tempvl == 8)
+						document.write(A8);
+						if (tempvl == 9)
+						document.write(A9);
+						if (tempvl == 10)
+						document.write(A10);
+						if (tempvl == 18)
+						document.write(A18);
+						if (tempvl == 19)
+						document.write(A19);
+						if (tempvl == 20)
+						document.write(A20);
+						if (tempvl == 21)
+						document.write(A21);
+						if (tempvl == 22)
+						document.write(A22);
+						if (tempvl == 23)
+						document.write(A23);
+						if (tempvl == 24)
+						document.write(A24);
+						if (tempvl == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (enabled4 == 1)
+ document.getElementById('anz_variable_4_enabled').value = "<%CurrUnit.anz_variable_4_enabled%>";
+ else
+ document.getElementById('anz_variable_4_enabled').style.display = 'none';
+</script>
+
+<tr id=anz_variable_5_enabled>
+ <td><script>document.writeln(Ruecklauf);document.write(Temperatur);</script></td>
+ <td align='right'><script>if (temprl == 2)
+						document.write(A2);
+						if (temprl == 3)
+						document.write(A3);
+						if (temprl == 4)
+						document.write(A4);
+						if (temprl == 5)
+						document.write(A5);
+						if (temprl == 6)
+						document.write(A6);
+						if (temprl == 7)
+						document.write(A7);
+						if (temprl == 8)
+						document.write(A8);
+						if (temprl == 9)
+						document.write(A9);
+						if (temprl == 10)
+						document.write(A10);
+						if (temprl == 18)
+						document.write(A18);
+						if (temprl == 19)
+						document.write(A19);
+						if (temprl == 20)
+						document.write(A20);
+						if (temprl == 21)
+						document.write(A21);
+						if (temprl == 22)
+						document.write(A22);
+						if (temprl == 23)
+						document.write(A23);
+						if (temprl == 24)
+						document.write(A24);
+						if (temprl == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (enabled5 == 1)
+ document.getElementById('anz_variable_5_enabled').value = "<%CurrUnit.anz_variable_5_enabled%>";
+ else
+ document.getElementById('anz_variable_5_enabled').style.display = 'none';
+</script>
+
+<tr>
+ <td>&nbsp;</td>
+</tr>
+<!-- -->
+<tr>
+ <td>&nbsp;</td>
+</tr>
+</tbody>
+  <tr>
+    <td align="center" colspan=4><input id="abbrechen" class="submit" type="button" onClick="location.href='j_user_operatingdata.html'" value=''>
+      &nbsp;&nbsp;<input type='submit' id="speichern" class="submit" onClick="location.href='j_user_operatingdata.html'" value=''>
+         <script type="text/javascript">
+         document.getElementById('abbrechen').value=Abbrechen;
+         document.getElementById('speichern').value=Speichern;
+         </script>
+    </td>
+  </tr>
+</form>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=''>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

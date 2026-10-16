@@ -1,0 +1,188 @@
+621 emplacements recensés
+  actifs (valeur ≠ 0) : 140  dont nommés 140 / sans libellé 0
+  libres (0xCCCCCCCC) : 168
+  nommés mais à zéro  : 179  (fonctions non installées / hors saison)
+
+Actifs sans libellé connu (à identifier par corrélation sur un cycle de fonctionnement) :
+
+
+Nommés mais à zéro :
+  .1[3]  Smart Grid
+  .1[4]  Smart Grid
+  .1[18]  Drucksensoren rat o. mA
+  .1[42]  Préparation eau chaude sanitaire
+  .1[44]  Préparation eau chaude sanitaire
+  .1[45]  Echangeur de chaleur suplémentaire
+  .1[46]  Préparation piscine
+  .1[47]  Fonction rafraichissement actif
+  .1[48]  Fonction de rafraichissement passif
+  .1[49]  Basse Pression Eau Glycolée
+  .1[50]  Basse Pression Eau Glycolée
+  .1[51]  Fonction de rafraichissement passif
+  .1[52]  Circuit de chauffage 3
+  .1[53]  Pressostat Basse Pression
+  .1[54]  Pressostat haute pression
+  .1[56]  Blocage EJP
+  .1[60]  Protection moteur compresseur
+  .1[61]  Protection moteur ventilateur
+  .1[63]  Blocage externe
+  .1[65]  Controleur de point de rosée
+  .1[67]  Basculement compresseur
+  .1[68]  Démarrage rapide
+  .1[69]  Désactivation limite inf. de fonctionnement
+  .1[70]  Eau Chaude Sanitaire
+  .1[71]  Fonctions chauffage
+  .1[72]  Mise en service
+  .1[73]  Programme Standard
+  .1[74]  Programme individuel
+  .1[79]  RTM Econ
+  .1[80]  Sortie compresseur 1 (Verdichter 1) — à confirmer (doc 08/2023 s
+  .1[81]  Sortie compresseur 2 (Verdichter 2) — à confirmer (doc 08/2023 s
+  .1[82]  Ventilateur
+  .1[83]  2eme générateur de chaleur
+  .1[85]  Pompe ECS
+  .1[86]  Intégration hydraulique
+  .1[88]  Circuit de chauffage 2
+  .1[89]  Circuit de chauffage 3
+  .1[92]  Fonction de rafraichissement passif
+  .1[93]  Préparation eau chaude sanitaire
+  .1[94]  Préparation eau chaude sanitaire
+  .1[95]  Préparation eau chaude sanitaire
+  .1[96]  Basculement thermostat d ambiance
+  .1[97]  Préparation piscine
+  .1[98]  Préparation piscine
+  .1[99]  Basse Pression Eau Glycolée
+  .1[100]  Basse Pression Eau Glycolée
+  .1[101]  Réglage d heure
+  .1[102]  Pressostat haute pression : type (Oeffner/Schliesser)
+  .1[103]  Pressostat basse pression : type (Oeffner/Schliesser)
+  .1[104]  Jour de la semaine
+  .1[105]  Programme spéciale
+  .1[108]  Changement automatique du mode de fonctionnement
+  .1[109]  Nombre de compresseur
+  .1[110]  Drucksensoren vorhanden
+  .1[111]  Demande eau chaude sanitaire
+  .1[112]  Demande piscine
+  .1[113]  Demande de rafraichissement
+  .1[114]  Côté primaire
+  .1[115]  Controleur de débit
+  .1[116]  Mode de fonctionnement
+  .1[117]  Programme spéciale
+  .1[118]  Rafraichissement - ECS Parallele
+  .1[120]  Rafraichissement dynamique
+  .1[121]  Préparation piscine
+  .1[122]  Préparation eau chaude sanitaire
+  .1[123]  Sonde de température
+  .1[124]  M16 en chauffage
+  .1[125]  Abaissement
+  .1[126]  Aktiv Zeit 2
+  .1[127]  M16 en chauffage
+  .1[130]  M16 en piscine
+  .1[131]  Optimisation
+  .1[132]  M16 en Bivalent/Bivalent-Regeneratif
+  .1[133]  . .
+  .1[134]  . .
+  .1[135]  2ème Générateur de froid
+  .1[136]  Ré-init WP max.
+  .1[138]  Chauffage d appoint
+  .1[139]  Niveau de puissance
+  .1[140]  Recuperation de chaleur
+  .1[141]  Demande piscine
+  .1[142]  Protection moteur ventilateur
+  .1[145]  Protection anti-gel rafraichissement
+  .1[148]  Sonde de température
+  .1[149]  Piscine
+  .1[151]  Démarrage rapide
+  .1[152]  Compteur d énergie
+  .1[156]  Mise en service
+  .1[158]  Programme individuel
+  .1[165]  Température limite
+  .1[166]  Pompe de circulation
+  .1[170]  pCOe N17.4
+  .1[173]  Optimisation d énergie
+  .1[175]  M13 en rafraichissement
+  .1[176]  M11 en rafraichissement
+  .1[182]  Température de consigne
+  .1[183]  Température mini. Circuit mélangé
+  .1[184]  Sonde de température
+  .1[187]  Sonde de fin de dégivrage
+  .1[188]  Protection anti-gel rafraichissement
+  .1[189]  Température ambiante
+  .1[190]  Température hors gel
+  .2[1]  Température exterieure
+  .2[2]  Rücklauftemperatur/Vorlauftemperatur
+  .2[3]  Warmwassertemperatur
+  .2[5]  Vorlauftemperatur/Rücklauftemperatur
+  .2[13]  Code de défaut — Störmeldungen (voir table de décodage)
+  .2[14]  Code d état — Statusmeldungen (voir table de décodage)
+  .2[24]  Température limite
+  .2[37]  Humidité relative ambiante
+  .2[38]  Température ambiante
+  .2[39]  Humidité relative ambiante
+  .2[42]  Temp. Départ rafraichissement passif
+  .2[43]  Température retour rafraichissement passif
+  .2[45]  Deconnecter
+  .2[46]  Consigne température ambiante
+  .2[54]  Température de consigne
+  .2[60]  BIOS
+  .2[61]  BIOS
+  .2[62]  BIOS
+  .2[65]  Compresseur
+  .2[69]  Pompe ECS
+  .2[70]  Thermoplongeur
+  .2[71]  Pompe piscine
+  .2[72]  Rafraichissement
+  .2[74]  Ventilateur
+  .2[93]  Mélangeur
+  .2[94]  Code de blocage — Wärmepumpe Sperre (voir table de décodage)
+  .3[1]  Mode de fonctionnement
+  .3[4]  Circuit de chauffage 2
+  .3[16]  Nombre de jours
+  .3[20]  Temps de basculement 2ème génératuer de chaleur
+  .3[57]  Programme individuel
+  .3[58]  Programme individuel
+  .3[59]  Programme individuel
+  .3[60]  Programme individuel
+  .3[64]  Valeur d abaissement
+  .3[65]  Heure de démarrage 1
+  .3[66]  Heure de démarrage 1
+  .3[67]  Fin temps 1
+  .3[68]  Fin temps 1
+  .3[69]  Heure de démarrage 2
+  .3[70]  Heure de démarrage 2
+  .3[71]  Fin temps 2
+  .3[72]  Fin temps 2
+  .3[73]  Temps 1
+  .3[74]  Temps 1
+  .3[75]  Temps 1
+  .3[76]  Temps 1
+  .3[77]  Temps 1
+  .3[78]  Temps 1
+  .3[79]  Temps 1
+  .3[80]  Valeur d abaissement
+  .3[81]  2eme générateur de chaleur
+  .3[82]  Circuit de chauffage régulation par
+  .3[83]  Point final courbe de chauffe
+  .3[84]  Contrôle valeur fixée
+  .3[86]  Mélangeur
+  .3[87]  Température retour valeur max.
+  .3[92]  Mot de passe
+  .3[93]  Adresse
+  .3[100]  Energie
+  .3[101]  Température limite de fonctionnement
+  .3[102]  Energie
+  .3[103]  Energie
+  .3[104]  Energie
+  .3[105]  Préparation eau chaude sanitaire
+  .3[106]  Energie
+  .3[107]  Energie
+  .3[108]  Post-circualtion pompe secondaire
+  .3[112]  Aussentemperatur E_Aussen_T_Ex
+  .3[117]  Circuit de chauffage 1
+  .3[118]  Circuit de chauffage 2
+  .3[119]  Circuit de chauffage 3
+  .3[121]  Préparation piscine
+  .3[122]  Préparation eau chaude sanitaire
+  .3[123]  Départ de la pompe primaire
+  .3[124]  Circulation
+  .3[125]  Température limite

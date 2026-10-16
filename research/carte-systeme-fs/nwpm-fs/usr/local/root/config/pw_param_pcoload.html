@@ -1,0 +1,94 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+	<head>
+		<meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+		<link rel="stylesheet" href="/config/style.css" type="text/css">
+		<title>pCOLoad parameters</title>
+	</head>
+
+<body bgcolor="#ffffff" style="margin: 0px; border: 0px none 0; padding: 0px;">
+
+<table style="width: 100%; border: 0px; vertical-align: middle;" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr style="background-image: url('/config/img/pw_background_logo.jpg');">
+      <td style="width: 435px; height: 112px; text-align: left;"><img style="width: 435px; height: 112px" alt="Logo pCOWeb" src="/config/img/pw_logo.jpg"></td>
+      <td style="height: 112px;"></td>
+    </tr>
+    <tr style="height: 4px; background-image: url('/config/img/pw_shadow.jpg')">
+     <td colspan="2" rowspan="1"><img style="width: 1px; height: 4px; border: 0px" alt="Shadow" src="/config/img/pw_shadow.jpg"></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- debug -->
+<!-- <div style="margin: 20px; padding: 0px; border: 0px none 0; font-size: 14px; color: #000000;"> -->
+<center>
+<div id="list-menu" style="margin: 20px">
+
+<div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Digital Varible to switch protocol</div>
+
+<form method=POST action="pw_param_pcoload.html">
+
+<table style="padding-left: 30px; font-size: 14px; color: black">
+	<tr>
+		<td>Select the digital variable</td>
+		<td style="padding: 10px"><select name="?script:setdb('pcoload.conf','DIG_IDX')" value="<%getdb('pcoload.conf','DIG_IDX')%>">"
+			<script type="text/javascript">
+				var choosed="<%getdb('pcoload.conf','DIG_IDX')%>"
+				for ( var row=0; row<=207; row++) {
+					if ( row != 0)
+						if ( row != choosed)
+							document.write("<option value='"+row+"'>"+row+"</option>");
+						else
+							document.write("<option value='"+row+"' selected>"+row+"</option>");
+					else
+						document.write("<option value=''>--</option>");
+				}
+			</script>
+		</select>
+		</td>
+	</tr>
+</table>
+
+<div style="padding-left: 30px; border: 0px; margin: 0px; font-weight: bold; color: #000000"><input style="width: 100px" type="submit" value="Submit"></div>
+
+</form>
+
+<form method=POST action="pw_param_pcoload.html">
+<div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Copy Password</div>
+
+<table style="padding-left: 30px; font-size: 14px; color: black">
+	<tr>
+		<td>Insert the password if pCO is protected</td>
+		<td style="padding: 10px">
+			<input style="width: 100px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="password" name="?script:setdb('/initrd/tmp/copypassword','COPYPASSWORD')" value="<%getdb('/initrd/tmp/copypassword','COPYPASSWORD')%>">
+		</td>
+	</tr>
+</table>
+
+<div style="padding-left: 30px; border: 0px; margin: 0px; font-weight: bold; color: #000000"><input style="width: 100px" type="submit" value="Submit"></div>
+
+
+</form>
+
+<div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">pCO Application Update</div>
+
+<div style="padding-left: 30px">Press the following button, pCOWeb will start writing the pCO application inside pCO, do not shut down pCO or pCOWeb.</div>
+
+<center>
+<!--<input style="width: 300px; margin-left: 20px; margin-top: 10px" type="submit" value="Update pCO Application"  onClick="window.open('pcoload.cgi','pCOAppLoad','height=500, width=900,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes')">-->
+<form action="pcoload.cgi" method=post>
+<input style="width: 300px; margin-left: 20px; margin-top: 10px" type="submit" value="Update pCO Application">
+</form>
+</center>
+
+</div>
+</center>
+
+<div id="back-bottom" style="padding: 20px">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+
+</body>
+</html>

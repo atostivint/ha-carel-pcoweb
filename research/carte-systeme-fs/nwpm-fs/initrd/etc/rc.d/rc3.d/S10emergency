@@ -1,0 +1,279 @@
+#!/bin/sh
+#EMERGENCY Script
+#############################
+
+export escGreen=`echo -e "\033[1m\033[32m"`
+export escRed=`echo -e "\033[1m\033[31m"`
+export escYell=`echo -e "\033[1m\033[33m"`
+export escNorm=`echo -e "\033[m"`
+export msgOk=`echo -e "[\033[1m\033[32mOK\033[m]"`
+export msgDone=`echo -e "[\033[1m\033[32mDone\033[m]"`
+export msgYes=`echo -e "[\033[1m\033[32mYes\033[m]"`
+export msgNo=`echo -e "[\033[1m\033[32mNo\033[m]"`
+export msgError=`echo -e "[\033[31mError\033[m]"`
+export msgFail=`echo -e "[\033[31mFailed\033[m]"`
+export msgBad=`echo -e "[\033[31mBad\033[m]"`
+
+
+cfgdest="/etc/net.sh"
+
+#
+#  Echo script message
+#
+function ShowMsg(){
+        printf "%-70s" "$1"
+}
+
+#
+#  Show status message
+#
+function showStatus(){
+        case "$1" in
+        0)              echo "$msgOk";;
+        1)              echo "$msgFail";;
+        ok)             echo "$msgOk";;
+        error)  echo "$msgError";;
+        bad)    echo "$msgBad";;
+        yes)    echo "$msgYes";;
+        no)             echo "$msgNo";;
+        done)   echo "$msgDone";;
+        failed) echo $msgFail;;
+        kill*)  test "$1" = "kill" && echo '[Not runn]' || echo $msgOk;;
+        *)              echo "$1";;
+        esac
+}
+
+function getparam(){
+    IFS="="
+    key=$1
+    while read k val; do
+        #k=${ln%%'='*}
+        #val=${ln#*'='}
+        if [ "$k" = "$key" ]; then
+            echo $val
+            return 0
+        fi
+    done
+
+    return 1
+}
+
+#
+#  Read switch status
+#
+function getSWStat()
+{
+        IFS="="
+        while read key val; do
+                if [ "$key" = "SW1" ]; then
+                        echo $val
+                        return 1
+                fi
+        done
+        return 0
+}
+
+case "$1" in
+	start)
+	# Run himself in background to keep watchdog resetted
+#	($0 background &) > /dev/null
+	printf "%-70s" "Killing user applications..."
+	kill `pidof -x pcod thttpd watchdogd pcoledd snmpd inetd syslogd klogd webud chketh0d htpasswdd.rc httpservices.rc`
+	echo "$msgOk"
+	# Mount /var/backup
+	printf "%-70s" "Mounting backup..."
+	mount /var/backup -o ro && echo "$msgOk" || echo "$msgError"
+	# Monta la flashdisk
+	printf "%-70s" "Mounting flashdisk..."
+	if ! test -f /var/run/.badflash; then
+#		echo "Mounting flashdisk" >> /var/log/bootmsg
+		umount /usr/local/root/flash 2> /dev/null
+		umount /usr/local 2> /dev/null
+		umount /usr/flashdisk 2> /dev/null
+		mount /dev/mtdblock3 2>> /var/log/bootmsg && echo "$msgOk" || echo "$msgError"
+	else
+		echo '*'"$msgError"'*'
+	fi
+
+	##########################################################################
+        # Check SWITCH pressing - use defaults or user config
+        ##########################################################################
+        #if ! test -f /var/run/.swchecked; then
+	#Check disabled so i can test if the button is pushed or not
+        	BOOTUSERSW=$(getSWStat < /proc/hwio)
+                if [ "$BOOTUSERSW" = "0" ]; then
+                	colors="red off red off red off"
+                        for c in $colors; do echo "led=$c" > /proc/hwio; sleep 1; done
+
+                        echo "led=green" > /proc/hwio
+                        if [ "$(getSWStat < /proc/hwio)" = "1" ]; then
+                        	sleep 1
+                                colors="off red off red off red off green"
+                                for c in $colors; do echo "led=$c" > /proc/hwio; sleep 0,2; done
+                                else
+                                        BOOTUSERSW="1"
+                        fi
+                fi
+                echo $BOOTUSERSW > /var/run/.swchecked
+	#else
+        #	read BOOTUSERSW < /var/run/.swchecked
+        #        echo "BOOTUSERSW=$BOOTUSERSW"
+	#fi
+        printf "%-70s" "SW1 pressed on boot...."
+        test "$BOOTUSERSW" = "1" || showStatus "yes"
+        test "$BOOTUSERSW" = "0" || showStatus "no"
+
+	# Configure eth0 from backup,flashdisk or factdefault
+	iff="/var/backup/ifcfg"
+	if ! test -r "$iff" -a -r "$iff".chk -a "`cat "$iff" | cksum`" = "`cat "$iff".chk`"; then
+		if test -r /usr/flashdisk/etc/sysconfig/ifcfg; then
+			iff="/usr/flashdisk/etc/sysconfig/ifcfg"
+		else
+			iff=":"
+		fi
+	fi
+
+	#Create net script configurator
+	ShowMsg "Network configuration.."
+	echo \#\!\/bin\/bash > $cfgdest
+
+	if [ -r "$iff" -a "$BOOTUSERSW" = "1" ]; then
+	#	ip=`cat "$iff" | grep ip00`
+	#	nm=`cat "$iff" | grep mask00`
+
+                showStatus "Using user parameters"
+		ipaddr=$(getparam "ip00" < $iff )
+                echo "ifconfig lo 127.0.0.1 up" >> $cfgdest
+                # eth0
+                if [ "$ipaddr" = "dhcp" -o "$ipaddr" = "DHCP" -o "$ipaddr" = "" ]; then
+                        echo "/usr/sbin/dhcpcd eth0" >> $cfgdest
+                else
+                        ipmask=$(getparam "mask00" < $iff)
+                        test "$ipmask" != "" && ipmask="netmask $ipmask"
+                        test "$ipaddr" != "" && echo "ifconfig eth0 $ipaddr $ipmask up" >> $cfgdest
+                fi
+                # eth0:1
+                ipaddr=$(getparam "ip01" < $iff)
+                ipmask=$(getparam "mask01" < $iff)
+                test "$ipmask" != "" && ipmask="netmask $ipmask"
+                test "$ipaddr" != "" && echo "ifconfig eth0:1 $ipaddr $ipmask up" >> $cfgdest
+                # eth0:2
+                ipaddr=$(getparam "ip02" < $iff)
+                ipmask=$(getparam "mask02" < $iff)
+                test "$ipmask" != "" && ipmask="netmask $ipmask"
+                test "$ipaddr" != "" && echo "ifconfig eth0:2 $ipaddr $ipmask up" >> $cfgdest
+                # eth0:3
+                ipaddr=$(getparam "ip03" < $iff)
+                ipmask=$(getparam "mask03" < $iff)
+                test "$ipmask" != "" && ipmask="netmask $ipmask"
+                test "$ipaddr" != "" && echo "ifconfig eth0:3 $ipaddr $ipmask up" >> $cfgdest
+
+                ##########################################################################
+                # Gateway configuration
+                ##########################################################################
+                ipaddr=$(getparam "gateway" < $iff)
+                test "$ipaddr" != "" && echo "route add default gw $ipaddr" >> $cfgdest
+
+                ##########################################################################
+                # DNS Servers
+                ##########################################################################
+                resolvdest="/etc/resolv.conf"
+                echo -n > $resolvdest
+                ipaddr=$(getparam "dns1" < $iff)
+                test "$ipaddr" != "" && echo "nameserver $ipaddr" >> $resolvdest
+                ipaddr=$(getparam "dns2" < $iff)
+                test "$ipaddr" != "" && echo "nameserver $ipaddr" >> $resolvdest
+                echo "search local" >> $resolvdest
+	else
+		#Configure lo
+		echo "ifconfig lo 127.0.0.1 up" >> $cfgdest
+		# Configure eth0 from factory IP defaults
+		showStatus "Using factory parameters"
+		ipaddr=$(getparam "DEFIP" < /proc/factdefcfg )
+		ipmask=$(getparam "DEFNETM" < /proc/factdefcfg )
+		echo "ifconfig eth0 $ipaddr netmask $ipmask up" >> $cfgdest
+		iff="FactoryDefault"
+	fi
+	printf "%-70s" "Configuring network interface..."
+	if test ! -f /root/this-is-nfs; then
+		#Exec generated net configurator script
+		chmod +x $cfgdest > /dev/null
+                #Launch network script via interface management
+                /usr/sbin/chketh0.sh & > /dev/null
+		test $? -eq 0 && echo "$msgOk" || echo "$msgError"
+	else
+		echo "[NFS]"
+	fi
+	echo "  Using table $iff"
+	#echo "  ip=$ip, nm=$nm"
+
+        # Configure passwords from backup,flashdisk or factdefault
+        passfile="/var/backup/userspwd"
+        if ! test -r "$passfile" -a -r "$passfile".chk -a "`cat "$passfile" | cksum`" = "`cat "$passfile".chk`"; then
+                if test -r /usr/flashdisk/etc/sysconfig/userspwd; then
+                        passfile="/usr/flashdisk/etc/sysconfig/userspwd"
+                else
+                        passfile=":"
+                fi
+        fi
+
+        if [ -r "$passfile" -a "$BOOTUSERSW" = "1" ]; then
+                ShowMsg "reading password from $passfile"
+                pawd=$(getparam "PROOT" < $passfile) && passwd -q -o -x "root" "$pawd" || echo "root error"
+                pawd=$(getparam "PHTTP" < $passfile) && passwd -q -o "httpadmin" "$pawd" || echo "httpadmin error"
+                pawd=$(getparam "PCAREL" < $passfile) && passwd -q -o "carel" "$pawd" || echo "carel error"
+                pawd=$(getparam "PGUEST" < $passfile) && passwd -q -o "guest" "$pawd" || echo "guest error"
+                showStatus "done"
+        else
+                ShowMsg "reading password from /proc/factdefcfg"
+                pawd=$(getparam "PROOT" < /proc/factdefcfg) && passwd -q -o -x "root" "$pawd" || echo "root error"
+                pawd=$(getparam "PHTTP" < /proc/factdefcfg) && passwd -q -o "httpadmin" "$pawd" || echo "httpadmin error"
+                pawd=$(getparam "PCAREL" < /proc/factdefcfg) && passwd -q -o "carel" "$pawd" || echo "carel error"
+                pawd=$(getparam "PGUEST" < /proc/factdefcfg) && passwd -q -o "guest" "$pawd" || echo "guest error"
+                showStatus "done"
+        fi
+
+	# Runs web server - WARNING: it will runs with root priviledges!!!!
+	printf "%-70s" "Starting http server..."
+	(/usr/bin/thttpd -d /usr/rescue -u root) > /dev/null
+	(/usr/rescue/cgi-bin/cgiservices &) > /dev/null
+	echo "$msgOk"
+	# Runs other network services
+	printf "%-70s" "Starting tcp/ip services..."
+	(inetd /etc/inetd.conf) > /dev/null
+	echo "$msgOk"
+	# Run log daemons
+	printf "%-70s" "Starting logger..."
+	(syslogd && klogd) > /dev/null
+	echo "$msgOk"
+        (/usr/sbin/reboot.sh &) > /dev/null
+        echo "$msgOk"
+	ifconfig
+	($0 background &) > /dev/null
+	;;
+
+	stop)
+	kill `pidof -x S10emergency`
+	kill `pidof thttpd`
+	kill `pidof inetd`
+	kill `pidof klogd`
+	kill `pidof syslogd`
+	kill `pidof -x reboot.sh`
+	test ! -f /root/this-is-nfs && ifconfig eth0 down
+	umount /usr/local/root/flash 2> /dev/null
+	umount /usr/local 2> /dev/null
+	umount /usr/flashdisk 2> /dev/null
+	umount /var/backup 2> /dev/null
+	echo "led=off" > /proc/hwio
+	;;
+	
+	background)
+	while [ "1" = "1" ]; do
+		echo "led=off" > /proc/hwio
+		echo "pwdog" > /proc/hwio
+		echo "wdog" > /proc/hwio
+		echo "led=red" > /proc/hwio
+		sleep 2
+	done
+	;;
+esac

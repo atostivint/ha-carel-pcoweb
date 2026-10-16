@@ -1,0 +1,6 @@
+root:A.0B0qbbUrNjQ:0:0:root:/root:/bin/bash
+http::48:48:HTTP users:/usr/http/root:/bin/bash
+nobody::99:99:nobody:/var/lib/nobody:/bin/bash
+httpadmin:H.hD3tQwPJWig:200:200:/usr/local/root/http:/bin/bash:
+carel:F.rDt5TNtgfjc:500:500:carel:/home:/bin/bash
+guest:E.4BmwyU1lu7A:502:101:guest:/usr/bin:/bin/bash

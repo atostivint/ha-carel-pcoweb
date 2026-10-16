@@ -1,0 +1,13 @@
+h,nom,type,acces,section,snmp
+64,Verdichter 1,uint16,R,Historie,
+65,Verdichter 2,uint16,R,Historie,
+66,Primärpumpe / Ventilator (M11),uint16,R,Historie,
+67,2.Wärmeerzeuger (E10),uint16,R,Historie,
+68,Heizungspumpe (M13),uint16,R,Historie,
+69,Warmwasserpumpe (M18),uint16,R,Historie,
+70,Flanschheizung (E9),uint16,R,Historie,
+71,Schwimmbadpumpe (M19),uint16,R,Historie,
+14,Statusmeldungen,uint16,R,Affichage (Displayanzeigen),oui
+94,Wärmepumpe Sperre,uint16,R,Affichage (Displayanzeigen),oui
+13,Störmeldungen,uint16,R,Affichage (Displayanzeigen),oui
+-,Sensorik,uint16,R,Affichage (Displayanzeigen),non

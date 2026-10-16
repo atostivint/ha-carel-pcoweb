@@ -1,0 +1,798 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- h13 03.09.2015 --> 
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="refresh" content="180;URL=h_operatingdata.html">
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,31)%>;
+            date[1]=<%var(0,3,29)%>;
+            date[2]=<%var(0,3,32)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,27)%>;
+            time[1]=<%var(0,3,28)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id=hilfe class="oben" rel="nofollow" target="_blank" href=><script>document.write(Hilfe);</script></a>
+<a id=mail class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="h_index.html" id="startseite" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="h_clock.html" id="einstellungen" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="h_operatingdata.html" id="betriebsdaten" class="aktiv" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="h_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="h_service.html" id="service" title=><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="h_contact.html" id="AZKontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+var anz = '<%getdb('userpage','user_oem')%>';
+if (anz == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1>
+<script>document.writeln(Betriebsdaten);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+ <tbody>
+  <tr class="header">
+   <td bgcolor="#dddddd" width="50%">
+    <h3>
+    <script>document.write(Beschreibung);</script></h3>
+   </td>
+   <td align="right" bgcolor="#dddddd" width="30%">
+    <h3>
+    <script>document.writeln(AktuellerWert);</script></h3>
+   </td>
+   <td bgcolor="#dddddd" width="15%"></td>
+   <td bgcolor="#dddddd" width="5%"></td>
+  </tr>
+<!-- Aussentemperatur -->
+<tr>
+ <td><script>document.write(Aussentemperatur);</script></td>
+ <td align='right'><%var(0,2,27)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<!-- Ruecklaufsolltemperatur -->
+<tr id=z_men_sollfrei>
+ <td><script>document.writeln(Ruecklaufsolltemperatur);document.write(HkEins);</script></td>
+ <td align='right'><%var(0,2,28)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,180)%>");
+  if (Val == 1)
+   document.getElementById('z_men_sollfrei').value = "<%CurrUnit.z_men_sollfrei%>";
+  else
+   document.getElementById('z_men_sollfrei').style.display = 'none';
+</script>
+<!-- Ruecklauftemperatur -->
+<tr>
+ <td><script>document.writeln(Ruecklauftemperatur);document.write(HkEins);</script></td>
+ <td align='right'><%var(0,2,29)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<!-- Vorlauftemperatur -->
+<tr id=z_frei_tfs>
+ <td><script>document.write(Vorlauftemperatur);</script></td>
+ <td align='right'><%var(0,2,31)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,181)%>");
+  if (Val == 1)
+   document.getElementById('z_frei_tfs').value = "<%CurrUnit.z_frei_tfs%>";
+  else
+   document.getElementById('z_frei_tfs').style.display = 'none';
+</script>
+<!-- Solltemperatur 2.HK -->
+<tr id=z_hk2_anz_soll>
+ <td><script>document.writeln(Solltemperatur);document.write(HkZwei);</script></td>
+ <td align='right'><%var(0,2,32)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,182)%>");
+  if (Val == 1)
+   document.getElementById('z_hk2_anz_soll').value = "<%CurrUnit.z_hk2_anz_soll%>";
+  else
+   document.getElementById('z_hk2_anz_soll').style.display = 'none';
+</script>
+<!-- Minimale Temperatur Gemischter Kreis -->
+<tr id=z_hk2_anz_min>
+ <td><script>document.write(MiniTempGK);</script></td>
+ <td align='right'><%var(0,2,18)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,183)%>");
+  if (Val == 1)
+   document.getElementById('z_hk2_anz_min').value = "<%CurrUnit.z_hk2_anz_min%>";
+  else
+   document.getElementById('z_hk2_anz_min').style.display = 'none';
+</script>
+<!-- Temperatur 2.HK -->
+<tr id=z_hk2_anz_ist>
+ <td><script>document.writeln(Temperatur);document.write(HkZwei);</script></td>
+ <td align='right'><%var(0,2,33)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,184)%>");
+  if (Val == 1)
+   document.getElementById('z_hk2_anz_ist').value = "<%CurrUnit.z_hk2_anz_ist%>";
+  else
+   document.getElementById('z_hk2_anz_ist').style.display = 'none';
+</script>
+<!-- Solltemperatur 3.HK -->
+<tr id=p_hk3>
+ <td><script>document.writeln(Solltemperatur);document.write(HkDrei);</script></td>
+ <td align='right'><%var(0,2,34)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,52)%>");
+  if (Val == 1)
+   document.getElementById('p_hk3').value = "<%CurrUnit.p_hk3%>";
+  else
+   document.getElementById('p_hk3').style.display = 'none';
+</script>
+<!-- Temperatur 3.HK -->
+<tr id=p_hk3_ist>
+ <td><script>document.writeln(Temperatur);document.write(HkDrei);</script></td>
+ <td align='right'><%var(0,2,35)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,52)%>");
+  if (Val == 1)
+   document.getElementById('p_hk3_ist').value = "<%CurrUnit.p_hk3_ist%>";
+  else
+   document.getElementById('p_hk3_ist').style.display = 'none';
+</script>
+<!-- Heizung Anforderung -->
+<tr id=z_wpah_anz>
+ <td><script>document.write(HeizungAnforderung);</script></td>
+ <td align='right'><script>var Val = parseInt("<%var(0,1,136)%>");
+                                 if (Val == 0)
+                                 document.writeln(Nein);
+                                 if (Val == 1)
+                                 document.writeln(Ja);</script>
+                        <script>var Val = parseInt("<%var(0,1,109)%>");
+                                 if (Val == 0)
+                                 document.writeln();
+                                 if (Val == 1)
+                                 document.writeln(L11091);</script>
+                        <script>var Val = parseInt("<%var(0,1,109)%>");
+                                 if (Val == 0)
+                                 document.writeln();
+                                 if (Val == 1)
+                                 document.writeln(HeizungSpuelen);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,186)%>");
+  if (Val == 1)
+   document.getElementById('z_wpah_anz').value = "<%CurrUnit.z_wpah_anz%>";
+  else
+   document.getElementById('z_wpa_h').style.display = 'none';
+</script>
+<!-- Leistungsstufe -->
+<tr id=z_frei_hreg>
+ <td><script>document.write(Leistungsstufe);</script></td>
+ <td align='right'>
+      <script>var Val = parseInt("<%var(0,1,137)%>");
+                  if (Val == 0)
+                  document.writeln();
+                  if (Val == 1)
+                  document.write("1");</script>
+      <script>var Val = parseInt("<%var(0,1,138)%>");
+                  if (Val == 0)
+                  document.writeln();
+                  if (Val == 1)
+                  document.write("2");</script>
+      <script>var Val = parseInt("<%var(0,1,139)%>");
+                  if (Val == 0)
+                  document.writeln();
+                  if (Val == 1)
+                  document.write("3");</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,185)%>");
+  if (Val == 1)
+   document.getElementById('z_frei_hreg').value = "<%CurrUnit.z_frei_hreg%>";
+  else
+   document.getElementById('z_frei_hreg').style.display = 'none';
+</script>
+<!-- Abtauendefühler -->
+<tr id=p_hg_abt>
+ <td><script>document.write(Abtauendefuehler);</script></td>
+ <td align="right"><%var(0,2,41)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,187)%>");
+  if (Val == 1)
+   document.getElementById('p_hg_abt').value = "<%CurrUnit.p_hg_abt%>";
+  else
+   document.getElementById('p_hg_abt').style.display = 'none';
+</script>
+<!-- Temperatur Speicher Regenerativ -->
+<tr id=z_biv_reg>
+ <td><script>document.write(TempSpeicherReg);</script></td>
+ <td align='right'><%var(0,2,35)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,166)%>");
+  if (Val == 1)
+   document.getElementById('z_biv_reg').value = "<%CurrUnit.z_biv_reg%>";
+  else
+   document.getElementById('z_biv_reg').style.display = 'none';
+</script>
+<!-- Rücklauftemperatur Kühlen passiv -->
+<tr id=z_frei_kreg>
+ <td><script>document.write(RLTempKp);</script></td>
+ <td align='right'><%var(0,2,43)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,142)%>");
+      Val1 = parseInt("<%var(0,1,48)%>");
+          Val2 = parseInt("<%var(0,1,188)%>");
+  if ((Val == 1)&&(Val1 == 1)&&(Val2 == 1))
+   document.getElementById('z_frei_kreg').value = "<%CurrUnit.z_frei_kreg%>";
+  else
+   document.getElementById('z_frei_kreg').style.display = 'none';
+</script>
+<!-- Vorlauftemperatur Kühlen passiv -->
+<tr id=z_frei_kreg1>
+ <td><script>document.write(VlTempKp);</script></td>
+ <td align='right'><%var(0,2,42)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,142)%>");
+      Val1 = parseInt("<%var(0,1,48)%>");
+          Val2 = parseInt("<%var(0,1,188)%>");
+  if ((Val == 1)&&(Val1 == 1)&&(Val2 == 1))
+   document.getElementById('z_frei_kreg1').value = "<%CurrUnit.z_frei_kreg1%>";
+  else
+   document.getElementById('z_frei_kreg1').style.display = 'none';
+</script>
+<!-- Frostschutz Kälte Kühlen -->
+<tr id=p_wpk>
+ <td><script>document.write(FrostschutzKKl);</script></td>
+ <td align='right'><%var(0,2,35)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,145)%>");
+      Val1 = parseInt("<%var(0,1,188)%>");
+  if ((Val == 1)&&(Val1 == 1))
+   document.getElementById('p_wpk').value = "<%CurrUnit.p_wpk%>";
+  else
+   document.getElementById('p_wpk').style.display = 'none';
+</script>
+<!-- Raumtemperatur 1 -->
+<tr id=z_rt1_anz_frei>
+ <td><script>document.write(Raumtemperatur);</script></td>
+ <td align='right'><%var(0,2,36)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,189)%>");
+      Val1 = parseInt("<%var(0,1,168)%>");
+  if ((Val == 1)|(Val1 == 1))
+   document.getElementById('z_rt1_anz_frei').value = "<%CurrUnit.z_rt1_anz_frei%>";
+  else
+   document.getElementById('z_rt1_anz_frei').style.display = 'none';
+</script>
+<!-- Raumfeuchte 1 -->
+<tr id=z_feuchte1>
+ <td><script>document.write(Raumfeuchte);</script></td>
+ <td align='right'><%var(0,2,37)%></td>
+ <td><script>document.writeln(L02371);</script></td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,176)%>");
+      Val1 = parseInt("<%var(0,1,177)%>");
+  if ((Val == 1)&&(Val1 == 1))
+   document.getElementById('z_feuchte1').value = "<%CurrUnit.z_feuchte1%>";
+  else
+   document.getElementById('z_feuchte1').style.display = 'none';
+</script>
+<!-- Raumtemperatur 2 -->
+<tr id=e_rt2>
+ <td><script>document.write(Raumtemperatur);</script>2</td>
+ <td align='right'><%var(0,2,38)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,176)%>");
+      Val1 = parseInt("<%var(0,1,177)%>");
+      Val2 = parseInt("<%var(0,1,122)%>");
+  if ((Val == 1)&&(Val1 == 1)&&(Val2 == 1))
+   document.getElementById('e_rt2').value = "<%CurrUnit.e_rt2%>";
+  else
+   document.getElementById('e_rt2').style.display = 'none';
+</script>
+<!-- Raumfeuchte 2 -->
+<tr id=z_feuchte2>
+ <td><script>document.write(Raumfeuchte);</script>2</td>
+ <td align='right'><%var(0,2,39)%></td>
+ <td><script>document.writeln(L02371);</script></td>
+<td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,176)%>");
+      Val1 = parseInt("<%var(0,1,177)%>");
+      Val2 = parseInt("<%var(0,1,122)%>");
+  if ((Val == 1)&&(Val1 == 1)&&(Val2 == 1))
+   document.getElementById('z_feuchte2').value = "<%CurrUnit.z_feuchte2%>";
+  else
+   document.getElementById('z_feuchte2').style.display = 'none';
+</script>
+<!-- Anforderung Kühlung -->
+<tr id=z_kuehl_anf1>
+ <td><script>document.write(AnforderungKuehlung);</script></td>
+ <td align='right'><script>var Val = parseInt("<%var(0,1,113)%>");
+                                 if (Val == 0)
+                                 document.writeln(Nein);
+                                 if (Val == 1)
+                                 document.writeln(Ja)</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,176)%>");
+      Val1 = parseInt("<%var(0,1,177)%>");
+  if ((Val == 1)&&(Val1 == 1))
+   document.getElementById('z_kuehl_anf1').value = "<%CurrUnit.z_kuehl_anf1%>";
+  else
+   document.getElementById('z_kuehl_anf1').style.display = 'none';
+</script>
+<!-- Solltemperatur Warmwasser -->
+<tr id=z_ww_soll>
+ <td><script>document.writeln(Warmwasser);document.write(Solltemperatur);</script></td>
+ <td align='right'><%var(0,2,40)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,42)%>");
+      Val1 = parseInt("<%var(0,1,43)%>");
+  if ((Val == 1)&&(Val1 == 1))
+   document.getElementById('z_ww_soll').value = "<%CurrUnit.z_ww_soll%>";
+  else
+   document.getElementById('z_ww_soll').style.display = 'none';
+</script>
+<!-- Temperatur Warmwasser -->
+<tr id=e_wanf>
+ <td><script>document.writeln(Temperatur);document.write(Warmwasser);</script></td>
+ <td align='right'><%var(0,2,30)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,42)%>");
+      Val1 = parseInt("<%var(0,1,43)%>");
+  if ((Val == 1)&&(Val1 == 1))
+   document.getElementById('e_wanf').value = "<%CurrUnit.e_wanf%>";
+  else
+   document.getElementById('e_wanf').style.display = 'none';
+</script>
+<!-- Warmwasser Anforderung-->
+<tr id=z_wpa_w>
+ <td><script>document.write(WarmwasserAnforderung);</script></td>
+ <td align='right'><script>var Val = parseInt("<%var(0,1,140)%>");
+                                 if (Val == 0)
+                                 document.writeln(Nein);
+                                 if (Val == 1)
+                                 document.writeln(Ja);</script>
+                         <script>var Val = parseInt("<%var(0,1,111)%>");
+                                 if (Val == 0)
+                                 document.writeln();
+                                 if (Val == 1)
+                                 document.writeln(T_Reg>Temp.WW);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,42)%>");
+  if (Val == 1)
+   document.getElementById('z_wpa_w').value = "<%CurrUnit.z_wpa_w%>";
+  else
+   document.getElementById('z_wpa_w').style.display = 'none';
+</script>
+<!-- Schwimmbad Anforderung -->
+<tr id=z_wpa_s1>
+ <td><script>document.write(SchwimmbadAnforderung);</script></td>
+ <td align='right'><script>var Val = parseInt("<%var(0,1,141)%>");
+                                 if (Val == 0)
+                                 document.writeln(Nein);
+                                 if (Val == 1)
+                                 document.writeln(Ja);</script>
+                         <script>var Val = parseInt("<%var(0,1,112)%>");
+                                 if (Val == 0)
+                                 document.writeln();
+                                 if (Val == 1)
+                                 document.writeln(1112);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,46)%>");
+  if (Val == 1)
+   document.getElementById('z_wpa_s1').value = "<%CurrUnit.z_wpa_s1%>";
+  else
+   document.getElementById('z_wpa_s1').style.display = 'none';
+</script>
+<!-- Eingefrierschutzfühler -->
+<tr id=e_egsf>
+ <td><script>document.write(Eingefrierschutzfuehler);</script></td>
+ <td align='right'><%var(0,2,41)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+  var Val = parseInt("<%var(0,1,142)%>");
+      Val1 = parseInt("<%var(0,1,190)%>");
+  if ((Val == 1)&&(Val1 == 1))
+   document.getElementById('e_egsf').value = "<%CurrUnit.e_egsf%>";
+  else
+   document.getElementById('e_egsf').style.display = 'none';
+</script>
+<!-- Vorlauffühler Sole bei HK2-->
+<tr id=anz_s_trnl>
+ <td><script>document.writeln(Vorlauftemperatur);document.write(Sole);</script></td>
+ <td align='right'><%var(0,2,33)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+   var Val = <%getdb('userpage','user_sole')%>;
+       Val1 = parseInt("<%var(0,1,142)%>");
+       Val2 = parseInt("<%var(0,1,171)%>");
+   if ((Val == 1)&&(Val1 == 1)&&(Val2 == 0))
+     document.getElementById('anz_s_trnl').value = 'anz_s_trnl';
+   else
+     document.getElementById('anz_s_trnl').style.display = 'none';
+</script>
+<!-- Vorlauffühler Sole bei HK3-->
+<tr id=anz_e_fsk>
+ <td><script>document.writeln(Vorlauftemperatur);document.write(Sole);</script></td>
+ <td align='right'><%var(0,2,35)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+   var Val = <%getdb('userpage','user_sole')%>;
+       Val1 = parseInt("<%var(0,1,142)%>");
+       Val2 = parseInt("<%var(0,1,171)%>");
+       Val3 = parseInt("<%var(0,1,156)%>");
+   if ((Val == 2)&&(Val1 == 1)&&(Val2 == 0)&&(Val3 == 0))
+     document.getElementById('anz_e_fsk').value = 'anz_e_fsk';
+   else
+     document.getElementById('anz_e_fsk').style.display = 'none';
+</script>
+<!-- Codierung -->
+<tr>
+ <td><script>document.write(Codierung);</script></td>
+ <td align='right'><script>var codierung=<%var(0,2,53)%>;
+                           var codierung10=codierung*10;
+                           if (codierung10 == 0)
+                           document.writeln(T2530);
+                           if (codierung10 == 1)
+                           document.writeln(T2531);
+                           if (codierung10 == 2)
+                           document.writeln(T2532);
+                           if (codierung10 == 3)
+                           document.writeln(T2533);
+                           if (codierung10 == 4)
+                           document.writeln(T2534);
+                           if (codierung10 == 5)
+                           document.writeln(T2535);
+                           if (codierung10 == 6)
+                           document.writeln(T2536);
+                           if (codierung10 == 7)
+                           document.writeln(T2537);
+                           if (codierung10 == 8)
+                           document.writeln(T2538);
+                           if (codierung10 == 9)
+                           document.writeln(T2539);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<!-- Software H -->
+<tr>
+ <td><strong><script>document.write(SoftwarestandHeizen);</script></strong></td>
+ <td><table width="100%" border="0">
+   <tr>
+    <td width="25%"><strong>BIOS</strong><br><script>var bios=<%var(0,2,55)%>;
+                                                     var bios10=bios/10;
+                                                     document.write(bios10);</script></td>
+    <td width="25%"><strong>BOOT</strong><br><script>var boot=<%var(0,2,63)%>;
+							  						 var booth10 = Math.round(boot*10)/100;
+ <!--                                                var boot10=boot/10+0.000000000000001; -->
+                                                     document.write(boot10);</script></td>
+     <td width="50%"><strong>SOFTWARE:</strong><br><script>var standh=<%var(0,2,56)%>;
+                                                         var standh10=standh*10;
+                                                         if (standh10 == 1)
+                                                         document.write("WPM_H");
+                                                         if (standh10 == 2)
+                                                         document.write("WPM_K");
+                                                         if (standh10 == 3)
+                                                         document.write("WPM_KP");
+                                                         var stand1h=<%var(0,2,57)%>;
+                                                         var stand1h10=stand1h*10;
+                                                         if (stand1h10 == 1)
+                                                         document.write("_A");
+                                                         if (stand1h10 == 2)
+                                                         document.write("_B");
+                                                         if (stand1h10 == 3)
+                                                         document.write("_C");
+                                                         if (stand1h10 == 4)
+                                                         document.write("_D");
+                                                         if (stand1h10 == 5)
+                                                         document.write("_E");
+                                                         if (stand1h10 == 6)
+                                                         document.write("_F");
+                                                         if (stand1h10 == 7)
+                                                         document.write("_G");
+                                                         if (stand1h10 == 8)
+                                                         document.write("_H");
+                                                         if (stand1h10 == 9)
+                                                         document.write("_I");
+                                                         if (stand1h10 == 10)
+                                                         document.write("_J");
+                                                         if (stand1h10 == 11)
+                                                         document.write("_K");
+                                                         if (stand1h10 == 12)
+                                                         document.write("_L");
+                                                         if (stand1h10 == 13)
+                                                         document.write("_M");
+                                                         if (stand1h10 == 14)
+                                                         document.write("_N");
+                                                         if (stand1h10 == 15)
+                                                         document.write("_O");
+                                                         if (stand1h10 == 16)
+                                                         document.write("_P");
+                                                         if (stand1h10 == 17)
+                                                         document.write("_Q");
+                                                         if (stand1h10 == 18)
+                                                         document.write("_R");
+                                                         if (stand1h10 == 19)
+                                                         document.write("_S");
+                                                         if (stand1h10 == 20)
+                                                         document.write("_T");
+                                                         if (stand1h10 == 21)
+                                                         document.write("_U");
+                                                         if (stand1h10 == 22)
+                                                         document.write("_V");
+                                                         if (stand1h10 == 23)
+                                                         document.write("_W");
+                                                         if (stand1h10 == 24)
+                                                         document.write("_X");
+                                                         if (stand1h10 == 25)
+                                                         document.write("_Y");
+                                                         if (stand1h10 == 26)
+                                                         document.write("_Z");
+                                                         var version=<%var(0,2,58)%>;
+                                                         var version10=version*10;
+                                                         document.write(version10);</script></td>
+  </tr>
+ </table></td>
+</tr>
+<!-- Software K -->
+<tr id=BIOS_RELEASE>
+ <td><strong><script>document.write(SoftwarestandKuehlen);</script>:</strong></td>
+ <td><table width="99%" border="0">
+  <tr>
+   <td width="25%"><strong>BIOS</strong></td>
+   <td width="25%"><strong>BOOT</strong></td>
+   <td width="45%"><strong>SOFTWARE:<script>var z_sw_gruppe_ka=<%var(0,2,60)%>;
+                                                 var z_sw_gruppe_ka10=z_sw_gruppe_ka*10;
+                                                 if (z_sw_gruppe_ka10 == 1)
+                                                 document.write("WPM_H");
+                                                 if (z_sw_gruppe_ka10 == 2)
+                                                 document.write("WPM_K");
+                                                 if (z_sw_gruppe_ka10 == 3)
+                                                 document.write("WPM_KP");</script>
+                                         <script>var z_sw_version=<%var(0,2,61)%>;
+                                                 var z_sw_version10=z_sw_version*10;
+                                                 if (z_sw_version10 == 1)
+                                                 document.write("_A");
+                                                 if (z_sw_version10 == 2)
+                                                 document.write("_B");
+                                                 if (z_sw_version10 == 3)
+                                                 document.write("_C");
+                                                 if (z_sw_version10 == 4)
+                                                 document.write("_D");
+                                                 if (z_sw_version10 == 5)
+                                                 document.write("_E");
+                                                 if (z_sw_version10 == 6)
+                                                 document.write("_F");
+                                                 if (z_sw_version10 == 7)
+                                                 document.write("_G");
+                                                 if (z_sw_version10 == 8)
+                                                 document.write("_H");
+                                                 if (z_sw_version10 == 9)
+                                                 document.write("_I");
+                                                 if (z_sw_version10 == 10)
+                                                 document.write("_J");
+                                                 if (z_sw_version10 == 11)
+                                                 document.write("_K");
+                                                 if (z_sw_version10 == 12)
+                                                 document.write("_L");
+                                                 if (z_sw_version10 == 13)
+                                                 document.write("_M");
+                                                 if (z_sw_version10 == 14)
+                                                 document.write("_N");
+                                                 if (z_sw_version10 == 15)
+                                                 document.write("_O");
+                                                 if (z_sw_version10 == 16)
+                                                 document.write("_P");
+                                                 if (z_sw_version10 == 17)
+                                                 document.write("_Q");
+                                                 if (z_sw_version10 == 18)
+                                                 document.write("_R");
+                                                 if (z_sw_version10 == 19)
+                                                 document.write("_S");
+                                                 if (z_sw_version10 == 20)
+                                                 document.write("_T");
+                                                 if (z_sw_version10 == 21)
+                                                 document.write("_U");
+                                                 if (z_sw_version10 == 22)
+                                                 document.write("_V");
+                                                 if (z_sw_version10 == 23)
+                                                 document.write("_W");
+                                                 if (z_sw_version10 == 24)
+                                                 document.write("_X");
+                                                 if (z_sw_version10 == 25)
+                                                 document.write("_Y");
+                                                 if (z_sw_version10 == 26)
+                                                 document.write("_Z");
+                                                 else
+                                                 document.write("");</script>
+                                         <script>var z_sw_nummer_ka=<%var(0,2,62)%>;
+                                                 var z_sw_nummer_ka10=z_sw_nummer_ka*10;
+                                                 document.write(z_sw_nummer_ka10);</script></strong></td>
+        </tr>
+      </table></td>
+  </tr>
+<script>
+  var Val = parseInt("<%CurrUnit.p_kuehl%>");
+  if (Val == 1)
+   document.getElementById('BIOS_RELEASE').value = "<%CurrUnit.BIOS_RELEASE%>";
+  else
+   document.getElementById('BIOS_RELEASE').style.display = 'none';
+</script>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

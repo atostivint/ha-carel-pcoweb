@@ -1,0 +1,5129 @@
+Operating instructions
+for Users
+
+Manuel d’utilisation
+
+WärmepumpenManager
+
+Heat Pump
+Controller
+
+Regulateur de
+pompe à chaleur
+
+für Nieder-, Mittel- und
+Hochtemperatur–Wärmepumpen zum Heizen und
+Kühlen
+
+for Low, Medium and
+High-Temperature Heat
+Pumps for Heating and
+Cooling
+
+pour des pompes à chaleur
+à basse température,
+à température moyenne
+et à haute température
+– pour le chauffage et le
+rafraîchissement
+
+Bestell-Nr. / Order no. / No de commande : 452114.66.48
+
+Deutsch
+
+für den Benutzer
+
+English
+
+Bedienungsanleitung
+
+Français
+
+WPM 2006 plus
+WPM 2006 R
+WPM 2007 plus
+WPM 2007 R
+
+FD 8609
+
+Einstellung der Sprache
+
+De taal instellen
+
+MENUE-Taste für einige Sekunden gedrückt halten
+
+De MENU-toets enkele seconden ingedrukt houden
+
+Auswahl des Menüpunktes 1 Einstellungen mit den Pfeiltasten
+(⇑ und ⇓) und bestätigen durch Drücken der ENTER-Taste (↵)
+
+Het menupunt 1 Einstellungen met de pijltjestoetsen (⇑ en ⇓)
+selecteren en bevestigen door middel van de ENTER-toets (↵)
+
+Auswahl des Untermenüpunktes Sprache mit den Pfeiltasten
+(⇑ und ⇓) und bestätigen durch Drücken der ENTER-Taste (↵)
+bis Cursor zum Einstellwert springt
+
+Het submenupunt Sprache met de pijltjestoetsen (⇑ en ⇓)
+selecteren en bevestigen door middel van de ENTER-toets (↵)
+tot de cursor naar de instellingswaarde springt
+
+Gewünschte Sprache mit Pfeiltasten (⇑ und ⇓) einstellen
+
+De gewenste taal met de pijltjestoetsen (⇑ en ⇓) instellen
+
+Gewählte Sprache mit ENTER-Taste (↵) bestätigen oder durch
+die ESC-Taste verwerfen
+
+De geselecteerde taal met de ENTER-toets (↵) bevestigen of
+door de ESC-toets afwijzen
+
+How to set the desired language
+
+Inställning av språk
+
+Hold MENUE button depressed for several seconds
+
+Håll MENY-tangenten intryckt några sekunder
+
+Select the 1 Einstellungen menu item with the arrow buttons
+(⇑ and ⇓) and confirm by pressing the ENTER button (↵)
+
+Välj menyposten 1 Einstellungen med piltangenterna (⇑ och ⇓)
+och bekräfta genom att trycka på ENTER-tangenten (↵)
+
+Select the Sprache submenu item with the arrow buttons
+(⇑ and ⇓) and confirm by pressing the ENTER button (↵)
+
+Välj undermenyposten Sprache med piltangenterna (⇑ och ⇓)
+och bekräfta genom att trycka på ENTER-tangenten (↵)
+till dess att markören flyttar sig till ”Inställningsvärde”
+
+Set the desired language with the arrow buttons (⇑ and ⇓)
+Confirm the selected language with the ENTER button (↵)
+or revoke with the ESC button
+
+Réglage de la langue
+Tenir appuyée la touche MENU pendant quelques secondes
+Sélectionner l’option 1 Einstellungen avec les touches pourvues
+de flèches (⇑ et ⇓) puis confirmer avec la touche ENTREE (↵)
+Sélectionner l’option Sprache avec les touches pourvues de
+flèches (⇑ et ⇓) puis confirmer avec la touche ENTREE (↵)
+Régler la langue souhaitée avec les touches pourvues
+de flèches (⇑ et ⇓)
+Confirmer la langue avec la touche ENTREE (↵) ou rejeter la
+sélection avec la touche ECHAP
+
+Nastavení jazyka
+Stiskněte na několik sekund klávesu MENU.
+Zvolte bod menu 1 Einstellungen pomocí kláves se šipkami
+(⇑ a ⇓) a potvrďte jej stisknutím klávesy ENTER (↵).
+Zvolte bod podmenu Sprache pomocí kláves se šipkami (⇑ a ⇓)
+a potvrďte jej stisknutím klávesy ENTER (↵), dokud nepřeskočí
+kurzor na nastavení hodnoty.
+Nastavte potřebné jazyky pomocí kláves se šipkami (⇑ a ⇓).
+Potvrďte zvolené jazyky klávesou ENTER (↵) nebo je zrušte
+klávesou ESC.
+
+Impostare la lingua
+Tenere premuto per qualche secondo il pulsante MENUE
+Selezionare la voce di menu 1 Einstellungen con i pulsanti a
+freccia (⇑ e ⇓), confermare premendo il pulsante INVIO (↵)
+
+Ställ in önskat språk med piltangenterna (⇑ och ⇓)
+Bekräfta det valda språket med ENTER-tangenten (↵) eller välj
+bort det med hjälp av ESC-tangenten
+
+Nastavitev jezika
+MENI -Tipko držimo nekaj sekund pritisnjeno.
+Izbiro tipk za meni 1 Einstellungen s pomočjo tipk (⇑ in ⇓) in
+potrjujemo s pomočjo tipke ENTER- (↵).
+Pojem izbiramo s pomočjo tipk označenih s puščico (⇑ in ⇓)
+in potrjujemo s pomočjo tipke ENTER- (↵), dokler se puščica ne
+postavi na izbrano mesto.
+Želeni jezik uravnavamo s tipkama (⇑ in ⇓).
+Izbrani jezik s tipko ENTER- (↵) potrdimo ali s tipko ESC
+odklonimo.
+
+Ustawienia j zyka
+Przycisk MENU wcisnąć i przytrzymać na kilka sekund
+Wybór punktu menu 1 Einstellungen przy pomocy klawiszy
+strzałek (⇑ i ⇓) i potwierdzenie wciśnięciem klawisza
+ENTER (↵)
+Wybór punktu podmenu Sprache przy pomocy klawiszy strzałek
+(⇑ i ⇓) i potwierdzenie wciśnięciem klawisza ENTER (↵) aż
+kursor przeskoczy na wartość ustawianą
+Ustawić pożądany język klawiszami strzałek (⇑ i ⇓)
+Potwierdzić pożądany język klawiszem ENTER (↵) lub porzucić
+wciśnięciem klawisza ESC
+
+语言设置
+按住菜单键几秒钟
+菜单点项的选择 "1 Einstellungen" 调上下箭头键
+(⇑ 和 ⇓)，然后按确认键(↵)确认
+
+Selezionare la voce sottomenu Sprache con i pulsanti a freccia
+(⇑ e ⇓), confermare premendo pulsante INVIO (↵) finché il
+cursore si troverà sul valore dell’impostazione
+
+次级菜单点项的选择 "Sprache" 调上下箭头键(⇑ 和 ⇓)，
+然后按确认键(↵)直到光标跳到调整值
+
+Settare la lingua desiderata con i pulsanti a freccia (⇑ e ⇓)
+
+调上下箭头键(⇑ 和 ⇓)来设置所需语言
+
+Con il pulsante INVIO (↵) confermare la lingua selezionata
+oppure annullare con il pulsante ESC.
+
+用确认键(↵)来确认所选语言，或者通过ESC-键拒绝对这个
+语言的选择。
+
+Inhaltsverzeichnis
+1 Allgemeines.....................................................................................................................................................D-2
+2 Wärmepumpenmanager .................................................................................................................................D-2
+3 Kurzanleitung ..................................................................................................................................................D-3
+3.1 Auswahl der Betriebsart ............................................................................................................................................................... D-3
+3.2 Änderung von Einstellwerten ........................................................................................................................................................ D-3
+3.3 Einstellungen und Betriebsdaten .................................................................................................................................................. D-3
+
+4 Bedienung .......................................................................................................................................................D-4
+5 Betriebsarten...................................................................................................................................................D-5
+6 Anpassung des Heizbetriebes.......................................................................................................................D-5
+7 Warmwasser – Erwärmung ............................................................................................................................D-6
+7.1 Sperrzeiten für die Warmwasserbereitung.................................................................................................................................... D-6
+7.2 Thermische Desinfektion............................................................................................................................................................... D-6
+
+8 Menüstruktur ...................................................................................................................................................D-7
+8.1 Einstellungen................................................................................................................................................................................. D-7
+8.2 Betriebsdaten .............................................................................................................................................................................. D-10
+8.3 Historie ........................................................................................................................................................................................ D-12
+
+9 Displayanzeigen............................................................................................................................................D-13
+9.1 Normale Betriebszustände.......................................................................................................................................................... D-13
+9.2 Störmeldungen............................................................................................................................................................................ D-15
+
+D-1
+
+Deutsch
+
+Inhaltsverzeichnis
+
+1
+Deutsch
+
+1 Allgemeines
+Bei der Installation, dem Betrieb und der Wartung ist die
+Montage- und Gebrauchsanweisung zu beachten. Dieses Gerät
+darf nur von einem Fachmann installiert und repariert werden.
+Durch unsachgemäße Reparaturen können erhebliche Gefahren
+für den Benutzer entstehen. Nach geltenden Bestimmungen
+muss die Montage- und Gebrauchsanweisung jederzeit
+verfügbar sein und bei Arbeiten am Gerät dem Fachmann zur
+Kenntnisnahme übergeben werden. Wir bitten Sie deshalb, die
+Anweisung bei Wohnungswechsel dem Nachmieter oder
+Besitzer zu übergeben. Bei erkennbaren Schäden darf das Gerät
+nicht angeschlossen werden. In diesem Fall unbedingt beim
+Lieferanten nachfragen. Achten Sie darauf, dass nur OriginalErsatzteile zum Einsatz kommen, um Folgeschäden zu
+vermeiden. Umweltrelevante Anforderungen in Bezug auf
+Rückgewinnung, Wiederverwendung und Entsorgung von
+
+Betriebsstoffen und Bauteilen gemäß den gängigen Normen sind
+einzuhalten.
+
+Vorschriften und Sicherheitshinweise!
+ Innerhalb des Gerätes dürfen Einstellarbeiten nur von einem
+zugelassenen Installateur durchgeführt werden.
+ Der Wärmepumpenmanager ist nur in trockenen Räumen
+mit Temperaturen zwischen 0 °C und 35 °C zu betreiben.
+Eine Betauung ist unzulässig.
+ Zur
+Gewährleistung
+der
+Frostschutzfunktion
+der
+Wärmepumpe darf der Wärmepumpenmanager nicht
+spannungsfrei geschaltet und die Wärmepumpe muss
+durchströmt werden.
+
+2 Wärmepumpenmanager
+Der Wärmepumpenmanager ist funktionsnotwendig für den
+Betrieb von Luft-, Sole- und Wasser/Wasser-Wärmepumpen. Er
+regelt eine bivalente, monovalente oder monoenergetische
+Heizungsanlage und überwacht die Sicherheitsorgane des
+Kältekreises. Er wird entweder im Gehäuse der Wärmepumpe
+eingebaut oder als wandmontierter Regler mit der Wärmepumpe
+ausgeliefert und übernimmt sowohl die Regelung der
+Wärmenutzungs- als auch der Wärmequellenanlage.
+
+Funktionsübersicht
+ 6 Tasten Komfortbedienung
+ Großes, übersichtliches, beleuchtetes LC-Display mit
+Betriebszustands- und Serviceanzeigen
+
+ Ansteuerung eines 2. Wärmeerzeugers
+(Öl- oder Gaskessel bzw. Tauchheizkörper)
+ Ansteuerung eines Mischers für einen 2. Wärmeerzeuger
+(Öl-, Gas-, Festbrennstoffkessel oder regenerativer
+Wärmequelle)
+ Sonderprogramm für 2. Wärmeerzeuger zur Sicherstellung
+von Mindestlauf- (Ölkessel) bzw- Mindestladezeiten
+(Zentralspeicher)
+ Ansteuerung
+einer
+Flanschheizung
+zur
+gezielten
+Nacherwärmung des Warmwassers mit einstellbaren
+Zeitprogrammen und zur thermischen Desinfektion
+ Bedarfsabhängige Steuerung von bis zu 5 Umwälzpumpen
+
+der
+
+ Abtaumanagement zur Minimierung der Abtauenergie durch
+gleitende, selbst-adaptierende Abtauzykluszeit
+
+ Dynamische Menüführung, angepasst auf die konfigurierte
+Wärmepumpenanlage
+
+ Verdichtermanagement zur gleichmäßigen Belastung der
+Verdichter bei Wärmepumpen mit zwei Verdichtern
+
+ Erfüllung
+der
+Anforderungen
+Energieversorgungsunternehmen (EVU)
+
+ Schnittstelle für
+Menüführung
+
+Fernbedienstation
+
+mit
+
+identischer
+
+ Rücklauftemperaturgeführte Regelung des Heizbetriebs
+über Außentemperatur, einstellbaren Festwert oder
+Raumtemperatur.
+ Ansteuerung von bis zu 3 Heizkreisen
+ Vorrangschaltung
+– Kühlung vor
+– Warmwasserbereitung vor
+– Heizung vor
+– Schwimmbad
+
+D-2
+
+ Betriebsstundenzähler für Verdichter, Umwälzpumpen,
+2.Wärmeerzeuger und Flanschheizung
+ Tastatursperre, Kindersicherung
+ Alarmspeicher mit Datum- und Zeitangabe
+ Schnittstelle zur Kommunikation über PC mit der
+Möglichkeit zur Visualisierung der Wärmepumpenparameter
+ Automatisiertes Programm zum gezielten Trockenheizen
+des Estrichs mit Abspeicherung des Start- und
+Fertigstellungszeitpunktes
+
+3.3
+Deutsch
+
+Kurzanleitung
+
+3 Kurzanleitung
+3.1
+
+Auswahl der Betriebsart
+
+Durch mehrmaliges Drücken der Modustaste gewünschte Betriebsart auswählen (Textmeldung). Nach erfolgter Einstellung wird nach
+einer Wartezeit von 10 Sekunden die Betriebsart umgestellt (Symboländerung in der Anzeige).
+Kühlung
+
+Die Anlage arbeitet im Kühlbetrieb.
+
+Sommer
+
+Es wird nur Warm- und Schwimmbadwasser erwärmt. Frostschutz ist gewährleistet.
+
+Automatik
+
+Programmierte Anhebe- und Absenkzeiten werden automatisch eingeleitet.
+
+Urlaub
+
+Temperaturabsenkung und Warmwassersperre für eine einstellbare Zeitdauer.
+
+Party
+
+Eine programmierte Absenkung der Heizungskennlinien wird ignoriert.
+
+2. Wärmeerzeuger
+
+Wärmepumpe wird gesperrt. Wärmeerzeugung erfolgt über 2. Wärmeerzeuger.
+
+3.2
+
+Änderung von Einstellwerten
+
+ MENUE-Taste für einige Sekunden gedrückt halten
+ Auswahl des gewünschten Menüpunktes mit den Pfeiltasten
+(⇑ und ⇓)
+
+ ENTER-Taste (↵) bestätigen bis Cursor zum Einstellwert
+springt
+
+ Bestätigen durch Drücken der ENTER-Taste (↵)
+
+ Einstellwert mit Pfeiltasten (⇑ und ⇓) auf gewünschten Wert
+ändern
+
+ Auswahl des gewünschten Untermenüpunktes mit den
+Pfeiltasten (⇑ und ⇓)
+
+ Geänderten Wert mit ENTER-Taste (↵) bestätigen oder
+durch die ESC-Taste verwerfen
+
+3.3
+
+Einstellungen und Betriebsdaten
+
+Menü zur Einstellungen anlagenspezifischer Parameter (siehe
+Kap. 8 auf S. 7). Dynamische Menüs blenden nicht erforderliche
+Einstellungen aus.
+ Uhrzeit
+ Modus
+
+Einstellung von Uhrzeit und Aktivierung
+einer
+automatischen
+Sommer/
+Winterzeitumstellung.
+Verschiedene Einstellungen zu den
+Betriebsarten (vgl. “Änderung von
+Einstellwerten” auf Seite 3)
+
+Warmwasser – Erwärmung (siehe Kap. 7 auf S. 6)
+Im Menüpunkt „Einstellungen – Warmwasser“ kann neben der
+Warmwassertemperatur auch eine Sperrzeit für die
+Warmwasser – Erwärmung eingestellt werden, um die
+Warmwasserbereitung z.B. in die Nachtstunden zu verlagern.
+Zusätzlich besteht die Möglichkeit einer zeitgesteuerten
+Nacherwärmung des Warmwassers über eine Flanschheizung.
+
+Menü Betriebsdaten (siehe Kap. 8.2 auf S. 10)
+Anzeige der gemessenen Fühlerwerte.
+
+ 1. Heizkreis
+
+Einstellungen zum 1. Heizkreis
+
+ 2. Heizkreis
+
+Einstellungen zum 2. Heizkreis
+
+Menü Historie (siehe Kap. 8.3 auf S. 12)
+
+ 3. Heizkreis
+
+Einstellungen zum 3. Heizkreis
+
+ Kühlung
+
+Einstellungen zum Kühlbetrieb
+
+Anzeige von Laufzeiten und gespeicherten Daten (z.B.
+Störungen).
+
+ Warmwasser
+
+Einstellungen zur Warmwasserbereitung
+
+Displayanzeigen (siehe Kap. 9 auf S. 13)
+
+ Schwimmbad
+
+Einstellungen
+für
+Schwimmbaderwärmung
+
+ Anzeige des aktuellen Betriebs der Wärmepumpenanlage
+
+ Datum
+
+Einstellung von Datum
+
+ Sprache
+
+(Nur in Schaltjahren erforderlich)
+Einstellung der gewünschten Sprache
+für die Menüführung
+
+die
+
+Heizungskennlinien (siehe Kap. 6 auf S. 5)
+Die Heizkennlinie kann mit der Wärmer/Kälter-Tasten in der
+Hauptanzeige
+den
+individuellen
+Temperaturwünschen
+angepasst werden. Mit der Taste ⇑ / ⇓ wird die Temperatur
+erhöht/reduziert. Für den 2./3. Heizkreis erfolgt diese Einstellung
+im Menü „2. Heizkreis / 3. Heizkreis“.
+
+ Störmeldungen: (ESC-Taste blinkt)
+- WP Störung
+
+Deutet auf Defekt in der Wärmepumpe
+hin. Der Kundendienst ist zu
+informieren.
+
+- Anlagen Störung Deutet
+auf
+Defekt
+oder
+Falscheinstellung in der Anlage hin.
+Der örtliche Installateur ist zu
+informieren.
+- Kurzschluss
+Es kann ein Bruch oder ein
+o. Bruch
+Kurzschluss eines Fühlers vorliegen.
+Der örtliche Installateur ist zu
+informieren.
+
+D-3
+
+4
+Deutsch
+
+4 Bedienung
+ Die Bedienung des Wärmepumpenmanagers erfolgt über 6
+Drucktasten: Esc, Modus, Menue, ⇓, ⇑, ↵ . Je nach aktueller
+Anzeige (Standard oder Menü) sind diesen Tasten
+unterschiedliche Funktionalitäten zugeordnet.
+
+ Es können 6 unterschiedliche Betriebsarten ausgewählt
+werden:
+Kühlen, Sommer, Auto, Party, Urlaub, 2. Wärmeerzeuger.
+ Das Menü besteht aus 3 Hauptebenen:
+Einstellungen, Betriebsdaten, Historie
+(siehe Kap. 6 auf S. 5).
+
+ Der
+Betriebszustand
+der
+Wärmepumpe
+und
+Heizungsanlage wird im Klartext im 4 x 20 Zeichen LCDisplay angezeigt (siehe Kap. 9 auf S. 13).
+
+[=HLFKHQ'LVSOD\
+KLQWHUJUXQGEHOHXFKWHW
+
+%HWULHEVPRGXV
+6\PEROH
+
+6WDWXVDQ]HLJH:3
+=HLOH
+
+%HGLHQWDVWHQ
+
++HL]XQJZlUPHUNlOWHU
+%DONHQDQ]HLJH=HLOH
+
+Abb. 4.1: Standardanzeige LC-Display Hauptanzeige mit Bedientasten
+
+HINWEIS
+
+HINWEIS
+
+Kontrast:
+Der Kontrast für die Anzeige im Display ist einstellbar. Dazu werden die
+Tasten (MENUE) und (↵) miteinander solange gedrückt, bis die
+Einstellung abgeschlossen ist.
+Mit dem gleichzeitigen Drücken der Taste (×) wird der Kontrast
+verschärft, beim Drücken der Taste (Ø) wird der Kontrast verringert.
+
+Taste
+Esc
+
+Standardanzeige (Abb. 4.1 auf S. 4)
+ Aktivierung, bzw. Deaktivierung der Tastatursperre
+ Quittierung einer Störung
+
+Tastatursperre, Kindersicherung!
+Um ein unbeabsichtigtes Verstellen des Wärmepumpenmanagers zu
+vermeiden, drücken Sie ca. 5 Sekunden die Taste (Esc), bis die Anzeige
+Tastensperre aktiv erscheint. Die Aufhebung der Tastatursperre erfolgt in
+gleicher Weise.
+
+Änderung von Einstellung (Kap. 8 auf S. 7)
+ Verlassen des
+Hauptanzeige
+
+Menüs
+
+und
+
+Rücksprung
+
+in
+
+die
+
+ Rücksprung aus einem Untermenü
+ Verlassen eines Einstellwertes, ohne Übernehmen von
+Änderungen
+Modus
+
+ Auswahl der Betriebsart (siehe Kap. 5 auf S. 5)
+
+Menue
+
+ Sprung ins Menü
+
+⇓
+
+Keine Aktion
+Keine Aktion
+
+ Verschiebung der Heizkurve nach unten (kälter)
+
+ Scrollen zwischen den Menüpunkten einer Ebene
+abwärts
+ Verändern eines Einstellwertes abwärts
+
+⇑
+
+ Verschiebung der Heizkurve nach oben (wärmer)
+
+ Scrollen zwischen den Menüpunkten einer Ebene
+aufwärts
+ Verändern eines Einstellwertes aufwärts
+
+↵
+
+Keine Aktion
+
+ Auswahl eines Einstellwertes im entsprechenden
+Menüpunkt
+ Verlassen eines Einstellwertes, mit Übernehmen von
+Änderungen
+ Sprung in ein Untermenü
+
+Tab. 4.1: Funktionalität der Bedientasten
+
+D-4
+
+6
+Deutsch
+
+Betriebsarten
+
+5 Betriebsarten
+Über die Taste (Modus) können 6 verschiedene Betriebsarten
+gewählt werden. Die Umschaltung erfolgt zeitverzögert. Mit
+jedem Tastendruck kann die Betriebsart in unten dargestellter
+Reihenfolge verändert werden.
+
+HINWEIS
+Sperre des Wärmepumpenbetriebs
+In der Betriebsart 2.Wärmeerzeuger wird die Wärmepumpe gesperrt, der
+Heizbetrieb
+und
+die
+Warmwasserbereitung
+erfolgt
+bei
+monoenergetischen Anlagen über die Elektroheizstäbe, bei bivalenten
+Anlagen über den zweiten Wärmeerzeuger
+
+KÜHLUNG
+Wählbar nur bei
+angeschlossenem
+Kühlregler
+(siehe Montage und
+Inbetriebnahme)
+
+Die Anlage arbeitet im Kühlbetrieb, es werden separate Steuerungsfunktionen aktiv. Diese
+Betriebsart lässt sich nur dann aktivieren, wenn ein Kühlregler mit dem Wärmepumpenmanager
+verbunden ist und die Funktion Kühlung in der Vorkonfiguration freigegeben wurde.
+
+SOMMER
+
+In der Betriebsart SOMMER wird nur Warmwasser und Schwimmbadwasser durch die
+Wärmepumpe aufgeheizt. Die Raumheizung wird nicht aktiviert. (Der Frostschutz ist
+gewährleistet).
+
+AUTOMATIK
+
+Die Wärmepumpe arbeitet im Automatikbetrieb. Programmierte Absenkzeiten, Anhebzeiten und
+Sperrzeiten für Heizung und Warmwasser-Erwärmung werden automatisch eingeleitet.
+Warmwasser-Erwärmung, Heizung und Schwimmbadwasser-Erwärmung werden je nach
+Vorrangstellung eingeleitet. Die Wärmepumpe und der 2. Wärmeerzeuger werden je nach Bedarf
+zu- bzw. abgeschaltet.
+
+URLAUB
+(Absenkbetrieb)
+
+Während der Betriebsart Urlaub wird eine Absenkung der Heizungskennlinien sowie eine
+Warmwassersperre aktiviert. Beide Funktionen sind dann unabhängig von den entsprechenden
+Zeitsteuerungen, jedoch gelten die dafür eingestellten Absenkwerte. Die Dauer der Betriebsart
+Urlaub kann im Menü „1 Einstellungen – Modus – Urlaubsbetrieb“ eingestellt werden. Nach
+Ablauf dieser Zeit wird automatisch wieder in den Automatikbetrieb umgeschalten.
+
+PARTY
+(Tagbetrieb)
+
+Während der Betriebsart Party wird eine programmierte Absenkung der Heizungskennlinien
+ignoriert. Die Dauer der Betriebsart Party kann im Menü „1 Einstellungen – Modus –
+Partybetrieb“ eingestellt werden. Nach Ablauf dieser Zeit wird automatisch wieder in den
+Automatikbetrieb umgeschalten.
+
+2. Wärmeerzeuger
+(2. WE)
+
+In dieser Betriebsart wird die Wärmepumpe abgeschaltet und die gesamte Wärmeversorgung
+erfolgt über den 2. Wärmeerzeuger (2. WE). Bei monoenergetischen Anlagen ist dies der
+Tauchheizkörper, bei bivalenten Anlagen ist es die Öl- oder Gasheizung. Zeitprogramme sowie
+Heizkurveneinstellungen bleiben aktiv.
+
+6 Anpassung des Heizbetriebes
+Bei der Inbetriebnahme wird die Heizkennlinie entsprechend den
+örtlichen und baulichen Gegebenheiten angepasst. Diese
+Heizkennlinie kann mit den Wärmer- / Kälter-Pfeiltasten in der
+Hauptanzeige
+den
+individuellen
+Temperaturwünschen
+angepasst werden.
+Mit der Taste ⇑ wird die Temperatur erhöht, die Balkenanzeige in
+der letzten Zeile bewegt sich nach rechts.
+Mit der Taste ⇓ wird die Temperatur reduziert, die Balkenanzeige
+in der letzten Zeile bewegt sich nach links.
+Für den 2./3. Heizkreis erfolgt diese Einstellung im Menü „2./3.
+Heizkreis“.
+
+HINWEIS
+Energieeffizienter Betrieb
+Für einen energieeffizienten Betrieb der Wärmepumpen-Heizungsanlage
+sollte das von der Wärmepumpe zu erzeugende Temperaturniveau so
+niedrig wie möglich sein.
+In gut gedämmten Häusern erzeugt ein gleichmäßiger Heizbetrieb ohne
+Absenkzeiten im Regelfall geringere Energiekosten, da Leistungsspitzen
+mit hohen Vorlauftemperaturen vermieden und die gleiche Behaglichkeit
+bei niedrigeren Temperaturen erreicht wird.
+Sperrzeiten können durch eine Anhebung - die ca. 1 Stunde vor der
+Sperrzeit einsetzt - kompensiert werden.
+
+Die eingestellten Heizkennlinien können zeitgesteuert abgesenkt
+oder angehoben werden. Z.B. kann nachts bei schlecht isolierten
+Gebäuden die Heizkennlinie abgesenkt werden oder durch eine
+Anhebung vor der Sperrzeit eine zu starke Abkühlung des
+Heizflächen vermieden werden.
+Überlagern sich Anhebung und Absenkung, so hat die
+Anhebung Vorrang.
+
+D-5
+
+7
+Deutsch
+
+7 Warmwasser – Erwärmung
+Der Wärmepumpenmanager ermittelt automatisch die maximal
+mögliche Warmwassertemperatur im Wärmepumpenbetrieb. Die
+gewünschte
+Warmwassertemperatur
+kann
+im
+Menü
+„Einstellungen
+–
+Warmwasser
+–
+Warmwasser
+Solltemperatur“ eingestellt werden.
+
+Warmwassertemperatur - WP Maximum
+Um einen möglichst hohen Wärmepumpenanteil bei der
+Warmwasserbereitung zu erzielen, wird vom Regler automatisch
+die
+maximal
+erreichbare
+Warmwassertemperatur
+im
+Wärmepumpenbetrieb
+in
+Abhängigkeit
+der
+aktuellen
+Wärmequellentemperatur
+ermittelt.
+Je
+niedriger
+die
+Wärmequellentemperatur
+(z.B.
+Außentemperatur,
+Soletemperatur)
+desto
+höher
+ist
+die
+erreichbare
+Warmwassertemperatur.
+
+Warmwasserspeicher ohne Flanschheizung
+Übersteigt die eingestellte Warmwassersolltemperatur, die
+maximal
+erreichbare
+Warmwassertemperatur
+im
+
+7.1
+
+Übersteigt die eingestellte Warmwassersolltemperatur, die
+maximal
+erreichbare
+Warmwassertemperatur
+im
+Wärmepumpenbetrieb, wird bei Erreichen der sogenannten WP
+Maximum-Temperatur die Warmwasserbereitung mit der
+Wärmepumpe
+abgebrochen
+und
+die
+gewünschte
+Warmwassertemperatur über die Flanschheizung nacherwärmt.
+
+HINWEIS
+Nacherwärmung mit Flanschheizung
+Im Anschluss an eine Warmwasserbereitung mit der Wärmepumpe, kann
+bei Anlagen mit Flanschheizung eine Nacherwärmung für höhere
+Temperaturen erfolgen. Die nächste Warmwassererwärmung erfolgt erst
+nach Abfall unter die WP Maximum-Temperatur, damit die
+Grunderwärmung über die Wärmepumpe erfolgen kann.
+
+Bei ausreichend großem Speicher empfiehlt es sich, die
+Warmwasser-Erwärmung bzw. die Nacherwärmung in die Nacht
+zu verlegen, um die oft günstigeren Niedertarifzeiten zu nutzen.
+
+Thermische Desinfektion
+
+Im Menüpunkt „Einstellungen – Warmwasser – Therm.
+Desinfektion“ kann bei bivalenten Anlagen bzw. bei
+Warmwasserspeichern mit eingebauter Flanschheizung eine
+
+D-6
+
+Warmwasserspeicher mit Flanschheizung
+
+Sperrzeiten für die Warmwasserbereitung
+
+Im Menüpunkt „Einstellungen – Warmwasser – WarmwasserSperre“ können neben der Warmwassertemperatur auch
+Sperrzeiten für die Warmwasser-Erwärmung programmiert
+werden. Während dieser Zeit wird keine WarmwasserErwärmung durchgeführt.
+
+7.2
+
+Wärmepumpenbetrieb wird bei Erreichen der sogenannten WP
+Maximum-Temperatur die Warmwasserbereitung abgebrochen.
+
+thermische Desinfektion mit Warmwasser-Temperaturen von bis
+zu 85°C erfolgen. Die thermische Desinfektion kann für jeden
+Wochentag zu einer einstellbaren Startzeit erfolgen.
+
+8.1
+Deutsch
+
+Menüstruktur
+
+8 Menüstruktur
+8.1
+
+Einstellungen
+HINWEIS
+
+Alle Einstellungen für den Benutzer werden im Menüpunkt
+„Einstellungen“ durchgeführt.
+
+Dynamische Menüs
+Im Folgenden wird das komplette Menü beschrieben. Bei der
+Inbetriebnahme werden Regelfunktionen und Menüaufbau an die
+vorhandene Anlage angepasst. Abhängig von diesen Einstellungen
+werden nicht relevante Menüpunkte ausgeblendet.
+Bsp: Einstellungen für die Warmwasserbereitung sind nur möglich, wenn
+in der Vorkonfiguration der Menüpunkt „Warmwasserbereitung“ mit „ja“
+konfiguriert ist.
+
+In der folgenden Tabelle werden neben der Menüstruktur und
+Erläuterungen in der rechten Spalte die entsprechenden
+Einstellbereiche dargestellt, Werte in Fettdruck kennzeichnen
+die Werkseinstellung.
+
+In das Menü Einstellungen gelangt man durch
+ drücken der Taste (MENUE) für ca. 5 Sekunden
+ bestätigen des Menüpunktes Einstellungen mit der ENTERTaste.
+
+Abkürzungen:
+2.WE Zweiter Wärmeerzeuger (z.B. Heizkessel)
+
+Anlagenspezifische Parameter
+
+Einstellbereich
+
+Menü zur Einstellung der Uhrzeit. Eine automatische Umstellung
+von Sommer- und Winterzeit kann gewählt werden.
+
+Internationale
+Anzeige 24h
+
+Einstellebene für die Betriebsarten
+Wahl der Betriebsart
+Eine Änderung ist auch direkt über die Modustaste möglich.
+
+Dauer eines Partybetriebes in Stunden
+Nach Ablauf der eingestellten Zeit erfolgt ein automatischer
+Rücksprung in den Automatikbetrieb
+Dauer eines Urlaubbetriebes in Tagen
+Nach Ablauf der eingestellten Zeit erfolgt ein automatischer
+Rücksprung in den Automatikbetrieb
+
+Kühlen
+Sommer
+Auto
+Party
+Urlaub
+2.WE
+0
+... 4 ...
+72
+0
+... 15 ...
+150
+
+Einstellungen zum 1. Heizkreis
+Einstellung der gewünschten Raumsolltemperatur bei gewählter
+Raumtemperaturregelung
+
+15,0°C
+... 20,0°C ...
+30,0°C
+
+Einstellungen zur Absenkung der Heizungskennlinie 1. Heizkreis
+Einstellung der Zeiten, in denen eine Absenkung für den
+1.Heizkreis erfolgen soll.
+
+00:00
+...
+23:59
+
+Einstellung des Temperaturwertes, um den die Heizungskennlinie
+1. Heizkreis während einer Absenkung abgesenkt werden soll.
+
+0K
+...
+19K
+
+Für jeden Wochentag kann separat ausgewählt werden, ob Zeit1,
+Zeit2, keine Zeit oder beide Zeiten für eine Absenkung aktiv
+werden sollen. Wochentag überschreitende Absenkungen werden
+jeweils bei Tageswechsel aktiviert bzw. deaktiviert.
+
+N
+Z1
+Z2
+J
+
+Einstellungen zur Anhebung der Heizungskennlinie 1. Heizkreis
+Einstellung der Zeiten, in denen eine Anhebung für den
+1.Heizkreis erfolgen soll.
+
+00:00
+...
+23:59
+
+D-7
+
+8.1
+Deutsch
+
+Anlagenspezifische Parameter
+
+Einstellbereich
+
+Einstellung des Temperaturwertes, um den die Heizungskennlinie
+1. Heizkreis während einer Anhebung angehoben werden soll.
+
+0K
+...
+19K
+
+Für jeden Wochentag kann separat ausgewählt werden, ob Zeit1,
+Zeit2, keine Zeit oder beide Zeiten für eine Anhebung aktiv werden
+sollen. Wochentag überschreitende Anhebungen werden jeweils
+bei Tageswechsel aktiviert bzw. deaktiviert.
+
+N
+Z1
+Z2
+J
+
+Einstellungen zum 2./3. Heizkreis
+Parallelverschiebung der eingestellten Heizkurve für den 2./3.
+Heizkreis. Einmaliges Drücken der Pfeiltasten verschiebt die
+Heizkurve um 1°C nach oben (wärmer) bzw. nach unten (kälter).
+
+Balken
+
+Einstellungen zur Absenkung der Heizungskennlinie 2./3.
+Heizkreis
+Einstellung der Zeiten, in denen eine Absenkung für den 2./3.
+Heizkreis erfolgen soll.
+
+00:00
+...
+23:59
+
+Einstellung des Temperaturwertes, um den die Heizungskennlinie
+2./3. Heizkreis während einer Absenkung abgesenkt werden soll.
+
+0K
+...
+19K
+
+Für jeden Wochentag kann separat ausgewählt werden, ob Zeit1,
+Zeit2, keine Zeit oder beide Zeiten für eine Absenkung aktiv
+werden sollen. Wochentag überschreitende Absenkungen werden
+jeweils bei Tageswechsel aktiviert bzw. deaktiviert.
+
+N
+Z1
+Z2
+J
+
+Alle Einstellungen zur Anhebung der Heizungskennlinie 2./3.
+Heizkreis
+Einstellung der Zeiten, in denen eine Anhebung für den 2./3.
+Heizkreis erfolgen soll.
+
+00:00
+...
+23:59
+
+Einstellung des Temperaturwertes, um den die Heizungskennlinie
+2./3. Heizkreis während einer Anhebung angehoben werden soll.
+
+0K
+...
+19K
+
+Für jeden Wochentag kann separat ausgewählt werden, ob Zeit1,
+Zeit2, keine Zeit oder beide Zeiten für eine Anhebung aktiv werden
+sollen. Wochentag überschreitende Anhebungen werden jeweils
+bei Tageswechsel aktiviert bzw. deaktiviert.
+
+N
+Z1
+Z2
+J
+
+Einstellungen zum Kühlbetrieb
+Einstellung der gewünschten Rücklaufsolltemperatur bei
+gewählter dynamischer Kühlung
+
+... 15°C ...
+
+10°C
+
+Einstellung der Raumsolltemperatur bei der stillen Kühlung.
+
+15.0°C
+
+30°C
+Der Istwert wird an der Raumklimastation 1 gemessen.
+
+... 20.0°C ...
+30.0°C
+
+Einstellung zur Warmwasserbereitung
+Einstellung der gewünschten Warmwassertemperatur
+
+30°C
+... 45°C ...
+85°C
+
+Einstellung der Zeitprogramme für Warmwassersperren
+Einstellung der Zeiten, in denen die Warmwasserbereitung
+gesperrt ist.
+
+00:00
+...
+23:59
+
+D-8
+
+8.1
+
+Anlagenspezifische Parameter
+
+Einstellbereich
+
+Für jeden Wochentag kann separat ausgewählt werden, ob Zeit1,
+Zeit2, keine Zeit oder beide Zeiten für eine Absenkung aktiv
+werden sollen. Wochentag überschreitende Absenkungen werden
+jeweils bei Tageswechsel aktiviert bzw. deaktiviert.
+
+Z1
+
+N
+Z2
+J
+
+Eine Thermische Desinfektion führt zu einer einmaligen
+Warmwassererwärmung bis zur gewünschten Temperatur. Der
+Zustand wird selbstständig mit der Erreichen der Temperatur oder
+spätestens nach 4 Stunden beendet.
+Einstellung der Startzeit für die Thermische Desinfektion
+
+00:00
+...
+23:59
+
+Einstellung der gewünschten Warmwassertemperatur, die mit der
+Thermischen Desinfektion erreicht werden soll.
+
+60°C
+... 45°C ...
+85°C
+
+Für jeden Wochentag kann separat ausgewählt werden, ob eine
+Thermische Desinfektion zur eingestellten Startzeit gewünscht
+wird.
+
+N
+
+Mit Einstellung Reset Ja werden die ermittelten maximalen
+Warmwassertemperaturen im WP-Betrieb auf den Wert 65°C
+zurückgesetzt. Der Einstellwert wird selbstständig wieder auf Nein
+gesetzt.
+
+Nein
+
+J
+
+Ja
+
+Einstellung zur Schwimmbadwasserbereitung
+Einstellung der Zeitprogramme für Schwimmbadsperren
+Einstellung der Zeiten, in denen die Schwimmbadbereitung
+gesperrt ist.
+
+00:00
+...
+23:59
+
+Für jeden Wochentag kann separat ausgewählt werden, ob Zeit1,
+Zeit2, keine Zeit oder beide Zeiten für eine Absenkung aktiv
+werden sollen. Wochentag überschreitende Absenkungen werden
+jeweils bei Tageswechsel aktiviert bzw. deaktiviert.
+
+N
+Z1
+Z2
+J
+
+Einstellung von Datum, Jahr, Tag, Monat und Wochentag.
+
+Die Menüführung kann aus den hinterlegten Sprachen gewählt
+werden.
+
+DEUTSCH
+ENGLISH
+FRANCAIS
+ITALIANO
+NEDERLAND
+CESKY
+
+D-9
+
+Deutsch
+
+Menüstruktur
+
+8.2
+Deutsch
+
+8.2
+
+Betriebsdaten
+
+Alle aktuellen Betriebszustände
+„Betriebsdaten“ angezeigt.
+
+werden
+
+im
+
+Menüpunkt
+
+In das Menü Betriebsdaten gelangt man durch
+ drücken der Taste (MENUE) für ca. 5 Sekunden
+
+ auswählen des Menüpunktes Betriebsdaten mit den
+Pfeiltasten und bestätigen mit der ENTER-Taste.
+Folgende Daten können im Menü „Betriebsdaten“ je nach
+Anlagenkonfiguration abgefragt werden:
+
+Anzeige von Fühler und Anlagewerten
+
+Anzeige
+
+Die Außentemperatur wird zur Berechnung der
+Rücklaufsolltemperatur, für die Frostschutzfunktionen und für die
+Abtauung verwendet.
+
+immer
+
+Anzeige der berechneten Rücklaufsolltemperatur für den
+1.Heizkreis.
+
+nicht bei rein
+stiller Kühlung mit
+reversibler WP
+
+Anzeige der am Fühler gemessenen Rücklauftemperatur 1.
+Heizkreis. Diese Temperatur ist die Regelgröße für den 1.
+Heizkreis.
+
+immer
+
+Anzeige der am Fühler gemessenen Vorlauftemperatur. Diese
+Temperatur wird für die Frostschutzfunktionen und zur
+Absicherung der Abtauung verwendet.
+
+Luft-WP oder
+Fühler
+angeschlossen
+
+Anzeige der berechneten Solltemperatur für den 2. Heizkreis.
+
+2. Heizkreis
+
+Anzeige der minimal möglichen Temperatur bei der stillen
+Kühlung, aus der Berechnung von Taupunkt plus
+Taupunktabstand.
+
+Kühlbetrieb
+
+Heizbetrieb
+rein stille Kühlung
+reversible WP
+oder 2. HK
+Anzeige der am Fühler gemessenen Temperatur 2. Heizkreis.
+
+2. HK oder
+
+Diese Temperatur ist unter anderem die Regelgröße für den 2.
+Heizkreis.
+
+Kühlbetrieb bei
+rein stiller
+Kühlung mit
+reversibler WP
+
+Anzeige der berechneten Solltemperatur für den 3. Heizkreis.
+
+3. Heizkreis
+
+Anzeige der am Fühler gemessenen Temperatur für den 3.
+Heizkreis. Diese Temperatur ist die Regelgröße für den 3.
+Heizkreis.
+
+3. Heizkreis
+
+Heizbetrieb
+
+Gibt an, ob eine Heizanforderung vorliegt. Auch wenn eine
+Anforderung vorliegt, kann es sein, dass die Wärmepumpe nicht
+läuft (z.B. Sperrzeit Energieversorgungsunternehmen EVU).
+
+Heizbetrieb
+mind. 1 Heizkreis
+
+Eine laufende Spülzeit wird durch Heizung Spülen angezeigt.
+Eine Sperre der WP bei ausreichend hohen Temperaturen im
+Speicher wird durch Bivalent-Regenerativ angezeigt.
+Gibt an, welche Wärmeerzeuger für die Heizanforderung
+eingesetzt werden dürfen.
+
+Heizbetrieb
+
+1: max. 1 Verdichter, 2: max. 2 Verdichter, 3: max. 2 Verdichter
+und ein 2. Wärmeerzeuger
+Fühler zur Bestimmung des Abtauendes bei der
+Heißgasabtauung.
+
+Luft-WP mit
+Heißgasabtauung
+
+Anzeige der gemessenen Temperatur im Speicher bei BivalentRegenerativen Anlagen
+
+BivalentRegenerativ
+
+Anzeige der gemessenen Rücklauftemperatur während des
+Kühlbetriebes, gemessen am Eingang zum Wärmetauscher
+
+Kühlfunktion
+passiv
+
+Anzeige der gemessenen Vorlauftemperatur während des
+Kühlbetriebes, gemessen am Ausgang des Wärmetauschers
+
+Kühlfunktion
+passiv
+
+Kühlbetrieb
+
+D-10
+
+8.2
+
+Anzeige von Fühler und Anlagewerten
+Anzeige der gemessenen Temperatur am Fühler Frostschutz
+Kälte.
+
+Anzeige
+WP reversibel
+Kühlbetrieb
+
+Diese Temperatur wird zur Absicherung der Einsatzgrenzen im
+Kühlbetrieb verwendet.
+Anzeige der aktuellen Raumsolltemperatur bei der stillen Kühlung.
+
+Kühlfunktion
+Stille Kühlung
+Kühlbetrieb
+
+Anzeige der gemessenen Raumtemperatur, in dem sich die
+Raumklimastation 1 befindet.
+Diese Temperatur ist die Regelgröße für die stille Kühlung.
+
+Kühlfunktion
+Stille Kühlung
+oder
+Raumregelung
+
+Anzeige der gemessenen Raumfeuchte, in dem sich die
+Raumklimastation 1 befindet. Dieser Wert wird zur Berechnung
+des Taupunktes bei stiller Kühlung verwendet.
+Anzeige der gemessenen Raumtemperatur, in dem sich die
+Raumklimastation 2 befindet.
+Dieser Wert wird zur Berechnung des Taupunktess bei stiller
+Kühlung verwendet.
+Anzeige der aktuellen Raumfeuchte, in dem sich die RaumklimaStation 2 befindet. Dieser Wert wird zur Berechnung des
+Taupunkts bei stiller Kühlung verwendet.
+Gibt an, ob eine Kühlanforderung vorliegt.
+
+Kühlfunktion
+Stille Kühlung
+Kühlfunktion
+Stille Kühlung
+2 Raumstationen
+Kühlfunktion
+Stille Kühlung
+2 Raumstationen
+Kühlfunktion
+Kühlbetrieb
+
+Anzeige der aktuellen Warmwassersolltemperatur.
+
+Warmwasser
+Fühler
+
+Anzeige der gemessenen Warmwassertemperatur. Diese
+Temperatur ist Regelgröße für die Warmwasserbereitung.
+
+Warmwasser
+
+Gibt an, ob eine Warmwasseranforderung vorliegt. Auch wenn
+eine Anforderung vorliegt, kann es sein, dass die Wärmepumpe
+nicht läuft (z.B. Sperrzeit Energieversorgungsunternehmen EVU).
+Eine Sperre der WP bei ausreichend hohen Temperaturen im
+Speicher wird durch Bivalent-Regenerativ angezeigt.
+
+Warmwasser
+
+Gibt an, ob eine Schwimmbadanforderung vorliegt. Auch wenn
+eine Anforderung vorliegt, kann es sein, dass die Wärmepumpe
+nicht läuft (z.B. Sperrzeit Energieversorgungsunternehmen EVU).
+Eine Sperre der WP bei ausreichend hohen Temperaturen im
+Speicher wird durch Bivalent-Regenerativ angezeigt.
+
+Schwimmbad
+
+Fühler
+
+Anzeige der gemessenen Temperatur am Ausgang der
+SW o. WW WP
+Wärmequelle bzw. am Kältekreis der WP. Diese Temperatur dient mit integr. Regler
+zur Absicherung der unteren Einsatzgrenze.
+Anzeige des über den Codierwiderstand erkannten
+Wärmepumpen-Typs.
+
+immer
+
+Anzeige der auf dem Heizungsregler vorhandenen
+Softwareversion einschließlich Boot und Bios Version, sowie der
+gültigen Netzwerkadresse.
+
+immer
+
+Anzeige der auf dem Kühlregler vorhandenen Softwareversion
+einschließlich Boot und Bios Version, sowie der gültigen
+Netzwerkadresse.
+
+Kühlfunktion
+
+Anzeige, ob ein Kühlregler im Netzwerk vorhanden ist (Regler
+Kühlen) und ob das Netzwerk korrekt arbeitet (Netzwerk o.K.).
+
+Kühlfunktion
+
+HINWEIS
+Heizungsanforderung
+Liegt die „Rücklaufsolltemperatur“ abzüglich der „Hysterese
+Rücklauftemperatur“
+über
+der
+aktuell
+gemessenen
+„Rücklauftemperatur“, so liegt eine Heizungsanforderung an.
+
+D-11
+
+Deutsch
+
+Menüstruktur
+
+8.3
+Deutsch
+
+8.3
+
+Historie
+
+Im Menü „Historie“ können die Laufzeiten von Verdichter(n),
+Umwälzpumpen und weiterer Komponenten der WärmepumpenHeizungsanlage abgefragt werden.
+
+In das Menü Historie gelangt man durch
+
+ auswählen des Menüpunktes Historie mit den Pfeiltasten
+und bestätigen mit der ENTER-Taste.
+Folgende Werte stehen je nach Anlagenkonfiguration zur
+Verfügung:
+
+ drücken der Taste (MENUE) für ca. 5 Sekunden
+
+Anzeige von Laufzeiten und gespeicherten Daten
+
+Anzeige
+
+Laufzeit, die Verdichter 1 insgesamt gelaufen ist.
+
+immer
+
+Laufzeit, die Verdichter 2 insgesamt gelaufen ist.
+
+2 Verdichter
+
+Laufzeit, die der 2. Wärmeerzeuger insgesamt gelaufen ist.
+
+Bivalent oder
+Monoenergetisch
+
+Laufzeit, die die Soleumwälzpumpe oder die Brunnenpumpe
+insgesamt gelaufen ist. Die Laufzeit ist aufgrund von
+Pumpenvorlauf und Pumpennachlauf größer als die Summe der
+Verdichterlaufzeiten.
+
+SW o. WW WP
+
+Laufzeit, die der Ventilator insgesamt gelaufen ist. Die Laufzeit ist
+aufgrund von Abtauvorgängen (während der Abtauung ist der
+Ventilator ausgeschaltet) kleiner als die Summe der
+Verdichterlaufzeiten.
+
+LW WP
+
+Laufzeit, die die Heizungsumwälzpumpe insgesamt gelaufen ist.
+
+immer
+
+Laufzeit, die der Verdichter im Kühlbetrieb gelaufen ist.
+
+WP reversibel
+
+Laufzeit, die die Warmwasserumwälzpumpe insgesamt gelaufen
+ist.
+
+Warmwasser
+
+Laufzeit, die die Schwimmbad-Umwälzpumpe insgesamt gelaufen
+ist.
+
+Schwimmbad
+
+Laufzeit, die die Flanschheizung für die Warmwasserbereitung
+zugeschaltet wurde.
+
+Warmwasser
+Fühler
+Tauchheizkörper
+
+D-12
+
+Anzeige der zuletzt aufgetretenen Störung mit Datum, Uhrzeit und
+Ursache.
+
+immer
+
+Anzeige der vorletzten Störung mit Datum, Uhrzeit und Ursache.
+
+immer
+
+Anzeige von Start und Ende des zuletzt, vollständig abgelaufenen
+Programms zum Funktionsheizen.
+
+immer
+
+Anzeige von Start und Ende des zuletzt, vollständig abgelaufenen
+Programms zum Belegreifheizen.
+
+immer
+
+9.1
+Deutsch
+
+Displayanzeigen
+
+9 Displayanzeigen
+Der aktuelle Betriebsstatus der Wärmepumpenanlage lässt sich
+direkt am LC-Display ablesen.
+
+9.1
+
+Normale Betriebszustände
+
+Es werden normale Betriebszustände und solche die durch
+Forderungen des Energieversorgungsunternehmens (EVU) oder
+durch Sicherheitsfunktionen der Wärmepumpe bedingt sind,
+
+angezeigt.
+Nur
+Anzeigen
+zur
+entsprechenden
+Anlagenkonfiguration und WP-Typ erscheinen am Display.
+
+Wärmepumpe läuft nicht, weil keine Wärmeanforderung vorliegt.
+Wärmepumpe läuft im Heizbetrieb.
+Wärmepumpe läuft mit aktiver Kühlung.
+Wärmepumpe läuft für die Warmwasserbereitung und erwärmt den Warmwasserspeicher.
+Wärmepumpe läuft und erwärmt das Schwimmbadwasser.
+Wärmepumpe und 2. Wärmeerzeuger laufen im Heizbetrieb.
+Wärmepumpe und 2. Wärmeerzeuger laufen und erwärmen das Schwimmbadwasser.
+Wärmepumpe und 2. Wärmeerzeuger laufen im Betrieb Warmwasser-Erwärmung und erwärmen
+den Warmwasserspeicher.
+Die Wärmepumpe startet nach Ablauf der Mindeststandzeit, um dann eine anstehende
+Wärmeanforderung zu erfüllen. Die Mindeststandzeit schützt die Wärmepumpe und kann bis zu 5
+Minuten andauern.
+Die Wärmepumpe startet nach Ablauf der Schaltspielsperre, um dann eine anstehende
+Wärmeanforderung zu erfüllen. Die Schaltspielsperre ist eine Forderung des
+Energieversorgungsunternehmens und kann bis zu 20 Minuten andauern. Maximal 3
+Einschaltungen pro Stunde sind zulässig.
+Die Wärmepumpe startet nach Ablauf der Netzeinschaltbelastung, um dann eine anstehende
+Wärmeanforderung zu erfüllen. Die Netzeinschaltbelastung ist eine Forderung des
+Energieversorgungsunternehmens nach Spannungswiederkehr oder nach EVU-Sperre und kann
+bis zu 200 Sekunden andauern.
+Die Wärmepumpe startet nach Ablauf der EVU – Sperrzeit. Die EVU – Sperre wird durch das
+Energieversorgungsunternehmen vorgegeben und dauert je nach
+Energieversorgungsunternehmen bis zu zwei Stunden. Die Aktivierung bzw. Deaktivierung erfolgt
+durch das Energieversorgungsunternehmen.
+Die Wärmepumpe wurde durch ein externes Sperrsignal am Eingang ID4 abgeschalten.
+Die Wärmepumpe startet nach dem Primärpumpenvorlauf, der bis zu 3 Minuten andauern kann.
+(Sicherheitsfunktion).
+Die Wärmepumpe wurde durch Erreichen der Niederdruckgrenze ausgeschaltet. Die
+Wärmepumpe schaltet sich automatisch wieder ein. Der Zweite Wärmeerzeuger (2.WE)
+übernimmt, bis die Wärmepumpe sich automatisch wieder einschaltet, die Wärmeversorgung.
+Die Wärmepumpe wurde durch Erreichen der Niederdruckgrenze ausgeschaltet. Die
+Wärmepumpe schaltet sich automatisch wieder ein. Der Zweite Wärmeerzeuger (2.WE)
+übernimmt, bis die Wärmepumpe sich automatisch wieder einschaltet, die Wärmeversorgung.
+Die Wärmepumpe wurde durch Erreichen der unteren Einsatzgrenze ausgeschaltet. Die
+Wärmepumpe schaltet sich automatisch wieder ein, sobald die Wärmequellentemperatur wieder
+ausreichend hoch ist (Sicherheitsfunktion).
+Die Wärmepumpe wurde durch Erreichen der Hochdruckgrenze ausgeschaltet und schaltet sich
+automatisch wieder ein (Hochdrucksicherungsprogramm).
+Wärmepumpe kann aufgrund der Temperatureinsatzgrenze nicht anlaufen. Die
+Außenlufttemperatur ist niedriger als –15 °C bzw. –20 °C oder höher als 35 °C
+(Sicherheitsfunktion). Oder die Wärmepumpe wurde bei Einstellung "Bivalent-Alternativ"
+gesperrt, weil die Außentemperatur niedriger als die Grenztemperatur ist.
+Wärmepumpe ist abgeschaltet, da Betriebsart 2. Wärmeerzeuger (2. WE) ausgewählt wurde. Die
+Wärmeerzeugung wird über den 2. Wärmeerzeuger bereitgestellt.
+Bevor die Abtauung des Verdampfers gestartet wird, erfolgt eine Durchflussüberwachung des
+Heizungswassers. Gilt nur für Luft/Wasser-Wärmepumpen. Vorgang dauert maximal 4 Minuten.
+Die Wärmepumpe taut den Verdampfer ab. Vorgang dauert maximal 8 Minuten.
+
+D-13
+
+9.1
+Deutsch
+
+Die maximale Rücklauftemperatur wurde überschritten. Nach dem Absinken der Temperatur läuft
+die WP wieder von alleine an.
+Beim Umschalten in die Betriebsart Kühlung und zurück wird eine Verzögerungszeit von 5
+Minuten aktiviert. Während dieser Zeit bleibt die Wärmepumpe aus.
+Der Kälteerzeuger kann trotz eines anstehenden Bedarfes nicht kühlen, weil der Frostschutz
+aktiviert wurde. Dieser Zustand wird selbstständig beendet.
+Der Kälteerzeuger kann trotz eines anstehenden Bedarfes nicht kühlen, weil die momentane
+Vorlauftemperatur unterhalb der Einsatzgrenze liegt. Dieser Zustand wird selbstständig beendet.
+Der Kälteerzeuger kann trotz eines anstehenden Bedarfes nicht kühlen, weil der Taupunktwächter
+aktiv wurde (Externer Eingang). Dieser Zustand wird selbstständig beendet.
+Der Kälteerzeuger kann trotz eines anstehenden Bedarfes nicht kühlen, weil der aus den
+Fühlerwerten der Raumklimastationen berechnete Taupunkt unterschritten wurde. Dieser
+Zustand wird selbstständig beendet.
+Es wird passiv gekühlt, für die Wärmepumpe liegt keine Anforderung vor.
+
+D-14
+
+9.2
+
+9.2
+
+Störmeldungen
+
+Störmeldungen werden im Display grundsätzlich in drei
+Kategorien unterschieden:
+ Wärmepumpen Störung
+ Anlagen Störung und
+ Fühlerfehler
+
+Der Kundendienst ist nur zu benachrichtigen, wenn eine
+Wärmepumpen Störung (WP Störung) vorliegt. Hierzu ist der in
+den Betriebsdaten angezeigte Softwarstand und die
+Fehlermeldung zu
+notieren. Nach der Behebung der
+Fehlerursache muss die Störung durch Drücken der Esc-Taste
+quittiert werden.
+Folgende Meldungen können auf dem Display erscheinen.
+
+Eine Wärmepumpen Störung deutet auf einen Defekt in der Wärmepumpe hin. Der
+Wärmepumpen Kundendienst ist zu informieren. Die Angabe der Störung (Displayanzeige),
+die Wärmepumpenbezeichnung (Typschild) und der Softwarestand des Wärmepumpenmanagers
+(Betriebsdaten) sind für eine schnelle und präzise Fehlerdiagnose erforderlich. Folgende
+Wärmepumpen Störungen können je nach Anlagentyp auf dem Display erscheinen:
+ Niederdruck
+ Heißgasthermostat
+ Frostschutz
+ Temp. Differenz
+ Motorsch. Verdichter
+Eine Anlagen Störung deutet auf einen Defekt oder eine Falscheinstellung in der
+Wärmepumpenanlage hin. Der örtliche Installateur ist zu informieren. Die Angabe der Störung,
+die Wärmepumpenbezeichnung und der Softwarestand des Reglers sind für eine schnelle und
+präzise Fehlerdiagnose erforderlich. Folgende Anlagen Störungen können je nach Anlagentyp auf
+dem Display erscheinen:
+ Motorschutz Primär
+ Durchfluss Brunnen
+ Hochdruck
+Entsprechend einer Anlagen Störung kann ein Bruch oder Kurzschluss eines Fühlers vorliegen.
+Der örtliche Installateur ist zu informieren. Die Angabe der Störung, die
+Wärmepumpenbezeichnung und der Softwarestand des Reglers sind für eine schnelle und
+präzise Fehlerdiagnose erforderlich. Folgende Fühler können je nach Anlagentyp defekt sein:
+ Rücklauffühler
+ Eingefrierschutzfühler
+ Warmwasserfühler
+ Frostschutzfühler
+ 2./3. Heizkreis Fühler
+ Außenfühler
+
+HINWEIS
+Anlagenstörung
+Bei monoenergetischen Anlagen wird bei einer Wärmepumpen- oder
+Anlagenstörung die minimale Rücklaufsolltemperatur gesetzt
+(Frostschutz gewährleistet). Bei manueller Umschaltung auf den
+Betriebsmodus 2. Wärmeerzeuger erfolgt die Beheizung des Gebäudes
+ausschließlich über den Tauchheizkörper.
+
+D-15
+
+Deutsch
+
+Displayanzeigen
+
+Table of Contents
+1 General Information ........................................................................................................................................E-2
+2 Heat Pump Manager........................................................................................................................................E-2
+English
+
+3 Quick Reference Instructions ........................................................................................................................E-3
+3.1 Selection of the Operating Mode ...................................................................................................................................................E-3
+3.2 Changing the Settings ...................................................................................................................................................................E-3
+3.3 Settings and Operating Data .........................................................................................................................................................E-3
+
+4 Operation .........................................................................................................................................................E-4
+5 Operating Modes.............................................................................................................................................E-5
+6 Adjustment of Heating Operation..................................................................................................................E-5
+7 DHW Heating ...................................................................................................................................................E-6
+7.1 Shut-Off times for DHW Preparation .............................................................................................................................................E-6
+7.2 Thermal Disinfection ......................................................................................................................................................................E-6
+
+8 Menu Structure................................................................................................................................................E-7
+8.1 Settings..........................................................................................................................................................................................E-7
+8.2 Operating Data ............................................................................................................................................................................E-10
+8.3 History..........................................................................................................................................................................................E-12
+
+9 Displays .........................................................................................................................................................E-13
+9.1 Normal Operating Statuses .........................................................................................................................................................E-13
+9.2 Fault Messages ...........................................................................................................................................................................E-14
+
+E-1
+
+2
+
+1 General Information
+recycling and disposal of materials and components should be
+observed in accordance with the applicable standards.
+
+Regulations and Safety Information!
+ Any adjustments to the settings within the device may only
+be carried out by an authorised technician.
+ The heat pump manager should only be operated in dry
+rooms with temperatures ranging between 0 °C and 35 °C.
+Ensure that no condensation forms on the device.
+ To ensure that the antifreeze function of the heat pump
+works properly, the heat pump manager must remain
+connected to the power supply and the flow must be
+maintained through the heat pump at all times.
+
+2 Heat Pump Manager
+The heat pump manager is essential for operation of air-to-water,
+brine-to-water and water-to-water heat pumps. It regulates a
+bivalent, monovalent or mono energy heating system and
+monitors the safety components in the refrigerating circuit. The
+heat pump manager is either installed in the heat pump casing or
+is delivered with the heat pump as a wall-mounted controller. It
+carries out regulation of both the heating system (radiators and
+circulation pump) and the heat source system.
+
+Overview of functions
+ Convenient 6-button operation
+ Large and clear illuminated LC display with indicators for
+operating status and service information
+ Conforms with utility company requirements
+ Dynamic menu navigation, customised for the configured
+heat pump system
+ Remote control interface with identical menu navigation
+ Return temperature-controlled regulation of heating
+operation based on external temperature, adjustable fixedsetpoint or room temperature
+ Control of up to 3 heating circuits
+ Priority switching
+– Cooling first
+– DHW preparation first
+– Heating first
+– Swimming pool
+
+ Control of a 2nd heat generator
+(oil or gas boiler, or immersion heater)
+ Control of a mixer for a 2nd heat generator (oil, gas, solid
+fuel boiler, or regenerative heat source)
+ Special program for a 2nd heat generator to ensure
+minimum runtimes (oil boiler) or minimum heating times
+(main cylinder)
+ Control of a flange heater for targeted reheating of domestic
+hot water with adjustable time programs, and for thermal
+disinfection
+ Optional control of up to 5 circulating pumps
+ Defrost management system to minimise the energy
+required for defrosting using variable, self-adjusting
+defrosting cycle times
+ Compressor management system to ensure balanced
+loading of the compressors for heat pumps with two
+compressors
+ Operating hours counter for compressors, circulating
+pumps, 2nd heat generator and flange heater
+ Keyboard block, child lock
+ Alarm memory with time and date
+ Interface for communication via PC with optional display of
+heat pump parameters
+ Automatic program for targeted heat drying of screed floors
+and saving the start and finish times
+
+E-2
+
+English
+
+For installation, operation and maintenance refer to the
+installation and operating instructions. This device should only be
+installed and repaired by a competent technician. Poorly carried
+out repairs can endanger the safety of the user. According to
+current regulations, the installation and operating instructions
+must always be available and should be handed to the technician
+working on the device for his/her information. Therefore, we
+request that these installation and operating instructions be
+passed on to the new tenant or owner when there is a change in
+occupancy. Do not connect the device if it is visibly damaged. In
+this event, ask the supplier for advice. Ensure that only original
+spare parts are used to prevent consequential damage. All
+environmentally-relevant requirements regarding the recovery,
+
+3
+
+3 Quick Reference Instructions
+3.1
+
+Selection of the Operating Mode
+
+English
+
+Select the desired operating mode by repeatedly pressing the modus button (text message). The operating mode will change 10
+seconds after altering the setting (symbol changes on the display).
+Cooling
+
+The system operates in cooling operation.
+
+Summer
+
+Domestic hot water heating and swimming pool water heating only. Antifreeze (frost protection) is ensured.
+
+Auto
+
+Programmed raising and lowering times are automatically activated.
+
+Vacation
+
+Temperature reduction and domestic hot water block for an adjustable time period.
+
+Party
+
+A programmed lowering of the heating characteristic curves is overridden.
+
+2nd heat generator
+
+Heat pump is blocked. Heat is generated using the 2nd heat generator.
+
+3.2
+
+Changing the Settings
+
+ Hold MENUE button depressed for several seconds
+ Select the desired menu item with the arrow buttons (⇑ and
+⇓)
+
+ Confirm with the ENTER button (↵) until cursor jumps to the
+setting
+
+ Confirm by pressing the ENTER button (↵)
+
+ Change the setting to the desired value with the arrow
+buttons (⇑ and ⇓)
+
+ Select the desired submenu item with the arrow buttons (⇑
+and ⇓)
+
+ Confirm new value with the ENTER button (↵) or revoke with
+the ESC button
+
+3.3
+
+Settings and Operating Data
+
+Menu for setting system-specific parameters (see Chap. 8 on p.
+7). Dynamic menus hide non-essential settings.
+ Time
+
+Sets the time and activates an automatic
+summer/winter changeover.
+
+ Operation
+
+Various operating mode settings available
+(see “Changing the Settings” on p. 3)
+
+DHW heating (see Chap. 7 on p. 6)
+In addition to the hot water temperature, a shut-off-time for the
+DHW heating can be set in the menu item “Settings – Domestic
+hot water”. This can be used to switch DHW preparation e.g. to
+the night hours. There is also the option of time-controlled
+reheating of domestic hot water using a flange heater.
+
+Operating data menu (see Chap. 8.2 on p. 10)
+ Heating circuit 1 Settings for heating circuit 1
+
+Display of measured sensor values
+
+ Heating circuit 2 Settings for heating circuit 2
+
+History menu (see Chap. 8.3 on p. 12)
+
+ Heating circuit 3 Settings for heating circuit 3
+ Cooling
+
+Settings for cooling operation
+
+ DHW
+
+Settings for DHW preparation
+
+ Swimming pool
+
+Settings for swimming pool heating
+
+ Date
+
+Sets the date
+
+ Language
+
+(required for leap years only)
+Sets the language desired
+for menu navigation
+
+Display of runtimes and stored data (e.g. faults)
+
+Displays (see Chap. 9 on p. 13)
+ Display of the current operating status of the heat pump
+system
+ Fault messages: (ESC button flashes)
+- HP fault
+
+Indication of a fault in the heat pump.
+Inform your after-sales service.
+
+- Plant fault
+
+Indication of a fault or an incorrect
+setting in the system. Inform your local
+technician.
+
+- Short-circ.
+or break
+
+This can be caused by a breakage or a
+sensor which is short circuiting. Inform
+your local technician.
+
+Heating characteristic curves (see Chap. 6 on p. 5)
+The heating characteristic curve can be adjusted to individual
+temperature requirements using the Warmer/colder buttons on
+the main display. Increase or reduce the temperature with the ⇑ /
+⇓ buttons. For heating circuit 2/3, make this setting in the menu
+“Heating circuit 2/ Heating circuit 3”.
+
+E-3
+
+4
+
+4 Operation
+ The heat pump manager is operated using 6 pushbuttons:
+Esc, Modus, Menue, ⇓, ⇑, ↵. Different functions are assigned
+to these buttons according to the current display (Standard
+or Menu).
+
+ 6 different operating modes can be selected:
+Cooling, Summer, Auto, Party, Vacation, 2nd heat
+generator.
+
+ FKDUDFWHUGLVSOD\
+ZLWKEDFNOLJKWLQJ
+
+2SHUDWLQJPRGH
+V\PEROV
+
++3VWDWXVGLVSOD\
+OLQHV
+Fig. 4.1:
+
+English
+
+ The menu consists of 3 main levels:
+Settings, Operating data, History
+(see Chap. 6 on p. 5)
+
+ The operating status of the heat pump and the heating
+system is indicated in plain text on a 4 x 20 character LC
+display (see Chap. 9 on p. 13).
+
+&RQWURONH\V
+
++HDWLQJZDUPHUFROGHU
+3URJUHVVEDUOLQH
+
+Standard LC display - main display with operator buttons
+
+NOTE
+
+NOTE
+
+Contrast:
+The display can be adjusted for contrast. Do this by depressing the
+buttons (MENUE) and (↵) at the same time until adjustment process has
+been completed.
+Increase the contrast by simultaneously pressing the button (×). Reduce
+the contrast by pressing the button (Ø).
+
+Button
+Esc
+
+Keyboard block, child lock!
+To prevent unintentional adjustment of the heat pump manager, press the
+button (Esc) for approx. 5 seconds until KEY BLOCK ACTIVE appears on
+the display. Cancel the keyboard block using the same procedure.
+
+Standard display (Fig. 4.1 on p. 4)
+
+Change of setting (Chap. 8 on p. 7)
+
+ Activates or deactivates the keyboard block
+
+ Exits the menu and returns to the main display
+
+ Acknowledges a fault
+
+ Returns from a submenu
+ Exits a setting without saving changes
+
+Modus
+
+ Selects the operating mode (see Chap. 5 on p. 5)
+
+No action
+
+Menue
+
+ Jumps to menu
+
+No action
+
+⇓
+
+ Shifts the heating curve downwards (colder)
+
+ Scrolls downwards between menu items on one level
+
+⇑
+
+ Shifts the heating curve upwards (warmer)
+
+ Scrolls upwards between menu items on one level
+
+ Changes a setting in a downward direction
+ Changes a setting in an upwards direction
+
+↵
+
+No action
+
+ Selects a setting in the corresponding menu item
+ Exits a setting and saves changes
+ Jumps to a submenu
+
+Tab. 4.1: Operator button functions
+
+E-4
+
+5
+
+5 Operating Modes
+
+English
+
+6 different operating modes can be selected using the button
+(Modus). There is a time delay between switching modes. The
+operating mode can be changed each time the button is pressed
+in the order shown below.
+
+NOTE
+Heat pump operation block
+The heat pump is blocked in the 2nd heat generator operating mode.
+Heating operation and DHW preparation in mono energy systems is
+carried out using electric heating elements. In the case of bivalent
+systems, the 2nd heat generator is used.
+
+COOLING
+Selectable only when the
+cooling controller is
+connected
+(see Installation and
+Start-up)
+
+The system operates in cooling operation. The individual control functions are active. This
+operating mode can only be activated if a cooling controller is connected to the heat pump
+manager and the cooling function has been enabled in the preconfiguration.
+
+SUMMER
+
+Only domestic hot water and swimming pool water are heated up in the SUMMER operating
+mode. Space heating is not activated. Antifreeze (frost protection) is ensured.
+
+AUTO
+
+The heat pump operates in automatic operation. Programmed lowering times, raising times and
+shut-off-times for heating and DHW heating are activated automatically. DHW heating, heating
+and swimming pool heating are activated according to priority. The heat pump and the 2nd heat
+generator are switched on or off as required.
+
+VACATION
+(lower operation)
+
+A lowering of the heating characteristic curves and a hot water block are activated in the
+VACATION operating mode. Both functions are independent of any relevant timings, but the
+lower values set for these functions still apply. The duration of the VACATION operating mode
+can be set in the menu “1 Settings – Operation – Vacation mode”. After this time period has
+elapsed, the system switches automatically back to automatic operation again.
+
+PARTY
+(daytime operation)
+
+A programmed lowering of the heating characteristic curves is overridden in the PARTY operating
+mode. The duration of the PARTY operating mode can be set in the menu “1 Settings –
+Operation – Party mode”. After this time period has elapsed, the system switches automatically
+back to automatic operation again.
+
+2nd heat generator
+(HG2)
+
+The heat pump is switched off in this operating mode and the entire heat supply is provided by
+the 2nd heat generator (HG2). This is the immersion heater in mono energy systems. In bivalent
+systems it is the oil or gas heating. Time programs and heating curve settings remain active.
+
+6 Adjustment of Heating Operation
+During start-up, the heating characteristic curve is adjusted to
+suit the building and local conditions. This heating characteristic
+curve can be adjusted to individual temperature requirements
+using the Warmer/colder arrow buttons on the main display.
+Increase the temperature with the ⇑ button. The indicator bar in
+the last line will move to the right.
+Decrease the temperature with the ⇓ button. The indicator bar in
+the last line will move to the left.
+For heating circuits 2/3, make this setting in the “Heating circuit
+2/ 3” menu.
+The set heating characteristic curves can be lowered or raised on
+a time-controlled basis. For example, in poorly insulated
+buildings the heating characteristic curve can be lowered, or
+raised before the shut-off time to prevent significant cooling of
+the heating surfaces.
+If the raising and lowering operations overlap each other, the
+raising operation has priority.
+
+E-5
+
+NOTE
+Energy-Efficient Operation
+For energy-efficient operation of the heat pump heating system, the
+temperature level to be generated by the heat pump should be as low as
+possible.
+In well-insulated buildings, constant heating operation without lowering
+times will normally result in lower energy costs. This is because power
+peaks with high flow temperatures are avoided and the same degree of
+comfort is attained at lower temperatures.
+Shut-off times can be compensated for by a temperature rise that begins
+1 hour before the shut-off time takes effect.
+
+7.2
+
+7 DHW Heating
+
+Hot water temperature - HP maximum
+To attain the highest possible heat pump ratio during DHW
+preparation, the controller automatically calculates the maximum
+possible hot water temperature in heat pump operation based on
+the current heat source temperature. The lower the heat source
+temperature (e.g. external temperature, brine temperature), the
+higher the attainable hot water temperature.
+
+Hot water cylinder without flange heater
+If the hot water set temperature exceeds the maximum attainable
+hot water temperature in heat pump operation, DHW preparation
+
+7.1
+
+Hot water cylinder with flange heater
+If the hot water set temperature exceeds the maximum attainable
+hot water temperature in heat pump operation, DHW preparation
+with the heat pump is terminated once the so-called HP
+maximum temperature is reached, and the desired hot water
+temperature is attained by reheating using the flange heater.
+
+NOTE
+Reheating with flange heater
+After DHW preparation with the heat pump, the water can be further
+heated to higher temperatures if the system is provided with a flange
+heater. DHW heating does not take place again until the HP maximum
+temperature is undershot. This ensures that basic heating can be carried
+out by the heat pump.
+
+Shut-Off times for DHW Preparation
+
+In addition to the hot water temperature, shut-off-times for DHW
+heating can also be programmed in the menu item “Settings –
+Domestic hot water – Hot water block“. No DHW heating is
+carried out during this period.
+
+7.2
+
+is terminated once the so-called HP maximum temperature is
+reached.
+
+If a sufficiently large cylinder is available, we recommend
+carrying out DHW heating or reheating during the night-time
+hours. This means that the more favourable low tariff periods
+normally available can be utilized.
+
+Thermal Disinfection
+
+In the menu item “Settings – Domestic hot water – Therm.
+Desinfection”, it is possible to carry out a thermal disinfection
+with hot water temperatures of up to 85 °C in bivalent systems or
+
+systems with hot water cylinders and integral flange heaters. The
+thermal disinfection can be carried out for each day of the week.
+The start time is selectable.
+
+E-6
+
+English
+
+The heat pump manager automatically calculates the maximum
+possible hot water temperature in heat pump operation. The
+desired hot water temperature can be set in the menu “Settings
+– Domestic hot water – Hot water set temp”.
+
+8
+
+8 Menu Structure
+8.1
+
+Settings
+
+English
+
+All user settings are made in the “Settings” menu item.
+The following table shows not only the menu structure and
+explanations in the right-hand column, but also the
+corresponding setting ranges. Values in bold print indicate the
+factory settings.
+
+You can access the settings menu by:
+ Pressing the button (MENUE) for approx. 5 seconds
+ Confirming the settings menu item with the ENTER button.
+
+NOTE
+Dynamic menus
+The following contains a description of the complete menu. During startup, the regulatory functions and the menu structure are adjusted to the
+specific system. Non-relevant menu items are then hidden according to
+these settings.
+Example: Settings for DHW preparation can only be made if the “DHW
+preparation” menu item is configured with “Yes” in the preconfiguration.
+
+Abbreviations:
+HG2 = 2nd heat generator (e.g. boiler)
+
+System-specific parameters
+
+Setting range
+
+Menu for setting the time. An automatic changeover from daylight International 24 h
+saving time (summer) to winter time can be selected.
+display
+Level for setting operating modes
+Selects the operating mode
+It is also possible to make changes directly using the modus
+button.
+
+Duration of party mode in hours
+After the set period has elapsed, the system returns automatically
+back to automatic operation again.
+Duration of vacation mode in days
+After the set period has elapsed, the system returns automatically
+back to automatic operation again.
+
+Cooling
+Summer
+Auto
+Party
+Vacation
+HG2
+0
+... 4 ...
+72
+0
+... 15 ...
+150
+
+Settings for heating circuit 1
+Sets the desired room set temperature when room temperature
+regulation is selected
+
+15.0 °C
+... 20.0 °C ...
+30.0 °C
+
+Settings to lower the heating characteristic curve of heating
+circuit 1
+Sets the time during which the temperature in heating circuit 1 is to
+be lowered
+
+00:00
+...
+23:59
+
+Sets the temperature value by which the heating characteristic
+curve of heating circuit 1 is to be lowered when the temperature is
+lowered
+For each day of the week, it is possible to select whether Time1,
+Time2, no time or both times are to be active when the
+temperature is lowered. Operations to lower the temperature that
+exceed a week day are activated or deactivated at the end of each
+day accordingly.
+
+0K
+...
+19 K
+N
+T1
+T2
+Y
+
+Settings to raise the heating characteristic curve of heating circuit
+1
+Sets the time during which the temperature in heating circuit 1 is to
+be raised.
+
+00:00
+...
+23:59
+
+Sets the temperature value by which the heating characteristic
+curve of heating circuit is to be raised when the temperature is
+raised.
+
+E-7
+
+0K
+...
+19 K
+
+8.1
+
+For each day of the week, it is possible to select whether Time1,
+Time2, no time or both times are to be active when the
+temperature is raised. Operations to raise the temperature that
+exceed a week day are activated or deactivated at the end of each
+day accordingly.
+
+Setting range
+N
+T1
+T2
+Y
+
+Settings for heating circuit 2/3
+Parallel shift of the set heating curve for heating circuit 2/3. By
+pressing the arrow buttons once, the heating curve is shifted by
+1°C upwards (warmer) or downwards (colder).
+
+Indicator bar
+
+Settings to lower the heating characteristic curve of heating circuit
+2/3
+Sets the time during which the temperature in heating circuit 2/3 is
+to be lowered.
+
+00:00
+...
+23:59
+
+Sets the temperature value by which the heating characteristic
+curve of heating circuit 2/3 is to be lowered when the temperature
+is lowered
+For each day of the week, it is possible to select whether Time1,
+Time2, no time or both times are to be active when the
+temperature is lowered. Operations to lower the temperature that
+exceed a week day are activated or deactivated at the end of each
+day accordingly.
+
+0K
+...
+19 K
+N
+T1
+T2
+Y
+
+All settings to raise the heating characteristic curve of heating
+circuit 2/3
+Sets the time during which the temperature in heating circuit 2/3 is
+to be raised.
+
+00:00
+...
+23:59
+
+Sets the temperature value by which the heating characteristic
+curve of heating circuit 2/3 is to be raised when the temperature is
+raised.
+For each day of the week, it is possible to select whether Time1,
+Time2, no time or both times are to be active when the
+temperature is raised. Operations to raise the temperature that
+exceed a week day are activated or deactivated at the end of each
+day accordingly.
+
+0K
+...
+19 K
+N
+T1
+T2
+Y
+
+Settings for cooling operation
+Sets the desired return set temperature when dynamic cooling is
+selected
+
+10 °C
+... 15 °C ...
+30 °C
+
+Sets the room set temperature for silent cooling
+The actual value is measured by room climate control station 1
+
+15.0 °C
+... 20.0 °C ...
+30.0 °C
+
+Sets the DHW preparation
+Sets the desired hot water temperature
+
+30 °C
+... 45 °C ...
+85 °C
+
+Sets the time programs for hot water blocks
+Sets the times in which DHW preparation is blocked
+
+00:00
+...
+23:59
+
+For each day of the week, it is possible to select whether Time1,
+Time2, no time or both times are to be active when the
+temperature is lowered. Operations to lower the temperature that
+exceed a week day are activated or deactivated at the end of each
+day accordingly.
+
+N
+T1
+T2
+Y
+
+E-8
+
+English
+
+System-specific parameters
+
+8.1
+
+System-specific parameters
+
+Setting range
+
+To carry out a thermal disinfection, the DHW is heated up once to
+the desired temperature. The heating period is terminated
+automatically when the set temperature is reached or after 4 hours
+at the latest.
+
+English
+
+Sets the start time for the thermal disinfection
+
+00:00
+...
+23:59
+
+Sets the desired hot water temperature which is to be reached
+during thermal disinfection
+
+60 °C
+... 45 °C ...
+85 °C
+
+For each day of the week, it is possible to select whether thermal
+disinfection is desired at the set start time.
+
+N
+
+By setting Reset to “Yes”, the maximum calculated hot water
+temperatures in HP operation are reset to a value of 65 °C. The
+setting is automatically reset to “No”.
+
+No
+
+Y
+Yes
+
+Sets the preparation of swimming pool water
+Sets the time programs for swimming pool blocks
+Sets the times in which swimming pool water preparation is
+blocked
+
+00:00
+...
+23:59
+
+For each day of the week, it is possible to select whether Time1,
+Time2, no time or both times are to be active when the
+temperature is lowered. Operations to lower the temperature that
+exceed a week day are activated or deactivated at the end of each
+day accordingly.
+
+N
+T1
+T2
+Y
+
+Sets the date, year, day, month and week day
+
+The language for menu navigation can be selected from the
+available languages
+
+DEUTSCH
+ENGLISH
+FRANCAIS
+ITALIANO
+NEDERLAND
+CESKY
+
+E-9
+
+8.2
+
+Operating Data
+
+All current operating statuses are displayed in the “Operating
+data” menu item.
+
+ Selecting the operating data menu item with the arrow
+buttons and confirming with the ENTER button
+
+You can access the operating data menu by:
+
+Depending on the system configuration, the following data can
+be queried in the “Operating data” menu:
+
+ Pressing the button (MENUE) for approx. 5 seconds
+
+Display of sensor and system values
+The external temperature is used for calculating the return set
+temperature, for antifreeze functions and for defrosting
+
+Display
+At all times
+
+Displays the calculated return set temperature for heating circuit 1
+
+Not with silent
+cooling only with
+reversible HP
+
+Displays the return temperature of heating circuit 1 measured on
+the sensor. This temperature is the controlled variable for heating
+circuit 1.
+
+At all times
+
+Displays the flow temperature measured on the sensor. This
+temperature is used for antifreeze functions and for safeguarding
+defrosting.
+
+Air HP or sensor
+connected
+
+Displays the calculated set temperature for heating circuit 2
+
+Heating circuit 2
+Heating operation
+
+Displays the minimum temperature possible with silent cooling,
+calculated from the dew point plus dew point distance
+
+Cooling operation
+
+Displays the temperature of heating circuit 2 measured on the
+sensor.
+
+HC2 or
+
+Displays the calculated set temperature for heating circuit 3
+
+Heating circuit 3
+
+Silent cooling
+only, reversible
+HP
+or HC2
+
+cooling operating
+This temperature is, among other things, the controlled variable for with silent cooling
+heating circuit 2.
+only with
+reversible HP
+Heating operation
+Displays the temperature of heating circuit 3 measured on the
+sensor. This temperature is the controlled variable for heating
+circuit 3.
+Indicates if a request for heating has been made. Even if there is a
+request for heating, it is possible that the heat pump will not
+operate (e.g. because of the utility company shut-off time).
+
+Heating circuit 3
+Heating operation
+Min. 1 heating
+circuit
+
+“Heating system flushing” is displayed when the system is being
+flushed.
+An HP block combined with a sufficiently high cylinder temperature
+is indicated by “Bivalent-regen.”.
+Indicates which heat generator is available to carry out the heating Heating operation
+request
+1: max. 1 compressor, 2: max. 2 compressors, 3: max. 2
+compressors and a 2nd heat generator
+Sensor for determining the defrost end with hot gas defrosting
+
+Air HP with hot
+gas defrosting
+
+Displays the temperature measured in the cylinder in bivalentregenerative systems
+
+Bivalentregenerative
+
+Displays the measured return temperature during cooling
+operation measured at the heat exchanger input
+
+Passive cooling
+function
+Cooling operation
+
+Displays the measured flow temperature during cooling operation
+measured at the heat exchanger output
+
+Passive
+cooling function
+
+E-10
+
+English
+
+8.2
+
+8.2
+
+Display of sensor and system values
+Displays the temperature measured on the “Antifreeze Cool”
+sensor.
+
+Display
+Reversible HP
+Cooling operation
+
+This temperature is used to safeguard the operating limits in
+cooling operation.
+
+English
+
+Displays the current room set temperature with silent cooling.
+
+Cooling function
+Silent cooling
+Cooling operation
+
+Displays the temperature measured in the room in which room
+climate control station 1 is installed.
+This temperature is the controlled variable for silent cooling.
+
+Cooling function
+Silent cooling
+or
+reference room
+
+Displays the humidity measured in the room in which room climate Cooling function
+control station 1 is installed. This value is used for calculating the
+Silent cooling
+dew point with silent cooling.
+Displays the temperature measured in the room in which room
+climate control station 2 is installed.
+
+Cooling function
+
+Displays the actual humidity in the room in which room climate
+control station 2 is installed. This value is used for calculating the
+dew point with silent cooling.
+
+Cooling function
+
+Silent cooling
+This value is used for calculating the dew point with silent cooling. 2 room stations
+
+Indicates if a request for cooling has been made
+
+Silent cooling
+2 room stations
+Cooling function
+Cooling operation
+
+Displays the current hot water set temperature
+
+Domestic hot
+water
+
+Displays the measured hot water temperature. This temperature is
+the controlled variable for DHW preparation.
+
+Domestic hot
+water
+
+Indicates if a request for domestic hot water has been made. Even
+if there is a request for hot water, it is possible that the heat pump
+will not operate (e.g. because of the utility company shut-off time).
+An HP block combined with a sufficiently high cylinder temperature
+is indicated by “Bivalent-regen.”.
+
+Domestic hot
+water
+
+Indicates if a request for swimming pool water has been made.
+Even if there is a request for swimming pool water, it is possible
+that the heat pump will not operate (e.g. because of the utility
+company shut-off time). An HP block combined with a sufficiently
+high cylinder temperature is indicated by “Bivalent-regen.”.
+
+Swimming pool
+
+Displays the temperature measured at the heat source output or
+the refrigerating circuit output of the HP. This temperature serves
+to safeguard the lower operating limit.
+
+BW or WW HP
+with integr.
+controller
+
+Displays the heat pump type identified from the coding resistor.
+
+At all times
+
+Displays the heating controller software version including the boot
+and bios version, as well as the valid network address.
+
+At all times
+
+Sensor
+
+Sensor
+
+Displays the cooling controller software version including the boot Cooling function
+and bios version, as well as the valid network address.
+Displays whether a cooling controller is available in the network
+(Contr. Cooling) and whether the network is operating correctly
+(Network O.K.).
+
+NOTE
+Heating request
+A heating request is pending if the “Return set temperature” minus the
+“Hysteresis return temperature” is higher than the currently measured
+“Return temperature”.
+
+E-11
+
+Cooling function
+
+8.3
+
+History
+
+The “History” menu can be used to query the runtimes of the
+compressor(s), circulating pumps and further components in the
+heat pump heating system.
+
+You can access the history menu by:
+
+ Selecting the history menu item with the arrow buttons and
+confirming with the ENTER button
+Depending on the system configuration, the following data is
+available:
+
+ Pressing the button (MENUE) for approx. 5 seconds
+
+Display of runtimes and stored data
+
+Display
+
+Total runtime of compressor 1
+
+At all times
+
+Total runtime of compressor 2
+
+Compressor 2
+
+Total runtime of compressor 2
+
+Bivalent or mono
+energy
+
+Total runtime of the brine circulating pump or well pump. The
+runtime is greater than the total of the compressor runtimes
+because of pump forerun and afterun.
+
+BW or WW HP
+
+Total runtime of the ventilator. The runtime is less than the total of
+the compressor runtimes because of the defrosting process (the
+ventilator is switched off during defrosting).
+Total runtime of the heat circulating pump
+
+AW HP
+
+At all times
+
+Runtime of the compressor in cooling operation
+
+Reversible HP
+
+Total runtime of the hot water circulating pump
+
+Domestic hot
+water
+
+Total runtime of the swimming pool circulating pump
+
+Swimming pool
+
+Runtime during which the flange heater was additionally switched
+on for DHW preparation
+
+Domestic hot
+water
+Sensor
+Immersion heater
+
+Displays the last fault which occurred with the date, time and
+cause
+
+At all times
+
+Displays the second to the last fault which occurred with the date,
+time and cause
+
+At all times
+
+Displays the start and end of the last, fully completed initial heating
+program
+
+At all times
+
+Displays the start and end of the last, fully completed screed drying
+program
+
+At all times
+
+E-12
+
+English
+
+8.3
+
+9
+
+9 Displays
+The current operating status of the heat pump system can be
+read from the LC display.
+
+English
+
+9.1
+
+Normal Operating Statuses
+
+The display shows both normal operating statuses and those that
+are required by utility companies or due to safety functions of the
+
+heat pump. Only information about the relevant system
+configuration and HP type are shown on the display.
+
+Heat pump does not operate because there is no request for heating pending.
+Heat pump operates in heating operation
+Heat pump operates with active cooling
+Heat pump operates for DHW preparation and heats the hot water cylinder
+Heat pump operates and heats the swimming pool water
+Heat pump and 2nd heat generator operate in heating operation
+Heat pump and 2nd heat generator operate and heat the swimming pool water
+Heat pump and 2nd heat generator operate in DHW heating operation and heat the hot water
+cylinder
+After expiry of the minimum pause time, the heat pump will start in order to meet the heating
+request that is pending. The minimum pause time protects the heat pump and can last up to 5
+minutes.
+After expiry of the switch cycle block, the heat pump will start in order to meet the heating request
+that is pending. The switch cycle block is required by utility companies and can last up to 20
+minutes. A maximum of 3 switch-ons per hour are permissible.
+After expiry of the switch-on delay for the line load, the heat pump will start in order to meet the
+heating request that is pending. The switch-on delay for the line load is required by utility
+companies after the voltage is recovered or after a utility block. It can last up to 200 seconds.
+The heat pump starts after expiry of the utility company shut-off time. The utility company shut-off
+time is specified by the utility company and lasts up to two hours depending on the utility company.
+Activation or deactivation is carried out by the utility company.
+The heat pump was switched off by an external utility blocking signal on input ID4.
+The heat pump starts after completion of the primary pump forerun. This can last up to 3 minutes
+(safety function).
+The heat pump was switched off because the low pressure limit was reached. The heat pump will
+switch on again automatically. The 2nd heat generator (HG2) undertakes the supply of heat until
+the heat pump switches on again automatically.
+The heat pump was switched off because the low pressure limit was reached. The heat pump will
+switch on again automatically. The 2nd heat generator (HG2) undertakes the supply of heat until
+the heat pump switches on again automatically.
+The heat pump was switched off because the lower operating limit was reached. The heat pump
+will switch on again automatically as soon as the heat source temperature has reached a sufficient
+level (safety function).
+The heat pump was switched off because the high pressure limit was reached. It will switch on
+again automatically (high pressure safety program).
+The heat pump cannot start because of the operating temperature limit. The external air
+temperature is less than –15 °C or –20 °C, or higher than 35 °C (safety function). Or the heat pump
+was blocked by the “Bivalent-alternative” setting, because the external temperature is lower than
+the limit temperature.
+The heat pump is switched off because the operating mode, 2nd heat generator (HG2) was
+selected. Heat generation is provided by the 2nd heat generator.
+Flow rate monitoring of the heating water takes place before the evaporator is defrosted. This
+applies to air-to-water heat pumps only. This process lasts a maximum of 4 minutes.
+The heat pump defrosts the evaporator. This process lasts a maximum of 8 minutes.
+The maximum return temperature was overshot. Once the temperature drops, the HP will start
+again automatically.
+Switching to and from the cooling operating mode activates a time delay of 5 minutes. The heat
+pump remains switched off during this period.
+
+E-13
+
+9.2
+
+Despite a pending request, the chiller is unable to cool because antifreeze (frost protection) was
+activated. This state is ended automatically.
+
+Despite a pending request, the chiller is unable to cool because the dew point monitor has been
+activated (external input). This state is ended automatically.
+Despite a pending request, the chiller is unable to cool because the dew point calculated from the
+sensor values from the room climate control stations has been undershot. This state is ended
+automatically.
+The heat pump operates in passive cooling and no requests are pending.
+
+9.2
+
+Fault Messages
+
+Fault Messages on the display fall into three broad categories:
+ Heat pump fault
+ Plant fault and
+ Sensor fault
+
+You only need to inform your after-sales service if there is a heat
+pump fault (HP fault). Make a note of the error message and the
+software version displayed in the operating data. After rectifying
+the problem, press the Esc button to acknowledge the fault.
+The following messages may appear on the display.
+
+A heat pump fault indicates a defect in the heat pump. Inform your after-sales service. Details
+of the fault (display), the heat pump designation (type plate) and the software version of the heat
+pump manager (operating data) are required for rapid and precise troubleshooting. Depending on
+the system type, the following heat pump faults may appear on the display:
+ Low pressure
+ Hot gas thermostat
+ Antifreeze
+ Temp. difference
+ Motor prot.compr
+A plant fault indicates a defect or a false setting in the heat pump system. Inform your local
+technician. Details of the fault, the heat pump designation and the software version of the
+controller are required for rapid and precise troubleshooting. Depending on the system type, the
+following plant faults may appear on the display:
+ Motor prot. Primary
+ Flow rate well
+ High pressure
+As with a plant fault, this can be caused by a breakage or a sensor which is short circuiting. Inform
+your local technician. Details of the fault, the heat pump designation and the software version of
+the controller are required for rapid and precise troubleshooting. Depending on the system type,
+the following sensors may be defective:
+ Return flow sensor
+ Flow temperature limit sensor
+ Hot water sensor
+ Flow sensor
+ 2./3. Sensor for heating circuit 2/3
+ External sensor
+
+NOTE
+Plant fault
+In mono energy systems, the minimum return set temperature is set if a
+heat pump or plant fault occurs. Antifreeze (frost protection) is ensured.
+By manually switching to the 2nd heat generator operating mode, the
+building is heated exclusively using the immersion heater.
+
+E-14
+
+English
+
+Despite a pending request, the chiller is unable to cool because the current flow temperature is
+under the operating limit. This state is ended automatically.
+
+Table des matières
+1 Généralités....................................................................................................................................................... F-2
+2 Gestionnaire de pompe à chaleur ................................................................................................................. F-2
+3 Instructions en bref......................................................................................................................................... F-3
+3.1 Choix du mode d’exploitation......................................................................................................................................................... F-3
+3.2 Modification des valeurs de réglage .............................................................................................................................................. F-3
+3.3 Réglages et caractéristiques d'exploitation ................................................................................................................................... F-3
+
+Français
+
+4 Commande....................................................................................................................................................... F-4
+5 Modes de fonctionnement.............................................................................................................................. F-5
+6 Adaptation du mode chauffage ..................................................................................................................... F-5
+7 Réchauffement d’eau chaude ........................................................................................................................ F-6
+7.1 Temps de blocage de la production d´eau chaude........................................................................................................................ F-6
+7.2 Désinfection thermique (anti-légionnelles)..................................................................................................................................... F-6
+
+8 Architecture de menu ..................................................................................................................................... F-7
+8.1 Réglages........................................................................................................................................................................................ F-7
+8.2 Caractéristiques d'exploitation..................................................................................................................................................... F-10
+8.3 Historique..................................................................................................................................................................................... F-13
+
+9 Affichages...................................................................................................................................................... F-14
+9.1 Etats de fonctionnement normaux ............................................................................................................................................... F-14
+9.2 Messages de dysfonctionnements .............................................................................................................................................. F-16
+
+F-1
+
+2
+
+1 Généralités
+récupération, la réutilisation et l’élimination de consommables et
+de composants en accord avec les normes en vigueur.
+
+Prescriptions et consignes de sécurité !
+ Les travaux de mise au point à l’intérieur de l’appareil ne
+doivent être effectués que par un installateur agréé.
+ Le gestionnaire de pompe à chaleur est à utiliser
+uniquement dans des pièces sèches à température
+comprise entre 0 °C et 35 °C. La formation de condensation
+doit être absolument évitée.
+ Pour pouvoir garantir la fonction de protection antigel de la
+pompe à chaleur, le gestionnaire de pompe à chaleur ne doit
+pas être hors tension et la pompe à chaleur toujours être
+traversée par un fluide.
+
+2 Gestionnaire de pompe à chaleur
+Le gestionnaire de la pompe à chaleur est nécessaire au
+fonctionnement de pompes à chaleur air/eau, eau glycolée/eau
+et eau/eau. Il règle l’installation de chauffage bivalente,
+monovalente ou mono-énergétique et surveille les dispositifs de
+sécurité du circuit réfrigérant. Il est soit monté à l’intérieur de la
+jaquette de la pompe à chaleur soit livré avec la pompe à chaleur
+sous forme d’un régulateur mural. Il assure aussi bien la
+régulation de l’installation d’exploitation de chaleur que celle de
+la source de chaleur.
+
+Vue d’ensemble des fonctions
+ 6 touches de commande
+ Grand écran alphanumérique rétro-clairé pour l’affichage
+des états de fonctionnement et de services
+ Observation des exigences des sociétés de production et de
+distribution d’électricité
+ Guidage dynamique par menus adapté à la pompe à
+chaleur configurée
+ Interface pour station de télécommande avec guidage par
+menus identique
+ Régulation contrôlée par la température de retour du mode
+chauffage via la température extérieure, valeur fixe réglable
+ou température ambiante.
+
+ Commande d’un 2e générateur de chaleur
+(chaudière au fuel domestique ou à gaz ou thermoplongeur)
+ Commande d’un mélangeur pour un 2e générateur de
+chaleur (chaudière au fuel domestique, à gaz ou à
+combustible solide, ou source de chaleur renouvelable)
+ Programme spécial pour 2e générateur de chaleur assurant
+les durées de fonctionnement minimales (chaudière au fuel)
+ou les temps minimaux de charge (accumulateur central)
+ Commande d’une cartouche chauffante pour un
+réchauffement complémentaire de l’eau chaude selon des
+programmes temporels réglables et en vue d'une
+désinfection thermique (anti-légionelles)
+ Commande en fonction des besoins de 5 circulateurs
+maximum
+ Gestion du dégivrage pour minimiser l’énergie nécessaire à
+celle-ci par cycle de dégivrage à auto-adaptation
+ Gestion du compresseur pour une sollicitation homogène
+des compresseurs de pompes à chaleur en possédant deux
+ Compteur d'heures de fonctionnement pour compresseurs,
+circulateurs, 2e générateur de chaleur et cartouche
+chauffante
+ Blocage du clavier, protection enfants
+
+ Commande de 3 circuits de chauffage maximum
+
+ Mémoire d’alarme avec horodatage
+
+ Commutation par priorité
+– Refroidissement prioritaire
+– Production d´eau chaude prioritaire
+– Chauffage prioritaire
+– Piscine
+
+ Programme automatisé pour un séchage à sec ciblé de la
+chape avec mémorisation de la date de commencement et
+d'achèvement
+
+ Interface de communication avec un PC et possibilité de
+visualiser les paramètres des pompes à chaleur
+
+F-2
+
+Français
+
+Veuillez tenir compte des instructions de montage et d’utilisation
+lors de l’installation, de l'exploitation et de l’entretien. Cet
+appareil ne doit être monté et réparé que par un spécialiste
+confirmé. Des réparations non conformes peuvent entraîner des
+risques considérables pour l’utilisateur. Conformément aux
+prescriptions en vigueur, les instructions de montage et
+d’utilisation doivent toujours être disponibles et remises au
+spécialiste pour information lors de travaux sur l’appareil. Nous
+vous prions de bien vouloir transmettre ces instructions au
+propriétaire ou au prochain locataire lors d’un déménagement.
+L’appareil ne doit pas être branché si des dommages sont
+apparents. Dans ce cas, consulter obligatoirement le
+fournisseur. Prenez garde de n’utiliser que des pièces détachées
+d’origine pour éviter des dommages consécutifs. Il faut se
+conformer aux exigences relatives à l'environnement quant à la
+
+3
+
+3 Instructions en bref
+3.1
+
+Choix du mode d’exploitation
+
+En appuyant plusieurs fois sur la touche Mode, choisir le mode de fonctionnement désiré (message en clair). Après un temps d’attente
+de 10 secondes, le type de fonctionnement est changé (changement de symbole dans l’affichage).
+
+Français
+
+Refroidissement
+
+L’installation travaille en mode refroidissement.
+
+Eté
+
+Uniquement réchauffement de l’eau sanitaire et de l’eau de piscine. La protection antigel est assurée.
+
+Automatique
+
+Les temps d’augmentation et d'abaissement préprogrammés sont déclenchés automatiquement.
+
+Vacances
+
+Abaissement de la température et verrouillage de l’eau chaude pendant une durée déterminée.
+
+Fête
+
+Un abaissement programmé des courbes caractéristiques de chauffe est ignoré.
+
+2e générateur de chaleur
+
+La pompe à chaleur est bloquée. La chaleur est générée via le 2e générateur de chaleur.
+
+3.2
+
+Modification des valeurs de réglage
+
+ Tenir appuyée la touche MENU pendant quelques secondes
+ Choix de l’option désirée à l’aide des touches pourvues de
+flèches (⇑ et ⇓)
+
+ Confirmer avec la touche ENTREE (↵) jusqu’à ce que le
+curseur passe à la valeur de réglage
+
+ Confirmer en appuyant sur la touche ENTREE (↵)
+
+ Modifier la valeur de réglage désirée avec les touches
+pourvues de flèches (⇑ et ⇓)
+
+ Choix de la sous-option désirée à l’aide des touches
+pourvues de flèches (⇑ et ⇓)
+
+ Confirmer la valeur modifiée avec la touche ENTREE (↵) ou
+la rejeter avec la touche ECHAP
+
+3.3
+
+Réglages et caractéristiques d'exploitation
+
+Menu de réglage des paramètres spécifiques à l’installation (voir
+Chap. 8 à la page 7). Les menus dynamiques masquent les
+réglages inutiles.
+ Heure
+ Mode
+
+Réglage de l’heure et activation du
+changement automatique d’heure été/
+hiver.
+Différents réglages pour les modes de
+fonctionnement (cf. “Modification des
+valeurs de réglage” à la page 3)
+
+ 1er circuit
+de chauffage
+ 2e circuit
+de chauffage
+ 3e circuit
+de chauffage
+ Refroidissement
+
+Réglages du 1er circuit de chauffage
+
+ Eau chaude
+
+Réglages pour la production d´eau
+chaude
+Réglages pour le réchauffement d´eau de
+piscine
+
+ Eau de piscine
+ Date
+
+ Langue
+
+Réglages du 2e circuit de chauffage
+Réglages du 3e circuit de chauffage
+Réglages du mode refroidissement
+
+Réglage de la date
+(nécessaire uniquement pour les années
+bissextiles)
+Réglage de la langue souhaitée
+utilisée dans les menus
+
+Courbes caractéristiques de chauffe (voir Chap. 6 à
+la page 5)
+La courbe caractéristique de chauffe peut être adaptée aux
+souhaits individuels en matière de température à l’aide des
+touches Plus chaud/Plus froid de l’affichage principal. La
+température est élevée/abaissée avec la touche ⇑ / ⇓. Ce réglage
+s’effectue pour le 2e/3e circuit de chauffage dans le menu « 2e
+circuit de chauffage / 3e circuit de chauffage ».
+
+F-3
+
+Réchauffement de l’eau chaude (voir Chap. 7 à la
+page 6)
+Dans le menu Réglages – Eau chaude sanitaire, il est possible
+de régler la température de l’eau, et parallèlement, un temps de
+blocage pour le réchauffement de l’eau chaude pour transférer la
+production de celle-ci la nuit par exemple. En outre, il est
+possible de réchauffer en complément l’eau chaude à l’aide
+d’une cartouche chauffante. Cette fonction est contrôlée par le
+temps.
+
+Menu Caractéristiques d'exploitation (voir Chap.
+8.2 à la page 10)
+Affichage des valeurs mesurées par les sondes.
+
+Menu Historique (voir Chap. 8.3 à la page 13)
+Affichage des durées de fonctionnement et des données
+enregistrées (dysfonctionnements p. ex.).
+
+Affichages sur l'écran (voir Chap. 9 à la page 14)
+ Affichage du mode de fonctionnement actuel de l’installation
+de pompe à chaleur
+ Messages de dysfonctionnements : (la touche ECHAP
+clignote)
+- DysfonctionneSignale un défaut au niveau de la
+ment de la PAC pompe à chaleur. Veuillez informer le
+service après-vente.
+- Dysfonctionnemen Signale un défaut ou un mauvais
+t de l'installation réglage de l’installation. Veuillez
+informer votre installateur local.
+- Court-circuit
+ou rupture
+
+Présence d’une rupture ou d’un courtcircuit au niveau d’une sonde. Veuillez
+informer votre installateur local.
+
+4
+
+4 Commande
+ On fait fonctionner le gestionnaire de pompe à chaleur en se
+servant de 6 touches : Echap, Mode, Menu, ⇓, ⇑, ↵.
+Différentes fonctionnalités sont attribuées à ces touches en
+fonction de l’affichage actuel (standard ou menu).
+
+ Il est possible de choisir 6 modes de fonctionnement
+différents :
+refroidissement, été, auto, fête, vacances, 2e générateur de
+chaleur.
+
+ L’état de fonctionnement de la pompe à chaleur et de
+l’installation de chauffage est affiché en texte clair sur
+l'écran à cristaux liquides de 4 x 20 caractères (voir Chap. 9
+à la page 14).
+
+ Le menu se compose de 3 niveaux principaux :
+réglages, caractéristiques d'exploitation, historique
+(voir Chap. 6 à la page 5).
+
+6\PEROHVGH
+PRGHGHVHUYLFH
+
+$IILFKDJHG¶pWDW3$&
+OLJQHV
+Fig. 4.1:
+
+7RXFKHVGH
+FRPPDQGH
+
+Français
+
+$IILFKDJH FKDUDFWqUHV
+UpWURpFODLUp
+
+&KDXIIDJHSOXVFKDXGSOXVIURLG
+DIILFKDJHMDXJHOLJQH
+
+Affichage standard sur écran à cristaux liquides, affichage principal avec touches de commande
+
+REMARQUE
+
+REMARQUE
+
+Contraste :
+le contraste de l’écran est réglable. Pour cela, appuyer en même temps
+sur les touches (MENU) et (↵) jusqu’à ce que le réglage soit terminé.
+En appuyant parallèlement sur la touche (×) vous augmentez le
+contraste, en appuyant sur la touche (Ø) vous le diminuez.
+
+Blocage du clavier, protection enfants !
+Pour éviter un déréglage involontaire du gestionnaire de pompe à
+chaleur, appuyer env. 5 secondes sur la touche (Echap) jusqu’à ce que
+Blocage du clavier activé s’affiche. La suppression du blocage de clavier
+s'effectue de la même façon.
+
+Touche
+
+Affichage standard (Fig. 4.1 à la page 4)
+
+Modification du réglage (Chap. 8 à la page 7)
+
+ECHAP
+
+ Activation, ou désactivation du blocage du clavier
+
+ Quitter le menu et retourner à l’affichage principal
+
+ Acquittement d’un dysfonctionnement
+
+ Retour à partir d'un sous-menu
+ Quitter une valeur de réglage sans valider les
+modifications
+
+Mode
+
+ Choix du mode de fonctionnement (voir Chap. 5 à la
+page 5)
+
+Pas d’action
+
+Menu
+
+ Retour au menu
+
+Pas d’action
+
+⇓
+
+ Décalage de la courbe de chauffe vers le bas (plus  Feuilleter parmi les différentes options d’un niveau en
+froid)
+allant vers la dernière
+ Modifier une valeur de réglage vers le bas
+
+⇑
+
+ Décalage de la courbe de chauffe vers le haut (plus  Feuilleter parmi les différentes options d’un niveau en
+chaud)
+allant vers la première
+ Modifier une valeur de réglage vers le haut
+
+↵
+
+Pas d’action
+
+ Choix d’une valeur
+correspondante
+
+de
+
+réglage
+
+dans
+
+l’option
+
+ Quitter une valeur de réglage en validant les
+modifications
+ Renvoi dans un sous-menu
+Tab. 4.1: Fonctionnalité des touches de commande
+
+F-4
+
+5
+
+5 Modes de fonctionnement
+Il est possible de choisir 6 modes de fonctionnement différents
+via la touche (Mode). La commutation est temporisée. Avec
+chaque pression sur la touche, le mode de fonctionnement peut
+être changé dans l’ordre indiqué ci-dessous.
+
+REMARQUE
+Blocage du fonctionnement de la pompe à chaleur
+Avec le mode de fonctionnement 2e générateur de chaleur, la pompe à
+chaleur est bloquée, le mode chauffage et la production d´eau chaude ont
+lieu pour des installations mono-énergétiques via des cartouches
+chauffantes électriques, pour des installations bivalentes via le deuxième
+générateur de chaleur.
+
+Français
+
+REFROIDISSEMENT
+Sélectionnable
+uniquement si le
+régulateur de
+refroidissement est
+raccordé
+(voir Montage et Mise en
+service)
+
+L’installation fonctionne en mode refroidissement, des fonctions de commande séparées sont
+activées. Ce mode de fonctionnement ne se laisse activer que lorsqu’un régulateur de
+refroidissement est relié au gestionnaire de pompe à chaleur et que la fonction refroidissement
+est libérée dans la pré-configuration.
+
+ETE
+
+Avec le mode ETE, la pompe à chaleur ne réchauffe que de l’eau sanitaire et de l’eau de piscine.
+Le chauffage du bâtiment est désactivé. (La protection antigel est assurée).
+
+AUTOMATIQUE
+
+La pompe à chaleur fonctionne en mode automatique. Les temps d'augmentation, d'abaissement
+et de verrouillage préprogrammés pour le chauffage et la production d’eau chaude sont
+déclenchés automatiquement. Les fonctions production d’eau chaude, chauffage et
+réchauffement d’eau de piscine sont déclenchées selon leur priorité. La pompe à chaleur et le 2e
+générateur de chaleur sont mis en ou hors service selon les besoins.
+
+VACANCES
+(Mode abaissement)
+
+En mode vacances, une diminution des courbes caractéristiques de chauffe ainsi qu’un blocage
+de l’eau chaude sont activés. Ces deux fonctions sont alors indépendantes des commandes
+temporisées correspondantes, les valeurs d'abaissement réglées sont cependant valables. La
+durée du mode Vacances peut être réglée dans le menu „1 Réglages – Mode – Mode
+vacances“. Après écoulement de cette période, le mode automatique est commuté
+automatiquement.
+
+FETE
+(service diurne)
+
+Une diminution programmée des courbes caractéristiques de chauffe est ignorée en mode Fête.
+La durée du mode Fête peut être réglée dans le menu „1 Réglages – Mode – Mode fête“. Après
+écoulement de cette période, le mode automatique est commuté automatiquement.
+
+2e générateur de
+chaleur
+(2e GDC)
+
+Avec ce mode de fonctionnement, la pompe à chaleur est mise hors service et l’alimentation
+complète en chaleur est produite par le 2e générateur de chaleur (GDC). Pour des installations
+monoénergétiques, elle est produite par le thermoplongeur, pour des installations bivalentes par
+un chauffage au fuel domestique ou à gaz. Les programmes temporels et les réglages des
+courbes de chauffe restent activés.
+
+6 Adaptation du mode chauffage
+Lors de la mise en service, la courbe caractéristique de chauffe
+est adaptée conformément aux conditions locales et de
+construction. Cette courbe caractéristique de chauffe peut être
+adaptée aux souhaits individuels en matière de température à
+l’aide des touches pourvues de flèches Plus chaud/Plus froid
+dans l’affichage principal.
+Avec la touche ⇑, la température est élevée, l’affichage à barres
+dans la dernière ligne se déplace vers la droite.
+Avec la touche ⇓, la température est abaissée, l’affichage à
+barres dans la dernière ligne se déplace vers la gauche.
+Ce réglage s’effectue pour le 2e/3e circuit de chauffage dans le
+menu « 2e / 3e circuit de chauffage ».
+Les courbes caractéristiques de chauffe réglées peuvent être
+abaissées ou relevées en fonction du temps. Par exemple, la
+courbe caractéristique de chauffe peut être abaissée la nuit pour
+des bâtiments mal isolés ou un refroidissement trop fort des
+surfaces de chauffage peut être évité à l’aide d’une
+augmentation avant le début du temps de blocage.
+
+F-5
+
+L’augmentation a priorité si l’augmentation et l'abaissement se
+superposent.
+
+REMARQUE
+Mode utilisant l’énergie de façon optimale
+Avec le mode utilisant l’énergie de façon optimale pour une installation
+de chauffage par pompes à chaleur, le niveau de température à générer
+par la pompe à chaleur doit être aussi bas que possible.
+Dans des maisons bien isolées, un mode chauffage constant sans temps
+de réduction génère en règle générale des coûts énergétiques minimes
+car les pointes de puissance avec températures de départ élevées sont
+évitées et le même confort est atteint avec des températures plus basses.
+Les temps de blocage peuvent être compensés par une augmentation
+lancée env. 1 heure avant la coupure.
+
+7.2
+
+7 Réchauffement d’eau chaude
+
+Température d’eau chaude - maximum PAC
+Pour pouvoir assurer la fraction la plus élevée possible par la
+pompe à chaleur lors de la production d’eau chaude, la
+température d’eau chaude maximale atteinte est déterminée
+automatiquement par le régulateur en régime pompe à chaleur
+en fonction de la température actuelle des sources de chaleur.
+Plus la température des sources de chaleur est basse
+(température extérieure, température d’eau glycolée p. ex.), plus
+la température d’eau chaude atteinte est élevée.
+
+Ballon d’eau chaude sans cartouche chauffante
+La production d´eau chaude est interrompue, lors de l’atteinte de
+la température maximale PAC, si la température de consigne
+
+7.1
+
+Ballon d’eau chaude avec cartouche chauffante
+La production d´eau chaude est interrompue lors de l’atteinte de
+la température maximale PAC, si la température de consigne
+réglée pour l’eau chaude excède la température d’eau chaude
+maximale atteinte en régime pompe à chaleur. La température
+d’eau chaude désirée est alors obtenue à l’aide d’une cartouche
+chauffante.
+
+REMARQUE
+Réchauffement complémentaire avec cartouche chauffante
+Parallèlement à une production d´eau chaude avec pompe à chaleur, un
+réchauffement complémentaire avec cartouche chauffante peut avoir lieu
+pour obtenir des températures plus élevées. Le réchauffement d’eau
+chaude suivant n'aura lieu qu'après le passage en dessous de la
+température maximale PAC de sorte que le réchauffement de base puisse
+s'effectuer via la pompe à chaleur.
+
+Temps de blocage de la production d´eau chaude
+
+Sous l’option « Réglages – Eau chaude sanitaire –
+Verrouillage ECS » il est possible de programmer la
+température de l’eau chaude et les temps de blocage également
+pour le réchauffement de l’eau chaude. Aucun réchauffement de
+l’eau chaude n’a lieu pendant cette période.
+
+7.2
+
+réglée pour l’eau chaude excède la température d’eau chaude
+maximale atteinte en régime pompe à chaleur.
+
+Il est recommandé pour des ballons à capacité suffisante
+d’effectuer la production d’eau chaude ou le réchauffement
+complémentaire plutôt la nuit pour pouvoir profiter des tarifs
+souvent plus avantageux.
+
+Désinfection thermique (anti-légionnelles)
+
+Avec l’option « Réglages – Eau chaude sanitaire –
+Désinfection thermique », une désinfection thermique avec
+des températures d’eau chaude jusqu’ à 85 °C peut avoir lieu
+
+pour des installations bivalentes ou des ballons d’eau chaude
+avec cartouche chauffante intégrée. La désinfection thermique
+peut être réglée chaque jour de la semaine à une heure précise.
+
+F-6
+
+Français
+
+Le gestionnaire de pompe à chaleur détermine automatiquement
+la température maximale que l’eau peut atteindre en régime
+pompe à chaleur. La température d’eau chaude désirée peut être
+réglée dans le menu „Réglages – Eau chaude sanitaire –
+Température de consigne eau chaude“.
+
+8
+
+8 Architecture de menu
+8.1
+
+Réglages
+
+Tous les réglages pour l’utilisateur sont exécutés sous l’option «
+Réglages ».
+Dans les tableaux suivants, à côté de l'architecture de menu et
+des significations, sont spécifiées dans la colonne de droite les
+plages de réglage correspondantes, les valeurs en gras
+caractérisant le réglage à la sortie d'usine.
+
+Français
+
+On bascule au menu Réglages en
+ appuyant sur la touche (MENU) pendant env. 5 secondes
+ puis confirmant l’option Réglages avec la touche ENTREE.
+
+REMARQUE
+Menus dynamiques
+Le menu complet est décrit ci-après. Lors de la mise en service, les
+fonctions de régulation et la configuration du menu sont adaptées à
+l’installation en place. En fonction de ces réglages, les options sans
+importance sont supprimées.
+Ex : les réglages pour la production d´eau chaude ne sont possibles que
+si dans la pré-configuration l’option « Production d´eau chaude » est
+configurée avec « oui ».
+
+Abréviations :
+2e GDCdeuxième générateur de chaleur (chaudière p. ex)
+
+Paramètres spécifiques à l’installation
+Menu pour le réglage de l’heure. Le passage automatique de
+l’heure d’hiver à l’heure d’été peut être choisi ici.
+
+Plage de
+réglage
+Affichage
+international 24h
+
+Niveau de réglage des modes de fonctionnement
+Choix du mode de fonctionnement
+Une modification directe est également possible via la touche
+Mode.
+
+Durée en heures du mode fête
+Après écoulement de la durée déterminée, le système revient
+automatiquement au mode automatique
+Durée en jours du mode vacances
+Après écoulement de la durée déterminée, le système revient
+automatiquement au mode automatique
+
+Refroidissement
+Eté
+Auto
+Fête
+Vacances
+2e GDC
+0
+... 4 ...
+72
+0
+... 15 ...
+150
+
+Réglages du 1er circuit de chauffage
+Réglage de la température ambiante de consigne souhaitée pour
+une régulation de la température ambiante choisie
+
+15,0°C
+... 20,0°C ...
+30,0°C
+
+Réglages de l'abaissement de la courbe caractéristique de chauffe
+1er circuit de chauffage
+Réglages des temps pendant lesquels un abaissement doit avoir
+lieu pour le 1er circuit de chauffage.
+
+00:00
+...
+23:59
+
+Réglage de la valeur de température pour laquelle la courbe
+caractéristique de chauffe 1er circuit de chauffage doit être
+abaissée.
+Pour chaque jour de la semaine, il est possible de choisir
+séparément si Temps 1, Temps 2, Pas de temps ou les deux
+temps doivent être activés pour l'abaissement. Des abaissements
+dépassant une journée sont activées ou désactivées lors du
+changement de jour.
+
+0K
+...
+19K
+N
+T1
+T2
+J
+
+Réglages de l’augmentation de la courbe caractéristique de
+chauffe 1er circuit de chauffage
+Réglages des temps pendant lesquels une augmentation doit
+avoir lieu pour le 1er circuit de chauffage.
+
+00:00
+...
+23:59
+
+F-7
+
+8.1
+
+Paramètres spécifiques à l’installation
+Réglage de la valeur de température pour laquelle la courbe
+caractéristique de chauffe 1er circuit de chauffage doit être
+augmentée.
+Pour chaque jour de la semaine, il est possible de choisir
+séparément si Temps 1, Temps 2, Pas de temps ou les deux
+temps doivent être activés pour l’augmentation. Des
+augmentations dépassant une journée sont activées ou
+désactivées lors du changement de jour.
+
+Plage de
+réglage
+0K
+...
+19K
+N
+T1
+T2
+J
+
+Translation parallèle de la courbe de chauffe réglée pour le 2e/3e
+circuit de chauffage. Un seul appui sur les touches pourvues de
+flèches décale la courbe de chauffe de 1°C vers le haut (plus
+chaud) ou vers le bas (plus froid).
+
+Français
+
+Réglages du 2e/3e circuit de chauffage
+Barres
+
+Réglages pour l'abaissement de la courbe caractéristique de
+chauffe 2e/3e circuit de chauffage
+Réglages des temps pendant lesquels un abaissement doit avoir
+lieu pour le 2e/3e circuit de chauffage.
+
+00:00
+...
+23:59
+
+Réglage de la valeur de température pour laquelle la courbe
+caractéristique de chauffe 2e/3e circuit de chauffage doit être
+abaissée.
+Pour chaque jour de la semaine, il est possible de choisir
+séparément si Temps 1, Temps 2, Pas de temps ou les deux
+temps doivent être activés pour l'abaissement. Des abaissements
+dépassant une journée sont activées ou désactivées lors du
+changement de jour.
+
+0K
+...
+19K
+N
+T1
+T2
+J
+
+Réglages pour l’augmentation de la courbe caractéristique de
+chauffe 2e/3e circuit de chauffage
+Réglages des temps pendant lesquels une augmentation doit
+avoir lieu pour le 2e/3e circuit de chauffage.
+
+00:00
+...
+23:59
+
+Réglage de la valeur de température pour laquelle la courbe
+caractéristique de chauffe 2e/3e circuit de chauffage doit être
+augmentée.
+Pour chaque jour de la semaine, il est possible de choisir
+séparément si Temps 1, Temps 2, Pas de temps ou les deux
+temps doivent être activés pour l’augmentation. Des
+augmentations dépassant une journée sont activées ou
+désactivées lors du changement de jour.
+
+0K
+...
+19K
+N
+T1
+T2
+J
+
+Réglages du mode refroidissement
+Réglage de la température de retour de consigne souhaitée si le
+refroidissement dynamique est choisi
+
+10°C
+... 15°C ...
+30°C
+
+Réglage de la température ambiante de consigne en
+refroidissement silencieux.
+La valeur réelle est mesurée par la station de climatisation de
+pièce 1.
+
+15,0°C
+... 20,0°C ...
+30,0°C
+
+Réglage de la production d´eau chaude
+Réglage de la température souhaitée pour l’eau chaude
+
+30°C
+... 45°C ...
+85°C
+
+Réglage des programmes temporels pour le blocage de l’eau
+chaude
+
+F-8
+
+8.1
+
+Paramètres spécifiques à l’installation
+Réglage des temps pendant lesquels la production d´eau chaude
+est bloquée.
+
+Plage de
+réglage
+00:00
+...
+23:59
+
+Pour chaque jour de la semaine, il est possible de choisir
+séparément si Temps 1, Temps 2, Pas de temps ou les deux
+temps doivent être activés pour l'abaissement. Des abaissements
+dépassant une journée sont activées ou désactivées lors du
+changement de jour.
+
+N
+T1
+T2
+J
+
+Français
+
+Une désinfection thermique (anti-légionnelles) implique un
+réchauffement unique de l’eau chaude jusqu’à la température
+désirée L’état de fonctionnement est arrêté de façon autonome
+après avoir atteint la température ou au plus tard après 4 heures.
+Réglage de l’heure de démarrage de la désinfection thermique
+
+00:00
+...
+23:59
+
+Réglage de la température souhaitée pour l’eau chaude à
+atteindre pour la désinfection thermique.
+
+60°C
+... 45°C ...
+85°C
+
+Pour chaque jour de la semaine, il est possible de choisir
+séparément si une désinfection thermique à une heure précise de
+démarrage doit avoir lieu.
+
+N
+
+Avec le réglage Reset Oui, les températures d’eau chaude
+maximales détectées sont remises à la valeur 65°C en mode PAC.
+La valeur de réglage est remise automatiquement sur Non.
+
+Non
+
+J
+
+Oui
+
+Réglage pour la production d´eau de piscine
+Réglage des programmes temporels pour le blocage de l’eau de
+piscine
+Réglage des temps pendant lesquels la production d´eau de
+piscine est bloquée.
+
+00:00
+...
+23:59
+
+Pour chaque jour de la semaine, il est possible de choisir
+séparément si Temps 1, Temps 2, Pas de temps ou les deux
+temps doivent être activés pour l'abaissement. Des abaissements
+dépassant une journée sont activées ou désactivées lors du
+changement de jour.
+
+N
+T1
+T2
+J
+
+Réglage de la date, de l’année, du jour, du mois et du jour de la
+semaine
+Les menus peuvent être présentés dans les langues mémorisées.
+
+DEUTSCH
+ENGLISH
+FRANCAIS
+ITALIANO
+NEDERLAND
+CESKY
+
+F-9
+
+8.2
+
+Caractéristiques d'exploitation
+
+Tous les états de fonctionnement actuels sont affichés sous
+l’option « Caractéristiques d'exploitation ».
+
+On bascule au menu Caractéristiques
+d'exploitation en
+ appuyant sur la touche (MENU) pendant env. 5 secondes
+
+ choisissant l’option Caractéristiques d'exploitation avec les
+touches pourvues de flèches et en confirmant avec la
+touche ENTREE.
+Les données suivantes peuvent être demandées dans le menu
+Caractéristiques d'exploitation selon la configuration de
+l’installation :
+
+Affichage des sondes et des valeurs de l’installation
+La température extérieure est utilisée pour le calcul de la
+température de retour de consigne, pour les fonctions de
+protection antigel et de dégivrage.
+Affichage de la température de retour de consigne calculée pour le
+1er circuit de chauffage
+
+Affichage
+permanente
+
+pas en cas de
+refroidissement
+purement
+silencieux avec
+PAC réversible
+
+Affichage de la température de retour 1er circuit de chauffage
+mesurée par la sonde. Cette température est la grandeur de
+réglage pour le 1er circuit de chauffage.
+
+permanente
+
+Affichage de la température de départ mesurée par la sonde.
+Cette température est utilisée pour les fonctions de protection
+antigel et de dégivrage.
+
+PAC à air ou
+sonde raccordée
+
+Affichage de la température de retour de consigne calculée pour le
+2e circuit de chauffage
+
+2e circuit de
+chauffage
+Mode chauffage
+
+Affichage de la température minimale possible en cas de
+refroidissement silencieux, à partir du calcul du point de rosée et
+de l’écart de point de rosée.
+
+Mode
+refroidissement
+Refroidissement
+purement
+silencieux PAC
+réversible
+ou 2e CC
+
+Affichage de la température du 2e circuit de chauffage mesurée
+par la sonde.
+Cette température est entre autre la grandeur de réglage pour le
+2e circuit de chauffage.
+
+Affichage de la température de retour de consigne calculée pour le
+3e circuit de chauffage
+
+2e CC ou
+mode
+refroidissement
+pour un
+refroidissement
+purement
+silencieux avec
+PAC réversible
+3e circuit de
+chauffage
+Mode chauffage
+
+Affichage de la température du 3e circuit de chauffage mesurée
+3e circuit de
+par la sonde. Cette température est la grandeur de réglage pour le
+chauffage
+3e circuit de chauffage.
+Mode chauffage
+Indique si une demande de chauffage est présente. Même en
+présence d'une demande, il se peut que la pompe à chaleur ne
+fonctionne pas (coupures des sociétés de production et de
+distribution d’électricité p. ex.).
+
+Au moins 1 circuit
+de chauffage
+
+Un période de rinçage en cours est affichée par Chauffage
+rinçage.
+Un blocage de la PAC pour des températures suffisamment
+élevées dans le ballon est affiché par Bivalent régénératif.
+Indique quel générateur de chaleur peut être utilisé pour la
+demande de chauffage.
+
+Mode chauffage
+
+1 : max. 1 compresseur, 2 : max. 2 compresseurs, 3 : max. 2
+compresseurs et un 2e générateur de chaleur
+
+F-10
+
+Français
+
+8.2
+
+8.2
+
+Affichage des sondes et des valeurs de l’installation
+
+Affichage
+
+Sonde déterminant la fin du dégivrage lors d’un dégivrage par gaz PAC à air avec
+chaud.
+dégivrage par gaz
+chaud
+Affichage de la température mesurée dans le ballon pour des
+installations bivalentes régénératives
+
+Bivalent
+régénératif
+
+Affichage de la température de retour mesurée à l’entrée de
+l’échangeur de chaleur pendant le refroidissement
+
+Fonction
+refroidiss. passif
+Mode
+refroidissement
+
+Français
+
+Affichage de la température de départ mesurée à la sortie de
+l’échangeur de chaleur pendant le refroidissement
+
+Fonction de
+refroidissement
+passif
+
+Affichage de la température mesurée par la sonde protection
+antigel froid.
+
+PAC réversible
+
+Cette température est utilisée pour garantir les limites d’utilisation
+pendant le mode refroidissement.
+Affichage de la température ambiante de consigne actuelle en
+refroidissement silencieux.
+
+Mode
+refroidissement
+Fonction de
+refroidissement
+Refroidissement
+silencieux
+Mode
+refroidissement
+
+Affichage de la température ambiante mesurée où se trouve la
+station de climatisation de la pièce 1.
+
+Fonction de
+refroidissement
+
+Cette température est la grandeur de réglage pour le
+refroidissement silencieux.
+
+Refroidissement
+silencieux
+ou
+régulation de
+pièce
+
+Affichage de l’humidité ambiante mesurée où se trouve la station
+de climatisation de la pièce 1. Cette valeur est utilisée pour
+calculer le point de rosée en refroidissement silencieux.
+
+Fonction de
+refroidissement
+Refroidissement
+silencieux
+
+Affichage de la température ambiante mesurée où se trouve la
+station de climatisation de la pièce 2.
+
+Fonction de
+refroidissement
+
+Cette valeur est utilisée pour calculer le point de rosée en
+refroidissement silencieux.
+
+Refroidissement
+silencieux
+2 stations de
+pièce
+
+Affichage de l’humidité ambiante actuelle où se trouve la station de
+Fonction de
+climatisation de la pièce 2. Cette valeur est utilisée pour calculer le refroidissement
+point de rosée en refroidissement silencieux.
+Refroidissement
+silencieux
+2 stations de
+pièce
+Indique si une demande de refroidissement est présente.
+
+Fonction de
+refroidissement
+Mode
+refroidissement
+
+F-11
+
+Affichage de la température de consigne actuelle pour l’eau
+chaude.
+
+Eau chaude
+
+Affichage de la température de l’eau chaude mesurée. Cette
+température est la grandeur de réglage pour la production d´eau
+chaude.
+
+Eau chaude
+
+Sonde
+Sonde
+
+Affichage des sondes et des valeurs de l’installation
+
+Affichage
+
+Indique la présence d'une demande de production d´eau chaude.
+Même en présence d'une demande, il se peut que la pompe à
+chaleur ne fonctionne pas (coupures des sociétés de production et
+de distribution d’électricité p. ex.). Un blocage de la PAC pour des
+températures suffisamment élevées dans le ballon est affiché par
+Bivalent régénératif.
+
+Eau chaude
+
+Indique la présence d'une demande de production d’eau de
+piscine. Même en présence d'une demande, il se peut que la
+pompe à chaleur ne fonctionne pas (coupures des sociétés de
+production et de distribution d’électricité p. ex.). Un blocage de la
+PAC pour des températures suffisamment élevées dans le ballon
+est affiché par Bivalent régénératif.
+
+Eau de piscine
+
+Affichage de la température mesurée à la sortie de la source de
+PAC EE ou EGE
+chaleur ou au circuit réfrigérant de la PAC. Cette température sert
+avec régulat.
+de garantie pour la limite inférieure d'utilisation.
+intégrée
+Affichage du type de pompe à chaleur reconnu via la résistance de
+codage.
+
+permanente
+
+Affichage de la version du logiciel installé dans le régulateur de
+chauffage y compris les versions boot et bios et l’adresse de
+réseau correcte.
+
+permanente
+
+Affichage de la version du logiciel installée dans le régulateur de
+refroidissement y compris les versions boot et bios et l’adresse de
+réseau correcte.
+
+Fonction de
+refroidissement
+
+Affichage de la présence d’un régulateur dans le réseau
+(régulateur refroidissement) et du bon fonctionnement du réseau
+(réseau OK).
+
+Fonction de
+refroidissement
+
+REMARQUE
+Demande de chauffage
+Si la « température de retour de consigne » moins la « température de
+retour d’hystérèse » est supérieure à la « température de retour » actuelle
+mesurée, une demande de chauffage se manifeste.
+
+F-12
+
+Français
+
+8.2
+
+8.3
+
+8.3
+
+Historique
+
+Dans le menu Historique, il est possible de consulter les durées
+de fonctionnement du(es) compresseur(s), des circulateurs et
+d’autres composants de l’installation de chauffage à pompe à
+chaleur.
+
+On bascule au menu Historique en
+
+ puis en choisissant l’option Historique avec les touches
+pourvues de flèches et en confirmant avec la touche
+ENTREE.
+Les valeurs suivantes sont disponibles selon la configuration de
+l’installation :
+
+ appuyant sur la touche (MENU) pendant env. 5 secondes
+
+Français
+
+Affichage des durées de fonctionnement et des données
+enregistrées
+
+Affichage
+
+Durée totale de fonctionnement du compresseur 1.
+
+permanente
+
+Durée totale de fonctionnement du compresseur 2.
+
+2 compresseurs
+
+Durée totale de fonctionnement du 2e générateur de chaleur.
+
+Bivalent ou monoénergétique
+
+Durée totale de fonctionnement du circulateur d’eau glycolée ou PAC EE ou EGE
+de la pompe de puits. La durée de fonctionnement est supérieure
+à la somme des durées de fonctionnement des compresseurs en
+raison de la mise en marche et en arrêt des pompes.
+Durée totale de fonctionnement du ventilateur. La durée de
+fonctionnement est inférieure à la somme des durées de
+fonctionnement des compresseurs en raison des procédures de
+dégivrage (le ventilateur est hors service pendant le dégivrage).
+
+PAC renouv. air
+
+Durée totale de fonctionnement de la pompe de chauffage.
+
+permanente
+
+Durée de fonctionnement du compresseur en mode
+refroidissement.
+
+PAC réversible
+
+Durée totale de fonctionnement du circulateur d’eau chaude
+sanitaire.
+
+Eau chaude
+
+Durée totale de fonctionnement du circulateur d’eau de piscine.
+
+Eau de piscine
+
+Durée pendant laquelle la cartouche chauffante a été activée pour
+la production d´eau chaude.
+
+Eau chaude
+Sonde
+Thermoplongeur
+
+F-13
+
+Affichage du dernier dysfonctionnement apparu avec date, heure
+et cause.
+
+permanente
+
+Affichage de l’avant-dernier dysfonctionnement apparu avec date,
+heure et cause.
+
+permanente
+
+Affichage du début et de la fin du dernier programme exécuté
+complètement de chauffage de fonction.
+
+permanente
+
+Affichage du début et de la fin du dernier programme exécuté
+complètement de chauffage séchage de chape.
+
+permanente
+
+9.1
+
+9 Affichages
+L’état actuel de fonctionnement de l’installation à pompe à
+chaleur est lisible directement sur l'écran à cristaux liquides
+
+Etats de fonctionnement normaux
+
+Sont affichés les états de fonctionnement normaux et ceux
+inhérents aux exigences des sociétés de production et de
+distribution d’électricité ou aux fonctions de sécurité de la pompe
+
+à chaleur. N’apparaissent sur l’écran que la configuration de
+l’installation correspondante et le type de PAC.
+
+La pompe à chaleur ne fonctionne pas car il n’y a pas de demande de chaleur.
+
+Français
+
+9.1
+
+La pompe à chaleur fonctionne en mode chauffage.
+La pompe à chaleur fonctionne avec refroidissement actif.
+La pompe à chaleur fonctionne pour la production d´eau chaude et chauffe le ballon d’eau
+chaude.
+La pompe à chaleur fonctionne et chauffe l’eau de piscine.
+La pompe à chaleur et le 2e générateur de chaleur fonctionnent en mode chauffage.
+La pompe à chaleur et le 2e générateur de chaleur fonctionnent et réchauffent l’eau de piscine.
+La pompe à chaleur et le 2e générateur de chaleur fonctionnent en mode réchauffement d’eau
+chaude et réchauffent l’eau chaude sanitaire.
+La pompe à chaleur redémarre après écoulement de la période minimale d'inactivité pour assurer
+une demande de chaleur éventuelle. La période minimale d'inactivité protège la pompe à chaleur
+et peut durer jusqu’à 5 minutes.
+La pompe à chaleur redémarre à la fin du blocage des cycles de manœuvre pour assurer une
+demande de chaleur éventuelle. Le blocage des cycles de manœuvre est une exigence des
+sociétés de production et de distribution d’électricité et peut durer jusqu’à 20 minutes. 3
+interventions au maximum sont autorisées par heure.
+La pompe à chaleur redémarre à la fin de la charge d’enclenchement réseau pour assurer une
+demande de chaleur éventuelle. La charge d’enclenchement réseau est une exigence des
+sociétés de production et de distribution d’électricité après une restauration de tension et peut
+durer jusqu’à 200 secondes.
+La pompe à chaleur redémarre à la fin du blocage des sociétés de production d’électricité. Le
+blocage des sociétés de production est fixé par les sociétés elles-même et peut durer selon les
+sociétés jusqu’à deux heures. L’activation ou la désactivation est effectuée par la société de
+production et de distribution d’électricité.
+La pompe à chaleur a été mise hors service via un signal de blocage externe à l’entrée ID4.
+La pompe à chaleur démarre après la mise en marche des pompes primaires qui peut durer
+jusqu’à 3 minutes. (fonction de sécurité).
+La pompe à chaleur a été mise hors service car la limite de basse pression a été atteinte. La
+pompe à chaleur se remet automatiquement en marche. Le deuxième générateur de chaleur (2e
+GDC) assure l’alimentation en chaleur jusqu’à ce que la pompe à chaleur se soit remise
+automatiquement en marche.
+La pompe à chaleur a été mise hors service car la limite de basse pression a été atteinte. La
+pompe à chaleur se remet automatiquement en marche. Le deuxième générateur de chaleur (2e
+GDC) assure l’alimentation en chaleur jusqu’à ce que la pompe à chaleur se soit remise
+automatiquement en marche.
+La pompe à chaleur a été mise hors service car la limite inférieure d’utilisation a été atteinte. La
+pompe à chaleur se remet automatiquement en marche aussi tôt que la température de la source
+de chaleur est redevenue suffisamment élevée (fonction de sécurité).
+La pompe à chaleur a été mise hors service car la limite haute pression a été atteinte et se remet
+automatiquement en marche (programme de prévention de surpression).
+La pompe à chaleur ne peut pas fonctionner en raison des limites d’utilisation de température. La
+température extérieure est inférieure à –15 °C ou –20 °C ou supérieure à 35 °C (fonction de
+sécurité). Ou la pompe à chaleur a été bloquée par le réglage « Bivalent alternatif » car la
+température extérieure est inférieure à la température limite.
+
+F-14
+
+9.1
+
+La pompe à chaleur est hors service car le mode 2e générateur de chaleur (2e GDC) a été choisi.
+La génération de chaleur est assurée par le 2e générateur de chaleur.
+Un indicateur de débit d’eau de chauffage est effectué avant la mise en marche du dégivrage de
+l’évaporateur. Ne s'applique qu'aux pompes à chaleur air/eau. Le procédé dure au maximum 4
+minutes.
+La pompe à chaleur dégivre l’évaporateur. Le procédé dure au maximum 8 minutes.
+La température de retour maximale a été dépassée. La PAC refonctionne normalement après que
+la température soit redescendue.
+
+Français
+
+Lors de la commutation en mode refroidissement et vice versa, une temporisation de 5 minutes
+est activée. La pompe à chaleur reste arrêtée pendant cette durée.
+Le générateur de froid ne peut pas rafraîchir, bien qu’une demande soit présente, car la protection
+antigel est activée. Cet état s’arrête automatiquement.
+Le générateur de froid ne peut pas rafraîchir, bien qu’une demande soit présente, car la
+température de départ momentanée est inférieure à la limite d’utilisation. Cet état s’arrête
+automatiquement.
+Le générateur de froid ne peut pas rafraîchir, bien qu’une demande soit présente, car le contrôleur
+du point de rosée a été activé (entrée externe). Cet état s’arrête automatiquement.
+
+Le générateur de froid ne peut pas rafraîchir, bien qu’une demande soit présente, car la valeur
+calculée, à partir des valeurs des sondes des stations de climatisation de pièces, du point de
+rosée a dépassé la valeur inférieure. Cet état s’arrête automatiquement.
+Le refroidissement est passif, pas de demande présente pour la pompe à chaleur.
+
+F-15
+
+9.2
+
+9.2
+
+Messages de dysfonctionnements
+
+Les messages de dysfonctionnements sont classés sur l'écran
+en trois catégories :
+ Dysfonctionnement pompes à chaleur
+ Dysfonctionnement des installations et
+ Pannes de sonde
+
+N’avertissez uniquement le service après-vente qu’en cas de
+dysfonctionnement des pompes à chaleur (dysfonctionnement
+PAC). Pour cela, il vous faut noter la version du logiciel indiquée
+dans les caractéristiques d'exploitation et le message d’erreur.
+Le dysfonctionnement doit être acquitté en appuyant sur la
+touche Echap après élimination du défaut.
+
+Un dysfonctionnement de la PAC indique un défaut au niveau de la pompe à chaleur. Veuillez
+informer le service après-vente pour les pompes à chaleur. L’indication du dysfonctionnement
+(affichage), la désignation de la pompe à chaleur (plaque signalétique) et la version du logiciel du
+gestionnaire de pompe à chaleur (caractéristiques d'exploitation) sont nécessaires pour un
+diagnostic rapide et précis de l’erreur. Les dysfonctionnements suivants de pompe à chaleur
+peuvent s'afficher selon le type d’installations :
+ Basse pression
+ Thermostat gaz chaud
+ Protection antigel
+ Différence de température
+ Protection moteur Compresseur
+Un dysfonctionnement installations indique un défaut ou un mauvais réglage au niveau de
+l’installation de pompe à chaleur. Veuillez informer votre installateur local. L’indication du
+dysfonctionnement, la désignation de la pompe à chaleur et la version du logiciel du régulateur
+sont nécessaires pour un diagnostic rapide et précis de l’erreur. Les dysfonctionnements suivants
+d’installations peuvent s'afficher selon le type d’installations :
+ Protection moteur primaire
+ Débit puits
+ Haute pression
+Une rupture ou un court-circuit au niveau d’une sonde peut survenir en raison d’un
+dysfonctionnement d’installations. Veuillez informer votre installateur local. L’indication du
+dysfonctionnement, la désignation de la pompe à chaleur et la version du logiciel du régulateur
+sont nécessaires pour un diagnostic rapide et précis de l’erreur. Les sondes suivantes peuvent
+être défectueuses selon le type d’installations :
+ Sonde de retour
+ Sonde antigel
+ Sonde d’eau chaude
+ Capteur de protection antigel
+ 2e / 3e sonde circuit de chauffage
+ Sonde extérieure
+
+REMARQUE
+Dysfonctionnement installations
+Pour des installations mono-énergétiques, une température de retour de
+consigne minimale est appliquée en cas de dysfonctionnement de pompe
+à chaleur ou d’installations (protection antigel garantie). Lors de la
+commutation manuelle en mode 2e générateur de chaleur, le chauffage
+du bâtiment est assuré exclusivement par le thermoplongeur.
+
+F-16
+
+Français
+
+Les messages suivants peuvent apparaître à l'écran.
+
+Garantiebedingungen
+und
+Kundendienstadresse
+Montage- und Gebrauchsanweisung Wärmepumpe.
+
+siehe
+
+For the terms of the guarantee and after-sales service
+addresses, please refer to the Installation and Operating
+Instructions for Heat Pumps.
+Pour les conditions de garantie et les adresses SAV, se référer
+aux instructions de montage et d'utilisation de la pompe à
+chaleur.
+
+Irrtümer und Änderungen vorbehalten.
+Subject to alterations and errors.
+Sous réserve d’erreurs et modifications.
+
+WPM 2006 plus
+WPM 2006 R
+WPM 2007 plus
+WPM 2007 R
+
+Kurzanleitung
+1. Tastenbelegung
+
+Die Bedienung des Wärmepumpenmanagers erfolgt über 6 Drucktasten:
+Modus
+
+kurz antippen
+
+Ändern Sie die Betriebsart durch ein- oder mehrmaliges Drücken:
+Das ausgefüllte Quadrat in der rechten oberen Ecke des Displays zeigt die aktive Betriebsart.
+Symbol Betriebsart
+
+Bedeutung
+
+Auto
+
+Vollautomatische Regelung der gesamten
+Wärmepumpen-Heizungsanlage
+
+Urlaub
+
+Temperaturabsenkung und Warmwassersperre
+für eine einstellbare Zeitdauer in Tagen
+
+Party
+
+Ignorieren von programmierten Absenkungen
+für eine einstellbare Zeitdauer in Stunden
+
+2ter Wärmeerzeuger
+
+Sperrung der Wärmepumpe;
+Heizung und Warmwasserbereitung erfolgt über den zweiten
+Wärmeerzeuger (z.B. Ölheizung) oder die Elektroheizstäbe
+
+Sommer
+
+Warmwasser- und Schwimmbadwasserbereitung;
+Heizbetrieb gesperrt
+
+Kühlen
+
+Die Betriebsart Kühlen kann nicht bei allen
+Wärmepumpen aktiviert werden
+
+Nachdem Sie die Taste gedrückt haben, erscheint die gewählte Betriebsart als Text im Display.
+Die gewählte Betriebsart wird nach ca. 10 Sekunden aktiv.
+Menue
+
+gedrückt halten
+für 2 Sekunden
+
+Springen Sie in das Menü zur Veränderung von Einstellungen.
+
+ESC
+
+kurz antippen
+
+Springen Sie zurück in eine höhere Menüebene.
+
+gedrückt halten
+für 3 Sekunden
+
+Springen Sie zurück zur Standardanzeige.
+
+gedrückt halten
+für 5 Sekunden
+
+Aktivieren und Deaktivieren Sie die Tastensperre.
+
+kurz antippen
+
+Bestätigen Sie die Änderung von Einstellwerten (Enter-Taste).
+
+kurz antippen
+
+Erhöhen Sie die Heiztemperatur durch einmaliges Drücken um 1 °C.
+Die Balkenanzeige springt nach rechts.
+
+kurz antippen
+
+Reduzieren Sie die Heiztemperatur durch einmaliges Drücken um 1 °C.
+Die Balkenanzeige springt nach links.
+
+2. Einstellmenüs
+So passen Sie Einstellungen an Ihre Bedürfnisse an:
+Menue
+
+oder
+
+ESC
+
+gedrückt halten
+für 2 Sekunden
+
+Springen Sie in das Menü zur Veränderung von Einstellungen.
+
+kurz antippen
+
+Bestätigen Sie den Menüpunkt Einstellungen, um in die Untermenüs zu gelangen.
+
+kurz antippen
+
+Springen Sie zu weiteren Einstellmöglichkeiten.
+
+gedrückt halten
+für 1 Sekunde
+
+Springen Sie zurück in eine höhere Menüebene.
+
+Hinweis: Diese Kurzanleitung ersetzt nicht die beiliegende Bedienungsanleitung, die auch im Internet zum Download zur Verfügung steht.
+
+Kurzanleitung
+
+WPM 2006 plus
+WPM 2006 R
+WPM 2007 plus
+WPM 2007 R
+
+3. Warmwasser-Bereitung
+Einstellung der Warmwassertemperatur und einer Warmwassersperre:
+Menue
+
+oder
+
+oder
+
+oder
+
+gedrückt halten
+für 2 Sekunden
+
+Springen Sie in das Menü zur Veränderung von Einstellungen.
+
+kurz antippen
+
+Bestätigen Sie die Auswahl des Menüpunktes Einstellungen.
+
+kurz antippen
+
+Wählen Sie den Menüpunkt Warmwasser durch mehrmaliges Drücken.
+
+kurz antippen
+
+Bestätigen Sie die Auswahl des Menüpunktes Warmwasser.
+
+kurz antippen
+
+Bestätigen Sie die Auswahl des Menüpunktes Warmwassersolltemp.
+
+kurz antippen
+
+Erhöhen oder verringern Sie die Warmwassersolltemperatur nach Ihren Bedürfnissen.
+
+kurz antippen
+
+Bestätigen Sie den eingestellten Wert.
+
+kurz antippen
+
+Wählen Sie den Menüpunkt Warmwasser Sperre.
+
+kurz antippen
+
+Bestätigen Sie die Auswahl des Menüpunktes Warmwasser Sperre.
+
+kurz antippen
+
+Springen Sie zum Eingabewert für den Beginn der Warmwasser Sperre (Zeit).
+
+kurz antippen
+
+Erhöhen oder verringern Sie den Einstellwert nach Ihren Bedürfnissen.
+
+mehrmals
+kurz antippen
+
+Springen Sie zu den weiteren Eingabewerten, bis der Cursor in der oberen Ecke blinkt.
+Beispiel: Zeit 1: 06:00-22:00 sperrt die Warmwasserbereitung von 6 bis 22 Uhr.
+
+kurz antippen
+
+Wählen Sie den Menüpunkt Warmwasser Sperre (Mo-So).
+
+mehrmals
+kurz antippen
+
+Springen Sie zu den einzelnen Wochentagen von Montag bis Sonntag.
+
+kurz antippen
+kurz antippen
+
+Wählen Sie eine oder beide Sperrzeiten je Wochentag und bestätigen Sie diese mit der Enter-Taste:
+N: Keine Sperrzeit aktiv
+Z1: Zeit 1 als Sperrzeit aktiv
+Z2: Zeit 2 als Sperrzeit aktiv
+J: Zeit 1 und Zeit 2 als Sperrzeiten aktiv
+Beispiel: SA: N und SO: N verhindert die Warmwassersperre am Wochenende
+
+Rücksprung zur Standardanzeige bzw. bei Einstellproblemen:
+ESC
+
+gedrückt halten
+für 3 Sekunden
+
+Springen Sie zurück zur Standardanzeige.
+
+Quick Reference Instructions
+
+WPM 2006 plus
+WPM 2006 R
+WPM 2007 plus
+WPM 2007 R
+
+1. Key assignment
+The heat pump manager is operated using 6 keys:
+Modus
+
+Briefly touch
+
+Change the operating mode by pushing the key once or repeatedly:
+The filled square in the upper right corner of the display indicates the current operating mode.
+Symbol Operating mode
+
+Denotation
+
+Auto
+
+Fully automatic control of the entire heat pump
+heating system
+
+Vacation
+
+Temperature lowering and hot water block
+for an adjustable time period (in days)
+
+Party
+
+For overriding programmed temperature lowering
+for an adjustable time period (in hours)
+
+Heat generator 2
+
+Heat pump blocking;
+Heating and domestic hot water preparation through the second
+heat source (e.g. oil heater) or the electric heating elements
+
+Summer
+
+Domestic hot water and swimming pool water preparation;
+Heating operation blocked
+
+Cooling
+
+Cooling operation cannot be activated on all
+heat pumps
+
+When the key is pressed, the selected operating mode will be shown as text in the display.
+The selected operating mode will be activated after approx. 10 seconds.
+Menue
+
+Keep pressed
+for 2 seconds
+
+Jump to the menu to modify Settings.
+
+ESC
+
+Briefly touch
+
+Jump back to a higher menu level.
+
+Keep pressed
+for 3 seconds
+
+Jump back to the standard display.
+
+Keep pressed
+for 5 seconds
+
+Activate and deactivate the keylock.
+
+Briefly touch
+
+Confirm changes to settings (Enter key).
+
+Briefly touch
+
+Press the key once to increase the heating temperature by 1 °C.
+The indicator bar will move to the right.
+
+Briefly touch
+
+Press the key once to reduce the heating temperature by 1 °C.
+The indicator bar will move to the left.
+
+2. Settings menus
+How to adapt the settings to your requirements:
+Menue
+
+or
+
+ESC
+
+Keep pressed
+for 2 seconds
+
+Jump to the menu to modify Settings.
+
+Briefly touch
+
+Confirm the menu item Settings to go to the submenus.
+
+Briefly touch
+
+Jump to other setting options.
+
+Keep pressed
+for 1 second
+
+Jump back to a higher menu level.
+
+Note: These quick reference instructions do not replace the enclosed operating instructions, which can also be downloaded from the Internet.
+
+Quick Reference Instructions
+
+WPM 2006 plus
+WPM 2006 R
+WPM 2007 plus
+WPM 2007 R
+
+3. Domestic hot water preparation
+How to set the domestic hot water temperature and the hot water block:
+Menue
+
+or
+
+or
+
+or
+
+Keep pressed
+for 2 seconds
+
+Jump to the menu to modify Settings.
+
+Briefly touch
+
+Confirm the selection of the menu item Settings.
+
+Briefly touch
+
+Press the key several times to select the menu item Domestic hot water.
+
+Briefly touch
+
+Confirm selection of the menu item Domestic hot water.
+
+Briefly touch
+
+Confirm selection of the menu item Hot water set temp.
+
+Briefly touch
+
+Increase or lower the hot water set temperature as required.
+
+Briefly touch
+
+Confirm the set value.
+
+Briefly touch
+
+Select the menu item Hot water block.
+
+Briefly touch
+
+Confirm selection of the menu item Hot water block.
+
+Briefly touch
+
+Jump to the setting to start the Hot water block (Time).
+
+Briefly touch
+
+Increase or lower the setting as required.
+
+Briefly touch
+repeatedly
+
+Jump to the other settings until the cursor flashes in the upper corner.
+Example: Time 1: 06:00-22:00 will block domestic hot water preparation from 6:00 am to 10:00 pm.
+
+Briefly touch
+
+Select the menu item Hot water block (Mo-Su).
+
+Briefly touch
+repeatedly
+
+Jump to the individual weekdays from Monday to Sunday.
+
+Briefly touch
+Briefly touch
+
+Select one or both shut-off times per weekday and confirm by pressing the Enter key:
+N: No shut-off time active
+T1: Time 1 active as shut-off time
+T2: Time 2 active as shut-off time
+Y: Time 1 and Time 2 active as shut-off times
+Example: SA: N and SU: N will prevent hot water block at weekends.
+
+How to return to the standard screen
+and what to do if you have any problems making settings:
+ESC
+
+Keep pressed
+for 3 seconds
+
+Jump back to the standard display.
+
+Instructions brèves
+
+WPM 2006 plus
+WPM 2006 R
+WPM 2007 plus
+WPM 2007 R
+
+1. Affectation des touches
+On fait fonctionner le gestionnaire de pompe à chaleur en se servant de 6 touches :
+Modus
+
+Effleurez brièvement
+la touche
+
+Vous pouvez changer le mode de fonctionnement en appuyant sur une touche à une ou plusieurs
+reprises : le carré rempli situé en haut à droite de l’écran affiche le mode opératoire activé.
+Symbole
+
+Mode de fonctionnement
+
+Signification
+
+Auto
+
+Régulation entièrement automatique de la totalité de l’installation de
+chauffage par PAC
+
+Vacances
+
+Abaissement de la température et verrouillage de la production d’eau
+chaude pendant une durée déterminée (jours).
+
+Fête
+
+Le système ignore les baisses de température programmées pendant
+une durée déterminée (heures).
+
+2e générateur de
+chaleur
+
+Verrouillage de la pompe à chaleur ; le chauffage et la production
+d’eau chaude sont assurés par un 2e générateur de chaleur (chauffage au mazout par ex.) ou par des cartouches chauffantes électriques.
+
+Eté
+
+Production d’eau chaude et d’eau de piscine ;
+le mode chauffage est verrouillé.
+
+Refroidissement
+
+Le mode opératoire Refroidissement ne peut être activé sur
+l’ensemble des pompes à chaleur.
+
+Une fois la touche enfoncée, le mode de fonctionnement sélectionné apparaît en clair sur l’écran.
+Le mode de fonctionnement choisi est activé au bout de 10 s environ.
+Menue
+
+Maintenez la touche
+appuyée 2 secondes
+
+Passez sur le menu pour modifier les Réglages.
+
+ESC
+
+Effleurez brièvement
+la touche
+
+Retournez au niveau de menu d’une hiérarchie supérieure.
+
+Maintenez la touche
+appuyée 3 secondes
+
+Retournez à l’affichage standard.
+
+Maintenez la touche
+appuyée 5 secondes
+
+Activez et désactivez le verrouillage des touches.
+
+Effleurez brièvement
+la touche
+
+Confirmez la modification des réglages (touche Enter).
+
+Effleurez brièvement
+la touche
+
+Vous pouvez augmenter la température de chauffage en appuyant plusieurs fois la touche de 1 °C.
+L’affichage à barres passe à droite.
+
+Effleurez brièvement
+la touche
+
+Vous pouvez diminuer la température de chauffage en appuyant plusieurs fois la touche de 1 °C.
+L’affichage à barres passe à gauche.
+
+2. Menus de réglage
+Vous pouvez adapter les réglages standard à vos besoins particuliers comme suit :
+Menue
+
+ou
+
+ESC
+
+Maintenez la touche
+appuyée 2 secondes
+
+Passez sur le menu pour modifier les Réglages.
+
+Effleurez brièvement
+la touche
+
+Confirmez le point de menu Réglages pour accéder aux sous-menus.
+
+Effleurez brièvement
+la touche
+
+Passez aux autres possibilités de réglage.
+
+Maintenez la touche
+appuyée 1 s
+
+Retournez au niveau de menu d’une hiérarchie supérieure.
+
+Remarque : Ces instructions brèves ne remplacent pas les instructions de fonctionnement ci-jointes, qui sont également disponibles sur Internet sous forme de fichier PDF à télécharger.
+
+Instructions brèves
+
+WPM 2006 plus
+WPM 2006 R
+WPM 2007 plus
+WPM 2007 R
+
+3. Production d’eau chaude
+Réglage de la température d’eau chaude et activation du verrouillage de la production d’eau chaude :
+Menue
+
+ou
+
+ou
+
+Maintenez la touche
+appuyée 2 secondes
+
+Passez sur le menu pour modifier les Réglages.
+
+Effleurez brièvement
+la touche
+
+Confirmez la sélection du point de menu Réglages.
+
+Effleurez brièvement
+la touche
+
+Sélectionnez le point de menu Eau chaud. sanitaire en appuyant plusieurs fois sur la touche.
+
+Effleurez brièvement
+la touche
+
+Confirmez la sélection du point de menu Eau chaud. sanitaire.
+
+Effleurez brièvement
+la touche
+
+Confirmez la sélection du point de menu Consigne Temp. ECS.
+
+Effleurez brièvement
+la touche
+
+Augmentez ou diminuez la température consigne d’eau chaude en fonction de vos besoins.
+
+Effleurez brièvement
+la touche
+
+Confirmez la valeur que vous venez de régler.
+
+Effleurez brièvement
+la touche
+
+Sélectionnez le point de menu Blocage ECS.
+
+Effleurez brièvement
+la touche
+
+Confirmez la sélection du point de menu Blocage ECS.
+
+Effleurez brièvement
+la touche
+
+Passez sur la valeur de saisie pour activer le Blocage ECS (Prog).
+
+Effleurez brièvement
+la touche
+
+Augmentez ou diminuez la valeur de réglage en fonction de vos besoins.
+
+Effleurez brièvement la Passez sur les autres valeurs de saisie jusqu’à ce que le curseur se mette à clignoter dans le coin supérieur.
+touche à plusieurs reprises Exemple : durée 1 : 06:00 - 22:00 verrouillage de la production d’eau chaude de 6 à 22 heures.
+Effleurez brièvement
+la touche
+
+Sélectionnez le point de menu Blocage ECS (Lu-Di).
+
+Effleurez brièvement la
+Passez sur les différents jours de la semaine (de lundi à dimanche).
+touche à plusieurs reprises
+
+ou
+
+Effleurez brièvement
+la touche
+Effleurez brièvement
+la touche
+
+Sélectionnez une ou plusieurs périodes de verrouillage selon le jour de la semaine considéré et
+confirmez en appuyant la touche Enter :
+N: aucune durée de verrouillage activée
+P1: durée 1 activée comme période de verrouillage
+P2: durée 2 activée comme période de verrouillage
+O: durée 1 et durée 2 activées comme périodes de verrouillage
+Exemple : SA: N et DI: N empêchent le verrouillage de la production d’eau chaude le weekend.
+
+Retour à l’affichage standard, en particulier en cas de difficulté de réglage :
+ESC
+
+Maintenez la touche
+appuyée 3 secondes
+
+Retournez à l’affichage standard.
+
+

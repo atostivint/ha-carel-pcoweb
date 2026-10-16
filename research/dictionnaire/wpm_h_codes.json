@@ -1,0 +1,648 @@
+{
+ "Statusmeldungen": {
+  "entetes": [
+   "Value",
+   "Description"
+  ],
+  "valeurs": [
+   {
+    "Value": "L/M-Software",
+    "Description": "H/J-Software"
+   },
+   {
+    "Value": "0",
+    "Description": "Aus",
+    "x": "Aus"
+   },
+   {
+    "Value": "1",
+    "Description": "Aus",
+    "x": "Wärmepumpe Ein Heizen"
+   },
+   {
+    "Value": "2",
+    "Description": "Heizen",
+    "x": "Wärmepumpe Ein Heizen"
+   },
+   {
+    "Value": "3",
+    "Description": "Schwimmbad",
+    "x": "Wärmepumpe Ein Schwimmbad"
+   },
+   {
+    "Value": "4",
+    "Description": "Warmwasser",
+    "x": "Wärmepumpe Ein Warmwasser"
+   },
+   {
+    "Value": "5",
+    "Description": "Kühlen",
+    "x": "Wärmepumpe Ein Heizen + 2.Wärmeerzeuger"
+   },
+   {
+    "Value": "6",
+    "Description": "",
+    "x": "Wärmepumpe Ein Schwimmbad + 2.Wärmeerzeuger"
+   },
+   {
+    "Value": "7",
+    "Description": "",
+    "x": "Wärmepumpe Ein Warmwasser + 2.Wärmeerzeuger"
+   },
+   {
+    "Value": "8",
+    "Description": "",
+    "x": "Primärpumpenvorlauf"
+   },
+   {
+    "Value": "9",
+    "Description": "",
+    "x": "Heizung Spülen"
+   },
+   {
+    "Value": "10",
+    "Description": "Abtauen",
+    "x": "Sperre (siehe Wert für Sperren J-Software)"
+   },
+   {
+    "Value": "11",
+    "Description": "Durchflussüberwachung",
+    "x": "Untere Einsatzgrenze"
+   },
+   {
+    "Value": "12",
+    "Description": "",
+    "x": "Niederdruckgrenze"
+   },
+   {
+    "Value": "13",
+    "Description": "",
+    "x": "Niederdruckabschaltung"
+   },
+   {
+    "Value": "14",
+    "Description": "",
+    "x": "Hochdrucksicherung"
+   },
+   {
+    "Value": "15",
+    "Description": "",
+    "x": "Schaltspielsperre"
+   },
+   {
+    "Value": "16",
+    "Description": "",
+    "x": "Mindeststandzeit"
+   },
+   {
+    "Value": "17",
+    "Description": "",
+    "x": "Netzbelastung"
+   },
+   {
+    "Value": "18",
+    "Description": "",
+    "x": "Durchflussüberwachung"
+   },
+   {
+    "Value": "19",
+    "Description": "",
+    "x": "2.Wärmeerzeuger"
+   },
+   {
+    "Value": "20",
+    "Description": "",
+    "x": "Niederdruck Sole"
+   },
+   {
+    "Value": "21",
+    "Description": "",
+    "x": "Wärmepumpe Ein Abtauen"
+   },
+   {
+    "Value": "22",
+    "Description": "",
+    "x": "Obere Einsatzgrenze"
+   },
+   {
+    "Value": "23",
+    "Description": "",
+    "x": "Sperre Extern"
+   },
+   {
+    "Value": "24",
+    "Description": "Verzögerung Betriebsmodusumschaltung",
+    "x": "Betriebsmodus Kühlung"
+   },
+   {
+    "Value": "25",
+    "Description": "",
+    "x": "Frostschutz Kälte"
+   },
+   {
+    "Value": "26",
+    "Description": "",
+    "x": "Vorlaufgrenze"
+   },
+   {
+    "Value": "27",
+    "Description": "",
+    "x": "Taupunktwächter"
+   },
+   {
+    "Value": "28",
+    "Description": "",
+    "x": "Taupunkt"
+   },
+   {
+    "Value": "29",
+    "Description": "",
+    "x": "Kühlen passiv"
+   },
+   {
+    "Value": "30",
+    "Description": "Sperre (siehe Wert für Sperren L-Software)",
+    "x": ""
+   }
+  ]
+ },
+ "Sperren (Wärmepumpe)": {
+  "entetes": [
+   "Value",
+   "Description"
+  ],
+  "valeurs": [
+   {
+    "Value": "L/M-Software",
+    "Description": "J-Software",
+    "x": "H-Software"
+   },
+   {
+    "Value": "0",
+    "Description": "",
+    "x": ""
+   },
+   {
+    "Value": "1",
+    "Description": "",
+    "x": "Außentemperatur"
+   },
+   {
+    "Value": "2",
+    "Description": "Volumenstrom",
+    "x": "Bivalent-Alternativ"
+   },
+   {
+    "Value": "3",
+    "Description": "",
+    "x": "Bivalent-Regenerativ"
+   },
+   {
+    "Value": "4",
+    "Description": "",
+    "x": "Rücklauf"
+   },
+   {
+    "Value": "5",
+    "Description": "Funktionskontrolle",
+    "x": "Warmwasser"
+   },
+   {
+    "Value": "6",
+    "Description": "Einsatzgrenze HT",
+    "x": "Systemkontrolle"
+   },
+   {
+    "Value": "7",
+    "Description": "Systemkontrolle",
+    "x": "EVU-Sperre"
+   },
+   {
+    "Value": "8",
+    "Description": "Verzögerung Umschaltung Kühlen",
+    "x": ""
+   },
+   {
+    "Value": "9",
+    "Description": "Pumpenvorlauf",
+    "x": ""
+   },
+   {
+    "Value": "10",
+    "Description": "Mindeststandzeit",
+    "x": ""
+   },
+   {
+    "Value": "11",
+    "Description": "Netzbelastung",
+    "x": ""
+   },
+   {
+    "Value": "12",
+    "Description": "Schaltspielsperre",
+    "x": ""
+   },
+   {
+    "Value": "13",
+    "Description": "Warmwasser Nacherwärmung",
+    "x": ""
+   },
+   {
+    "Value": "14",
+    "Description": "Regenerativ",
+    "x": ""
+   },
+   {
+    "Value": "15",
+    "Description": "EVU-Sperre",
+    "x": ""
+   },
+   {
+    "Value": "16",
+    "Description": "Sanftanlasser",
+    "x": ""
+   },
+   {
+    "Value": "17",
+    "Description": "Durchfluss",
+    "x": ""
+   },
+   {
+    "Value": "18",
+    "Description": "Einsatzgrenze Wärmepumpe",
+    "x": ""
+   },
+   {
+    "Value": "19",
+    "Description": "Hochdruck",
+    "x": ""
+   },
+   {
+    "Value": "20",
+    "Description": "Niederdruck",
+    "x": ""
+   },
+   {
+    "Value": "21",
+    "Description": "Einsatzgrenze Wärmequelle",
+    "x": ""
+   },
+   {
+    "Value": "23",
+    "Description": "System Grenze",
+    "x": ""
+   },
+   {
+    "Value": "24",
+    "Description": "Last Primärkreis",
+    "x": ""
+   },
+   {
+    "Value": "25",
+    "Description": "Sperre Extern",
+    "x": ""
+   },
+   {
+    "Value": "31",
+    "Description": "Aufwärmen",
+    "x": ""
+   },
+   {
+    "Value": "33",
+    "Description": "EvD Initialisierung",
+    "x": ""
+   },
+   {
+    "Value": "34",
+    "Description": "2.Wärmeerzeuger freigegeben",
+    "x": ""
+   },
+   {
+    "Value": "35",
+    "Description": "Störung (siehe Wert für Störmeldungen)",
+    "x": ""
+   },
+   {
+    "Value": "36",
+    "Description": "",
+    "x": ""
+   },
+   {
+    "Value": "37",
+    "Description": "",
+    "x": ""
+   },
+   {
+    "Value": "38",
+    "Description": "",
+    "x": ""
+   },
+   {
+    "Value": "39",
+    "Description": "",
+    "x": ""
+   },
+   {
+    "Value": "40",
+    "Description": "",
+    "x": ""
+   },
+   {
+    "Value": "41",
+    "Description": "",
+    "x": ""
+   },
+   {
+    "Value": "42",
+    "Description": "",
+    "x": ""
+   },
+   {
+    "Value": "43",
+    "Description": "",
+    "x": ""
+   }
+  ]
+ },
+ "Störmeldungen (défauts)": {
+  "entetes": [
+   "Value",
+   "Description"
+  ],
+  "valeurs": [
+   {
+    "Value": "L/M-Software",
+    "Description": "H/J-Software"
+   },
+   {
+    "Value": "0",
+    "Description": "kein Fehler",
+    "x": "kein Fehler"
+   },
+   {
+    "Value": "1",
+    "Description": "Fehler N17.1",
+    "x": ""
+   },
+   {
+    "Value": "2",
+    "Description": "Fehler N17.2",
+    "x": ""
+   },
+   {
+    "Value": "3",
+    "Description": "Fehler N17.3",
+    "x": "Last Verdichter"
+   },
+   {
+    "Value": "4",
+    "Description": "Fehler N17.4",
+    "x": "Codierung"
+   },
+   {
+    "Value": "5",
+    "Description": "",
+    "x": "Niederdruck"
+   },
+   {
+    "Value": "6",
+    "Description": "Elektronisches Ex.Ventil",
+    "x": "Frostschutz"
+   },
+   {
+    "Value": "7",
+    "Description": "",
+    "x": "Aussenfühler Kurzschluss oder Bruch"
+   },
+   {
+    "Value": "8",
+    "Description": "",
+    "x": "Rücklauffühler Kurzschluss oder Bruch"
+   },
+   {
+    "Value": "9",
+    "Description": "",
+    "x": "Warmwasserfühler Kurzschluss oder Bruch"
+   },
+   {
+    "Value": "10",
+    "Description": "WPIO",
+    "x": "Frostschutzfühler Kurzschluss oder Bruch"
+   },
+   {
+    "Value": "11",
+    "Description": "",
+    "x": "2.Heizkreis Fühler Kurzschluss oder Bruch"
+   },
+   {
+    "Value": "12",
+    "Description": "Inverter",
+    "x": "Eingefrierschutzfühler Kurzschluss oder Bruch"
+   },
+   {
+    "Value": "13",
+    "Description": "WQIF",
+    "x": "Niederdruck Sole"
+   },
+   {
+    "Value": "14",
+    "Description": "",
+    "x": "Motorschutz Primär"
+   },
+   {
+    "Value": "15",
+    "Description": "Sensorik",
+    "x": "Durchfluss"
+   },
+   {
+    "Value": "16",
+    "Description": "Niederdruck Sole",
+    "x": "Warmwasser"
+   },
+   {
+    "Value": "17",
+    "Description": "",
+    "x": "Hochdruck"
+   },
+   {
+    "Value": "19",
+    "Description": "!Primärkreis",
+    "x": "Heissgasthermostat"
+   },
+   {
+    "Value": "20",
+    "Description": "!Abtauen",
+    "x": "Einsatzgrenze Kühlung"
+   },
+   {
+    "Value": "21",
+    "Description": "!Niederdruck Sole",
+    "x": ""
+   },
+   {
+    "Value": "22",
+    "Description": "!Warmwasser",
+    "x": ""
+   },
+   {
+    "Value": "23",
+    "Description": "!Last Verdichter",
+    "x": "Temperatur Differenz"
+   },
+   {
+    "Value": "24",
+    "Description": "!Codierung",
+    "x": ""
+   },
+   {
+    "Value": "25",
+    "Description": "!Niederdruck",
+    "x": ""
+   },
+   {
+    "Value": "26",
+    "Description": "!Frostschutz",
+    "x": ""
+   },
+   {
+    "Value": "28",
+    "Description": "!Hochdruck",
+    "x": ""
+   },
+   {
+    "Value": "29",
+    "Description": "!Temperatur Differenz",
+    "x": ""
+   },
+   {
+    "Value": "30",
+    "Description": "!Heisgasthermostat",
+    "x": ""
+   },
+   {
+    "Value": "31",
+    "Description": "!Durchfluss",
+    "x": ""
+   }
+  ]
+ },
+ "Sensorik (sondes)": {
+  "entetes": [
+   "Value",
+   "Description"
+  ],
+  "valeurs": [
+   {
+    "Value": "L/M-Software"
+   },
+   {
+    "Value": "1",
+    "Description": "Außenfühler (R1)"
+   },
+   {
+    "Value": "2",
+    "Description": "Rücklauffühler (R2)"
+   },
+   {
+    "Value": "3",
+    "Description": "Warmwasserfühler (R3)"
+   },
+   {
+    "Value": "4",
+    "Description": "Codierung (R7)"
+   },
+   {
+    "Value": "5",
+    "Description": "Vorlauffühler (R9)"
+   },
+   {
+    "Value": "6",
+    "Description": "2.Heizkreisfühler (R5)"
+   },
+   {
+    "Value": "7",
+    "Description": "3.Heizkreisfühler (R13)"
+   },
+   {
+    "Value": "8",
+    "Description": "Regenerativfühler (R13)"
+   },
+   {
+    "Value": "9",
+    "Description": "Raumfühler 1"
+   },
+   {
+    "Value": "10",
+    "Description": "Raumfühler 2"
+   },
+   {
+    "Value": "11",
+    "Description": "Fühler Wärmequellenaustritt (R6)"
+   },
+   {
+    "Value": "12",
+    "Description": "Fühler Wärmequelleneintritt (R24)*"
+   },
+   {
+    "Value": "14",
+    "Description": "Kollektorfühler (R23)"
+   },
+   {
+    "Value": "15",
+    "Description": "Niederdrucksensor (R25)"
+   },
+   {
+    "Value": "16",
+    "Description": "Hochdrucksensor (R26)"
+   },
+   {
+    "Value": "17",
+    "Description": "Raumfeuchte 1"
+   },
+   {
+    "Value": "18",
+    "Description": "Raumfeuchte 2"
+   },
+   {
+    "Value": "19",
+    "Description": "Fühler Frostschutz-Kälte"
+   },
+   {
+    "Value": "20",
+    "Description": "Heißgas"
+   },
+   {
+    "Value": "21",
+    "Description": "Rücklauffühler (R2.1)"
+   },
+   {
+    "Value": "22",
+    "Description": "Schwimmbadfühler (R20)"
+   },
+   {
+    "Value": "23",
+    "Description": "Vorlauffühler Kühlen Passiv (R11)"
+   },
+   {
+    "Value": "24",
+    "Description": "Rücklauffühler Kühlen Passiv (R4)"
+   },
+   {
+    "Value": "26",
+    "Description": "Fühler Solarspeicher (R22)"
+   },
+   {
+    "Value": "28",
+    "Description": "Anforderungsfühler Heizen (R2.2)"
+   },
+   {
+    "Value": "29",
+    "Description": "RTM Econ"
+   },
+   {
+    "Value": "30",
+    "Description": "Anforderungsfühler Kühlen (R39)"
+   }
+  ]
+ }
+}

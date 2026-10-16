@@ -1,0 +1,69 @@
+# /etc/init.d/functions/functions
+#
+# Common script functions
+#
+# (C) Copyright 2003 - DVE Progettazione Elettronica, Varese (Italy)
+# All rights reserved
+#
+
+
+#
+# Replace $$(varname) with value of varname in stdin and output to stdout
+#
+function genconfig()
+{
+    IFS=""
+	echo "wdog" > /proc/hwio
+	while read row; do
+        while test "$row" != ""; do
+            lrow=${row%%'$$('*}
+            rem=${row#*'$$('}
+            if [ "$lrow" != "$row" ]; then
+                var=${rem%%')'*}
+                rem=${rem#*')'}
+                echo -n $lrow
+                echo -n "$(eval "echo \"$"$var"\"")"
+                row=$rem
+            else
+                echo -n $rem
+                row=""
+            fi
+        done
+        echo
+		echo "wdog" > /proc/hwio
+	done
+    return 0;
+}
+
+#
+#  Read switch status
+#
+function getSWStat()
+{
+	IFS="="
+	while read key val; do
+		if [ "$key" = "SW1" ]; then
+			echo $val
+			return 1
+		fi
+	done
+	return 0
+}
+
+
+# Read from stdin a parameter value from a database user file
+# and outputs its result to stdout
+#
+function getparam(){
+    IFS="="
+    key=$1
+    while read k val; do
+	if [ "$k" = "$key" ]; then
+	    echo $val
+	    return 0
+	fi
+    done
+
+    return 1
+}
+

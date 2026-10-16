@@ -1,0 +1,96 @@
+Checking backup drive
+/etc/rc.d/rc.sysinit finished.
+Executing /etc/rc.d/rc prev=N cur=2
+Mounting firmware
+Updating /etc directory from application flash
+rc: starting /etc/init.d scripts
+Starting up /etc/rc.d/rc2.d/S70usercfg:
+SW1 pressed on boot....                                               [[1m[32mNo[m]
+Creating pCOload configuration files and directories                  [[1m[32mOK[m]
+Reading application configuration...                                  [[1m[32mDone[m]
+Testing user database path:                                           [[1m[32mOK[m]
+Testing for incomplete updates on user tables:                        [[1m[32mDone[m]
+Testing user databases:                                               [[1m[32mOK[m]
+Testing network configuration:                                        [[1m[32mOK[m]
+Testing snmp configuration:                                           [[1m[32mOK[m]
+Testing serial configuration:                                         [[1m[32mOK[m]
+Testing snmp trap configuration:                                      [[1m[32mOK[m]
+Testing BACnet configuration:                                         [[1m[32mOK[m]
+Testing notify configuration:                                         [[1m[32mOK[m]
+Testing ftp push configuration:                                       [[1m[32mOK[m]
+Testing email configuration:                                          [[1m[32mOK[m]
+Testing logger configuration:                                         [[1m[32mOK[m]
+Testing clock configuration:                                          [[1m[32mOK[m]
+Testing of the configuration                                          [[1m[32mDone[m]
+Fixing configuration files rights...                                  [[1m[32mDone[m]
+Configuring SNMP server                                               [[1m[32mDone[m]
+Adding user snmpd.conf...                                             [[1m[32mDone[m]
+Verifying table backup: userspwd[[1m[32mOK[m] ifcfg[[1m[32mOK[m] commcfg[[1m[32mOK[m] snmptrap[[1m[32mOK[m] snmp[[1m[32mOK[m] cbgcfg[[1m[32mOK[m] notifycfg[[1m[32mOK[m] ftppush.conf[[1m[32mOK[m] clockcfg[[1m[32mOK[m] logcfg[[1m[32mOK[m] ssmtp.conf[[1m[32mOK[m] 
+Updating network configuration...                                     [[1m[32mDone[m]
+reading password from /usr/local/root/flash/etc/sysconfig/userspwd... [[1m[32mDone[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S80net:
+Starting network...                                                   [[1m[32mOK[m]
+
+Interfaces
+eth0      Link encap:Ethernet  HWaddr 00:0A:5C:10:20:B6  
+          inet addr:192.168.0.55  Bcast:192.168.255.255  Mask:255.255.0.0
+          UP BROADCAST NOTRAILERS RUNNING MULTICAST  MTU:1500  Metric:1
+--
+eth0:1    Link encap:Ethernet  HWaddr 00:0A:5C:10:20:B6  
+          inet addr:192.168.59.230  Bcast:192.168.59.255  Mask:255.255.255.0
+          UP BROADCAST NOTRAILERS RUNNING MULTICAST  MTU:1500  Metric:1
+--
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          UP LOOPBACK RUNNING  MTU:16436  Metric:1
+
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+192.168.59.0    0.0.0.0         255.255.255.0   U     0      0        0 eth0
+192.168.0.0     0.0.0.0         255.255.0.0     U     0      0        0 eth0
+0.0.0.0         192.168.0.1     0.0.0.0         UG    0      0        0 eth0
+end start section
+Starting up /etc/rc.d/rc2.d/S88syslog:
+Starting syslog...                                                    [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S90inetd:
+starting inetd...                                                     [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S90pcoledd:
+Starting pcoledd...                                                   [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S90webud:
+Starting webud...                                                     [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S91pcod:
+Starting pcod...                                                      [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S92snmpd:
+Starting snmpd...                                                     [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S93thttpd:
+Starting thttpd...                                                    [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S96events:
+Starting pcomaild...                                                  [[1m[32mOK[m]
+Starting pcotrapd...                                                  [[1m[32mOK[m]
+Starting pcoftppushd...                                               [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S96switch_reboot:
+Starting switch_reboot...                                             [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S97cbg:
+Starting cbg     [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S98chketh0d:
+Starting chketh0d...                                                  [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S98logger:
+Starting logger...                                                    [[1m[32mOK[m]
+end start section
+Starting up /etc/rc.d/rc2.d/S99local:
+end start section
+Starting up /etc/rc.d/rc2.d/S99userscript:
+Starting User scripts...                                              [[1m[32mOK[m]
+end start section

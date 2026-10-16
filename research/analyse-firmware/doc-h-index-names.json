@@ -1,0 +1,436 @@
+{
+ "27": [
+  [
+   "Außentemperatur (R1)",
+   5
+  ]
+ ],
+ "29": [
+  [
+   "Temperatur Ruecklauf (R2)",
+   5
+  ]
+ ],
+ "28": [
+  [
+   "Temperatur Rücklaufsoll",
+   5
+  ]
+ ],
+ "30": [
+  [
+   "Temperatur Warmwasser (R3)",
+   5
+  ]
+ ],
+ "40": [
+  [
+   "Temperatur Warmwassersoll",
+   5
+  ]
+ ],
+ "31": [
+  [
+   "Temperatur Vorlauf (R9)",
+   5
+  ]
+ ],
+ "41": [
+  [
+   "Temperatur Wärmequellenaustritt (R6)",
+   5
+  ]
+ ],
+ "32": [
+  [
+   "Solltemperatur 2.Heizkreis",
+   5
+  ]
+ ],
+ "33": [
+  [
+   "Temperatur 2.Heizkreis (R5)",
+   5
+  ]
+ ],
+ "34": [
+  [
+   "Solltemperatur 3.Heizkreis",
+   5
+  ]
+ ],
+ "35": [
+  [
+   "Temperatur 3.Heizkreis (R13)",
+   5
+  ]
+ ],
+ "36": [
+  [
+   "Raumtemperatur 1 / RT-RTH Econ",
+   5
+  ]
+ ],
+ "38": [
+  [
+   "Raumtemperatur 2",
+   5
+  ]
+ ],
+ "37": [
+  [
+   "Raumfeuchte 1 / RT-RTH Econ",
+   5
+  ],
+  [
+   "Mischerlaufzeit",
+   12
+  ]
+ ],
+ "39": [
+  [
+   "Raumfeuchte 2",
+   5
+  ]
+ ],
+ "42": [
+  [
+   "Vorlauftemperatur (R11)",
+   5
+  ]
+ ],
+ "43": [
+  [
+   "Rücklauftemperatur (R4)",
+   5
+  ]
+ ],
+ "64": [
+  [
+   "Verdichter 1",
+   6
+  ]
+ ],
+ "65": [
+  [
+   "Verdichter 2",
+   6
+  ]
+ ],
+ "66": [
+  [
+   "Primärpumpe / Ventilator (M11)",
+   6
+  ]
+ ],
+ "67": [
+  [
+   "2.Wärmeerzeuger (E10)",
+   6
+  ]
+ ],
+ "68": [
+  [
+   "Heizungspumpe (M13)",
+   6
+  ]
+ ],
+ "69": [
+  [
+   "Warmwasserpumpe (M18)",
+   6
+  ]
+ ],
+ "70": [
+  [
+   "Flanschheizung (E9)",
+   6
+  ]
+ ],
+ "71": [
+  [
+   "Schwimmbadpumpe (M19)",
+   6
+  ]
+ ],
+ "5101": [
+  [
+   "Wärmemenge* Heizen 1-4",
+   6
+  ]
+ ],
+ "5102": [
+  [
+   "Wärmemenge* Heizen 5-8",
+   6
+  ]
+ ],
+ "5103": [
+  [
+   "Wärmemenge* Heizen 9-12",
+   6
+  ]
+ ],
+ "5104": [
+  [
+   "Wärmemenge* Warmwasser 1-4",
+   6
+  ]
+ ],
+ "5105": [
+  [
+   "Wärmemenge* Warmwasser 5-8",
+   6
+  ]
+ ],
+ "5106": [
+  [
+   "Wärmemenge* Warmwasser 9-12",
+   6
+  ]
+ ],
+ "5107": [
+  [
+   "Wärmemenge* Schwimmbad 1-4",
+   6
+  ]
+ ],
+ "5108": [
+  [
+   "Wärmemenge* Schwimmbad 5-8",
+   6
+  ]
+ ],
+ "5109": [
+  [
+   "Wärmemenge* Schwimmbad 9-12",
+   6
+  ]
+ ],
+ "5002": [
+  [
+   "Parallelverschiebung",
+   7
+  ]
+ ],
+ "21": [
+  [
+   "Raumtemperatur",
+   7
+  ]
+ ],
+ "5003": [
+  [
+   "Festwertsolltemperatur",
+   7
+  ]
+ ],
+ "5015": [
+  [
+   "Heizkurvenendpunkt",
+   7
+  ]
+ ],
+ "22": [
+  [
+   "Hysterese",
+   7
+  ]
+ ],
+ "5024": [
+  [
+   "Solltemp. dyn. Kühlung",
+   7
+  ]
+ ],
+ "5007": [
+  [
+   "Betriebsmodus",
+   9
+  ]
+ ],
+ "5008": [
+  [
+   "Anzahl Partystunden",
+   9
+  ]
+ ],
+ "5009": [
+  [
+   "Anzahl Urlaubstage",
+   9
+  ]
+ ],
+ "5004": [
+  [
+   "Hysterese",
+   10
+  ]
+ ],
+ "5022": [
+  [
+   "Solltemperatur",
+   10
+  ]
+ ],
+ "20": [
+  [
+   "Mischer Hysterese",
+   12
+  ]
+ ],
+ "19": [
+  [
+   "Grenztemperatur parallel",
+   12
+  ]
+ ],
+ "14": [
+  [
+   "Statusmeldungen",
+   17
+  ]
+ ],
+ "94": [
+  [
+   "Wärmepumpe Sperre",
+   17
+  ],
+  [
+   "Heizungspumpe (M14)",
+   23
+  ]
+ ],
+ "13": [
+  [
+   "Störmeldungen",
+   17
+  ]
+ ],
+ "57": [
+  [
+   "Warmwassertermostat",
+   22
+  ]
+ ],
+ "58": [
+  [
+   "Schwimmbadthermostat",
+   22
+  ]
+ ],
+ "56": [
+  [
+   "EVU-Sperre",
+   22
+  ]
+ ],
+ "63": [
+  [
+   "Sperre Extern",
+   22
+  ]
+ ],
+ "80": [
+  [
+   "Verdichter 1",
+   23
+  ]
+ ],
+ "81": [
+  [
+   "Verdichter 2",
+   23
+  ]
+ ],
+ "82": [
+  [
+   "Primärpumpe (M11) / Ventilator (M2)",
+   23
+  ]
+ ],
+ "83": [
+  [
+   "2.Wärmeerzeuger (E10)",
+   23
+  ]
+ ],
+ "84": [
+  [
+   "Heizungspumpe (M13)",
+   23
+  ]
+ ],
+ "85": [
+  [
+   "Warmwasserpumpe (M18)",
+   23
+  ]
+ ],
+ "86": [
+  [
+   "Mischer (M21) Auf",
+   23
+  ]
+ ],
+ "87": [
+  [
+   "Mischer (M21) ZU",
+   23
+  ]
+ ],
+ "88": [
+  [
+   "Zusatzumwälzpumpe (M16)",
+   23
+  ]
+ ],
+ "89": [
+  [
+   "Flanschheizung (E9)",
+   23
+  ]
+ ],
+ "90": [
+  [
+   "Heizungspumpe (M15)",
+   23
+  ]
+ ],
+ "91": [
+  [
+   "Mischer (M22) Auf",
+   23
+  ]
+ ],
+ "92": [
+  [
+   "Mischer (M22) Zu",
+   23
+  ]
+ ],
+ "95": [
+  [
+   "Schwimmbadpumpe (M19)",
+   23
+  ]
+ ],
+ "99": [
+  [
+   "Kühlpumpe (M17)",
+   23
+  ]
+ ],
+ "96": [
+  [
+   "Umschaltung Raumthermostate Heizen/Kühlen (N9)",
+   23
+  ]
+ ],
+ "98": [
+  [
+   "Primärpumpe Kühlen (M12)",
+   23
+  ]
+ ]
+}

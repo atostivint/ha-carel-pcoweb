@@ -1,0 +1,500 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- v15 10.12.2018 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=''><img id="logo" src="../index_img/logo.gif" border="0" height='' width='' alt=''></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,9)%>;
+            date[1]=<%var(0,3,7)%>;
+            date[2]=<%var(0,3,10)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,5)%>;
+            time[1]=<%var(0,3,6)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id="hilfe" class="oben" rel="nofollow" target="_blank" href=''><script>document.write(Hilfe);</script></a>
+<a id="mail" class="oben" rel="nofollow" href=''><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+var oem = '<%getdb('userpage','user_oem')%>';
+var remote = '<%getdb('conf_users/settings2.conf','onoffvalue')%>';
+var allon = '<%getdb('userpage','all_on')%>';
+var D151 = <%var(0,1,151)%>;
+var D154 = <%var(0,1,154)%>;
+var D155 = <%var(0,1,155)%>;
+var D156 = <%var(0,1,156)%>;
+var D157 = <%var(0,1,157)%>;
+var D158 = <%var(0,1,158)%>;
+var D160 = <%var(0,1,160)%>;
+var D161 = <%var(0,1,161)%>;
+var D162 = <%var(0,1,162)%>;
+var D163 = <%var(0,1,163)%>;
+var D166 = <%var(0,1,166)%>;
+var A45 = <%var(0,2,45)%>;
+var A65 = <%var(0,2,65)%>;
+var A66 = <%var(0,2,66)%>;
+var A67 = <%var(0,2,67)%>;
+var A68 = <%var(0,2,68)%>;
+var sw = ((A65*10000000)+(A66*100000)+(A67*1000)+(A68*10));
+var I55 = <%var(0,3,55)%>;
+var I56 = <%var(0,3,56)%>;
+var I57 = <%var(0,3,57)%>;
+var I58 = <%var(0,3,58)%>;
+var I59 = <%var(0,3,59)%>;
+var I60 = <%var(0,3,60)%>;
+var I105 = <%var(0,3,105)%>;
+var I117 = <%var(0,3,117)%>;
+var I118 = <%var(0,3,118)%>;
+var I119 = <%var(0,3,119)%>;
+var I121 = <%var(0,3,121)%>;
+var I122 = <%var(0,3,122)%>;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="j_index.html" id="startseite" title=''><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="j_clock.html" id="einstellungen" title=''><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="j_operatingdata.html" id="betriebsdaten" title=''><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="j_history.html" id="historie" title=''><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="j_settings.html" id="service" class="aktiv" title=''><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="j_contact.html" id="AZKontakt" title=''><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+if (oem == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<!-- Vorkonfiguration mit Kühlen J-Software -->
+<a href="j_preconf_cooling.html" id="j_preconf_cooling" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('j_preconf_cooling').title=j_preconf_cooling;
+if ((sw < 12010000)&&(I117 < 2 | I118 < 2 | I119 < 2))
+	document.getElementById('j_preconf_cooling').value = "<%CurrUnit.j_preconf_cooling%>";
+else
+	document.getElementById('j_preconf_cooling').style.display = 'none';
+</script>
+<!-- Vorkonfiguration ohne Kühlen J-Software -->
+<a href="j_preconf.html" id="j_preconf" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('j_preconf').title=Vorkonfiguration;
+if ((sw < 12010000)&&(I117 < 2 && I118 < 2 && I119 < 2))
+	document.getElementById('j_preconf').value = "<%CurrUnit.j_preconf%>";
+else
+	document.getElementById('j_preconf').style.display = 'none';
+</script>
+<!-- Vorkonfiguration mit Kühlen L-Software -->
+<a href="l_preconf_cooling.html" id="l_preconf_cooling" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('l_preconf_cooling').title=Vorkonfiguration;
+if ((sw >= 12010000)&&(I117 > 1 | I118 > 1 | I119 > 1))
+	document.getElementById('l_preconf_cooling').value = "<%CurrUnit.l_preconf_cooling%>";
+else
+	document.getElementById('l_preconf_cooling').style.display = 'none';
+</script>
+<!-- Vorkonfiguration ohne Kühlen L-Software -->
+<a href="l_preconf.html" id="l_preconf" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('l_preconf').title=Vorkonfiguration;
+if ((sw >= 12010000)&&(I117 < 2 && I118 < 2 && I119 < 2))
+	document.getElementById('l_preconf').value = "<%CurrUnit.l_preconf%>";
+else
+	document.getElementById('l_preconf').style.display = 'none';
+</script>
+<a href="j_settings.html" id="einstellungen" title=''><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="j_outputs.html" id="ausgaenge" title=''><script>document.write(Ausgaenge);</script></a>
+<script type="text/javascript">
+document.getElementById('ausgaenge').title=Ausgaenge;
+</script>
+<a href="j_inputs.html" id="eingaenge" title=''><script>document.write(Eingaenge);</script></a>
+<script type="text/javascript">
+document.getElementById('eingaenge').title=Eingaenge;
+</script>
+<a href="j_specialfunctions.html" id="sonderfunktionen" class="aktiv" title=''><script>document.write(Sonderfunktionen);</script></a>
+<script type="text/javascript">
+document.getElementById('sonderfunktionen').title=Sonderfunktionen;
+</script>
+<a href="j_modem.html" id="modem" title=''><script>document.write(Modem);</script></a>
+<script type="text/javascript">
+document.getElementById('modem').title=Modem;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1>
+<script>document.writeln(Sonderfunktionen);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+<form method=post action="" name="ParamsForm">
+  <tbody>
+    <tr class="header">
+      <td bgcolor="#dddddd" width="55%">
+      <h3>
+      <script>document.write(Beschreibung);</script></h3>
+      </td>
+      <td align="right" bgcolor="#dddddd" width="25%">
+      <h3>
+      <script>document.writeln(AktuellerWert);</script></h3>
+      </td>
+      <td bgcolor="#dddddd" width="15%"></td>
+      <td bgcolor="#dddddd" width="5%"></td>
+    </tr>
+<!-- Schnellstart -->
+<tr>
+ <td><script>document.writeln(Schnellstart);</script></td>
+ <td align='right'><select class='inputline2' id='t_hand_vsp' name='?script:var(0,1,151,0,1)'>
+    <option value=0 <%assint(var(0,1,151),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+    <option value=1 <%assint(var(0,1,151),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+    </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+ document.getElementById('t_hand_vsp').options[D151].selected=true;
+</script>
+
+<!-- Inbetriebnahme -->
+<tr id=anz_p_inbnap>
+ <td><script>document.writeln(Inbetriebnahme);</script></td>
+ <td align='right'><select class='inputline2' id='p_inbnap' name='?script:var(0,1,156,0,1)'>
+       <option value=0 <%assint(var(0,1,156),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+       <option value=1 <%assint(var(0,1,156),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+       </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+document.getElementById('p_inbnap').options[D156].selected=true;
+if (A45 == 0.1 | A45 == 0.2 | A45 == 0.5 | A45 == 0.7)
+	document.getElementById('anz_p_inbnap').value = "<%CurrUnit.anz_p_inbnap%>";
+else
+	document.getElementById('anz_p_inbnap').style.display = 'none';
+</script>
+<tr>
+ <td>&nbsp;</td>
+ <td></td>
+ <td></td>
+</tr>
+<tr>
+ <td><script>document.writeln(Systemkontrolle);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<!-- Primaerseite -->
+<tr>
+ <td>&nbsp;<script>document.writeln(Primaerseite);</script></td>
+ <td align='right'><select class='inputline2' id='p_sk_prim' name='?script:var(0,1,160,0,1)'>
+   <option value=0 <%assint(var(0,1,160),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+   <option value=1 <%assint(var(0,1,160),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+   </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+  document.getElementById('p_sk_prim').options[D160].selected=true;
+</script>
+<!-- Sekundaerseite -->
+<tr>
+ <td>&nbsp;<script>document.writeln(Sekundaerseite);</script></td>
+ <td align='right'><select class='inputline2' id='p_sk_sek' name='?script:var(0,1,161,0,1)'>
+    <option value=0 <%assint(var(0,1,161),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+    <option value=1 <%assint(var(0,1,161),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+   </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+ document.getElementById('p_sk_sek').options[D161].selected=true;
+</script>
+<!-- Warmwasserpumpe -->
+<tr id=anz_p_sk_wup>
+ <td>&nbsp;<script>document.writeln(Warmwasserpumpe);</script></td>
+ <td align='right'><select class='inputline2' id='p_sk_wup' name='?script:var(0,1,162,0,1)'>
+   <option value=0 <%assint(var(0,1,162),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+   <option value=1 <%assint(var(0,1,162),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+  </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+document.getElementById('p_sk_wup').options[D162].selected=true;
+if (((sw >= 12090000 && I122 > 0)|(sw < 12090000 && D93 == 1))| allon == 1)
+document.getElementById('anz_p_sk_wup').value = "<%CurrUnit.anz_p_sk_wup%>";
+else
+document.getElementById('anz_p_sk_wup').style.display = 'none';
+</script>
+<!-- SK Zirkulationspumpe -->
+<tr id=anz_sk_zirkpup>
+ <td>&nbsp;<script>document.writeln(Zirkulationspumpe);</script></td>
+ <td align='right'><select class='inputline2' id='p_sk_zirkpup' name='?script:var(0,1,166,0,1)'>
+   <option value=0 <%assint(var(0,1,166),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+   <option value=1 <%assint(var(0,1,166),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+  </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+document.getElementById('p_sk_zirkpup').options[D166].selected=true;
+if ((sw >= 10030000 && I105 == 2) | allon == 1)
+	document.getElementById('anz_sk_zirkpup').value = "<%CurrUnit.anz_sk_zirkpup%>";
+else
+	document.getElementById('anz_sk_zirkpup').style.display = 'none';
+</script>
+<!-- SK Mischer -->
+<tr>
+ <td>&nbsp;<script>document.writeln(Mischer);</script></td>
+ <td align='right'><select class='inputline2' id='p_sk_mi' name='?script:var(0,1,163,0,1)'>
+       <option value=0 <%assint(var(0,1,163),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+       <option value=1 <%assint(var(0,1,163),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+       </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+ document.getElementById('p_sk_mi').options[D163].selected=true;
+</script>
+<tr>
+ <td>&nbsp;</td>
+ <td>&nbsp;</td>
+ <td>&nbsp;</td>
+</tr>
+<tr>
+ <td><script>document.writeln(Anheizprogramm);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<!-- Maximaltemperatur -->
+<tr>
+ <td>&nbsp;<script>document.writeln(Maximaltemperatur);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_anheizp_max_temp' name='?script:var(0,3,55,25,50)'></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+    document.getElementById('p_anheizp_max_temp').value=I55;
+</script>
+<!-- Warmwasser/Schwimmbad Aktiv -->
+<tr id=anz_anheizp_ww_ok>
+ <td>&nbsp;<script>document.writeln(Warmwasser);document.writeln(Schwimmbad);document.writeln(Aktiv);</script></td>
+ <td align='right'><select class='inputline2' id='p_anheizp_ww_ok' name='?script:var(0,1,154,0,1)'>
+       <option value=0 <%assint(var(0,1,154),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+       <option value=1 <%assint(var(0,1,154),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+       </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+document.getElementById('p_anheizp_ww_ok').options[D154].selected=true;
+if ((((sw >= 12090000 && I122 > 0)|(sw < 12090000 && D93 == 1))|((sw >= 12010000 && I121 > 0)|(sw < 12010000 && D97 == 1)))| allon == 1)
+	document.getElementById('anz_anheizp_ww_ok').value = "<%CurrUnit.anz_anheizp_ww_ok%>";
+else
+	document.getElementById('anz_anheizp_ww_ok').style.display = 'none';
+</script>
+<!-- Funktionsheizen -->
+<tr id=anz_anheizp_fun>
+ <td>&nbsp;<script>document.writeln(Funktionsheizen);</script></td>
+ <td align='right'><select class='inputline2' id='p_anheizp_fun' name='?script:var(0,1,155,0,1)'>
+     <option value=0 <%assint(var(0,1,155),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+     <option value=1 <%assint(var(0,1,155),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+     </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+ document.getElementById('p_anheizp_fun').options[D155].selected=true;
+</script>
+<!-- Standardprogramm -->
+<tr id=anz_anheizp_stand>
+ <td>&nbsp;<script>document.writeln(Standardprogramm);document.writeln(Belegreifheizen);</script></td>
+ <td align='right'><select class='inputline2' id='p_anheizp_stand' name='?script:var(0,1,157,0,1)'>
+  <option value=0 <%assint(var(0,1,157),"SELECTED","","","")%>><script>document.writeln(Nein);</script></option>
+  <option value=1 <%assint(var(0,1,157),"","SELECTED","","")%>><script>document.writeln(Ja);</script></option>
+  </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+ document.getElementById('p_anheizp_stand').options[D157].selected=true;
+</script>
+<!-- Individualprogramm Zeitdauer Aufheizen -->
+<tr id=anz_anheizp_zeit_auf>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(Zeitdauer);document.writeln(Aufheizen);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='3' size='2' value='' id='p_anheizp_zeit_auf' name='?script:var(0,3,56,1,120)'></td>
+ <td><script>document.writeln(Stunden);</script></td>
+</tr>
+<script>
+document.getElementById('p_anheizp_zeit_auf').value=I56;
+</script>
+<!-- Individualprogramm Zeitdauer Halten -->
+<tr id=anz_anheizp_zeit_halt>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(Zeitdauer);document.writeln(Halten);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='3' size='2' value='' id='p_anheizp_zeit_halt' name='?script:var(0,3,57,1,480)'></td>
+ <td><script>document.writeln(Stunden);</script></td>
+</tr>
+<script>
+document.getElementById('p_anheizp_zeit_halt').value=I57;
+</script>
+<!-- Individualprogramm Zeitdauer Abheizen -->
+<tr id=anz_anheizp_zeit_ab>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(Zeitdauer);document.writeln(Abheizen);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='3' size='2' value='' id='p_anheizp_zeit_ab' name='?script:var(0,3,58,1,120)'></td>
+ <td><script>document.writeln(Stunden);</script></td>
+</tr>
+<script>
+document.getElementById('p_anheizp_zeit_ab').value=I58;
+</script>
+<!-- Individualprogramm TemperaturDiff Aufheizen -->
+<tr id=anz_anheizp_diff_auf>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(DiffTemp);document.write(Aufheizen);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='2' size='2' value='' id='p_anheizp_diff_auf' name='?script:var(0,3,60,1,10)'></td>
+ <td>K</td>
+</tr>
+<script>
+document.getElementById('p_anheizp_diff_auf').value=I60;
+</script>
+<!-- Individualprogramm TemperaturDiff Abheizen -->
+<tr id=anz_anheizp_diff_ab>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(DiffTemp);document.write(Abheizen);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='2' size='2' value='' id='p_anheizp_diff_ab' name='?script:var(0,3,59,1,10)'></td>
+ <td>K</td>
+</tr>
+<script>
+document.getElementById('p_anheizp_diff_ab').value=I59
+</script>
+<!-- Individualprogramm Belegreifheizen -->
+<tr id=anz_beleg>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(Belegreifheizen);</script></td>
+ <td align='right'><select class='inputline2' id='p_anheizp_ind' name='?script:var(0,1,158,0,1)'>
+     <option value=0 <%assint(var(0,1,158),"SELECTED","","","")%>><script>document.writeln(Nein);</script></option>
+     <option value=1 <%assint(var(0,1,158),"","SELECTED","","")%>><script>document.writeln(Ja);</script></option>
+     </select>
+<script>
+document.getElementById('p_anheizp_ind').options[D158].selected=true;
+</script>
+</td>
+<td></td>
+</tr>
+<tr>
+ <td>&nbsp;</td>
+ <td>&nbsp;</td>
+ <td>&nbsp;</td>
+</tr>
+<!-- versteckte Felder -->
+<tr>
+ <td>&nbsp;</td>
+ <td></td>
+ <td></td>
+ <td></td>
+</tr>
+</tbody>
+  <tr>
+    <td align="center" colspan=4><input id="abbrechen" class="submit" type="button" onclick='document.location="j_specialfunctions.html"' value=''>
+      &nbsp;&nbsp;<input id="speichern" class="submit" type="submit" value=''>
+         <script type="text/javascript">
+         document.getElementById('abbrechen').value=Abbrechen;
+         document.getElementById('speichern').value=Speichern;
+         </script>
+    </td>
+  </tr>
+</form>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=''>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

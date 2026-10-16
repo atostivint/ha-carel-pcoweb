@@ -1,0 +1,880 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- v15 10.12.2018 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=''><img id="logo" src="../index_img/logo.gif" border="0" height='' width='' alt=''></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,9)%>;
+            date[1]=<%var(0,3,7)%>;
+            date[2]=<%var(0,3,10)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,5)%>;
+            time[1]=<%var(0,3,6)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id=hilfe class="oben" rel="nofollow" target="_blank" href=''><script>document.write(Hilfe);</script></a>
+<a id=mail class="oben" rel="nofollow" href=''><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+var oem = '<%getdb('userpage','user_oem')%>';
+var remote = '<%getdb('conf_users/settings2.conf','onoffvalue')%>';
+var allon = '<%getdb('userpage','all_on')%>';
+var D87 = <%var(0,1,87)%>;
+var D88 = <%var(0,1,88)%>;
+var D89 = <%var(0,1,89)%>;
+var D90 = <%var(0,1,90)%>;
+var D91 = <%var(0,1,91)%>;
+var D93 = <%var(0,1,93)%>;
+var D94 = <%var(0,1,94)%>;
+var D95 = <%var(0,1,95)%>;
+var D97 = <%var(0,1,97)%>;
+var D98 = <%var(0,1,98)%>;
+var D109 = <%var(0,1,109)%>;
+var D123 = <%var(0,1,123)%>;
+var D184 = <%var(0,1,184)%>;
+var A36 = <%var(0,2,36)%>;
+var A38 = <%var(0,2,38)%>;
+var A40 = <%var(0,2,40)%>;
+var A46 = <%var(0,2,46)%>;
+var A47 = <%var(0,2,47)%>;
+var A65 = <%var(0,2,65)%>;
+var A66 = <%var(0,2,66)%>;
+var A67 = <%var(0,2,67)%>;
+var A68 = <%var(0,2,68)%>;
+var sw = ((A65*10000000)+(A66*100000)+(A67*1000)+(A68*10));
+var A93 = <%var(0,2,93)%>;
+var I1 = <%var(0,3,1)%>;
+var I35 = <%var(0,3,35)%>;
+var I36 = <%var(0,3,36)%>;
+var I37 = <%var(0,3,37)%>;
+var I38 = <%var(0,3,38)%>;
+var I39 = <%var(0,3,39)%>;
+var I40 = <%var(0,3,40)%>;
+var I41 = <%var(0,3,41)%>;
+var I42 = <%var(0,3,42)%>;
+var I64 = <%var(0,3,64)%>;
+var I81 = <%var(0,3,81)%>;
+var I82 = <%var(0,3,82)%>;
+var I83 = <%var(0,3,83)%>;
+var I84 = <%var(0,3,84)%>;
+var I86 = <%var(0,3,86)%>;
+var I87 = <%var(0,3,87)%>;
+var I88 = <%var(0,3,88)%>;
+var I89 = <%var(0,3,89)%>;
+var I89Dez = (I89/10).toFixed(1);
+var I105 = <%var(0,3,105)%>;
+var I117 = <%var(0,3,117)%>;
+var I118 = <%var(0,3,118)%>;
+var I119 = <%var(0,3,119)%>;
+var I121 = <%var(0,3,121)%>;
+var I122 = <%var(0,3,122)%>;
+var I133 = '<%var(0,3,133)%>';
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="j_index.html" id="startseite" title=''><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="j_clock.html" id="einstellungen" title=''><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="j_operatingdata.html" id="betriebsdaten" title=''><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="j_history.html" id="historie" title=''><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="j_settings.html" id="service" class="aktiv" title=''><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="j_contact.html" id="AZKontakt" title=''><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+if (oem == 1)
+	document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+	document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<!-- Vorkonfiguration mit Kühlen J-Software -->
+<a href="j_preconf_cooling.html" id="j_preconf_cooling" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('j_preconf_cooling').title=j_preconf_cooling;
+if ((sw < 12010000)&&(I117 < 2 | I118 < 2 | I119 < 2))
+	document.getElementById('j_preconf_cooling').value = "<%CurrUnit.j_preconf_cooling%>";
+else
+	document.getElementById('j_preconf_cooling').style.display = 'none';
+</script>
+<!-- Vorkonfiguration ohne Kühlen J-Software -->
+<a href="j_preconf.html" id="j_preconf" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('j_preconf').title=Vorkonfiguration;
+if ((sw < 12010000)&&(I117 < 2 && I118 < 2 && I119 < 2))
+	document.getElementById('j_preconf').value = "<%CurrUnit.j_preconf%>";
+else
+	document.getElementById('j_preconf').style.display = 'none';
+</script>
+<!-- Vorkonfiguration mit Kühlen L-Software -->
+<a href="l_preconf_cooling.html" id="l_preconf_cooling" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('l_preconf_cooling').title=Vorkonfiguration;
+if ((sw >= 12010000)&&(I117 > 1 | I118 > 1 | I119 > 1))
+	document.getElementById('l_preconf_cooling').value = "<%CurrUnit.l_preconf_cooling%>";
+else
+	document.getElementById('l_preconf_cooling').style.display = 'none';
+</script>
+<!-- Vorkonfiguration ohne Kühlen L-Software -->
+<a href="l_preconf.html" id="l_preconf" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('l_preconf').title=Vorkonfiguration;
+if ((sw >= 12010000)&&(I117 < 2 && I118 < 2 && I119 < 2))
+	document.getElementById('l_preconf').value = "<%CurrUnit.l_preconf%>";
+else
+	document.getElementById('l_preconf').style.display = 'none';
+</script>
+<a href="j_settings.html" id="einstellungen" class="aktiv" title=''><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="j_outputs.html" id="ausgaenge" title=''><script>document.write(Ausgaenge);</script></a>
+<script type="text/javascript">
+document.getElementById('ausgaenge').title=Ausgaenge;
+</script>
+<a href="j_inputs.html" id="eingaenge" title=''><script>document.write(Eingaenge);</script></a>
+<script type="text/javascript">
+document.getElementById('eingaenge').title=Eingaenge;
+</script>
+<a href="j_specialfunctions.html" id="sonderfunktionen" title=''><script>document.write(Sonderfunktionen);</script></a>
+<script type="text/javascript">
+document.getElementById('sonderfunktionen').title=Sonderfunktionen;
+var Start = '<%getdb('userpage','user_page_1')%>';
+if (Start == 1)
+document.getElementById('sonderfunktionen').value = "<%CurrUnit.sonderfunktionen%>";
+else
+document.getElementById('sonderfunktionen').style.display = 'none';
+</script>
+<a href="j_modem.html" id="modem" title=''><script>document.write(Modem);</script></a>
+<script type="text/javascript">
+document.getElementById('modem').title=Modem;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+<li>
+<a href="j_settings.html" id="uhrzeit" title=''><script>document.write(Uhrzeit);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('uhrzeit').title=Uhrzeit;
+</script>
+<!-- Modus ohne Kühlung -->
+<li id=anz_modus>
+<a href="j_settings_modus.html" id="modus" title=''><script>document.write(Modus);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('modus').title=Modus;
+if ((((sw >= 12010000)&&((I117 > 1)|(I118 > 1)|(I119 > 1)))|((sw < 12010000)&&(D90 == 0)|(D91 == 1)))|(allon == 1))
+ document.getElementById('anz_modus').style.display = 'none';
+else
+ document.getElementById('anz_modus').value = "<%CurrUnit.anz_modus%>";
+</script>
+
+<!-- Modus mit Kühlung -->
+<li id=anz_modus_cooling>
+<a href="j_settings_modus_cooling.html" id="modus_cooling" title=''><script>document.write(Modus);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('modus_cooling').title=Modus;
+if ((((sw >= 12010000)&&((I117 > 1)|(I118 > 1)|(I119 > 1)))|((sw < 12010000)&&(D90 == 0)|(D91 == 1)))|(allon == 1))
+ document.getElementById('anz_modus_cooling').value = "<%CurrUnit.anz_modus_cooling%>";
+else
+ document.getElementById('anz_modus_cooling').style.display = 'none';
+</script>
+
+<li>
+<a href="j_settings_heatpump.html" id="waermepumpe" title=''><script>document.write(Waermepumpe);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('waermepumpe').title=Waermepumpe;
+</script>
+
+<li id=anz_2we>
+<a href="j_settings_heatgenerator.html" id="waermeerzeugerzwei" title=''><script>document.write(WaermeerzeugerZwei);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('waermeerzeugerzwei').title=WaermeerzeugerZwei;
+if (I1 > 0)
+	document.getElementById('anz_2we').value = "<%CurrUnit.anz_2we%>";
+else
+    document.getElementById('anz_2we').style.display = 'none';
+</script>
+
+<!-- 1.HK aktiv keine/stille Kühlung SW >= L22.9 -->
+<li id=anz_hk1_aktiv>
+ <form method=post action="j_settings_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='1' value='1' id='T_HAND_STQ' name='?script:var(0,3,81,1,1)' style='display:none'>
+  <input class="aktiv" id="hk1_aktiv" value='' title='' name="HkEins" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hk1_aktiv').value=HkEins;
+document.getElementById('hk1_aktiv').title=HkEins;
+if ((sw >= 12220900 && I117 > 0 && I81 == 1)|allon == 1)
+	document.getElementById('anz_hk1_aktiv').value = "<%CurrUnit.anz_hk1_aktiv%>";
+else
+	document.getElementById('anz_hk1_aktiv').style.display = 'none';
+</script>
+
+<!-- 1.HK inaktiv keine stille Kühlung -->
+<li id=anz_hk1_inaktiv>
+ <form method=post action="j_settings_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='1' value='1' id='T_HAND_STQ' name='?script:var(0,3,81,1,1)' style='display:none'>
+  <input class="knopf" id="hk1_inaktiv" value='' title='' name="HkEins" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hk1_inaktiv').value=HkEins;
+document.getElementById('hk1_inaktiv').title=HkEins;
+if ((sw >= 12220900 && I117 > 0 && I81 != 1)| allon == 1)
+	document.getElementById('anz_hk1_inaktiv').value = "<%CurrUnit.anz_hk1_inaktiv%>";
+else
+	document.getElementById('anz_hk1_inaktiv').style.display = 'none';
+</script>
+
+<!-- 1.HK aktiv stille Kühlung-->
+<li id=anz_hk1_aktiv_still>
+ <form method=post action="j_settings_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='1' value='2' id='T_HAND_STQ' name='?script:var(0,3,81,2,2)' style='display:none'>
+  <input class="aktiv" id="hk1_aktiv_still" value='' title='' name="HkEins" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hk1_aktiv_still').value=HkEins;
+document.getElementById('hk1_aktiv_still').title=HkEins;
+if ((sw < 12220900 && I117 > 0 && I81 == 2)| allon == 1)
+	document.getElementById('anz_hk1_aktiv_still').value = "<%CurrUnit.anz_hk1_aktiv_still%>";
+else
+	document.getElementById('anz_hk1_aktiv_still').style.display = 'none';
+</script>
+
+<!-- 1.HK inaktiv stille Kühlung -->
+<li id=anz_hk1_inaktiv_still>
+ <form method=post action="j_settings_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='1' value='2' id='T_HAND_STQ' name='?script:var(0,3,81,2,2)' style='display:none'>
+  <input class="knopf" id="hk1_inaktiv_still" value='' title='' name="HkEins" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hk1_inaktiv_still').value=HkEins;
+document.getElementById('hk1_inaktiv_still').title=HkEins;
+if ((sw < 12220900 && I117 > 0 && I81 != 2)| allon == 1)
+	document.getElementById('anz_hk1_inaktiv_still').value = "<%CurrUnit.anz_hk1_inaktiv_still%>";
+else
+	document.getElementById('anz_hk1_inaktiv_still').style.display = 'none';
+</script>
+
+<!-- 2.HK aktiv -->
+<li id=anz_hk2_aktiv>
+ <form method=post action="j_settings_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='1' value='2' id='T_HAND_STQ' name='?script:var(0,3,81,2,2)' style='display:none'>
+  <input class="aktiv" id="hk2_aktiv" value='' title='' name="HkZwei" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hk2_aktiv').value=HkZwei;
+document.getElementById('hk2_aktiv').title=HkZwei;
+if ((((sw >= 12090000 && I118 > 0)|(sw < 12090000 && D88 == 1))&& I81 == 2)| allon == 1)
+	document.getElementById('anz_hk2_aktiv').value = "<%CurrUnit.anz_hk2_aktiv%>";
+else
+	document.getElementById('anz_hk2_aktiv').style.display = 'none';
+</script>
+
+<!-- 2.HK inaktiv -->
+<li id=anz_hk2_inaktiv>
+ <form method=post action="j_settings_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='1' value='2' id='T_HAND_STQ' name='?script:var(0,3,81,2,2)' style='display:none'>
+  <input class="knopf" id="hk2_inaktiv" value='' title='' name="HkZwei" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hk2_inaktiv').value=HkZwei;
+document.getElementById('hk2_inaktiv').title=HkZwei;
+if ((((sw >= 12090000 && I118 > 0)|(sw < 12090000 && D88 == 1))&& I81 != 2)| allon == 1)
+	document.getElementById('anz_hk2_inaktiv').value = "<%CurrUnit.anz_hk2_inaktiv%>";
+else
+	document.getElementById('anz_hk2_inaktiv').style.display = 'none';
+</script>
+
+<!-- 3.HK aktiv -->
+<li id=anz_hk3_aktiv>
+ <form method=post action="j_settings_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='2' value='3' id='T_HAND_STQ' name='?script:var(0,3,81,3,3)' style='display:none'>
+  <input class="aktiv" id="hk3_aktiv" value='' title='' name="HkDrei" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hk3_aktiv').value=HkDrei;
+document.getElementById('hk3_aktiv').title=HkDrei;
+if ((((sw >= 12090000 && I119 > 0)|(sw < 12090000 && D89 == 1))&& I81 == 3)| allon == 1)
+	document.getElementById('anz_hk3_aktiv').value = "<%CurrUnit.anz_hk3_aktiv%>";
+else
+	document.getElementById('anz_hk3_aktiv').style.display = 'none';
+</script>
+
+<!-- 3.HK inaktiv -->
+<li id=anz_hk3_inaktiv>
+ <form method=post action="j_settings_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='2' value='3' id='T_HAND_STQ' name='?script:var(0,3,81,3,3)' style='display:none'>
+  <input class="knopf" id="hk3_inaktiv" value='' title='' name="HkDrei" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hk3_inaktiv').value=HkDrei;
+document.getElementById('hk3_inaktiv').title=HkDrei;
+if ((((sw >= 12090000 && I119 > 0)|(sw < 12090000 && D89 == 1))&& I81 != 3)| allon == 1)
+	document.getElementById('anz_hk3_inaktiv').value = "<%CurrUnit.anz_hk3_inaktiv%>";
+else
+	document.getElementById('anz_hk3_inaktiv').style.display = 'none';
+</script>
+
+<!-- Kühlen inaktiv -->
+<li id=anz_cooling>
+<a href="j_settings_cooling.html" id="cooling" title=''><script>document.write(Kuehlen);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('cooling').title=Kuehlen;
+if ((I117 > 1 | I118 > 1 | I119 > 1)| allon == 1)
+	document.getElementById('anz_cooling').value = "<%CurrUnit.anz_cooling%>";
+else
+	document.getElementById('anz_cooling').style.display = 'none';
+</script>
+
+<!-- Warmwasser inaktiv -->
+<li id=anz_wwb>
+<a href="j_settings_hotwater.html" id="hotwater" title=''><script>document.write(Warmwasser);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hotwater').title=Warmwasser;
+if ((((sw >= 12090000)&&(I122 > 0))|((sw < 12090000)&&(D93 == 1)))|(allon == 1))
+	document.getElementById('anz_wwb').value = "<%CurrUnit.anz_wwb%>";
+else
+	document.getElementById('anz_wwb').style.display = 'none';
+</script>
+
+<!-- Schwimmbad inaktiv -->
+<li id=anz_sbb>
+<a href="j_settings_poolwater.html" id="schwimmbad" title=''><script>document.write(Schwimmbad);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('schwimmbad').title=Schwimmbad;
+if (((sw >= 12010000 && (I121 == 1 |(I121 == 2 && D109 == 1)))|(sw < 12010000 && ((D97 == 1 && D98 == 1)|(D97 == 1 && D98 == 0 && D109 == 1))))|(allon == 1))
+	document.getElementById('anz_sbb').value = "<%CurrUnit.anz_sbb%>";
+else
+	document.getElementById('anz_sbb').style.display = 'none';
+</script>
+<li>
+<a href="j_settings_pumpcontrol.html" id="pumpcontrol" title=''><script>document.write(Pumpensteuerung);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('pumpcontrol').title=Pumpensteuerung;
+</script>
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1>
+<script>
+	document.writeln(Einstellungen);
+	document.writeln("-");</script>
+<script>
+if ((I117 == 3 && I81 == 2) | I81 == 1)
+	document.write(HkEins);
+if (((I118 > 1)|(I117 != 3))&&(I81 == 2))
+	document.write(HkZwei);
+if (I81 == 3)
+	document.write(HkDrei);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+ <form method=post action="j_settings_dataload_hkset.html" name="ParamsForm">
+  <tbody>
+    <tr class="header">
+      <td bgcolor="#dddddd" width="55%">
+      <h3>
+      <script>document.write(Beschreibung);</script></h3>
+      </td>
+      <td align="right" bgcolor="#dddddd" width="25%">
+      <h3>
+      <script>document.writeln(AktuellerWert);</script></h3>
+      </td>
+      <td bgcolor="#dddddd" width="15%"></td>
+      <td bgcolor="#dddddd" width="5%"></td>
+    </tr>
+<!-- Regelung HK1 -->
+<tr id='anz_reg_hk1'>
+<td><script>document.writeln(RegelungUeber);</script></td>
+ <td align='right'><select class='inputline2' id='p_reg_hk1' name='?script:var(0,3,39,0,2)'>
+     <option value=0 <%assint(var(0,3,39),"SELECTED","","")%>><script>document.writeln(Aussentemperatur);</script></option>
+     <option value=1 <%assint(var(0,3,39),"","SELECTED","")%>><script>document.writeln(Festwert);</script></option>
+     <option value=2 <%assint(var(0,3,39),"","","SELECTED")%>><script>document.writeln(Raumtemperatur);</script></option>
+     </select>
+ </td>
+</tr>
+<script>
+document.getElementById('p_reg_hk1').options[I39].selected=true;
+if (I81 != 2 && I81 != 3 && sw < 12220900)
+	document.getElementById('anz_reg_hk1').value = "<%CurrUnit.anz_reg_hk1%>";
+else
+	document.getElementById('anz_reg_hk1').style.display = 'none';
+</script>
+
+<!-- Regelung RT Fühler -->
+<tr id=anz_rt_fhl>
+<td><script>document.write(Temperaturfuehler);</script></td>
+ <td align='right'><select class='inputline2' id='p_rt_fhl' name='?script:var(0,1,184,0,1)'>
+     <option value=0 <%assint(var(0,1,184),"SELECTED","","")%>><script>document.write(R13);</script></option>
+     <option value=1 <%assint(var(0,1,184),"","SELECTED","")%>><script>document.write(SmartRTC);</script></option>
+     </select>
+ </td>
+</tr>
+<script>
+document.getElementById('p_rt_fhl').options[D184].selected=true;
+if (I39 == 2 && sw < 12220900)
+	document.getElementById('anz_rt_fhl').value = "<%CurrUnit.anz_rt_fhl%>";
+else
+	document.getElementById('anz_rt_fhl').style.display = 'none';
+</script>
+
+<!-- Heizkurven Endpunkt HK1 -->
+<tr id=anz_trle_hk1>
+ <td><script>document.writeln(HeizkurveEndpunkt);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_trle_hk1' name='?script:var(0,3,37,20,70)'></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+document.getElementById('p_trle_hk1').value=I37;
+if (I39 == 0 && I81 != 2 && I81 != 3 && sw < 12220900)
+	document.getElementById('anz_trle_hk1').value = "<%CurrUnit.anz_trle_hk1%>";
+else
+	document.getElementById('anz_trle_hk1').style.display = 'none';
+</script>
+
+<!-- Festwertregelung HK1 -->
+<tr id=anz_fwr_hk1>
+ <td><script>document.writeln(Festwertregelung);document.writeln(Ruecklaufsolltemperatur);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_fwr_soll_hk1' name='?script:var(0,3,36,15,60)'></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+document.getElementById('p_fwr_soll_hk1').value=I36;
+if (I39 == 1 && I82 != 2 && I81 != 3 && sw < 12220900)
+	document.getElementById('anz_fwr_hk1').value = "<%CurrUnit.anz_fwr_hk1%>";
+else
+	document.getElementById('anz_fwr_hk1').style.display = 'none';
+</script>
+
+<!-- Raumsolltemperatur HK1 -->
+<tr id=anz_rtsoll_hk1>
+ <td><script>document.writeln(Raumsolltemperatur);</script> / <script>document.writeln(IAnteil);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='4' size='2' value='' id='p_rt_soll_hk1' name='?script:var(0,2,46,15,30)'>&nbsp;&deg;C&nbsp;/&nbsp;I:&nbsp;<input class='inputline2s' type='text' maxlength='3' size='2' value='' id='p_rt_i_hk1' name='?script:var(0,3,41,1,999)'></td>
+ <td><script>document.writeln(min);</script></td>
+</tr>
+<script>
+document.getElementById('p_rt_soll_hk1').value=A46;
+document.getElementById('p_rt_i_hk1').value=I41;
+if (I39 == 2 && I82 != 2 && I81 != 3 && sw < 12220900)
+document.getElementById('anz_rtsoll_hk1').value = "<%CurrUnit.anz_rtsoll_hk1%>";
+else
+document.getElementById('anz_rtsoll_hk1').style.display = 'none';
+</script>
+
+<!-- Ruecklaufminimal Temperatur HK1 -->
+<tr id=anz_trlsmin_hk1>
+ <td><script>document.writeln(RuecklaufminimalTemperatur);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_trlsmin_hk1' name='?script:var(0,3,40,18,30)'></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+document.getElementById('p_trlsmin_hk1').value=I40;
+if (I81 != 2 && I81 != 3)
+	document.getElementById('anz_trlsmin_hk1').value = "<%CurrUnit.anz_trlsmin_hk1%>";
+else
+	document.getElementById('anz_trlsmin_hk1').style.display = 'none';
+</script>
+
+<!-- Ruecklaufmaximal Temperatur HK1 -->
+<tr id=anz_rlmax_hk1>
+ <td><script>document.writeln(RuecklaufmaximalTemperatur);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_trlsmax_hk1' name='?script:var(0,3,38,25,70)'></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+document.getElementById('p_trlsmax_hk1').value=I38;
+if (I81 != 2 && I81 != 3 && sw < 12220900)
+	document.getElementById('anz_rlmax_hk1').value = "<%CurrUnit.anz_rlmax_hk1%>";
+else
+	document.getElementById('anz_rlmax_hk1').style.display = 'none';
+</script>
+
+<!-- Hysterese Ruecklaufsolltemperatur HK1 -->
+<tr id=anz_hysrls_hk1>
+ <td><script>document.writeln(Hysterese);document.writeln(Ruecklaufsolltemperatur);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='3' size='2' value='' id='p_hzrhy_hk1' name='?script:var(0,2,47,0.5,5)'></td>
+ <td>K</td>
+</tr>
+<script>
+document.getElementById('p_hzrhy_hk1').value=A47;
+if (I81 != 2 && I81 != 3)
+	document.getElementById('anz_hysrls_hk1').value = "<%CurrUnit.anz_hysrls_hk1%>";
+else
+	document.getElementById('anz_hysrls_hk1').style.display = 'none';
+</script>
+
+<!-- Regelung Software kleiner L23.1 -->
+<tr id='anz_reg_ueber23'>
+ <td><script>document.writeln(RegelungUeber);</script></td>
+ <td align='right'>
+ <select class='inputline2' id='p_hk2_reg' name='?script:var(0,3,82,0,1)'>
+ <option value=0 <%assint(var(0,3,82),"SELECTED","","")%>><script>document.writeln(Aussentemperatur);</script></option>
+ <option value=1 <%assint(var(0,3,82),"","SELECTED","")%>><script>document.writeln(Festwert);</script></option>
+ <option value=2 <%assint(var(0,3,82),"","","SELECTED")%> style='display:none'><script>document.writeln(Raumtemperatur);</script></option>
+ </select></td>
+ <td></td>
+</tr>
+<script>
+document.getElementById('p_hk2_reg').options[I82].selected=true;
+if (((I118 < 3 && I81 == 2)|(I119 < 3 && I81 == 3)) && sw < 12220900)
+	document.getElementById('anz_reg_ueber23').value = "<%CurrUnit.anz_reg_ueber23%>";
+else
+	document.getElementById('anz_reg_ueber23').style.display = 'none';
+</script>	
+
+<!-- Fühler -->
+<tr id='anz_fuehler'>
+ <td><script>document.writeln(Temperaturfuehler);</script></td>
+ <td align='right'>
+ <select class='inputline2' id='p_hk_vl' name='?script:var(0,1,123,0,1)'>
+ <option value=0 <%assint(var(0,1,123),"SELECTED","","")%>><script>document.writeln(Ruecklauf);</script></option>
+ <option value=1 <%assint(var(0,1,123),"","SELECTED","")%>><script>document.writeln(Vorlauf);</script></option>
+ </select></td>
+ <td></td>
+</tr>
+<script>
+document.getElementById('p_hk_vl').options[D123].selected=true;
+if (((I118 == 1 && I81 == 2)|(I119 == 1 && I81 == 3)) && sw < 12220900)
+	document.getElementById('anz_fuehler').value = "<%CurrUnit.anz_fuehler%>";
+else
+	document.getElementById('anz_fuehler').style.display = 'none';
+</script>
+
+<!-- Heizkurven Endpunkt -->
+<tr id=en_p_trle>
+ <td><script>document.writeln(HeizkurveEndpunkt);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='2' size='3' value='' id='p_trle' name='?script:var(0,3,83,20,70)'></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+document.getElementById('p_trle').value=I83;
+if ((I81 == 1 && I82 == 0 && sw >= 12220900)|(I118 == 1 | I118 == 2 && I81 == 2 && I82 == 0)|(I119 == 1 | I119 == 2 && I81 == 3 && I82 == 0))
+	document.getElementById('en_p_trle').value = "<%CurrUnit.en_p_trle%>";
+else
+	document.getElementById('en_p_trle').style.display = 'none';
+</script>
+
+<!-- Festwertregelung RLS -->
+<tr id=en_p_hk_fwr_soll>
+ <td><script>document.writeln(Festwertregelung);document.writeln(Ruecklaufsolltemperatur);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='2' size='3' value='' id='p_hk_fwr_soll' name='?script:var(0,3,84,15,60)'></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+document.getElementById('p_hk_fwr_soll').value=I84;
+if ((I81 ==1 && I82 == 1 && sw >= 12220900)|(I118 == 1 | I118 == 2 && I81 == 2 && I82 == 1)|(I119 == 1 | I119 == 2 && I81 == 3 && I82 == 1))
+	document.getElementById('en_p_hk_fwr_soll').value = "<%CurrUnit.en_p_hk_fwr_soll%>";
+else
+	document.getElementById('en_p_hk_fwr_soll').style.display = 'none';
+</script>
+
+<!-- Rücklaufmaximal Temp. -->
+<tr id=anz_rlmax>
+ <td><script>document.writeln(RuecklaufmaximalTemperatur);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='2' size='3' value='' id='p_trlsmax' name='?script:var(0,3,87,25,70)'></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+document.getElementById('p_trlsmax').value=I87;
+if ((I81 == 1 && sw >= 12220900)|(I118 > 0 && I81 == 2)|(I119 > 0 && I81 == 3))
+	document.getElementById('anz_rlmax').value = "<%CurrUnit.anz_rlmax%>";
+else
+	document.getElementById('anz_rlmax').style.display = 'none';
+</script>
+
+
+<!-- Mischer Hysterese -->
+<tr id=anz_mischer_hys>
+ <td><script>document.writeln(Mischer);document.writeln(Hysterese);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='3' size='3' value='' id='p_minrhy' name='?script:var(0,2,93,0.5,2.0)'></td>
+ <td>K</td>
+</tr>
+<script>
+document.getElementById('p_minrhy').value=A93;
+if ((I117 == 3)|(I118 > 0 && I81 == 2)|(I119 > 0 && I81 == 3))
+	document.getElementById('anz_mischer_hys').value = "<%CurrUnit.anz_mischer_hys%>";
+else
+	document.getElementById('anz_mischer_hys').style.display = 'none';
+</script>
+
+<!-- Mischer Laufzeit -->
+<tr id=anz_mischer_laufzeit>
+ <td><script>document.writeln(Mischer);document.writeln(Laufzeit);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='1' size='3' value='' id='p_mirlzn' name='?script:var(0,3,86,1,6)'></td>
+ <td><script>document.writeln(Minuten);</script></td>
+</tr>
+<script>
+document.getElementById('p_mirlzn').value=I86;
+if ((I117 == 3)|(I118 > 0 && I81 == 2)|(I119 > 0 && I81 == 3))
+	document.getElementById('anz_mischer_laufzeit').value = "<%CurrUnit.anz_mischer_laufzeit%>";
+else
+	document.getElementById('anz_mischer_laufzeit').style.display = 'none';
+</script>
+
+<!-- Stille Kühlung -->
+<tr id=anz_still_rt>
+ <td><script>document.writeln(StilleKuehlung);document.writeln(Sollwert);document.write(Raumtemperatur);</script></td>
+ <td align="right"><select class='inputline2' id='still_rt' name='?script:var(0,3,88,0,30)'>
+                <option value=0 <%assint(var(0,3,88),"SELECTED","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","")%>>15.0</option>
+                <option value=1 <%assint(var(0,3,88),"","SELECTED","","","","","","","","","","","","","","","","","","","","","","","","","","","","","")%>>15.5</option>
+                <option value=2 <%assint(var(0,3,88),"","","SELECTED","","","","","","","","","","","","","","","","","","","","","","","","","","","","")%>>16.0</option>
+                <option value=3 <%assint(var(0,3,88),"","","","SELECTED","","","","","","","","","","","","","","","","","","","","","","","","","","","")%>>16.5</option>
+                <option value=4 <%assint(var(0,3,88),"","","","","SELECTED","","","","","","","","","","","","","","","","","","","","","","","","","","")%>>17.0</option>
+                <option value=5 <%assint(var(0,3,88),"","","","","","SELECTED","","","","","","","","","","","","","","","","","","","","","","","","","")%>>17.5</option>
+                <option value=6 <%assint(var(0,3,88),"","","","","","","SELECTED","","","","","","","","","","","","","","","","","","","","","","","","")%>>18.0</option>
+                <option value=7 <%assint(var(0,3,88),"",,"","","","""","","SELECTED","","","","","","","","","","","","","","","","","","","","","","","")%>>18.5</option>
+                <option value=8 <%assint(var(0,3,88),"","",,"","","","","""","SELECTED","","","","","","","","","","","","","","","","","","","","","","")%>>19.0</option>
+                <option value=9 <%assint(var(0,3,88),"","","","","","","","","","SELECTED","","","","","","","","","","","","","","","","","","","","","")%>>19.5</option>
+                <option value=10 <%assint(var(0,3,88),"","","","","","","","","","","SELECTED","","","","","","","","","","","","","","","","","","","","")%>>20.0</option>
+                <option value=11 <%assint(var(0,3,88),"","","","","","","","","","","","SELECTED","","","","","","","","","","","","","","","","","","","")%>>20.5</option>
+                <option value=12 <%assint(var(0,3,88),"","","","","","","","","","","","","SELECTED","","","","","","","","","","","","","","","","","","")%>>21.0</option>
+                <option value=13 <%assint(var(0,3,88),"","","","","","","","","","","","","","SELECTED","","","","","","","","","","","","","","","","","")%>>21.5</option>
+                <option value=14 <%assint(var(0,3,88),"","","","","","","","","","","","","","","SELECTED","","","","","","","","","","","","","","","","")%>>22.0</option>
+                <option value=15 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","SELECTED","","","","","","","","","","","","","","","")%>>22.5</option>
+                <option value=16 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","SELECTED","","","","","","","","","","","","","","")%>>23.0</option>
+                <option value=17 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","SELECTED","","","","","","","","","","","","","")%>>23.5</option>
+                <option value=18 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","SELECTED","","","","","","","","","","","","")%>>24.0</option>
+                <option value=19 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","SELECTED","","","","","","","","","","","")%>>24.5</option>
+                <option value=20 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","SELECTED","","","","","","","","","","")%>>25.0</option>
+                <option value=21 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","","SELECTED","","","","","","","","","")%>>25.5</option>
+                <option value=22 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","","","SELECTED","","","","","","","","")%>>26.0</option>
+                <option value=23 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","","","","SELECTED","","","","","","","")%>>26.5</option>
+                <option value=24 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","","","","","SELECTED","","","","","","")%>>27.0</option>
+                <option value=25 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","","","","","","SELECTED","","","","","")%>>27.5</option>
+                <option value=26 <%assint(var(0,3,88),"","","",,"","","","","","""","","","","","","","","","","","","","","","","","SELECTED","","","","")%>>28.0</option>
+                <option value=27 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","","","","","","","","SELECTED","","","")%>>28.5</option>
+                <option value=28 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","","","","","","","","","SELECTED","","")%>>29.0</option>
+                <option value=29 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","","","","","","","","","","SELECTED","")%>>29.5</option>
+                <option value=30 <%assint(var(0,3,88),"","","","","","","","","","","","","","","","","","","","","","","","","","","","","","","SELECTED")%>>30.0</option>
+              </select></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+document.getElementById('still_rt').options[I88].selected=true;
+if ((I117 == 3 | I118 > 1 | I119 > 1) && sw < 12220900)
+	document.getElementById('anz_still_rt').value = "<%CurrUnit.anz_still_rt%>";
+else
+	document.getElementById('anz_still_rt').style.display = 'none';
+</script>
+
+<!-- Taupunktabstand < SW L22.9 -->
+<tr id=anz_kuehl_tpa_229>
+ <td><script>document.writeln(StilleKuehlung);document.writeln(Taupunktabstand);</script></td>
+ <td align="right"><select class='inputline2' id='p_kuehl_tpa' name='?script:var(0,3,89,0,50)' onchange="valueBox(this.value)">
+                <option value=0 <%assint(var(0,3,89),"SELECTED","","","","","","","")%>>1.5</option>
+                <option value=1 <%assint(var(0,3,89),"","SELECTED","","","","","","")%>>2.0</option>
+                <option value=2 <%assint(var(0,3,89),"","","SELECTED","","","","","")%>>2.5</option>
+                <option value=3 <%assint(var(0,3,89),"","","","SELECTED","","","","")%>>3.0</option>
+                <option value=4 <%assint(var(0,3,89),"","","","","SELECTED","","","")%>>3.5</option>
+                <option value=5 <%assint(var(0,3,89),"","","","","","SELECTED","","")%>>4.0</option>
+                <option value=6 <%assint(var(0,3,89),"","","","","","","SELECTED","")%>>4.5</option>
+                <option value=7 <%assint(var(0,3,89),"","","","","","","","SELECTED")%>>5.0</option>
+				<option value=8 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=9 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=10 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=11 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=12 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=13 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=14 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=15 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=16 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=17 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=18 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=19 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=20 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=21 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=22 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=23 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=24 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=25 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=26 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=27 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=28 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=29 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=30 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=31 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=32 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=33 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=34 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=35 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=36 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=37 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=38 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=39 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=40 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=41 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=42 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=43 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=44 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=45 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=46 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=47 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=48 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=49 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>
+				<option value=50 <%assint(var(0,3,89),"","","","","","","","SELECTED")%> style="display:none"></option>				
+                </select></td>
+ <td>&nbsp;K</td>
+</tr>
+<script>
+document.getElementById('p_kuehl_tpa').options[I89].selected=true;
+function valueBox(newValue)
+{
+		valueSlider = document.getElementById('p_kuehl_tpa').value;
+		newSlider = valueSlider;
+		document.getElementById('valueOutput').value=newSlider;
+}
+if ((I117 == 3 | I118 > 1 | I119 > 1) && sw < 12220900)
+	document.getElementById('anz_kuehl_tpa_229').value = "<%CurrUnit.anz_kuehl_tpa_229%>";
+else
+	document.getElementById('anz_kuehl_tpa_229').style.display = 'none';
+</script>
+
+<!-- Taupunktabstand >= SW L22.9 -->
+<tr id=anz_kuehl_tpa>
+ <td><script>document.writeln(StilleKuehlung);document.writeln(Taupunktabstand);</script></td>
+ <td align="right"><input class='inputline2s' type='text' min='1.5' max='5.0' value='' id='valueInput' name='' maxlength='3' size='3' steps='0.1' onchange="showValue(this.value)">
+				  <input type='text' maxlength='3' size='3' min='0' max='50' value="" id="valueOutput" name="?script:var(0,3,89,15,50)" style="display:none">
+ <td>&nbsp;K</td>
+</tr>				  
+<script type="text/javascript">
+document.getElementById('valueInput').value=I89Dez;
+document.getElementById('valueOutput').value=I89;
+function showValue(newValue)
+{
+		valueSlider = document.getElementById('valueInput').value;
+		newSlider = valueSlider * 10;
+		document.getElementById('valueOutput').value=newSlider;
+}
+if ((I117 == 3 | I118 > 1 | I119 > 1) && sw >= 12220900)
+	document.getElementById('anz_kuehl_tpa').value = "<%CurrUnit.anz_kuehl_tpa%>";
+else
+	document.getElementById('anz_kuehl_tpa').style.display = 'none';
+</script>
+
+<tr>
+ <td>&nbsp;</td>
+ <td></td>
+ <td></td>
+ <td></td>
+</tr>
+</tbody>
+  <tr>
+    <td align="center" colspan=4><input id="abbrechen" class="submit" type="button" onclick='document.location="j_settings_data_hkset.html"' value=''>
+      &nbsp;&nbsp;<input id="speichern" class="submit" type="submit" value=''>
+         <script type="text/javascript">
+         document.getElementById('abbrechen').value=Abbrechen;
+         document.getElementById('speichern').value=Speichern;
+         </script>
+    </td>
+  </tr>
+</form>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=''>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

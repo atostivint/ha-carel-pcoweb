@@ -1,0 +1,18 @@
+# [ put this file in /etc/gettydefs ]
+#
+# This file contains the startup and final flags for the
+# tty lines.  Each line starts with a SPEED value; this is
+# the same SPEED that you pass to [uu]getty.  Note that the
+# SPEED identifier is just a string; use whatever names
+# you want.
+#
+# The blank lines in this file are important (so I hear).
+#
+# The flags are the same flags you would pass to the stty
+# program.
+#
+# Format: <speed># <init flags> # <final flags> #<login string>#<next-speed>
+#
+#
+# Virtual Console entry
+DT9600# B115200 CS8 # B115200 #Line @L, Baud:@B - @S login: #DT9600

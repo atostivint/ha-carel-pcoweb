@@ -1,0 +1,523 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- v15 23.11.2018 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="refresh" content="4;URL=j_data_two.html">
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,9)%>;
+            date[1]=<%var(0,3,7)%>;
+            date[2]=<%var(0,3,10)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,5)%>;
+            time[1]=<%var(0,3,6)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id="hilfe" class="oben" rel="nofollow" target="_blank" href=><script>document.write(Hilfe);</script></a>
+<a id="mail" class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+var oem = '<%getdb('userpage','user_oem')%>';
+var remote = '<%getdb('conf_users/settings2.conf','onoffvalue')%>';
+var allon = '<%getdb('userpage','all_on')%>';
+var D87 = <%var(0,1,87)%>;
+var D88 = <%var(0,1,88)%>;
+var D89 = <%var(0,1,89)%>;
+var D90 = <%var(0,1,90)%>;
+var D91 = <%var(0,1,91)%>;
+var D93 = <%var(0,1,93)%>;
+var D94 = <%var(0,1,94)%>;
+var D95 = <%var(0,1,95)%>;
+var D97 = <%var(0,1,97)%>;
+var D98 = <%var(0,1,98)%>;
+var D125 = <%var(0,1,125)%>;
+var A65 = <%var(0,2,65)%>;
+var A66 = <%var(0,2,66)%>;
+var A67 = <%var(0,2,67)%>;
+var A68 = <%var(0,2,68)%>;
+var sw = ((A65*10000000)+(A66*100000)+(A67*1000)+(A68*10));
+var I1 = <%var(0,3,1)%>;
+var I39 = <%var(0,3,39)%>;
+var I64 = <%var(0,3,64)%>;
+var I105 = <%var(0,3,105)%>;
+var I117 = <%var(0,3,117)%>;
+var I118 = <%var(0,3,118)%>;
+var I119 = <%var(0,3,119)%>;
+var I121 = <%var(0,3,121)%>;
+var I122 = <%var(0,3,122)%>;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="j_index.html" id="startseite" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="j_clock.html" id="einstellungen" class="aktiv" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="j_operatingdata.html" id="betriebsdaten" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="j_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="j_settings.html" id="service" title=><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="j_contact.html" id="AZKontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+if (oem == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<a href="j_network.html" id="systemeinstellungen" class="aktiv" title=><script>document.write(Systemeinstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('systemeinstellungen').title=Systemeinstellungen;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+<li>
+<a href="j_clock.html" id="uhrzeit" title=><script>document.write(Uhrzeit);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('uhrzeit').title=Uhrzeit;
+</script>
+
+<!-- Modus ohne Kühlung -->
+<li id=anz_modus>
+<a href="j_modus.html" id="modus" title=><script>document.write(Modus);</script></a>
+</li>
+<script>
+document.getElementById('modus').title=Modus;
+if ((((sw >= 12010000)&&((I117 > 1)|(I118 > 1)|(I119 > 1)))|((sw < 12010000)&&(D90 == 0)|(D91 == 1)))|(allon == 1))
+ document.getElementById('anz_modus').style.display = 'none';
+else
+ document.getElementById('anz_modus').value = "<%CurrUnit.anz_modus%>";
+</script>
+
+<!-- Modus mit Kühlung -->
+<li id=anz_modus_cooling>
+<a href="j_modus_cooling.html" id="modus_cooling" title=><script>document.write(Modus);</script></a>
+</li>
+<script>
+document.getElementById('modus_cooling').title=Modus;
+if ((((sw >= 12010000)&&((I117 > 1)|(I118 > 1)|(I119 > 1)))|((sw < 12010000)&&(D90 == 0)|(D91 == 1)))|(allon == 1))
+ document.getElementById('anz_modus_cooling').value = "<%CurrUnit.anz_modus_cooling%>";
+else
+ document.getElementById('anz_modus_cooling').style.display = 'none';
+</script>
+
+<!-- 1.HK inaktiv -->
+<li id=anz_hk1_inaktiv>
+<a href="j_hkone.html" id="hkone" title=><script>document.write(HkEins);</script></a>
+</li>
+<script>
+document.getElementById('hkone').title=HkEins;
+if (((((sw >= 12090000)&&(I117 > 0))|((sw < 12090000)&&(D87 == 1)))&&((I64 > 2)|(I64 == 0)))|(allon == 1))
+ document.getElementById('anz_hk1_inaktiv').value = "<%CurrUnit.anz_hk1_inaktiv%>";
+else
+ document.getElementById('anz_hk1_inaktiv').style.display = 'none';
+</script>
+
+<!-- 2.HK inaktiv -->
+<li id=anz_hk2_inaktiv>
+ <form method=post action="j_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='1' value='2' id='T_HAND_STQ' name='?script:var(0,3,81,2,2)' style='display:none'>
+  <input class="knopf" id="hktwoinaktiv" value= title= name="HkZwei" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hktwoinaktiv').value=HkZwei;
+document.getElementById('hktwoinaktiv').title=HkZwei;
+if (((((sw >= 12090000)&&(I118 > 0))|((sw < 12090000)&&(D88 == 1)))&&((I64 < 3)|(I64 > 4)))|(allon == 1))
+ document.getElementById('anz_hk2_inaktiv').value = "<%CurrUnit.anz_hk2_inaktiv%>";
+else
+ document.getElementById('anz_hk2_inaktiv').style.display = 'none';
+</script>
+
+<!-- 3.HK inaktiv -->
+<li id=anz_hk3_inaktiv>
+ <form method=post action="j_dataload_hkset.html" name="ParamsForm">
+  <input type='text' size='2' value='3' id='T_HAND_STQ' name='?script:var(0,3,81,3,3)' style='display:none'>
+  <input class="knopf" id="hkthreeinaktiv" value= title= name="HkDrei" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script>
+document.getElementById('hkthreeinaktiv').value=HkDrei;
+document.getElementById('hkthreeinaktiv').title=HkDrei;
+if (((((sw >= 12090000)&&(I119 > 0))|((sw < 12090000)&&(D89 == 1)))&&((I64 < 5)|(I64 > 6)))|(allon == 1))
+ document.getElementById('anz_hk3_inaktiv').value = "<%CurrUnit.anz_hk3_inaktiv%>";
+else
+ document.getElementById('anz_hk3_inaktiv').style.display = 'none';
+</script>
+
+<!-- Kühlen inaktiv -->
+<li id=anz_cooling>
+<a href="j_cooling.html" id="cooling" title=><script>document.write(Kuehlen);</script></a>
+</li>
+<script>
+document.getElementById('cooling').title=Kuehlen;
+if ((I117 == 2)&&((I64 < 11)|(I64 > 11)))
+ document.getElementById('anz_cooling').value = "<%CurrUnit.anz_cooling%>";
+else
+ document.getElementById('anz_cooling').style.display = 'none';
+</script>
+
+<!-- Warmwasser aktiv mit Fühler -->
+<li class="aktiv" id=anz_wwb_aktiv_sensor>
+<a href="j_hotwater.html" id="wwb_aktiv_sensor" title=><script>document.write(Warmwasser);</script></a>
+</li>
+<script>
+document.getElementById('wwb_aktiv_sensor').title=Warmwasser;
+if ((((sw >= 12090000 && I122 == 1)|(sw < 12090000 && D93 == 1 && D94 == 1))&&(I64 == 7 | I64 == 8 | I64 == 12))| allon == 1)
+ document.getElementById('anz_wwb_aktiv_sensor').value = "<%CurrUnit.anz_wwb_aktiv_sensor%>";
+else
+ document.getElementById('anz_wwb_aktiv_sensor').style.display = 'none';
+</script>
+
+<!-- Warmwasser aktiv mit Thermostat -->
+<li id=anz_wwb_aktiv_ther>
+ <form method=post action="j_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='9' id='T_HAND_STQ' name='?script:var(0,3,64,9,9)' style='display:none'>
+  <input class="aktiv" id="wwb_aktiv_ther" value= title= name="Warmwasser" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script type="text/javascript">
+document.getElementById('wwb_aktiv_ther').value=Warmwasser;
+document.getElementById('wwb_aktiv_ther').title=Warmwasser;
+if ((((sw >= 12090000 && I122 == 2)|(sw < 12090000 && D93 == 1 && D94 == 0))&&(I64 == 7 | I64 == 8 | I64 == 12))| allon == 1)
+ document.getElementById('anz_wwb_aktiv_ther').value = "<%CurrUnit.anz_wwb_aktiv_ther%>";
+else
+ document.getElementById('anz_wwb_aktiv_ther').style.display = 'none';
+</script>
+
+<!-- Warmwasser Sperre mit Fühler -->
+<ul class="zwei" id=anz_wwb_sp>
+<li>
+ <form method=post action="j_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='7' id='T_HAND_STQ' name='?script:var(0,3,64,7,7)' style='display:none'>
+  <input id="sperrewarmwasser" value= title= name="SperreWarmwasser" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+</ul>
+<script>
+document.getElementById('sperrewarmwasser').value=Sperre;
+document.getElementById('sperrewarmwasser').title=Sperre;
+if ((((sw >= 12090000 && I122 == 1)|(sw < 12090000 && D93 == 1 && D94 == 1))&&(I64 == 7 | I64 == 8 | I64 == 12))&& remote == 0 | allon == 1)
+ document.getElementById('anz_wwb_sp').value = "<%CurrUnit.anz_wwb_sp%>";
+else
+ document.getElementById('anz_wwb_sp').style.display = 'none';
+</script>
+
+<!-- Warmwasser Th. Desinf. -->
+<ul class="zwei" id=anz_wwb_desinf>
+<li>
+ <form method=post action="j_dataload_two.html" name="ParamsForm">
+  <input type='text' size='2' value='8' id='T_HAND_STQ' name='?script:var(0,3,64,8,8)' style='display:none'>
+  <input id="thermdesinf" value= title= name="ThermDesinfWarmwasser" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+</ul>
+<script>
+document.getElementById('thermdesinf').value=ThDesinfektionkurz;
+document.getElementById('thermdesinf').title=ThDesinfektionkurz;
+if (((((sw >= 12090000)&&(D95 == 1)|(I1 == 2)|(I1 == 3))|((sw < 12090000)&&(D95 == 1)|(I1 == 2)|(I1 == 3)))&&((I64 == 7)|(I64 == 8)|(I64 == 12)))&&(remote == 0)|(allon == 1))
+ document.getElementById('anz_wwb_desinf').value = "<%CurrUnit.anz_wwb_desinf%>";
+else
+ document.getElementById('anz_wwb_desinf').style.display = 'none';
+</script>
+
+<!-- Warmwasser Zirkulation -->
+<ul class="zwei" id=anz_wwb_zirk>
+<li>
+ <form method=post action="j_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='12' id='T_HAND_STQ' name='?script:var(0,3,64,12,12)' style='display:none'>
+  <input id="zirkulation" value= title= name="ZirkulationWarmwasser" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+</ul>
+<script>
+document.getElementById('zirkulation').value=Zirkulation;
+document.getElementById('zirkulation').title=Zirkulation;
+if (((sw >= 10030000 && I105 == 2)&&(I64 == 7 | I64 == 8 | I64 == 12))&& remote == 0 | allon == 1)
+	document.getElementById('anz_wwb_zirk').value = "<%CurrUnit.anz_wwb_zirk%>";
+else
+	document.getElementById('anz_wwb_zirk').style.display = 'none';
+</script>
+
+<!-- Warmwasser inaktiv mit Fühler -->
+<li id=anz_wwb_inaktiv>
+<a href="j_hotwater.html" id="wwb_inaktiv" title=><script>document.write(Warmwasser);</script></a>
+</li>
+<script>
+document.getElementById('wwb_inaktiv').title=Warmwasser;
+if ((((sw >= 12090000 && I122 == 1)|(sw < 12090000 && D93 == 1 && D94 == 1))&&(I64 != 7 && I64 != 8 && I64 != 12))|(allon == 1))
+ document.getElementById('anz_wwb_inaktiv').value = "<%CurrUnit.anz_wwb_inaktiv%>";
+else
+ document.getElementById('anz_wwb_inaktiv').style.display = 'none';
+</script>
+
+<!-- Warmwasser inaktiv mit Thermostat -->
+<li id=anz_wwb_inaktiv_ther>
+ <form method=post action="j_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='9' id='T_HAND_STQ' name='?script:var(0,3,64,9,9)' style='display:none'>
+  <input id="wwb_inaktiv_ther" value= title= name="Warmwasser" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script type="text/javascript">
+document.getElementById('wwb_inaktiv_ther').value=Warmwasser;
+document.getElementById('wwb_inaktiv_ther').title=Warmwasser;
+if ((((sw >= 12090000 && I122 == 2)|(sw < 12090000 && D93 == 1 && D94 == 0))&&(I64 != 7 && I64 != 8 && I64 != 12))|(allon == 1))
+ document.getElementById('anz_wwb_inaktiv_ther').value = "<%CurrUnit.anz_wwb_inaktiv_ther%>";
+else
+ document.getElementById('anz_wwb_inaktiv_ther').style.display = 'none';
+</script>
+
+<!-- Schwimmbad aktiv mit Fühler -->
+<li class="aktiv" id=anz_sbb_aktiv>
+<a href="j_poolwater.html" id="schwimmbad_aktiv" title=><script>document.write(Schwimmbad);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('schwimmbad_aktiv').title=Schwimmbad;
+if ((((sw >= 12010000 && I121 == 1)|(sw < 12010000 && D97 == 1 && D98 == 1))&&(I64 == 9 | I64 == 10))|(allon == 1))
+ document.getElementById('anz_sbb_aktiv').value = "<%CurrUnit.anz_sbb_aktiv%>";
+else
+ document.getElementById('anz_sbb_aktiv').style.display = 'none';
+</script>
+
+<!-- Schwimmbad aktiv mit Thermostat -->
+<li id=anz_sbb_aktiv_ther>
+ <form method=post action="j_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='9' id='T_HAND_STQ' name='?script:var(0,3,64,9,9)' style='display:none'>
+  <input class="aktiv" id="sbb_aktiv_ther" value= title= name="Schwimmbad" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script type="text/javascript">
+document.getElementById('sbb_aktiv_ther').value=Schwimmbad;
+document.getElementById('sbb_aktiv_ther').title=Schwimmbad;
+if ((((sw >= 12010000 && I121 == 2)|(sw < 12010000 && D97 == 1 && D98 == 0))&&(I64 == 9 | I64 == 10))&&(remote == 0)|(allon == 1))
+ document.getElementById('anz_sbb_aktiv_ther').value = "<%CurrUnit.anz_sbb_aktiv_ther%>";
+else
+ document.getElementById('anz_sbb_aktiv_ther').style.display = 'none';
+</script>
+
+<!-- Schwimmbad Sperre -->
+<ul class="zwei" id=anz_sbb_sp>
+<li>
+ <form method=post action="j_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='9' id='T_HAND_STQ' name='?script:var(0,3,64,9,9)' style='display:none'>
+  <input id="sperreschwimmbad" value= title= name="SperreSchwimmbad" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+</ul>
+<script>
+document.getElementById('sperreschwimmbad').value=Sperre;
+document.getElementById('sperreschwimmbad').title=Sperre;
+if ((((sw >= 12010000 && I121 == 1)|(sw < 12010000 && D97 == 1 && D98 == 1))&&(I64 == 9 | I64 == 10))&&(remote == 0)|(allon == 1))
+ document.getElementById('anz_sbb_sp').value = "<%CurrUnit.anz_sbb_sp%>";
+else
+ document.getElementById('anz_sbb_sp').style.display = 'none';
+</script>
+
+<!-- Schwimmbad Vorrang -->
+<ul class="zwei" id=anz_sbb_vr>
+<li>
+ <form method=post action="j_dataload_two.html" name="ParamsForm">
+  <input type='text' size='2' value='10' id='T_HAND_STQ' name='?script:var(0,3,64,10,10)' style='display:none'>
+  <input id="schwimmbadvorrang" value= title= name="SchwimmbadVorrang" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+</ul>
+<script>
+document.getElementById('schwimmbadvorrang').value=Vorrang;
+document.getElementById('schwimmbadvorrang').title=Vorrang;
+if (((((sw >= 12010000)&&(I121 > 0))|((sw < 12010000)&&(D97 == 1)))&&((I64 == 9)|(I64 == 10)))&&(remote == 0)|(allon == 1))
+ document.getElementById('anz_sbb_vr').value = "<%CurrUnit.anz_sbb_vr%>";
+else
+ document.getElementById('anz_sbb_vr').style.display = 'none';
+</script>
+
+<!-- Schwimmbad inaktiv mit Fühler -->
+<li id=anz_sbb_inaktiv>
+<a href="j_poolwater.html" id="schwimmbad" title=><script>document.write(Schwimmbad);</script></a>
+</li>
+<script>
+document.getElementById('schwimmbad').title=Schwimmbad;
+if (((((sw >= 12010000)&&(I121 == 1))|((sw < 12010000)&&(D97 == 1)))&&((I64 < 9)|(I64 > 10)))&&(remote == 0)|(allon == 1))
+ document.getElementById('anz_sbb_inaktiv').value = "<%CurrUnit.anz_sbb_inaktiv%>";
+else
+ document.getElementById('anz_sbb_inaktiv').style.display = 'none';
+</script>
+
+<!-- Schwimmbad inaktiv mit Thermostat -->
+<li id=anz_sbb_inaktiv_ther>
+ <form method=post action="j_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='9' id='T_HAND_STQ' name='?script:var(0,3,64,9,9)' style='display:none'>
+  <input id="sbb_inaktiv_ther" value= title= name="Schwimmbad" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+<script type="text/javascript">
+document.getElementById('sbb_inaktiv_ther').value=Schwimmbad;
+document.getElementById('sbb_inaktiv_ther').title=Schwimmbad;
+if ((((sw >= 12010000 && I121 == 2)|(sw < 12010000 && D97 == 1 && D98 == 0))&&(I64 < 9 | I64 > 10))&&(remote == 0)|(allon == 1))
+ document.getElementById('anz_sbb_inaktiv_ther').value = "<%CurrUnit.anz_sbb_inaktiv_ther%>";
+else
+ document.getElementById('anz_sbb_inaktiv_ther').style.display = 'none';
+</script>
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1>
+<script>document.writeln(Einstellungen);</script> -
+<script> if (I64 == 0)
+           document.write("-");
+        if (I64 == 1)
+           document.write(HkEins);
+        if (I64 == 2)
+           document.write(HkEins);
+        if (I64 == 3)
+           document.write(HkZwei);
+        if (I64 == 4)
+           document.write(HkZwei);
+        if (I64 == 5)
+           document.write(HkDrei);
+        if (I64 == 6)
+           document.write(HkDrei);
+        if (I64 == 7)
+           document.writeln(Warmwasser);
+        if (I64 == 8)
+           document.writeln(ThDesinfektion);		   
+        if (I64 == 9)
+           document.writeln(Schwimmbad);
+        if (I64 == 10)
+           document.writeln(Schwimmbad);		   
+        if (I64 == 11)
+           document.writeln(DynamischeKuehlung);
+        if (I64 == 12)
+           document.writeln(Zirkulation);
+        if (I64 == 13)
+           document.writeln(Ventilator);</script>
+        <script>
+        if (I64 == 0)
+           document.writeln("- - -");
+        if (I64 == 1)
+           document.writeln(Absenkung);
+        if (I64 == 2)
+           document.writeln(Anhebung);
+        if (I64 == 3)
+           document.writeln(Absenkung);
+        if (I64 == 4)
+           document.writeln(Anhebung);
+        if (I64 == 5)
+           document.writeln(Absenkung);
+        if (I64 == 6)
+           document.writeln(Anhebung);
+        if (I64 == 7)
+           document.writeln(Sperre);
+        if (I64 == 9)
+           document.writeln(Sperre);
+        if (I64 == 10)
+           document.writeln(Vorrang);
+		if (I64 == 11)
+           document.writeln(Sperre);
+        if (I64 == 13)
+           document.writeln(Absenkung);</script>
+        <script>
+        if (D125 == 0)
+           document.write();
+        if (D125 == 1)
+           document.write(Aktiv);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+<tr valign="middle" align="center">
+ <td><h1><script>document.writeln(Dataload);</script></h1></td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

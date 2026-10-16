@@ -1,0 +1,70 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+</head>
+
+<body>
+
+<center>
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr> 
+    <td class="imagetab"><img src="img/pw_tlefts.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="seltab">General</td>
+    <td class="imagetab"><img src="img/pw_trights.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_network.html">Network</a></td>
+    <td class="imagetab"><img src="img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_pcocom.html">pCO Com</a></td>
+    <td class="imagetab"><img src="img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_snmp.html">SNMP</a></td>
+    <td class="imagetab"><img src="img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_bacnet.html">BACNet</a></td>
+    <td class="imagetab"><img src="img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="scanplugins.cgi">Plugins</a></td>
+    <td class="imagetab"><img src="img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_users.html">Users</a></td>
+    <td class="imagetab"><img src="img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_firmware.html">Firmware</a></td>
+    <td class="imagetab"><img src="img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+  </tr>
+</table>
+
+<div id="list-menu">
+  <div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">System Information</div>
+  <ul>
+    <li><a href="/config/result.html?%3fscript%3arccmd%28%27do_flashroom%27%29" target="result" onclick="window.open('/config/result.html?%3fscript%3arccmd%28%27do_flashroom%27%29','Result','height=300, width=600,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">View used/free disk space</a></li>
+    <li><a href="/config/result.html?%3fscript%3arccmd%28%27factdefcfg%27%29" target="result" onclick="window.open('/config/result.html?%3fscript%3arccmd%28%27factdefcfg%27%29','Result','height=350, width=600,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">View factory bootswitch parameters</a></li>
+    <li><a href="pw_view_network.cgi" target="result" onclick="window.open('pw_view_network.cgi','Result','height=400, width=750,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">View network configuration</a></li>
+    <!--<li><a href="/config/result.html?%3fscript%3arccmd%28%27do_log%27%29" target="result" onclick="window.open('/config/result.html?%3fscript%3arccmd%28%27do_log%27%29','Result','height=500, width=700,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">View operating system log and resources</a></li>
+    <li><a href="/config/printenv.cgi" target=_blank>View environment variables</a></li>-->
+  </ul>
+  <div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Flash Utilities</div>
+  <ul>
+    <li><a href="adjustattrib.cgi" target="result" onclick="window.open('adjustattrib.cgi','Result','height=500, width=700,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">Fix HTML pages and CGIs rights</a></li>
+    <li><a href="clearflashdisk.cgi" targer="result" onclick="window.open('clearflashdisk.cgi','Result','height=500, width=700,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">Delete all user files and settings</a></li>
+  </ul>
+
+  <div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">HTTP server</div>
+  <ul>
+    <li><a href="pw_http_options.html" target="result" onclick="window.open('pw_http_options.html','Result','height=300, width=700,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">Change HTTP server options</a></li>
+  </ul>
+
+</div>
+</center>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+
+</body>
+</html>

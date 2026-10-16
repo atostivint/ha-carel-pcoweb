@@ -1,0 +1,281 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- v15 14.11.2018 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,9)%>;
+            date[1]=<%var(0,3,7)%>;
+            date[2]=<%var(0,3,10)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,5)%>;
+            time[1]=<%var(0,3,6)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id="hilfe" class="oben" rel="nofollow" target="_blank" href=><script>document.write(Hilfe);</script></a>
+<a id="mail" class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+var oem = '<%getdb('userpage','user_oem')%>';
+var allon = '<%getdb('userpage','all_on')%>';
+var remote = '<%getdb('conf_users/settings2.conf','onoffvalue')%>';
+var A65 = <%var(0,2,65)%>;
+var A66 = <%var(0,2,66)%>;
+var A67 = <%var(0,2,67)%>;
+var A68 = <%var(0,2,68)%>;	
+var sw = ((A65*10000000)+(A66*100000)+(A67*1000)+(A68*10));
+var I91 = <%var(0,3,91)%>;
+var I94 = <%var(0,3,94)%>;
+var I117 = <%var(0,3,117)%>;
+var I118 = <%var(0,3,118)%>;
+var I119 = <%var(0,3,119)%>;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="j_index.html" id="startseite" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="j_clock.html" id="einstellungen" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="j_operatingdata.html" id="betriebsdaten" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="j_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="j_settings.html" id="service" class="aktiv" title=><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="j_contact.html" id="AZKontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+if (oem == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<!-- Vorkonfiguration mit Kühlen J-Software -->
+<a href="j_preconf_cooling.html" id="j_preconf_cooling" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('j_preconf_cooling').title=j_preconf_cooling;
+if ((sw < 12010000)&&(I117 < 2 | I118 < 2 | I119 < 2))
+	document.getElementById('j_preconf_cooling').value = "<%CurrUnit.j_preconf_cooling%>";
+else
+	document.getElementById('j_preconf_cooling').style.display = 'none';
+</script>
+<!-- Vorkonfiguration ohne Kühlen J-Software -->
+<a href="j_preconf.html" id="j_preconf" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('j_preconf').title=Vorkonfiguration;
+if ((sw < 12010000)&&(I117 < 2 && I118 < 2 && I119 < 2))
+	document.getElementById('j_preconf').value = "<%CurrUnit.j_preconf%>";
+else
+	document.getElementById('j_preconf').style.display = 'none';
+</script>
+<!-- Vorkonfiguration mit Kühlen L-Software -->
+<a href="l_preconf_cooling.html" id="l_preconf_cooling" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('l_preconf_cooling').title=Vorkonfiguration;
+if ((sw >= 12010000)&&(I117 > 1 | I118 > 1 | I119 > 1))
+	document.getElementById('l_preconf_cooling').value = "<%CurrUnit.l_preconf_cooling%>";
+else
+	document.getElementById('l_preconf_cooling').style.display = 'none';
+</script>
+<!-- Vorkonfiguration ohne Kühlen L-Software -->
+<a href="l_preconf.html" id="l_preconf" title=''><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+	document.getElementById('l_preconf').title=Vorkonfiguration;
+if ((sw >= 12010000)&&(I117 < 2 && I118 < 2 && I119 < 2))
+	document.getElementById('l_preconf').value = "<%CurrUnit.l_preconf%>";
+else
+	document.getElementById('l_preconf').style.display = 'none';
+</script>
+<a href="j_settings.html" id="einstellungen" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="j_outputs.html" id="ausgaenge" title=><script>document.write(Ausgaenge);</script></a>
+<script type="text/javascript">
+document.getElementById('ausgaenge').title=Ausgaenge;
+</script>
+<a href="j_inputs.html" id="eingaenge" title=><script>document.write(Eingaenge);</script></a>
+<script type="text/javascript">
+document.getElementById('eingaenge').title=Eingaenge;
+</script>
+<a href="j_specialfunctions.html" id="sonderfunktionen" title=><script>document.write(Sonderfunktionen);</script></a>
+<script type="text/javascript">
+document.getElementById('sonderfunktionen').title=Sonderfunktionen;
+var Start = '<%getdb('userpage','user_page_1')%>';
+if (Start == 1)
+document.getElementById('sonderfunktionen').value = "<%CurrUnit.sonderfunktionen%>";
+else
+document.getElementById('sonderfunktionen').style.display = 'none';
+</script>
+<a href="j_modem.html" id="modem" class="aktiv" title=><script>document.write(Modem);</script></a>
+<script type="text/javascript">
+document.getElementById('modem').title=Modem;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1 id=h1modem>
+<script>document.writeln(Modem);</script></h1>
+
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+  <tbody>
+    <tr class="header">
+      <td bgcolor="#dddddd" width="50%">
+      <h3>
+      <script>document.write(Beschreibung);</script></h3>
+      </td>
+      <td align="right" bgcolor="#dddddd" width="30%">
+      <h3>
+      <script>document.writeln(AktuellerWert);</script></h3>
+      </td>
+      <td bgcolor="#dddddd" width="15%"></td>
+      <td bgcolor="#dddddd" width="5%"></td>
+    </tr>
+<!-- Baudrate -->
+    <tr>
+      <td><script>document.write(Baudrate);</script></td>
+      <td align='right'><script>
+if (I94 == 0)document.write(1200);
+if (I94 == 1)document.write(2400);
+if (I94 == 2)document.write(4800);
+if (I94 == 3)document.write(9600);
+if (I94 == 4)document.write(19200);</script>
+      </td>
+      <td></td>
+    </tr>
+<!-- Adresse -->
+<tr>
+ <td><script>document.write(Adresse);</script></td>
+ <td align='right'><%var(0,3,93)%></td>
+ <td></td>
+</tr>
+<!-- Protokoll J -->
+<tr id=protokoll_j>
+ <td><script>document.write(Protokoll);</script></td>
+ <td align='right'><script>
+if (I91 == 0)document.write(KEIN);
+if (I91 == 1)document.write(LOKAL);
+if (I91 == 2)document.write(REMOTE);
+if (I91 == 3)document.write(MODBUS);
+if (I91 == 4)document.write(GSM);</script></td>
+ <td></td>
+</tr>
+<script type="text/javascript">
+if (sw < 12010000)
+	document.getElementById('protokoll_j').value = "<%CurrUnit.protokoll_j%>";
+else
+	document.getElementById('protokoll_j').style.display = 'none';
+</script>
+<!-- Protokoll L -->
+<tr id=protokoll_l>
+ <td><script>document.write(Protokoll);</script></td>
+ <td align='right'><script>document.write("LAN");</script></td>
+ <td></td>
+</tr>
+<script type="text/javascript">
+if (sw >= 1201000)
+	document.getElementById('protokoll_l').value = "<%CurrUnit.protokoll_l%>";
+else
+	document.getElementById('protokoll_l').style.display = 'none';
+</script>
+<!-- Passwort -->
+<tr>
+ <td><script>document.write(Passwort);</script></td>
+ <td align='right'><%var(0,3,92)%></td>
+ <td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

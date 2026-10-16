@@ -1,0 +1,256 @@
+/* Vom alten Auftritt übernommene Formatierungen */
+hr { 
+    width: 100%; 
+    height: 0px; 
+    margin: 0 auto;
+    color: #dddddd;
+}
+.inputline {
+        font-family:arial,helvetica,sansserif,geneva; font-size:11px;
+        color: #555555;
+        background-color: #bbbbbb;
+        border-color: #777777;
+        border-width:1px;
+        border-style:solid;
+        }
+.inputline_his {
+		text-align: center;
+        font-family:arial,helvetica,sansserif,geneva; font-size:11px;
+        background-color: transparent;
+        border-color: #ffffff;
+        border-width:1px;
+        border-style:solid;
+		width: 25px;
+        height: 25px;
+        }
+.inputline_form {
+		text-align: center;
+        font-family:arial,helvetica,sansserif,geneva; font-size:11px;
+        background-color: transparent;
+        border-color: transparent;
+        border-width:1px;
+        border-style:solid;
+		width: 20px;
+        height: 20px;
+        }
+.inputline_his:hover { 
+    background-color: #e8e8e8;
+}
+.inputline2 {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#ffffff;
+        border-width:1px;
+        border-style:solid;
+        }
+.inputline2s {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px; text-align:right;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#ffffff;
+        border-width:1px;
+        border-style:solid;
+        width: 30px;
+        height: 15px;
+        }
+.inputline2net {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#ffffff;
+        border-width:1px;
+        border-style:solid;
+        width: 100px;
+        height: 15px;
+        }
+.inputline2mail {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#ffffff;
+        border-width:1px;
+        border-style:solid;
+        width: 200px;
+        height: 15px;
+        }
+.inputline2gw {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px; text-align:right;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#ffffff;
+        border-width:1px;
+        border-style:solid;
+		width: 150px;
+        height: 15px;
+        }
+.inputline2l {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#ffffff;
+        border-width:1px;
+        border-style:solid;
+        width: 300px;
+        }
+.inputline2_req {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#F5D6D6;
+        border-width:1px;
+        border-style:solid;
+        }
+.inputline2s_req {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#F5D6D6;
+        border-width:1px;
+        border-style:solid;
+        width: 50px;
+        }
+
+.inputline2l_req {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#F5D6D6;
+        border-width:1px;
+        border-style:solid;
+        width: 300px;
+        }
+
+.rot
+{
+   font-family:Geneva,Ms Sans Serif,Arial,Helvetica,sans-serif;
+   color: #dd0000;
+   text-decoration: underline;
+   font-size:12px;
+}
+
+.dimplexrot
+{
+   color: #CF3030;
+}
+input.submit2 {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        border-width:1px;
+        border-style:solid;
+        border-color:#dd0000;
+        background-color:#ffffff;
+}
+.WPRFEHLER { color:#dd0000; padding:2px 2px 2px 2px;}
+.WPRFEHLERinputline2 {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#F5D6D6;
+        border-width:2px;
+        border-style:solid;
+        }
+.WPRFEHLERinputline2s {
+        font-family:arial,helvetica,sansserif,geneva; font-size:12px;
+        color: #000000;
+        border-color: #dd0000;
+        background-color:#F5D6D6;
+        border-width:2px;
+        border-style:solid;
+        width: 50px;
+        }
+
+table.lighter { background-color:#dcdcdc; margin:0px; padding:0px; margin-bottom:10px; }
+table.lighter2 { background-color:#eeeeee; margin:0px; margin-bottom:10px; }
+td.data { font-size:11px; background-color:#bbbbbb; vertical-align:top; }
+th.data { font-size:11px; background-color:#bbbbbb; vertical-align:top; }
+td.dataheader { font-size:11px; background-color:#dcdcdc; vertical-align:top; }
+td.data2 { font-size:11px; background-color:#A7A7A7; vertical-align:top; }
+.nobold {font-weight:normal;}
+.logstatus {font-size:12px;}
+
+/* Slider */		
+input[type=range] {
+	-webkit-appearance: none;
+    width: 100%;
+    height: 15px;
+	border: none;
+    border-radius: 25px;
+    background: transparent;
+    outline: none;
+    opacity: 0.7;
+    -webkit-transition: .2s;
+    transition: opacity .2s;
+}
+input[type=range]:hover {
+    opacity: 1;
+}
+input[type=range]:focus {
+    outline: none;
+}
+/* Firefox Slider*/
+input[type=range]::-moz-range-track {
+    border: none;
+	margin-top: -10px;	
+	width: 400px;
+    height: 2px;
+	border-radius: 3px;
+    background: #d4d4d4;
+}
+/* Firefox Coursor*/
+input[type=range]::-moz-range-thumb {
+    border: none;
+	margin-top: -10px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #b1b1b1;
+    cursor: ew-resize;
+}
+
+/* Chrome, Safari und Opera */
+input[type=range]::-webkit-slider-runnable-track {
+    border: none;
+	margin-top: -3px;
+    width: 400px;
+    height: 2px;
+    border-radius: 3px;
+    background: #d4d4d4;
+}
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+	margin-top: -8px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #b1b1b1;
+    cursor: ew-resize;
+}
+/* All the same stuff for IE */
+input[type=range]::-ms-thumb {
+  border: none;
+  height: 25px;
+  width: 25px;
+  margin-top: 0px;
+  border-radius: 50%;
+  background: #b1b1b1;
+  cursor: ew-resize;
+}
+input[type=range]::-ms-track {
+    width: 400px;
+    height: 3px;
+    margin-top: 0px;
+	border-radius: 20px;
+    background: transparent;
+    background-color: #d4d4d4;
+    border-width: 0px 0;
+    color: transparent;
+}
+input[type=range]::-ms-fill-lower {
+  background-color: #d4d4d4;
+  border-radius: 10px;
+}
+input[type=range]::-ms-fill-upper {
+  background-color: #d4d4d4;
+  border-radius: 10px;
+}

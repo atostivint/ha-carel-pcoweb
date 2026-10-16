@@ -1,0 +1,38 @@
+#!/bin/bash
+
+#  Include some functions
+. /etc/profile > /dev/null
+. /etc/init.d/functions/highlight
+
+if [ ! -f /tmp/.enable_plugins ]; then exit 1; fi
+
+LOG_FILE=/var/log/bootmsg
+
+case "$1" in
+    start)
+        showMsg "Starting User scripts..."
+	for i in $(ls $RC_USERS); do
+		if [ -x $RC_USERS/$i ]; then 
+			$RC_USERS/$i start | tee -a $LOG_FILE;
+		fi
+	done
+        showStatus "$?"
+        ;;
+    stop)
+        showMsg "Stopping User scripts..."
+        for i in $(ls $RC_USERS); do
+ 	   	if [ -x $RC_USERS/$i ]; then
+        		$RC_USERS/$i stop | tee -a $LOG_FILE;
+               fi
+        done
+        showStatus "kill$id"
+        ;;
+    restart)
+        $0 stop
+        $0 start
+        ;;
+    *)
+    echo $"Usage: $0 {start|stop|restart}"
+    exit 1
+    ;;
+esac

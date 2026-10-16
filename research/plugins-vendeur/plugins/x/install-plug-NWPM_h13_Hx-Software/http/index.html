@@ -1,0 +1,30 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" type="text/css">
+</head>
+<script type="text/javascript">
+function vorlader()
+{
+ start = '<%getdb('userpage','user_startpage_1')%>';
+ if(start)
+{
+ document.close();
+ document.open("text/html","replace");
+ if(start=="1")
+{
+location.replace('start/');
+}
+else
+{
+location.replace('index/');
+}
+}
+else document.write("Sorry, page not found!");
+}
+</script>
+<body onLoad="vorlader()">
+</body>
+</html>

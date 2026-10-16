@@ -1,0 +1,126 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>Scheduled Notification</title>
+  <script type="text/javascript">
+    function View_Event() {
+      var event_list=new Array();
+      event_list[0]="<%getdb('notifycfg','scheduler_1')%>";
+      event_list[1]="<%getdb('notifycfg','scheduler_2')%>";
+      event_list[2]="<%getdb('notifycfg','scheduler_3')%>";
+      event_list[3]="<%getdb('notifycfg','scheduler_4')%>";
+      event_list[4]="<%getdb('notifycfg','scheduler_5')%>";
+      event_list[5]="<%getdb('notifycfg','scheduler_6')%>";
+      event_list[6]="<%getdb('notifycfg','scheduler_7')%>";
+      event_list[7]="<%getdb('notifycfg','scheduler_8')%>";
+      event_list[8]="<%getdb('notifycfg','scheduler_9')%>";
+      event_list[9]="<%getdb('notifycfg','scheduler_10')%>";
+      event_list[10]="<%getdb('notifycfg','scheduler_11')%>";
+      event_list[11]="<%getdb('notifycfg','scheduler_12')%>";
+      event_list[12]="<%getdb('notifycfg','scheduler_13')%>";
+      event_list[13]="<%getdb('notifycfg','scheduler_14')%>";
+      event_list[14]="<%getdb('notifycfg','scheduler_15')%>";
+      event_list[15]="<%getdb('notifycfg','scheduler_16')%>";
+      event_list[16]="<%getdb('notifycfg','scheduler_17')%>";
+      event_list[17]="<%getdb('notifycfg','scheduler_18')%>";
+      event_list[18]="<%getdb('notifycfg','scheduler_19')%>";
+      event_list[19]="<%getdb('notifycfg','scheduler_20')%>";
+      event_list[20]="<%getdb('notifycfg','scheduler_21')%>";
+      event_list[21]="<%getdb('notifycfg','scheduler_22')%>";
+      event_list[22]="<%getdb('notifycfg','scheduler_23')%>";
+      event_list[23]="<%getdb('notifycfg','scheduler_24')%>";
+      event_list[24]="<%getdb('notifycfg','scheduler_25')%>";
+      event_list[25]="<%getdb('notifycfg','scheduler_26')%>";
+      event_list[26]="<%getdb('notifycfg','scheduler_27')%>";
+      event_list[27]="<%getdb('notifycfg','scheduler_28')%>";
+      event_list[28]="<%getdb('notifycfg','scheduler_29')%>";
+      event_list[29]="<%getdb('notifycfg','scheduler_30')%>";
+      event_list[30]="<%getdb('notifycfg','scheduler_31')%>";
+      event_list[31]="<%getdb('notifycfg','scheduler_32')%>";
+      event_list[32]="<%getdb('notifycfg','scheduler_33')%>";
+      event_list[33]="<%getdb('notifycfg','scheduler_34')%>";
+      event_list[34]="<%getdb('notifycfg','scheduler_35')%>";
+      event_list[35]="<%getdb('notifycfg','scheduler_36')%>";
+      event_list[36]="<%getdb('notifycfg','scheduler_37')%>";
+      event_list[37]="<%getdb('notifycfg','scheduler_38')%>";
+      event_list[38]="<%getdb('notifycfg','scheduler_39')%>";
+      event_list[39]="<%getdb('notifycfg','scheduler_40')%>";
+      for (var i=0; i < event_list.length; i++) {
+	      if (event_list[i]=="1")
+	      	document.getElementById("valore"+i).innerHTML="Y";
+	      else
+	      	document.getElementById("valore"+i).innerHTML="-";
+	  }
+   }
+   
+function popitup(url,name)
+
+{
+    newwindow=window.open(url,name,'height=700, width=700,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes');
+        if (window.focus) {newwindow.focus()}
+        return false;
+}
+
+function generate(min,max,style) {
+    var style;
+    document.write("<tr class="+style+">");
+    document.write("<td class=Col1>"+min+"-"+max+"<\/td>");
+    for ( var row=min; row <= max; row++) {
+	document.write("<td class=Col2><a href=# ");
+	document.write("title='Scheduled event "+row);
+	document.write("' target='TrapEditor' onclick='return popitup(\"/config/schedulercfg.cgi?var="+row+"\",\"NotifyEditor2\")' id='valore");
+	document.write(row-1+"'></a></td>");
+    }
+    document.write("<\/tr>");
+}
+
+  </script>
+</head>
+
+<body bgcolor='#ffffff' style="margin: 0px; border: 0px; padding: 0px;" onLoad="View_Event();">
+
+<table style="width: 100%; border: 0px; vertical-align: middle;" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr style="background-image: url('/config/img/pw_background_logo.jpg');">
+      <td style="width: 435px; height: 112px; text-align: left;"><img style="width: 435px; height: 112px" alt="Logo pCOWeb" src="/config/img/pw_logo.jpg"></td>
+      <td style="height: 112px;"><%title%></td>
+    </tr>
+    <tr style="height: 4px; background-image: url('/config/img/pw_shadow.jpg')">
+     <td colspan="2" rowspan="1"><img style="width: 1px; height: 4px" alt="Shadow" src="/config/img/pw_shadow.jpg" border="0"></td>
+    </tr>
+  </tbody>
+</table>
+
+<center>
+<div id="trapmap" style="padding: 10px">
+<table class=var1 style="text-align: center; border: 2px; padding: 5px; background-color: #f1f1f1">
+  <tr>
+        <td><a href="pw_notifymap_digital.html"><font style="font-weight: bold">Digital Variables</font></a><td>
+        <td><a href="pw_notifymap_analog.html"><font style="font-weight: bold">Analog Variables</font></a><td>
+        <td><a href="pw_notifymap_integer.html"><font style="font-weight: bold">Integer Variables</font></a><td>
+        <td><a href="pw_notifymap_scheduled.html"><font style="color: red; font-weight: bold">Timed events</font></a><td>
+  </tr>
+</table>
+
+<table class=var1>
+  <tr class=Head1>
+	<td class=Head1>Event Idx</td>
+	<td class=Head2 colspan="20">Scheduled Events</td>
+  </tr>
+  <script type="text/javascript">
+     generate(1,20,"Row4");
+     generate(21,40,"Row3");
+  </script>
+  </tr>
+</table>
+</div>
+
+<div style="text-decoration: none; padding: 10px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+  <a href="javascript:window.close();">Close Window</a>
+</div>
+</center>
+</body>
+</html>

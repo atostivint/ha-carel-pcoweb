@@ -1,0 +1,300 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- h12 27.03.2013 --> 
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,31)%>;
+            date[1]=<%var(0,3,29)%>;
+            date[2]=<%var(0,3,32)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,27)%>;
+            time[1]=<%var(0,3,28)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id=hilfe class="oben" rel="nofollow" target="_blank" href=><script>document.write(Hilfe);</script></a>
+<a id=mail class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="h_index.html" id="startseite" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="h_clock.html" id="einstellungen" class="aktiv" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="h_operatingdata.html" id="betriebsdaten" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="h_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="h_service.html" id="service" title=><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="h_contact.html" id="AZKontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+var anz = '<%getdb('userpage','user_oem')%>';
+if (anz == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<a href="h_network.html" id="network" title=><script>document.write(Network);</script></a>
+<script type="text/javascript">
+document.getElementById('network').title=Network;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+<li>
+<a href="h_clock.html" id="uhrzeit" title=><script>document.write(Uhrzeit);</script></a>
+<script type="text/javascript">
+document.getElementById('uhrzeit').title=Uhrzeit;
+</script>
+</li>
+<!-- Modus ohne Kühlung -->
+<li id=anz_modus>
+<a href="h_modus.html" id="modus" title=><script>document.write(Modus);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('modus').title=Modus;
+  var Val = parseInt("<%var(0,1,176)%>");
+  if (Val == 1)
+  document.getElementById('anz_modus').style.display = 'none';
+  else
+  document.getElementById('anz_modus').value = "<%CurrUnit.anz_modus%>";
+</script>
+<!-- Modus mit Kühlung -->
+<li id=anz_modus_k>
+<a href="h_modus_k.html" id="modus_k" title=><script>document.write(Modus);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('modus_k').title=Modus;
+  var Val = parseInt("<%var(0,1,176)%>");
+  if (Val == 1)
+  document.getElementById('anz_modus_k').value = "<%CurrUnit.anz_modus_k%>";
+  else
+  document.getElementById('anz_modus_k').style.display = 'none';
+</script>
+<li class="aktiv">
+<a href="h_hkone.html" id="hkone" title=><script>document.write(HkEins);</script></a>
+<script type="text/javascript">
+document.getElementById('hkone').title=HkEins;
+</script>
+</li>
+<ul id='anz_raum' class='zwei'>
+<li>
+ <form method=post action="h_hkone_set.html" name="ParamsForm">
+  <input type='text' size='2' value='' id='T_HAND_STQ' name='' style='display:none'>
+  <input id="Einstell" value= title= name="Raumtemperatur" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+</ul>
+<script type="text/javascript">
+document.getElementById('Einstell').value=Raumtemperatur;
+document.getElementById('Einstell').title=Raumtemperatur;
+var Val = parseInt("<%var(0,3,16)%>");
+    if (Val == 2)
+    document.getElementById('anz_raum').value = "<%CurrUnit.anz_raum%>";
+    else
+    document.getElementById('anz_raum').style.display = 'none';
+</script>
+<ul class="zwei">
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='1' id='T_HAND_STQ' name='?script:var(0,3,64,1,1)' style='display:none'>
+  <input id="Absenkone" value= title= name="Absenkungone" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('Absenkone').value=Absenkung;
+   document.getElementById('Absenkone').title=Absenkung;
+   </script>
+ </form>
+</li>
+</ul>
+<ul class="zwei">
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='2' id='T_HAND_STQ' name='?script:var(0,3,64,2,2)' style='display:none'>
+  <input id="Anhebone" value= title= name="Anhebungone" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('Anhebone').value=Anhebung;
+   document.getElementById('Anhebone').title=Anhebung;
+   </script>
+ </form>
+</li>
+</ul>
+<li id=anz_p_hk2>
+<a href="h_hktwo.html" id="hktwo" title=><script>document.write(HkZwei);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hktwo').title=HkZwei;
+  var Val = parseInt("<%var(0,1,171)%>");
+  if (Val == 1)
+  document.getElementById('anz_p_hk2').value = "<%CurrUnit.anz_p_hk2%>";
+  else
+  document.getElementById('anz_p_hk2').style.display = 'none';
+</script>
+<li id=anz_p_hk3>
+<a href="h_hkthree.html" id="hkthree" title=><script>document.write(HkDrei);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hkthree').title=HkDrei;
+  var Val = parseInt("<%var(0,1,52)%>");
+  if (Val == 1)
+  document.getElementById('anz_p_hk3').value = "<%CurrUnit.anz_p_hk3%>";
+  else
+  document.getElementById('anz_p_hk3').style.display = 'none';
+</script>
+<li id=anz_cooling>
+<a href="h_cooling.html" id="cooling" title=><script>document.write(Kuehlen);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('cooling').title=Kuehlen;
+  var Val = parseInt("<%var(0,1,176)%>");
+  if (Val == 1)
+  document.getElementById('anz_cooling').value = "<%CurrUnit.anz_cooling%>";
+  else
+  document.getElementById('anz_cooling').style.display = 'none';
+</script>
+<!-- Warmwasser -->
+<li id=anz_wwb>
+<a href="h_hotwater.html" id="hotwater" title=><script>document.write(Warmwasser);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hotwater').title=Warmwasser;
+  var Val = parseInt("<%var(0,1,42)%>");
+  if (Val == 1)
+  document.getElementById('anz_wwb').value = "<%CurrUnit.anz_wwb%>";
+  else
+  document.getElementById('anz_wwb').style.display = 'none';
+</script>
+<li id="anz_sbb">
+<a href="h_poolwater.html" id="schwimmbad" title=><script>document.write(Schwimmbad);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('schwimmbad').title=Schwimmbad;
+  var Val = parseInt("<%var(0,1,46)%>");
+  if (Val == 1)
+  document.getElementById('anz_sbb').value = "<%CurrUnit.anz_sbb%>";
+  else
+  document.getElementById('anz_sbb').style.display = 'none';
+</script>
+</ul>
+</div>
+<!-- untermenue2innen -->
+</div>
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1><script>document.write(HkEins);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="0" cellspacing="0" width="680">
+<tr>
+<object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=10,0,0,0" width="680" height="50" id="heizkurve" align="middle">
+        <param name="allowScriptAccess" value="sameDomain"/>
+        <param name="allowFullScreen" value="false"/>
+        <param name="movie" value="heizkurve.swf?i=1"/>
+        <param name="quality" value="high"/>
+        <param name="wmode" value="transparent"/>
+        <param name="bgcolor" value="#ffffff"/>
+        <embed src="heizkurve.swf?i=1"
+                quality="high"
+                wmode="transparent"
+                bgcolor="#ffffff"
+                width="680"
+                height="50"
+                name="heizkurve"
+                align="middle"
+                allowScriptAccess="sameDomain"
+                allowFullScreen="false"
+                type="application/x-shockwave-flash"
+                pluginspage="http://www.adobe.com/go/getflashplayer_de"/>
+</object>
+</tr>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

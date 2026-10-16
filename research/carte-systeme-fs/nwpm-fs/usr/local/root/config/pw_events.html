@@ -1,0 +1,58 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="/config/style.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+
+  <script type="text/javascript">
+
+function popitup(url)
+{
+    newwindow=window.open(url,'name','height=800, width=800,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes');
+        if (window.focus) {newwindow.focus()}
+        return false;
+}
+</script>
+</head>
+
+<body>
+
+<center>
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr>
+    <td class="imagetab"><img src="/config/img/pw_tlefts.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="seltab" style="width: 152px;">Events Handlers</td>
+    <td class="imagetab"><img src="/config/img/pw_trights.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td style="width: 614"><td>
+  </tr>
+</table>
+
+<div id="list-menu">
+  <div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Asynchronous Events</div>
+  <ul>
+	<li><a href="pw_notifymap_digital.html" target="Map" onclick="return popitup('pw_notifymap_digital.html')">Events triggered by digitals variables</a></li>
+	<li><a href="pw_notifymap_analog.html" target="Map" onclick="return popitup('pw_notifymap_analog.html')">Events triggered by analogs variables</a></li>
+	<li><a href="pw_notifymap_integer.html" target="Map" onclick="return popitup('pw_notifymap_integer.html')">Events triggered by integers variables</a></li>
+  </ul>
+  
+  <div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Synchronous Events</div>
+  <ul>
+	<li><a href="pw_notifymap_scheduled.html" target="Map" onclick="return popitup('pw_notifymap_scheduled.html')">Events triggered by the scheduler</a></li>
+  </ul>
+  
+  <div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Messages Receivers Configuration</div>
+  <ul>
+  		<li><a href="hostcfg.html" target="Map" onclick="window.open('hostcfg.html','Map','height=500, width=800,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">View and modify the events' recipients</a></li>
+		<li><a href="/config/alarm_msg.html" target="NotifyEditor" onclick="window.open('/config/alarm_msg.html','NotifyEditor','height=500, width=900,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">View and modify the status messages</a></li>
+  </ul>
+
+  <!--<ul>
+		<li><a href="/config/kill.cgi?app=pcod&amp;sig=SIGUSR1" target="kill" onclick="window.open('/config/kill.cgi?app=pcod&amp;sig=SIGUSR1','kill','height=500, width=900,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">Apply Configuration</a></li>
+  </ul>-->
+</div>
+</center>
+
+</body>
+</html>

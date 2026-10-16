@@ -1,0 +1,147 @@
+index doc 2023 : .1=28  .2=75  .3=8
+
+actifs avec nom officiel 2023 : 26/140   | sans : 114
+
+=== ACTIFS SANS NOM DANS LA DOC 2023 ===
+  .1[ 41] =       1  Circuit de chauffage 1                               [ui-row]
+  .1[ 43] =       1  Préparation eau chaude sanitaire                     [ui-row]
+  .1[ 55] =       1  Pressotat fin de dégivrage                           [ui-row]
+  .1[ 57] =       1  Thermostat eau chaude sanitaire                      [ui-row]
+  .1[ 58] =       1  Thermostat piscine                                   [ui-row]
+  .1[ 59] =       1  Thermostat hors gel                                  [ui-row]
+  .1[ 62] =       1  Contrôle du débit                                    [ui-row]
+  .1[ 64] =       1  Thermostat gaz chaud                                 [ui-row]
+  .1[ 66] =       1  Pressostat Basse Pression                            [ui-row]
+  .1[ 78] =       1  ≈ Option interne active (voisine de Programme indivi [hypothese]
+  .1[128] =       1  M16 en rafraichissement                              [ui-row]
+  .1[129] =       1  M16 en ECS                                           [ui-row]
+  .1[137] =       1  Rafraichissement - ECS Parallele                     [ui-row]
+  .1[154] =       1  Eau Chaude Sanitaire                                 [ui-row]
+  .1[155] =       1  Fonctions chauffage                                  [ui-row]
+  .1[157] =       1  Programme Standard                                   [ui-row]
+  .1[159] =       1  Mesure basse pression eau glycolée (disponible)      [ui-flag]
+  .1[160] =       1  Côté primaire                                        [ui-row]
+  .1[161] =       1  Côté secondaire                                      [ui-row]
+  .1[162] =       1  Pompe ECS                                            [ui-row]
+  .1[163] =       1  Mélangeur                                            [ui-row]
+  .1[164] =       1  Température limite                                   [ui-near]
+  .1[169] =       1  Système 4 tubes                                      [ui-near]
+  .1[172] =       1  ≈ Option interne active (zone « matériel » pCOe / pC [hypothese]
+  .1[174] =       1  pCOLarge                                             [ui-js-de]
+  .1[177] =       1  Température ambiante 2 (présente)                    [ui-flag]
+  .1[179] =       1  ZUP piscine (M16 en piscine, Oui/Non)                [ui-flag]
+  .1[180] =       1  Consigne temp. Retour                                [ui-near]
+  .1[181] =       1  Température Départ                                   [ui-near]
+  .1[185] =       1  Sonde de fin de dégivrage (présente)                 [ui-flag]
+  .1[186] =       1  Temporisation chauffage                              [ui-near]
+  .1[192] =       1  ≈ Option interne active (zone des entrées In/Out)    [hypothese]
+  .1[193] =       1  Contrôle du débit (présent)                          [ui-flag]
+  .1[195] =       1  Protection moteur compresseur (présente)             [ui-flag]
+  .1[196] =       1  Programme Standard (actif)                           [ui-flag]
+  .1[197] =       1  Programme individuel : durée de chauffe (active)     [ui-flag]
+  .1[198] =       1  Programme individuel                                 [ui-near]
+  .1[199] =       1  Champs cachés / réservé (versteckte Felder)          [ui-flag]
+  .2[  7] =     181  ≈ Emplacement de température générique n°7 (aucun li [hypothese]
+  .2[ 11] =    -190  ≈ Température ambiante (sonde R13/RT/RTH, non instal [hypothese]
+  .2[ 17] =     500  Vorlauftemperatur                                    [ui-js-de]
+  .2[ 18] =      30  Température mini. Circuit mélangé                    [ui-row]
+  .2[ 44] =    -497  ≈ Sonde de température non raccordée (−49,5 °C) — em [hypothese]
+  .2[ 53] =       1  Température de consigne                              [ui-row]
+  .2[ 55] =     410  Température de consigne                              [ui-row]
+  .2[ 56] =       1  Température mini. Circuit de chauffage 2             [ui-row]
+  .2[ 57] =       8  Température mini. Circuit de chauffage 3             [ui-row]
+  .2[ 58] =      55  BIOS                                                 [ui-row]
+  .2[ 63] =     403  BIOS                                                 [ui-row]
+  .2[ 73] =       9  Compresseur                                          [ui-row]
+  .2[ 75] =      26  2eme générateur de chaleur                           [ui-row]
+  .2[ 76] =       4  Pompe de chauffage                                   [ui-row]
+  .2[ 77] =       5  Pompe ECS                                            [ui-row]
+  .2[ 78] =       6  Thermoplongeur                                       [ui-row]
+  .2[ 79] =       1  Pompe piscine                                        [ui-row]
+  .2[ 80] =      40  Mémoire Alarme n°2                                   [ui-row]
+  .2[ 81] =      26  Mémoire Alarme n°2                                   [ui-row]
+  .2[ 82] =       4  Mémoire Alarme n°2                                   [ui-row]
+  .2[ 83] =       6  Mémoire Alarme n°2                                   [ui-row]
+  .2[ 84] =       6  Mémoire Alarme n°2                                   [ui-row]
+  .3[  2] =      40  Externe                                              [ui-row]
+  .3[  3] =       2  Eau Chaude Sanitaire                                 [ui-row]
+  .3[  5] =       3  Datum                                                [ui-row]
+  .3[  6] =       1  Datum                                                [ui-row]
+  .3[  7] =       4  Datum                                                [ui-row]
+  .3[  8] =      15  Jour de la semaine                                   [ui-row]
+  .3[  9] =       4  Datum                                                [ui-row]
+  .3[ 10] =       2  Datum                                                [ui-row]
+  .3[ 11] =       2  Basculement                                          [ui-row]
+  .3[ 12] =      10  Basculement                                          [ui-row]
+  .3[ 13] =      35  Basculement                                          [ui-row]
+  .3[ 14] =      64  Mode de fonctionnement                               [ui-row]
+  .3[ 15] =      48  Nombre d heures                                      [ui-row]
+  .3[ 17] =      20  Température retour valeur mini.                      [ui-row]
+  .3[ 18] =     -25  Protection hors-gel                                  [ui-row]
+  .3[ 19] =      60  Température limite                                   [ui-row]
+  .3[ 21] =      50  Blocage EJP                                          [ui-row]
+  .3[ 22] =      45  Température limite                                   [ui-row]
+  .3[ 23] =      15  Bivalent régénératif                                 [ui-row]
+  .3[ 24] =      10  Bivalent régénératif                                 [ui-row]
+  .3[ 25] =      10  Bivalent régénératif                                 [ui-row]
+  .3[ 26] =       4  Rafraichissement silencieux                          [ui-row]
+  .3[ 27] =       1  Heure (horloge du régulateur)                        [ui-page]
+  .3[ 28] =      43  Minute                                               [ui-page]
+  .3[ 29] =      10  Mois                                                 [ui-page]
+  .3[ 30] =       5  Jour de la semaine                                   [ui-row]
+  .3[ 31] =      16  Jour                                                 [ui-page]
+  .3[ 32] =      26  Année (2 derniers chiffres)                          [ui-page]
+  .3[ 33] =       2  Blocage EJP                                          [ui-row]
+  .3[ 34] =      35  Température max.                                     [ui-row]
+  .3[ 35] =      24  Programme individuel                                 [ui-row]
+  .3[ 36] =      24  Contrôle valeur fixée                                [ui-row]
+  .3[ 37] =      24  Point final courbe de chauffe                        [ui-row]
+  .3[ 38] =       5  Température retour valeur max.                       [ui-row]
+  .3[ 39] =       5  Circuit de chauffage régulation par                  [ui-row]
+  .3[ 40] =       1  Température retour valeur mini.                      [ui-row]
+  .3[ 41] =       1  Consigne température ambiante                        [ui-row]
+  .3[ 42] =    1234  Rafraichissement dynamique                           [ui-row]
+  .3[ 43] =       1  Valeur limite rafraichissement                       [ui-row]
+  .3[ 44] =       4  Hystérésis                                           [ui-row]
+  .3[ 45] =       1  Basculement 2ème compreseur                          [ui-row]
+  .3[ 46] =       1  Température de consigne                              [ui-row]
+  .3[ 47] =      10  Température max. parallele                           [ui-row]
+  .3[ 48] =       3  Hystérésis                                           [ui-row]
+  .3[ 49] =       3  Basculement 2ème compreseur                          [ui-row]
+  .3[ 50] =       2  Température de consigne                              [ui-row]
+  .3[ 51] =       8  Température de consigne                              [ui-row]
+  .3[ 52] =       1  ≈ Réglage interne n°52 (=1), voisin de « Température [hypothese]
+  .3[ 53] =      10  ≈ Réglage interne n°53 (=10)                         [hypothese]
+  .3[ 54] =       5  ≈ Réglage interne n°54 (=5)                          [hypothese]
+  .3[ 55] =       7  Température max.                                     [ui-row]
+  .3[ 56] =       9  Programme individuel                                 [ui-row]
+  .3[ 88] =       3  Rafraichissement silencieux                          [ui-row]
+  .3[ 89] =       6  Rafraichissement silencieux                          [ui-row]
+
+=== ACTIFS AVEC NOM 2023 ===
+  .1[ 84] doc2023=Heizungspumpe (M13)                      | nôtre=Pompe de chauffage
+  .1[ 87] doc2023=Mischer (M21) ZU                         | nôtre=Mélangeur
+  .1[ 90] doc2023=Heizungspumpe (M15)                      | nôtre=Fonction rafraichissement actif
+  .1[ 91] doc2023=Mischer (M22) Auf                        | nôtre=Fonction de rafraichissement passif
+  .1[106] doc2023=set Jahr                                 | nôtre=Optimisation pompe de chauffage (Ja/Nein
+  .1[107] doc2023=set Wochentag                            | nôtre=Réglage d heure
+  .2[ 19] doc2023=Grenztemperatur                          | nôtre=Temp. Départ rafraichissement passif
+  .2[ 20] doc2023=Mischer Hysterese                        | nôtre=Température retour rafraichissement pass
+  .2[ 21] doc2023=Raumtemperatur                           | nôtre=Consigne température ambiante
+  .2[ 22] doc2023=Hysterese                                | nôtre=Hystérésis
+  .2[ 27] doc2023=Außentemperatur (R1)                     | nôtre=Température exterieure
+  .2[ 28] doc2023=Temperatur Rücklaufsoll                  | nôtre=Consigne temp. Retour
+  .2[ 29] doc2023=Temperatur Ruecklauf (R2)                | nôtre=Température retour
+  .2[ 30] doc2023=Temperatur Warmwasser (R3)               | nôtre=Température
+  .2[ 31] doc2023=Temperatur Vorlauf (R9)                  | nôtre=Température Départ
+  .2[ 32] doc2023=Solltemperatur 2.Heizkreis               | nôtre=Température de consigne
+  .2[ 33] doc2023=Temperatur 2.Heizkreis (R5)              | nôtre=Température Départ
+  .2[ 34] doc2023=Solltemperatur 3.Heizkreis               | nôtre=Température de consigne
+  .2[ 35] doc2023=Temperatur 3.Heizkreis (R13)             | nôtre=Protection anti-gel rafraichissement
+  .2[ 36] doc2023=Raumtemperatur 1 / RT-RTH Econ           | nôtre=Température ambiante
+  .2[ 40] doc2023=Temperatur Warmwassersoll                | nôtre=Eau Chaude Sanitaire
+  .2[ 41] doc2023=Temperatur Wärmequellenaustritt (R6)     | nôtre=Sonde de fin de dégivrage
+  .2[ 64] doc2023=Verdichter 1                             | nôtre=Compresseur
+  .2[ 66] doc2023=Primärpumpe / Ventilator                 | nôtre=Ventilateur
+  .2[ 67] doc2023=2.Wärmeerzeuger (E10)                    | nôtre=2eme générateur de chaleur
+  .2[ 68] doc2023=Heizungspumpe (M13)                      | nôtre=Pompe de chauffage

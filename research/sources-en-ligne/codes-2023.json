@@ -1,0 +1,29 @@
+{
+ "Statusmeldungen": {
+  "3": "bad",
+  "4": "ser",
+  "5": ".Wärmeerzeuger",
+  "6": "+",
+  "7": "+",
+  "10": "erren J-Software)",
+  "1": "rtur",
+  "2": "ternativ"
+ },
+ "Sperren": {
+  "5": ".Wärmeerzeuger",
+  "6": "+",
+  "7": "+",
+  "10": "erren J-Software)",
+  "1": "rtur",
+  "2": "ternativ",
+  "3": "generativ"
+ },
+ "Störmeldungen": {
+  "7": "der Bruch",
+  "8": "oder Bruch",
+  "9": "ss oder Bruch",
+  "10": "uss oder Bruch",
+  "11": "luss oder Bruch",
+  "12": "zschluss oder Bruch"
+ }
+}

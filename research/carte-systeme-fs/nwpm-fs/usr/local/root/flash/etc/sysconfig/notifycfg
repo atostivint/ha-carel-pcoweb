@@ -1,0 +1,6 @@
+handler_type_1=trap
+handler_type_2=email
+handler_type_3=ftppush
+notify_alarm_str=alarm fired
+notify_alarm_reenter_str=alarm reentered
+enable_log_sending=NO

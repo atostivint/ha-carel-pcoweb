@@ -1,0 +1,26 @@
+handler_type_1=trap
+handler_type_2=email
+handler_type_3=ftppush
+notify_alarm_str=alarm fired
+notify_alarm_reenter_str=alarm reentered
+enable_log_sending=NO
+notify_40_updated=1
+notify_132_enabled=0
+notify_132_trigger=1
+notify_132_threshold=1
+notify_132_reenter=0
+handler_132_trap=0
+handler_132_email=1
+handler_132_ftppush=0
+notify_057_enabled=0
+notify_057_trigger=1
+handler_057_trap=0
+handler_057_email=1
+handler_057_ftppush=0
+notify_18_enabled=0
+notify_18_trigger=1
+notify_18_threshold=1
+notify_18_reenter=0
+handler_18_trap=0
+handler_18_email=1
+handler_18_ftppush=0

@@ -1,0 +1,5 @@
+  ! RETR /initrd/etc/ftpusers: 550 /initrd/etc/ftpusers: Permission denied.
+  ! RETR /initrd/etc/ioctl.save: 550 /initrd/etc/ioctl.save: Permission denied.
+  ! RETR /initrd/etc/wtmplock: 550 /initrd/etc/wtmplock: Permission denied.
+  ! RETR /usr/local/root/flash/etc/sysconfig/snmpd.conf: 550 /usr/local/root/flash/etc/sysconfig/snmpd.conf: Permission denied.
+553 entrées ; 221 fichiers copiés (1.20 Mio)

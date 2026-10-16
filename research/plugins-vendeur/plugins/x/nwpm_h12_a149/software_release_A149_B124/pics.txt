@@ -1,0 +1,338 @@
+BACnet Protocol Implementation Conformance Statement
+
+Date:                             April 1, 2012
+Vendor Name:                      Carel SpA
+Product Name:                     BACnet pCOWeb
+Product Model Number:             PCO1000WB0
+Application Software Version:     2.15.2
+Firmware Revision:                A1.4.9 - B1.2.4
+BACnet Protocol Revision:         4
+
+Product Description:
+The pCOWeb provides BACnet 8802.3 Ethernet and BACnet/IP connectivity for Carel pCO and
+SuperNode series controllers.
+
+BACnet Standardized Device Profile (Annex L):
+
+ BACnet Operator Workstation (B-OWS)
+ BACnet Advanced Operator Workstation (B-AWS)
+ BACnet Operator Display (B-OD)
+ BACnet Building Controller (B-BC)
+; BACnet Advanced Application Controller (B-AAC)
+ BACnet Application Specific Controller (B-ASC)
+ BACnet Smart Sensor (B-SS)
+ BACnet Smart Actuator (B-SA)
+List all BACnet Interoperability Building Blocks Supported (Annex K):
+
+DS-RP-B                    DM-DCC-B
+DS-RPM-B                   DM-RD-B
+DS-WP-B                    DM-TS-B
+DS-WPM-B                   DM-UTC-B
+DS-COV-B                   AE-N-I-B,
+DS-COVP-B                  AE-ACK-B
+DM-DDB-A                   AE-INFO-B
+DM-DDB-B                   SCHED-I-B
+DM-DOB-B
+
+
+
+Segmentation Capability:
+
+ Able to transmit segmented messages        Window Size
+ Able to receive segmented messages         Window Size
+Standard Object Types Supported:
+
+Object Type   Create/    Optional Properties                   Proprietary    Writable Properties
+              Delete                                           Properties
+Device        No         Active_COV_Subscriptions              (* See         APDU_Timeout
+                         Daylight_Savings_Status               descriptions   Daylight_Savings_Status
+                         Description                           below)         Description (max 64 chars)
+                         Location                                             Location (max 64 chars)
+                         Local_Date                            1000           Number_Of_APDU_Retries
+                         Local_Time                            1003           Object_Identifier
+                         Profile_Name                          1004           UTC_Offset
+                         UTC_Offset                            1005
+                                                               1006           (* For Proprietary Properties
+                                                               1007           See descriptions below)
+                                                               1009
+                                                               1010           Proprietary Property 1000
+                                                               1011           Proprietary Property 1003
+                                                               1012           Proprietary Property 1004
+                                                               1013           Proprietary Property 1005
+                                                               1015           Proprietary Property 1006
+                                                               1016           Proprietary Property 1007
+                                                               1017           Proprietary Property 1009
+                                                                              Proprietary Property 1010
+                                                                              Proprietary Property 1011
+                                                                              Proprietary Property 1012
+                                                                              Proprietary Property 1013
+                                                                              Proprietary Property 1015
+
+Analog        No         Acked_Transitions                     (** See        Object_Identifier 3
+Value                    COV_Increment                         descriptions   Deadband
+                         Deadband                              below)         Description (max 64 chars)
+                         Description                                          Event_Enable
+                         Event_Enable                          1014           High_Limit
+                         Event_Time_Stamps                     3000           Limit_Enable
+                         High_Limit                            3001 1         Low_Limit
+                         Limit_Enable                          3002 1         Notification_Class (0 to 16) 4
+                         Low_Limit                             3003 1         Object_Name (max 32 chars)
+                         Notify_Type                           3004 1         Present_Value 2
+                         Priority_Array 1                      3005 1         Units
+                         Reliability                           3006 1
+                         Relinquish_Default 1                  3007 1         (** For Proprietary Properties
+                         Time_Delay                            3008 1         See descriptions below)
+                         1                                     1
+                           These Properties are present only    These         Proprietary Property 1014
+                         if Proprietary Property 1014=2        Properties     Proprietary Property 3000
+                                                               are present    Proprietary Property 3001
+                                                               only if        Proprietary Property 3002
+                                                               Proprietary    Proprietary Property 3003
+                                                               Property       Proprietary Property 3004
+                                                               3000=1         Proprietary Property 3005
+                                                                              Proprietary Property 3006
+                                                                              Proprietary Property 3007
+                                                                              Proprietary Property 3008
+                                                                           2
+                                                                            Writable only if Proprietary
+                                                                           Property 1014=1 or 2
+                                                                           3
+                                                                             The Analog Values 1001
+                                                                           through 1207 or 200001
+                                                                           through 202048 may be
+                                                                           programmed as either Analog
+                                                                           Value or Multi-State Value
+                                                                           types by writing to the
+                                                                           Object_Identifier property or
+                                                                           4
+                                                                               0 indicates no alarming
+
+Binary Value   No   Acked_Transitions                       (** See        Active_Text (max 32 chars)
+                    Active_Text                             descriptions   Alarm_Value
+                    Alarm_Value                             below)         Description (max 64 chars)
+                    Description                                            Event_Enable
+                    Event_Enable                            1014           Inactive_Text (max 32 chars)
+                    Event_Time_Stamps                       3000           Notification_Class (0 to 16) 4
+                    Inactive_Text                           3001 1         Object_Name (max 32 chars)
+                    Notify_Type                             3002 1         Present_Value 2
+                    Priority_Array 1                        3003 1
+                    Reliability                             3004 1         (** For Proprietary Properties
+                    Relinquish_Default 1                    3005 1         See descriptions below)
+                    Time_Delay                              3006 1
+                                                            3007 1         Proprietary Property 1014
+                    1
+                      These Properties are present only     3008 1         Proprietary Property 3000
+                    if Proprietary Property 1014=2                         Proprietary Property 3001
+                                                            1
+                                                             These         Proprietary Property 3002
+                                                            Properties     Proprietary Property 3003
+                                                            are present    Proprietary Property 3004
+                                                            only if        Proprietary Property 3005
+                                                            Proprietary    Proprietary Property 3006
+                                                            Property       Proprietary Property 3007
+                                                            3000=1         Proprietary Property 3008
+                                                                           2
+                                                                            Writable only if Proprietary
+                                                                           Property 1014=1 or 2
+                                                                           4
+                                                                               0 indicates no alarming
+
+
+Multistate     No   Acked_Transitions                       (** See        Object_Identifier 3
+Value               Alarm_Values                            descriptions   Alarm_Values
+                    Description                             below)         Description (max 64 chars)
+                    Event_Enable                                           Event_Enable
+                    Event_Time_Stamps                       1014           Fault_Values
+                    Fault_Values                            3000           Notification_Class (0 to 16) 4
+                    Notify_Type                             3001 1         Number_of_States (1 to 32)
+                    Priority_Array 1                        3002 1         Object_Name (max 32 chars)
+                    Reliability                             3003 1         State_Text (max 32 chars per
+                    Relinquish_Default 1                    3004 1         state)
+                    State_Text                              3005 1         Present_Value 2
+                    Time_Delay                              3006 1
+                                                            3007 1         (** For Proprietary Properties
+                    1
+                        These Properties are present only   3008 1         See descriptions below)
+                    if Proprietary Property 1014=2
+                                                     1
+                                                      These
+                                                     Properties    Proprietary Property 1014
+                                                     are present   Proprietary Property 3000
+                                                     only if       Proprietary Property 3001
+                                                     Proprietary   Proprietary Property 3002
+                                                     Property      Proprietary Property 3003
+                                                     3000=1        Proprietary Property 3004
+                                                                   Proprietary Property 3005
+                                                                   Proprietary Property 3006
+                                                                   Proprietary Property 3007
+                                                                   Proprietary Property 3008
+                                                                   2
+                                                                    Writable only if Proprietary
+                                                                   Property 1014=1 or 2
+                                                                   3
+                                                                     The Analog Values 1001
+                                                                   through 1207 or ???? may be
+                                                                   programmed as either Analog
+                                                                   Value or Multi-State Value
+                                                                   types by writing to the
+                                                                   Object_Identifier property
+                                                                   4
+                                                                       0 indicates no alarming
+
+Notification   No   Description                      None          Ack_Required
+Class                                                              Priority
+                                                                   Recipient_List (max 4 entries)
+
+Calendar       No   Description                      None          Object_Name (max 32 chars)
+                                                                   Description (max 64 chars)
+                                                                   Date_List (max 16)
+Schedule       No   Description                      None          Object_Name (max 32 chars)
+                    Exception_Schedule                             Description (max 64 chars)
+                    Weekly_Schedule                                Effective_Period
+                                                                   Exception_Schedule (max 4
+                                                                   entries)
+                                                                   List_Of_Object_Property_
+                                                                   References (max 64 entries)
+                                                                   Priority_For_Writing
+                                                                   Schedule_Default5
+                                                                   Weekly_Schedule5
+                                                                   5
+                                                                       max 6 time/value pairs
+* Description of the Proprietary Properties of the Device Object
+
+Proprietary   Datatype      Description                  Writable   Value Range
+Property
+1000          Boolean       Enable_Alarming              Yes        T=All Alarming Enabled
+1003          Unsigned      LANType                      Yes        0=8802-3 Ethernet
+                                                                    1=BACnet/IP
+1004          Unsigned      BACnet/IP UDP                Yes        0xBAC0, etc.
+1005          Character     Password (for                Yes        Max 9 chars (always
+              String        ReinitializeDevice and                  numeric characters 0-
+                            Device Communication                    4294967295)
+                            Control)
+1006          Unsigned      WhosIamInterval (period      Yes        0 to 55
+                            in minutes to send
+                            WhoIs, Iam)                             0=do not send
+1007          Unsigned      PCO_BAUD (the baud           Yes        300, 600, 1200, 2400, 4800,
+                            rate to the pCO controller              9600, 19200, 38400, 57600,
+                                                                    115200
+1009          Unsigned      MAPPEDA (number of           Yes        0 to 207 if Carel Protocol
+                            Carel Analog points                     0 to 2048 if Modbus
+                            mapped to BACnet)                       Extended Protocol
+
+1010          Unsigned      MAPPEDI (number of           Yes        0 to 207 if Carel Protocol
+                            Carel Integer points                    0 to 2048 if Modbus
+                            mapped to BACnet)                       Extended Protocol
+
+1011          Unsigned      MAPPEDD (number of           Yes        0 to 207 if Carel Protocol
+                            Carel Digital points                    0 to 2048 if Modbus
+                            mapped to BACnet)                       Extended Protocol
+
+1012          Unsigned      BBMD_Address                 Yes        In hexadecimal
+
+                                                                    0x00000000 indicates no
+                                                                    BBMD
+
+                                                                    0x6401A8C0=192.168.1.100
+                                                                    for Example
+1013          Unsigned      BBMD_TimeToLive              Yes
+
+1015          Unsigned      Controller Protocol (the     Yes        1=Carel
+                            protocol type between                   30= Modbus Extended
+                            the pCOWeb and the
+                            pCO Controller)
+1016          Character     pCOProtocolName              No         Carel
+              String                                                MODBUS Extended
+1017          Unsigned      maxAIDvars                   No         621 if Carel Protocol
+                                                                    6144 if MODBUS Protocol
+** Description of the Proprietary Properties of the Analog Aalue, Binary Value and Multistate
+Value objects
+
+Proprietary    Datatype     Description                 Writable     Value Range
+Property
+1014           Unsigned     ObjectRWC                   Yes          0=Present_Value is Read-
+                                                                     Only)
+                                                                     1=Present_Value is Writable
+                                                                     but not Command-able
+                                                                     2=Present_Value is
+                                                                     Command-able
+
+3000           Boolean      AlarmCustom                 Yes          True=Alarms are
+                                                                     customized for this object
+                                                                     False=Use the default
+                                                                     Message Text format
+3001           Character    AalarmProperty              Yes          Object_Name or
+               String                                                Description
+3002           Character    AlarmCOS                    Yes          String (max 32 characters)
+               String                                                to replace Event_Type
+                                                                     ChangeofState text
+3003           Character    AlarmOOR                    Yes          String (max 32 characters)
+               String                                                to replace Event_Type
+                                                                     OutofRange text
+3004           Character    AlarmNormal                 Yes          String (max 32 characters)
+               String                                                to replace to-state Normal
+                                                                     text
+3005           Character    AlarmFault                  Yes          String (max 32 characters)
+               String                                                to replace to-state Fault text
+3006           Character    AlarmOffnormal              Yes          String max 32 characters) to
+               String                                                replace to-state Offnormal
+                                                                     text
+3007           Character    AlarmHilim                  Yes          String (max 32 characters)
+               String                                                to replace to-state High Limit
+                                                                     text
+3008           Character    AlarmLowlim                 Yes          String (max 32 characters)
+               String                                                to replace to-state Low Limit
+                                                                     text
+
+Proprietary Object Types Supported:
+
+No proprietary object types supported.
+
+Data Link Layer Options:
+
+; BACnet IP, (Annex J)
+; BACnet IP, (Annex J), Foreign Device
+; ISO 8802-3, Ethernet (Clause 7)
+ ATA 878.1, 2.5 Mb. ARCNET (Clause 8)
+ ATA 878.1, EIA-485 ARCNET (Clause 8), baud rate(s)
+ MS/TP master (Clause 9), baud rate(s):
+ MS/TP slave (Clause 9), baud rate(s):
+ Point-To-Point, EIA 232 (Clause 10), baud rate(s):
+ Point-To-Point, modem, (Clause 10), baud rate(s):
+ LonTalk, (Clause 11), medium:
+ BACnet/ZigBee (ANNEX O)
+ Other:
+
+Device Address Binding:
+
+Is static device binding supported? (This is currently necessary for two-way communication with
+MS/TP slaves and certain other devices.)  Yes No
+
+
+Networking Options:
+
+ Router, Clause 6 - List all routing configurations, e.g., ARCNET-Ethernet, Ethernet-MS/TP,
+etc.
+ Annex H, BACnet Tunneling Router over IP
+ BACnet/IP Broadcast Management Device (BBMD)
+      Does the BBMD support registrations by Foreign Devices?   Yes  No
+      Does the BBMD support network address translation?  Yes  No
+
+Network Security Options:
+
+ Non-secure Device - is capable of operating without BACnet Network Security
+ Secure Device - is capable of using BACnet Network Security (NS-SD BIBB)
+       Multiple Application-Specific Keys:
+       Supports encryption (NS-ED BIBB)
+       Key Server (NS-KS BIBB)
+
+Character Sets Supported:
+
+Indicating support for multiple character sets does not imply that they can all be supported
+simultaneously.
+
+; ISO 10646 (UTF-8)               IBM™/Microsoft™ DBCS            ISO 8859-1
+ ISO 10646 (UCS-2)               ISO 10646 (UCS-4)               JIS X 0208
+If this product is a communication gateway, describe the types of non-BACnet
+equipment/networks(s) that the gateway supports:
+

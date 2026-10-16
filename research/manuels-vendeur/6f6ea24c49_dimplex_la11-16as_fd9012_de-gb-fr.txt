@@ -1,0 +1,5370 @@
+Luft/WasserWärmepumpe für
+Außenaufstellung
+
+Installation and
+Operating Instructions
+
+English
+
+Instructions d’installation
+et d’utilisation
+
+Français
+
+Montage- und
+Gebrauchsanweisung
+
+Air-to-Water Heat
+Pump for Outdoor
+Installation
+
+Bestell-Nr. / Order no. / No de commande : 452158.66.03
+
+Deutsch
+
+LA 11AS
+LA 16AS
+
+Pompe à chaleur
+air-eau pour
+installation
+extérieure
+
+FD 9012
+
+Inhaltsverzeichnis
+Bitte sofort lesen ........................................................................................................................ DE-2
+1.1
+1.2
+1.3
+1.4
+
+2
+
+Wichtige Hinweise ............................................................................................................................... DE-2
+Bestimmungsgemäßer Gebrauch........................................................................................................ DE-2
+Gesetzliche Vorschriften und Richtlinien ............................................................................................. DE-2
+Energiesparende Handhabung der Wärmepumpe .............................................................................. DE-2
+
+Verwendungszweck der Wärmepumpe .................................................................................... DE-3
+2.1 Anwendungsbereich ............................................................................................................................ DE-3
+2.2 Arbeitsweise ........................................................................................................................................ DE-3
+
+3
+
+Lieferumfang............................................................................................................................... DE-3
+3.1 Grundgerät........................................................................................................................................... DE-3
+3.2 Schaltkasten ........................................................................................................................................ DE-4
+3.3 Wärmepumpenmanager ...................................................................................................................... DE-4
+
+4
+
+Transport..................................................................................................................................... DE-4
+
+5
+
+Aufstellung.................................................................................................................................. DE-5
+5.1 Allgemein ............................................................................................................................................. DE-5
+5.2 Kondensatleitung ................................................................................................................................. DE-5
+
+6
+
+Montage....................................................................................................................................... DE-5
+6.1 Allgemein ............................................................................................................................................. DE-5
+6.2 Heizungsseitiger Anschluss................................................................................................................. DE-5
+6.3 Elektrischer Anschluss......................................................................................................................... DE-6
+
+7
+
+Inbetriebnahme........................................................................................................................... DE-7
+7.1 Allgemein ............................................................................................................................................. DE-7
+7.2 Vorbereitung ........................................................................................................................................ DE-7
+7.3 Vorgehensweise .................................................................................................................................. DE-7
+
+8
+
+Reinigung / Pflege ...................................................................................................................... DE-8
+8.1 Pflege................................................................................................................................................... DE-8
+8.2 Reinigung Heizungsseite ..................................................................................................................... DE-8
+8.3 Reinigung Luftseite .............................................................................................................................. DE-8
+
+9
+
+Störungen / Fehlersuche ........................................................................................................... DE-9
+
+10 Außerbetriebnahme / Entsorgung ............................................................................................ DE-9
+11 Geräteinformation .................................................................................................................... DE-10
+12 Garantieurkunde....................................................................................................................... DE-11
+Anhang / Appendix / Annexes ............................................................................................................ A-I
+
+www.dimplex.de
+
+DE-1
+
+Deutsch
+
+1
+
+1
+
+1
+
+Bitte sofort lesen
+
+1.1
+
+Wichtige Hinweise
+
+Deutsch
+
+ACHTUNG!
+Das Gerät ist nicht für Frequenzumrichterbetrieb geeignet.
+
+ACHTUNG!
+Die Wärmepumpe darf beim Transport nur bis zu einer Neigung von 45°
+(in jeder Richtung) gekippt werden.
+
+ACHTUNG!
+Der Ansaug- und Ausblasbereich darf nicht eingeengt oder zugestellt
+werden.
+
+ACHTUNG!
+Rechtsdrehfeld beachten: Bei Betrieb des Verdichters mit falscher
+Drehrichtung kann es zu Verdichterschäden kommen.
+
+ACHTUNG!
+Verwenden Sie nie sand-, soda-, säure- oder chloridhaltige Putzmittel, da
+diese die Oberfläche angreifen.
+
+ACHTUNG!
+Zur Vermeidung von Ablagerungen (z.B. Rost) im Kondensator der
+Wärmepumpe wird empfohlen, ein geeignetes Korrosionsschutzsystem
+einzusetzen.
+
+ACHTUNG!
+Vor Öffnen des Gerätes ist sicherzustellen, dass alle Stromkreise
+spannungsfrei geschaltet sind.
+
+ACHTUNG!
+Arbeiten an der Wärmepumpe dürfen nur vom autorisierten und
+sachkundigen Kundendienst durchgeführt werden.
+
+1.2
+
+Bestimmungsgemäßer
+Gebrauch
+
+Dieses Gerät ist nur für den vom Hersteller vorgesehenen Verwendungszweck freigegeben. Ein anderer oder darüber hinaus
+gehender Gebrauch gilt als nicht bestimmungsgemäß. Dazu
+zählt auch die Beachtung der zugehörigen Produktschriften. Änderungen oder Umbauten am Gerät sind zu unterlassen.
+
+1.3
+
+Gesetzliche Vorschriften und
+Richtlinien
+
+Diese Wärmepumpe ist gemäß Artikel 1, Abschnitt 2 k) der EGRichtlinie 2006/42/EC (Maschinenrichtlinie) für den Gebrauch im
+häuslichen Umfeld bestimmt und unterliegt damit den Anforderungen der EG-Richtlinie 2006/95/EC (Niederspannungsrichtlinie). Sie ist damit ebenfalls für die Benutzung durch Laien zur
+Beheizung von Läden, Büros und anderen ähnlichen Arbeitsumgebungen, von landwirtschaftlichen Betrieben und von Hotels,
+Pensionen und ähnlichen oder anderen Wohneinrichtungen vorgesehen.
+Bei der Konstruktion und Ausführung der Wärmepumpe wurden
+alle entsprechenden EG-Richtlinien, DIN- und VDE-Vorschriften
+eingehalten (siehe CE-Konformitätserklärung).
+Beim elektrischen Anschluss der Wärmepumpe sind die entsprechenden VDE-, EN- und IEC-Normen einzuhalten. Außerdem
+müssen die Anschlussbedingungen der Versorgungsnetzbetreiber beachtet werden.
+Beim Anschließen der Heizungsanlage sind die einschlägigen
+Vorschriften einzuhalten.
+Personen, insbesondere Kinder, die aufgrund ihrer physischen,
+sensorischen oder geistigen Fähigkeiten oder ihrer Unerfahrenheit oder Unkenntnis nicht in der Lage sind, das Gerät sicher zu
+benutzen, sollten dieses Gerät nicht ohne Aufsicht oder Anweisung durch eine verantwortliche Person benutzen.
+Kinder sollten beaufsichtigt werden, um sicherzustellen, dass sie
+nicht mit dem Gerät spielen.
+
+1.4
+
+Energiesparende Handhabung
+der Wärmepumpe
+
+Mit dem Kauf dieser Wärmepumpe tragen Sie zur Schonung der
+Umwelt bei. Die Voraussetzung für eine energiesparende Betriebsweise ist die richtige Auslegung der Wärmequellen- und
+Wärmenutzungsanlage.
+Besonders wichtig für die Effektivität einer Wärmepumpe ist es,
+die Temperaturdifferenz zwischen Heizwasser und Wärmequelle
+möglichst gering zu halten. Deshalb ist eine sorgfältige Auslegung der Wärmequelle und der Heizungsanlage dringend anzuraten. Eine um ein Kelvin (ein °C) höhere Temperaturdifferenz führt zu einer Steigerung des Stromverbrauches
+von ca. 2,5 %. Es ist darauf zu achten, dass bei der Auslegung
+der Heizanlage auch Sonderverbraucher, wie z.B. die Warmwasserbereitung berücksichtigt und für niedrige Temperaturen dimensioniert werden. Eine Fußbodenheizung (Flächenheizung) ist durch niedrige Vorlauftemperaturen (30 °C bis 40 °C)
+optimal für den Einsatz einer Wärmepumpe geeignet.
+Während des Betriebes ist es wichtig, dass keine Verunreinigungen der Wärmetauscher auftreten, weil dadurch die Temperaturdifferenz erhöht und damit die Leistungszahl verschlechtert wird.
+Einen beträchtlichen Beitrag zur energiesparenden Handhabung
+leistet auch der Wärmepumpenmanager bei richtiger Einstellung. Weitere Hinweise dazu sind der Gebrauchsanweisung des
+Wärmepumpenmanager zu entnehmen.
+
+DE-2
+
+2
+2.1
+
+Verwendungszweck der
+Wärmepumpe
+
+3
+
+Lieferumfang
+
+3.1
+
+Grundgerät
+
+Anwendungsbereich
+
+Die Wärmepumpe wird in Kompaktbauweise geliefert und enthält
+unten aufgeführte Bauteile.
+
+Die Luft/Wasser-Wärmepumpe ist ausschließlich für die Erwärmung von Heizungswasser vorgesehen. Sie kann in vorhandenen oder neu zu errichtenden Heizungsanlagen eingesetzt werden.
+Die Wärmepumpe ist für den monoenergetischen und bivalenten
+Betrieb bis -25 °C Luftaußentemperatur geeignet.
+
+Der Kältekreis ist „hermetisch geschlossen“ und enthält das vom
+Kyoto-Protokoll erfasste fluorierte Kältemittel R404A mit einem
+GWP-Wert von 3260. Es ist FCKW-frei, baut kein Ozon ab und
+ist nicht brennbar.
+
+
+
+
+
+
+
+
+
+
+
+Im Dauerlauf ist eine Temperatur des Heizwasserrücklaufs von
+mehr als 18 °C einzuhalten, um ein einwandfreies Abtauen des
+Verdampfers zu gewährleisten.
+Die Wärmepumpe ist nicht ausgelegt für den erhöhten Wärmebedarf während der Bauaustrocknung, deshalb muss der zusätzliche Wärmebedarf mit speziellen, bauseitigen Geräten erfolgen.
+Für eine Bauaustrocknung im Herbst oder Winter empfiehlt es
+sich einen zusätzlichen Elektroheizstab (als Zubehör erhältlich)
+zu installieren.
+
+ACHTUNG!
+Das Gerät ist nicht für Frequenzumrichterbetrieb geeignet.
+
+2.2
+
+Arbeitsweise
+
+Umgebungsluft wird vom Ventilator angesaugt und dabei über
+den Verdampfer (Wärmetauscher) geleitet. Der Verdampfer
+kühlt die Luft ab, d.h. er entzieht ihr Wärme. Die gewonnene
+Wärme wird im Verdampfer auf das Arbeitsmedium (Kältemittel)
+übertragen.
+Mit Hilfe eines elektrisch angetriebenen Verdichters wird die aufgenommene Wärme durch Druckerhöhung auf ein höheres Temperaturniveau „gepumpt“ und über den Verflüssiger (Wärmeaustauscher) an das Heizwasser abgegeben.
+Dabei wird die elektrische Energie eingesetzt, um die Wärme der
+Umwelt auf ein höheres Temperaturniveau anzuheben. Da die
+der Luft entzogene Energie auf das Heizwasser übertragen wird,
+bezeichnet man dieses Gerät als Luft-Wasser-Wärmepumpe.
+Die Luft-Wasser-Wärmepumpe besteht aus den Hauptbauteilen
+Verdampfer, Ventilator und Expansionsventil, sowie dem geräuscharmen Verdichter, dem Verflüssiger und der elektrischen
+Steuerung.
+Bei tiefen Umgebungstemperaturen lagert sich Luftfeuchtigkeit
+als Reif auf dem Verdampfer an und verschlechtert die Wärmeübertragung. Der Verdampfer wird durch die Wärmepumpe nach
+Bedarf automatisch abgetaut. Je nach Witterung können dabei
+Dampfschwaden am Luftausblas entstehen.
+
+www.dimplex.de
+
+
+
+1)
+
+Verdampfer
+
+2)
+
+Rückschlagventil
+
+3)
+
+Ventilator
+
+4)
+
+Schaltkasten
+
+5)
+
+Pressostate
+
+6)
+
+Filtertrockner
+
+7)
+
+Verflüssiger
+
+8)
+
+Expansionsventil
+
+9)
+
+Verdichter
+
+
+
+
+
+
+
+DE-3
+
+Deutsch
+
+3.1
+
+3.2
+
+3.2
+
+Schaltkasten
+
+Der Schaltkasten befindet sich in der Wärmepumpe. Nach Abnahme der unteren Frontabdeckung und dem Lösen der sich
+rechts oben befindenden Befestigungsschraube kann der
+Schaltkasten herausgeklappt werden.
+
+Deutsch
+
+Im Schaltkasten befinden sich die Netzanschlussklemmen,
+sowie die Leistungsschütze und die Sanftanlauf-Einheit.
+Der Steckverbinder für die Steuerleitung befindet sich am Geräteboden in unmittelbarer Nähe der Leitungsdurchführung durch
+den Boden.
+
+3.3
+
+4
+
+Transport
+ACHTUNG!
+
+Die Wärmepumpe darf beim Transport nur bis zu einer Neigung von 45°
+(in jeder Richtung) gekippt werden.
+Der Transport zum endgültigen Aufstellungsort sollte mit Holzrost erfolgen. Das Grundgerät bietet einerseits die Transportmöglichkeit mit Hubwagen, Sackkarre o.Ä., oder mittels 3/4"
+Rohren, die durch Bohrungen in der Grundplatte, bzw. im Rahmen geführt werden.
+
+Wärmepumpenmanager
+
+Für den Betrieb Ihrer Luft-Wasser-Wärmepumpe ist der im
+Lieferumfang enthaltene Wärmepumpenmanager zu verwenden.
+Der Wärmepumpenmanager ist ein komfortables elektronisches
+Regel- und Steuergerät. Er steuert und überwacht die gesamte
+Heizungsanlage in Abhängigkeit von der Außentemperatur, die
+Warmwasserbereitung und die sicherheitstechnischen Einrichtungen.
+Bauseits anzubringende Fühler für Rücklauf- und Außentemperatur incl. Befestigungsmaterial liegen dem Manager bzw. dieser
+Anweisung bei.
+Funktionsweise und Handhabung des Wärmepumpenmanagers
+sind in der dazu beiliegenden Gebrauchsanweisung beschrieben.
+
+Wärmepumpe und Transportpalette sind durch 4 Kippsicherungen fest verbunden. Diese müssen entfernt werden.
+Zur Nutzung der Transportbohrungen im Rahmen ist es notwendig, die unteren Fassadierungsteile abzunehmen. Dazu werden
+jeweils zwei Schrauben am Sockel gelöst und die Bleche durch
+Zurückziehen oben ausgehängt. Beim Einhängen der Blechteile
+sollten diese mit leichtem Druck nach oben geschoben werden.
+Beim Durchstecken der Tragrohre durch den Rahmen ist darauf
+zu achten, dass keine Bauteile beschädigt werden.
+Am Aufstellungsort müssen 8 schwarze Schutzkappen, die als
+Beipack dem Gerät beiliegen, in die möglichen Transportbohrungen eingeschnappt werden.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Öffnen des Deckels
+
+DE-4
+
+
+
+
+
+Schließen des Deckels
+
+6.2
+
+5
+
+Aufstellung
+
+6
+
+Montage
+
+5.1
+
+Allgemein
+
+6.1
+
+Allgemein
+
+ P
+
+ P
+
+ P
+
+ P
+
+ACHTUNG!
+Der Ansaug- und Ausblasbereich darf nicht eingeengt oder zugestellt
+werden.
+
+5.2
+
+Kondensatleitung
+
+Das im Betrieb anfallende Kondensatwasser muss frostfrei abgeleitet werden. Um einen einwandfreien Abfluss zu gewährleisten, muss die Wärmepumpe waagerecht stehen. Das Kondensatwasserrohr muss mindestens einen Durchmesser von 50 mm
+haben und sollte frostsicher in den Abwasserkanal geführt werden. Kondensat nicht direkt in Klärbecken und Gruben einleiten.
+Die aggressiven Dämpfe sowie eine nicht frostfrei verlegte Kondensatleitung können die Zerstörung des Verdampfers zur Folge
+haben.
+
+An der Wärmepumpe sind folgende Anschlüsse herzustellen:
+ Vor-/Rückläufe der Heizungsanlage
+ Kondensatablauf
+ Steuerleitung zum Wärmepumpenmanager
+ Stromversorgung
+
+6.2
+
+Heizungsseitiger Anschluss
+
+Die heizungsseitigen Anschlüsse an der Wärmepumpe sind mit
+1" Außengewinde versehen. Die anzuschließenden Schläuche
+werden nach unten aus dem Gerät geführt. Beim Anschluss an
+die Wärmepumpe muss an den Übergängen mit einem Schlüssel gegengehalten werden.
+Bevor die heizwasserseitigen Anschlüsse der Wärmepumpe erfolgen, muss die Heizungsanlage gespült werden, um eventuell
+vorhandene Verunreinigungen, Reste von Dichtmaterial oder
+Ähnliches zu entfernen. Ein Ansammeln von Rückständen im
+Verflüssiger kann zum Totalausfall der Wärmepumpe führen. Für
+Anlagen mit absperrbarem Heizwasserdurchfluss, bedingt durch
+Heizkörper- bzw. Thermostatventile, muss ein Überströmventil
+bauseits hinter der Heizungspumpe in einem Heizungsbypass
+eingebaut werden. Dies sichert einen Mindestheizwasserdurchfluss durch die Wärmepumpe und verhindert Störungen.
+Nach erstellter heizungsseitiger Installation ist die Heizungsanlage zu füllen, zu entlüften und abzudrücken.
+Beim Füllen der Anlage ist folgendes zu beachten:
+ unbehandeltes Füll- und Ergänzungswasser muss Trinkwasserqualität haben
+(farblos, klar, ohne Ablagerungen)
+ das Füll- und Ergänzungswasser muss vorfiltriert sein (Porenweite max. 5µm).
+Eine Steinbildung in Warmwasserheizungsanlagen kann nicht
+vollständig vermieden werden, ist aber bei Anlagen mit Vorlauftemperaturen kleiner 60°C vernachlässigbar gering.
+Bei Mittel- und Hochtemperatur-Wärmepumpen können auch
+Temperaturen über 60°C erreicht werden.
+Daher sollten für das Füll- und Ergänzungswasser nach VDI
+2035 Blatt 1 folgende Richtwerte eingehalten werden:
+Gesamtheizleistung in [kW]
+bis 200
+200 bis 600
+> 600
+
+www.dimplex.de
+
+Deutsch
+
+Das Gerät ist grundsätzlich auf einer dauerhaft ebenen, glatten
+und waagerechten Fläche aufzustellen. Dabei sollte der Rahmen
+rundum dicht am Boden anliegen, um eine geeignete Schallabdichtung zu gewährleisten und ein Auskühlen wasserführender
+Teile zu verhindern. Ist dies nicht der Fall, können zusätzliche
+dämmende Maßnahmen notwendig werden. Wartungsarbeiten
+müssen problemlos durchgeführt werden können. Dies ist gewährleistet, wenn ein Abstand von 1,2 m zu festen Wänden eingehalten wird.
+
+Summe Erdalkalien
+in mol/m³ bzw.
+mmol/l
+≤ 2,0
+≤ 1,5
+< 0,02
+
+Gesamthärte in dH
+
+≤ 11,2
+≤ 8,4
+< 0,11
+
+DE-5
+
+6.3
+
+Mindestheizwasserdurchsatz
+
+Deutsch
+
+Der Mindestheizwasserdurchsatz der Wärmepumpe ist in jedem
+Betriebszustand der Heizungsanlage sicherzustellen. Dieses
+kann z.B. durch Installation eines doppelt differenzdrucklosen
+Verteilers oder eines Überströmventiles erreicht werden. Die
+Einstellung eines Überströmventiles ist in Kapitel Inbetriebnahme erklärt. Eine drastische Unterschreitung des Mindestdurchflusses kann zum Totalschaden der Wärmepumpe durch
+ein Aufgefrieren des Plattenwärmetauschers im Kältekreislauf
+führen.
+
+HINWEIS
+Der Einsatz eines Überströmventils ist nur bei Flächenheizungen und
+einem max. Heizwasserdurchsatz von 1,3 m³/h ratsam. Bei Nichtbeachten
+kann es zu Störungen der Anlage führen.
+
+Frostschutz
+
+6.3
+
+Elektrischer Anschluss
+
+Der Leistungsanschluss der Wärmepumpe erfolgt über ein handelsübliches 4-adriges Kabel.
+Das Kabel ist bauseits beizustellen und der Leitungsquerschnitt
+gemäß der Leistungsaufnahme der Wärmepumpe (siehe Anhang Geräteinformation) sowie der einschlägigen VDE- (EN-)
+und VNB-Vorschriften zu wählen.
+In der Leistungsversorgung für die Wärmepumpe ist eine allpolige Abschaltung mit mindestens 3 mm Kontaktöffnungsabstand
+(z.B. EVU-Sperrschütz, Leistungsschütz), sowie ein 3-poliger Sicherungsautomat, mit gemeinsamer Auslösung aller Außenleiter, vorzusehen (Auslösestrom gemäß Geräteinformation).
+Beim Anschließen ist das Rechtsdrehfeld der Lasteinspeisung
+sicherzustellen.
+Phasenfolge: L1, L2, L3.
+
+Bei Wärmepumpen, die frostgefährdet aufgestellt sind, sollte
+eine manuelle Entleerung (siehe Bild) vorgesehen werden. Sofern Wärmepumpenmanagers und Heizungsumwälzpumpe betriebsbereit sind, arbeitet die Frostschutzfunktion des Wärmepumpenmanagers. Bei Außerbetriebnahme der Wärmepumpe
+oder Stromausfall ist die Anlage zu entleeren. Bei Wärmepumpenanlagen, an denen ein Stromausfall nicht erkannt werden
+kann (Ferienhaus), ist der Heizungskreis mit einem geeigneten
+Frostschutz zu betreiben.
+
+ACHTUNG!
+Rechtsdrehfeld beachten: Bei Betrieb des Verdichters mit falscher
+Drehrichtung kann es zu Verdichterschäden kommen.
+Die Steuerspannung wird über den Wärmepumpenmanager zugeführt.
+Die Stromversorgung des Wärmepumpenmanager mit 230V AC50 Hz, erfolgt gemäß seiner eigenen Gebrauchsanweisung (Absicherung 16 A).
+Die Steuerleitung (nicht im Lieferumfang enthalten) wird mit den
+beiden rechteckigen Steckverbindern mit dem Wärmepumpenmanager verbunden. In der Wärmepumpe ist der Steckverbinder
+am Geräteboden in unmittelbarer Nähe der Leitungsdurchführung durch den Boden zu verwenden. Genauere Anweisungen
+sind der Gebrauchsanweisung des Wärmepumpenmanager zu
+entnehmen.
+Detaillierte Informationen siehe Anhang Stromlaufpläne.
+
+
+
+
+
+
+DE-6
+
+7.3
+
+Inbetriebnahme
+
+7.1
+
+Allgemein
+
+Wärmequellentemperatur
+
+Um eine ordnungsgemäße Inbetriebnahme zu gewährleisten,
+sollte diese von einem vom Werk autorisierten Kundendienst
+durchgeführt werden. Unter bestimmten Bedingungen ist damit
+eine Verlängerung der Gewährleistung verbunden (vgl. Garantieleistung).
+
+7.2
+
+Vorbereitung
+
+von
+
+bis
+
+max. Temperaturspreizung
+zwischen Heizungsvor- und
+Rücklauf
+
+-20 °C
+
+-15 °C
+
+4K
+
+-14 °C
+
+-10 °C
+
+5K
+
+-9 °C
+
+-5 °C
+
+6K
+
+-4 °C
+
+0 °C
+
+7K
+
+1 °C
+
+5 °C
+
+8K
+
+6 °C
+
+10 °C
+
+9K
+
+11 °C
+
+15 °C
+
+10 K
+
+16 °C
+
+20 °C
+
+11 K
+
+Vor der Inbetriebnahme müssen folgende Punkte geprüft werden:
+
+21 °C
+
+25 °C
+
+12 K
+
+26 °C
+
+30 °C
+
+13 K
+
+ Alle Anschlüsse der Wärmepumpe müssen, wie in Kapitel 6
+beschrieben, montiert sein.
+
+31 °C
+
+35 °C
+
+14 K
+
+Deutsch
+
+7
+
+ Der Luftansaug-/-ausblasweg muss frei sein.
+
+Bei Heizwassertemperaturen kleiner 7 °C ist eine Inbetriebnahme nicht möglich. Das Wasser im Pufferspeicher muss mit
+dem 2. Wärmeerzeuger auf mindestens 18 °C aufgeheizt
+werden.
+
+ Die Drehrichtung des Ventilators muss der Pfeilrichtung entsprechen.
+
+Anschließend muss folgender Ablauf eingehalten werden, um
+die Inbetriebnahme störungsfrei zu realisieren:
+
+ Die Einstellungen des Wärmepumpenmanager müssen
+gemäß seiner Gebrauchsanweisung an die Heizungsanlage
+angepasst sein.
+
+1)
+
+Alle Verbraucherkreise sind zu schließen.
+
+2)
+
+Der Wasserdurchsatz der Wärmepumpe ist sicherzustellen.
+
+3)
+
+Am Manager Betriebsart "Automatik" wählen.
+
+4)
+
+Im Menü Sonderfunktionen muss das Programm "Inbetriebnahme" gestartet werden.
+
+5)
+
+Warten, bis eine Rücklauftemperatur von mindestens 25 °C
+erreicht wird.
+
+6)
+
+Anschließend werden die Schieber der Heizkreise nacheinander wieder langsam geöffnet, und zwar so, dass der Heizwasserdurchsatz durch leichtes Öffnen des betreffenden
+Heizungskreises stetig erhöht wird. Die Heizwassertemperatur im Pufferspeicher darf dabei nicht unter 20
+°C absinken, um jederzeit eine Abtauung der Wärmepumpe
+zu ermöglichen.
+
+7)
+
+Wenn alle Heizkreise voll geöffnet sind und eine Rücklauftemperatur von mindestens 18 °C gehalten wird, ist die Inbetriebnahme abgeschlossen.
+
+ Im Heizkreislauf müssen alle Schieber, die den korrekten
+Fluss des Heizwassers behindern könnten, geöffnet sein.
+
+ Der Kondensatablauf muss sichergestellt sein.
+
+7.3
+
+Vorgehensweise
+
+Die Inbetriebnahme der Wärmepumpe erfolgt über den Wärmepumpenmanager. Die Einstellungen müssen gemäß dessen Anweisung vollzogen werden.
+Wird der Mindestheizwasserdurchsatz mittels Überströmventil
+sichergestellt, so ist dieses auf die Heizungsanlage abzustimmen. Eine falsche Einstellung kann zu verschiedenen Fehlerbildern und einem erhöhten Energiebedarf führen. Um das
+Überströmventil richtig einzustellen, empfehlen wir folgende Vorgehensweise:
+Schließen Sie alle Heizkreise, die auch in Betrieb je nach Nutzung geschlossen sein können, so dass der vom Wasserdurchsatz ungünstigste Betriebszustand vorliegt. Dies sind in der
+Regel die Heizkreise der Räume auf der Süd- und Westseite. Mindestens ein Heizkreis muss geöffnet bleiben (z.B.
+Bad).
+Das Überströmventil ist so weit zu öffnen, dass sich bei der aktuellen Wärmequellentemperatur die in der nachstehenden Tabelle angegebene maximale Temperaturspreizung zwischen
+Heizungsvor- und Rücklauf ergibt. Die Temperaturspreizung ist
+möglichst nahe an der Wärmepumpe zu messen. Bei monoenergetischen Anlagen ist der Heizstab während der Inbetriebnahme zu deaktivieren.
+
+www.dimplex.de
+
+DE-7
+
+8
+
+8
+
+Reinigung / Pflege
+
+8.3
+
+8.1
+
+Pflege
+
+Verdampfer, Lüfter und Kondensatablauf sind vor der Heizperiode von Verunreinigungen (Blätter, Zweige usw.) zu reinigen.
+Dazu ist die Wärmepumpe an der Frontseite zuerst unten und
+dann oben zu öffnen.
+
+Deutsch
+
+Vermeiden Sie zum Schutz des Lackes das Anlehnen und Ablegen von Gegenständen am und auf dem Gerät. Die Außenteile
+der Wärmepumpe können mit einem feuchten Tuch und mit handelsüblichen Reinigern abgewischt werden.
+
+ACHTUNG!
+Verwenden Sie nie sand-, soda-, säure- oder chloridhaltige Putzmittel, da
+diese die Oberfläche angreifen.
+Um Störungen durch Schmutzablagerungen im Wärmeaustauscher der Wärmepumpe zu vermeiden, ist dafür zu sorgen, dass der Wärmeaustauscher in der Heizungsanlage nicht
+verschmutzen kann. Sollte es dennoch zu Betriebsstörungen
+wegen Verschmutzungen kommen, ist die Anlage wie unten angegeben zu reinigen.
+
+8.2
+
+Reinigung Heizungsseite
+
+Sauerstoff kann im Heizwasserkreis, insbesondere bei Verwendung von Stahlkomponenten, Oxidationsprodukte (Rost) bilden.
+Diese gelangen über Ventile, Umwälzpumpen oder Kunststoffrohre in das Heizsystem. Deshalb sollte besonders bei den Rohren der Fußbodenheizung auf eine diffusionsdichte Installation
+geachtet werden.
+
+ACHTUNG!
+Zur Vermeidung von Ablagerungen (z.B. Rost) im Kondensator der
+Wärmepumpe wird empfohlen, ein geeignetes Korrosionsschutzsystem
+einzusetzen.
+Auch Reste von Schmier- und Dichtmitteln können das Heizwasser verschmutzen.
+Sind die Verschmutzungen so stark, dass sich die Leistungsfähigkeit des Verflüssigers in der Wärmepumpe verringert, muss
+ein Installateur die Anlage reinigen.
+Nach heutigem Kenntnisstand schlagen wir vor, die Reinigung
+mit einer 5%-igen Phosphorsäure oder, falls häufiger gereinigt
+werden muss, mit einer 5%-igen Ameisensäure durchzuführen.
+In beiden Fällen sollte die Reinigungsflüssigkeit Raumtemperatur haben. Es ist empfehlenswert, den Wärmeaustauscher entgegen der normalen Durchflussrichtung zu spülen.
+Um zu verhindern, dass säurehaltiges Reinigungsmittel in den
+Heizungsanlagenkreislauf gelangt, empfehlen wir, das Spülgerät
+direkt an den Vor- und Rücklauf des Verflüssigers der Wärmepumpe anzuschließen.
+Danach muss mit geeigneten neutralisierenden Mitteln gründlich
+nachgespült werden, um Beschädigungen durch eventuell im
+System verbliebene Reinigungsmittelreste zu verhindern.
+Die Säuren sind mit Vorsicht anzuwenden und es sind die Vorschriften der Berufsgenossenschaften einzuhalten.
+Im Zweifelsfall ist mit dem Hersteller des Reinigungsmittels
+Rücksprache zu halten!
+
+DE-8
+
+Reinigung Luftseite
+
+ACHTUNG!
+Vor Öffnen des Gerätes ist sicherzustellen, dass alle Stromkreise
+spannungsfrei geschaltet sind.
+Das Abnehmen und Einhängen der Fassadierungsteile erfolgt
+wie in Kapitel 4 beschrieben.
+Die Verwendung von scharfen und harten Gegenständen ist bei
+der Reinigung zu vermeiden, um eine Beschädigung am Verdampfer und der Kondensatwanne zu verhindern.
+Bei extremen Witterungsbedingungen (z.B. Schneeverwehungen) kann es vereinzelt zu Eisbildung an den Ansaug- und Ausblasgittern kommen. Um den Mindestluftdurchsatz sicherzustellen, ist in diesem Fall der Ansaug- und Ausblasbereich von Eis
+und Schnee zu befreien.
+
+10
+
+Störungen / Fehlersuche
+
+Diese Wärmepumpe ist ein Qualitätsprodukt und sollte störungsfrei arbeiten. Tritt dennoch einmal eine Störung auf, wird diese im
+Display des Wärmepumpenmanagers angezeigt. Schlagen Sie
+dazu auf der Seite Störungen und Fehlersuche in der Gebrauchsanweisung des Wärmepumpenmanagers nach. Wenn
+die Störung nicht selbst behoben werden kann, verständigen Sie
+bitte den zuständigen Kundendienst.
+
+ACHTUNG!
+
+10 Außerbetriebnahme /
+Entsorgung
+Bevor die Wärmepumpe ausgebaut wird, ist die Maschine spannungsfrei zu schalten und abzuschiebern. Umweltrelevante Anforderungen, in Bezug auf Rückgewinnung, Wiederverwendung
+und Entsorgung von Betriebsstoffen und Bauteilen gemäß den
+gängigen Normen, sind einzuhalten. Dabei ist besonders Wert
+auf eine fachgerechte Entsorgung des Kältemittels und Kälteöles
+zu legen.
+
+Arbeiten an der Wärmepumpe dürfen nur vom autorisierten und
+sachkundigen Kundendienst durchgeführt werden.
+
+www.dimplex.de
+
+DE-9
+
+Deutsch
+
+9
+
+11
+
+11 Geräteinformation
+
+Deutsch
+
+1
+2
+
+Typ- und Verkaufsbezeichnung
+Bauform
+
+2.1
+
+Schutzart nach EN 60 529 für Kompaktgerät bzw. Heizteil
+
+IP 24
+
+IP 24
+
+2.2
+
+Aufstellungsort
+
+Außen
+
+Außen
+
+bis 58 / ab 18
+
+3
+
+Leistungsangaben
+
+3.1
+
+Temperatur-Betriebseinsatzgrenzen:
+
+LA 11AS
+
+Heizwasser-Vorlauf / -Rücklauf 1
+
+°C / °C
+
+bis 58 / ab 18
+
+Luft
+
+°C
+
+-25 bis +35
+
+3.2
+
+Heizwasser-Temperaturspreizung bei A7 / W35
+
+3.3
+
+Wärmeleistung / Leistungszahl
+
+LA 16AS
+
+-25 bis +35
+
+9,7
+
+5,0
+
+9,5
+
+5,0
+
+7,1 / 2,9
+
+6,6 / 2,7
+
+9,8 / 2,6
+
+9,7 / 2,5
+
+bei A-7 / W35 2
+
+kW / ---
+
+bei A-7 / W45 2
+
+kW / ---
+
+2
+
+kW / ---
+
+8,8 / 3,2
+
+8,8 / 3,1
+
+12,2 / 3,2
+
+bei A7 / W35 2
+
+kW / ---
+
+11,3 / 3,8
+
+11,3 / 3,6
+
+15,4 / 3,7
+
+bei A7 / W45 2
+
+kW / --
+
+bei A10 / W35 2
+
+kW / ---
+
+bei A2 / W35
+
+6,4 / 2,3
+
+9,0 / 2,1
+12,1 / 3,1
+15,1 / 3,6
+
+9,6 / 3,1
+12,2 / 4,1
+
+12,1 / 3,9
+
+14,8 / 3,0
+16,1 / 3,8
+
+63
+
+15,9 / 3,6
+
+3.4
+
+Schall-Leistungspegel
+
+dB(A)
+
+64
+
+3.5
+
+Schall-Druckpegel in 10 m Entfernung (Ausblasseite)3
+
+dB(A)
+
+3.6
+
+Heizwasserdurchfluss bei interner Druckdifferenz
+
+m³/h / Pa
+
+3.7
+
+Luftdurchsatz
+
+m³/h / Pa
+
+3.8
+
+Kältemittel; Gesamt-Füllgewicht
+
+Typ / kg
+
+R404A / 2,5
+
+R404A / 3,1
+
+3.9
+
+Schmiermittel; Gesamt-Füllmenge
+
+Typ / Liter
+
+Polyolester (POE)/ 1,5
+
+Polyolester (POE)/ 1,9
+
+33
+1,0 / 3000
+
+34
+1,9 / 10900
+
+1,4 / 4500
+
+2500
+
+2,6 / 14600
+4000
+
+4
+
+Abmessungen, Anschlüsse und Gewicht
+
+4.1
+
+Geräteabmessungen
+
+H x B x L cm
+
+136 x 136 x 85
+
+157 x 155 x 85
+
+4.2
+
+Geräteanschlüsse für Heizung
+
+Zoll
+
+G 1'' außen
+
+G 1'' außen
+
+4.3
+
+Gewicht der Transporteinheit(en) incl. Verpackung
+
+kg
+
+219
+
+264
+
+5
+
+Elektrischer Anschluss
+
+5.1
+
+Nennspannung; Absicherung
+
+V/A
+
+5.2
+
+Nennaufnahme 2 A2 W35
+
+kW
+
+5.3
+
+Anlaufstrom m. Sanftanlasser
+
+A
+
+5.4
+
+Nennstrom A2 W35 / cos ϕ
+
+A / ---
+
+6
+7
+
+Entspricht den europäischen Sicherheitsbestimmungen
+Sonstige Ausführungsmerkmale
+
+7.1
+
+Abtauung
+
+automatisch
+
+automatisch
+
+Abtauart
+
+Kreislaufumkehr
+
+Kreislaufumkehr
+
+ja (beheizt)
+
+ja (beheizt)
+
+ja
+
+ja
+
+Abtauwanne vorhanden
+7.2
+
+Heizwasser im Gerät gegen Einfrieren geschützt
+
+7.3
+
+Leistungsstufen
+
+7.4
+
+Regler intern / extern
+
+5
+
+400 / 16
+
+400 / 20
+
+2.74
+
+2,84
+
+3,81
+
+3,9
+
+23
+4,9 / 0,8
+
+25
+5,2 / 0,8
+
+4
+
+6,9 / 0,8
+
+7,1 / 0,8
+4
+
+1
+
+1
+
+extern
+
+extern
+
+1. siehe Einsatzgrenzendiagramm
+2. Diese Angaben charakterisieren die Größe und die Leistungsfähigkeit der Anlage nach EN 255 und EN14511. Für wirtschaftliche und energetische Betrachtungen sind weitere
+Einflussgrößen, insbesondere Abtauverhalten, Bivalenzpunkt, und Regelung zu berücksichtigen. Dabei bedeuten z.B. A2 / W35: Außenlufttemperatur 2°C und Heizwasser-Vorlauftemperatur 35 °C.
+3. Der angegebene Schalldruckpegel entspricht dem Betriebsgeräusch der Wärmepumpe im Heizbetrieb bei 35°C Vorlauftemperatur.
+4. siehe CE-Konformitätserklärung
+5. Die Heizungs-Umwälzpumpe und der Regler der Wärmepumpe müssen immer betriebsbereit sein.
+
+DE-10
+
+12 Garantieurkunde
+Die nachstehenden Bedingungen, die Voraussetzungen und
+Umfang unserer Garantieleistung umschreiben, lassen die Gewährleistungsverpflichtungen des Verkäufers aus dem Kaufvertrag mit dem Endabnehmer unberührt. Für die Geräte leisten wir
+Garantie gemäß nachstehenden Bedingungen:
+Wir beheben unentgeltlich nach Maßgabe der folgenden Bedingungen Mängel am Gerät, die nachweislich auf einem Materialund/oder Herstellungsfehler beruhen, wenn sie uns unverzüglich
+nach Feststellung und innerhalb von 24 Monaten nach Lieferung
+an den Erstendabnehmer gemeldet werden. Bei gewerblichem
+Gebrauch innerhalb von 12 Monaten. Zeigt sich der Mangel innerhalb von 6 Monaten ab Lieferung und liegt eine erfolgreiche
+Inbetriebnahme (Heizungs-Wärmepumpe und zentrale Wohnungslüftungsgeräte) durch den autorisierten SystemtechnikKundendienst vor, wird vermutet, dass es sich um einen Material- oder Herstellungsfehler handelt.
+Dieses Gerät fällt nur dann unter diese Garantie, wenn es von
+einem Unternehmer in einem der Mitgliedstaaten der Europäischen Union gekauft wurde, es bei Auftreten des Mangels in
+Deutschland betrieben wird und Garantieleistungen auch in
+Deutschland erbracht werden können.
+Die Behebung der von uns als garantiepflichtig anerkannter
+Mängel geschieht dadurch, dass die mangelhaften Teile unentgeltlich nach unserer Wahl instandgesetzt oder durch einwandfreie Teile ersetzt werden. Durch Art oder Ort des Einsatzes des
+Gerätes oder schlechte Zugänglichkeit des Gerätes bedingte außergewöhnliche Kosten der Mängelbeseitigung werden nicht
+übernommen. Der freie Gerätezugang muss durch den Endabnehmer gestellt werden. Ausgebaute Teile, die wir zurücknehmen, gehen in unser Eigentum über. Die Garantiezeit für Nachbesserungen und Ersatzteile endet mit dem Ablauf der
+ursprünglichen Garantiezeit für das Gerät. Die Garantie erstreckt
+sich nicht auf leicht zerbrechliche Teile, die den Wert oder die
+Gebrauchstauglichkeit des Gerätes nur unwesentlich beeinträchtigen. Es ist jeweils der Original-Kaufbeleg mit Kauf- und/
+oder Lieferdatum vorzulegen.
+Eine Garantieleistung entfällt, wenn vom Endabnehmer oder
+einem Dritten die entsprechenden VDE-Vorschriften, die Bestimmungen der örtlichen Versorgungsunternehmen oder unsere
+Montage- und Gebrauchsanweisung sowie die in den Projektierungsunterlagen enthaltenen Hinweise oder Einbindungsschemen nicht beachtet worden sind oder wenn unser funktionsnotwendiges Zubehör nicht eingesetzt wurde. Durch etwa seitens
+des Endabnehmers oder Dritter unsachgemäß vorgenommenen
+Änderungen und Arbeiten wird die Haftung für die daraus entstehenden Folgen aufgehoben. Die Garantie erstreckt sich auf das
+Gerät und vom Lieferer bezogene Teile. Nicht vom Lieferer bezogene Teile und Geräte-/Anlagenmängel, die auf nicht vom Lieferer bezogene Teile zurückzuführen sind, fallen nicht unter den
+Garantieanspruch.
+
+Eine Verlängerung der Garantie auf 36 Monate für HeizungsWärmepumpen und zentrale Wohnungslüftungsgeräte ab Inbetriebnahmedatum, jedoch maximal 38 Monate ab Auslieferung
+Werk, wird gemäß den nachfolgenden Bedingungen gewährt:
+Voraussetzung für die Übernahme der verlängerten Garantie ist
+eine kostenpflichtige Inbetriebnahme durch den autorisierten
+Systemtechnik-Kundendienst mit Inbetriebnahmeprotokoll innerhalb einer Betriebszeit (Verdichterlaufzeit) von weniger als 150
+Stunden. Im Inbetriebnahmeprotokoll vermerkte Mängel sind unverzüglich zu beseitigen. Dies ist Grundlage für die Garantie.
+Das Inbetriebnahmeprotokoll ist, innerhalb von einem Monat
+nach erfolgter Inbetriebnahme, an die unten angegebene
+Adresse einzureichen, von welcher auch die Garantiezeitverlängerung bestätigt wird.
+Die Inbetriebnahmepauschale beinhaltet die eigentliche Inbetriebnahme und die Fahrtkosten. Es wird keine Haftung für die
+ordnungsgemäße Planung, Dimensionierung und Ausführung
+der Gesamtanlage übernommen. Die Behebung von Anlagenmängel und Wartezeiten sind Sonderleistungen.
+Die Inbetriebnahmepauschale für alle Heizungs-Wärmepumpen
+von derzeit netto Euro 340,-- und für zentrale Lüftungsanlagen
+von netto Euro 400,--, jeweils je Gerät, wird durch den autorisierten Systemtechnik-Kundendienst dem Auftraggeber in Rechnung gestellt. Eine Preisanpassung ist vorbehalten.
+Im Kundendienstfalle wird der autorisierte Systemtechnik-Kundendienst vor Ort informiert, der für eine schnelle Abhilfe des
+Problems sorgt. Den für Ihre Region zuständigen autorisierten
+Systemtechnik-Kundendienst erfahren Sie über die zentrale Servicehotline der Glen Dimplex Deutschland GmbH.
+Glen Dimplex Deutschland GmbH
+Geschäftsbereich Dimplex
+Kundendienst Systemtechnik
+Am Goldenen Feld 18
+95326 Kulmbach
+Tel.-Nr.:
+Fax.-Nr.:
+E-Mail-Adresse:
+Internet:
+
++49 (0) 9221 709 562
++49 (0) 9221 709 565
+kundendienst.system@glendimplex.de
+kundendienst.system@dimplex.de
+www.dimplex.de
+
+Für die Auftragsbearbeitung werden die Erzeugnisnummer E-Nr.
+und das Fertigungsdatum FD des Gerätes benötigt. Diese Angaben befinden sich auf dem Typschild in dem stark umrandeten
+Feld.
+
+Kundendienstadresse:
+
+Sofern der Mangel nicht beseitigt werden kann, oder die Nachbesserung von uns abgelehnt oder unzumutbar verzögert wird,
+wird der Hersteller entweder kostenfreien Ersatz liefern oder den
+Minderwert vergüten. Im Falle einer Ersatzlieferung behalten wir
+uns die Geltendmachung einer angemessenen Nutzungsanrechnung für die bisherige Nutzungszeit vor. Weitergehende oder andere Ansprüche, insbesondere solche auf Ersatz außerhalb des
+Gerätes entstandener Schäden sind, soweit eine Haftung nicht
+zwingend gesetzlich angeordnet ist, ausgeschlossen. Bei einer
+Haftung nach § 478 BGB wird die Haftung des Lieferers auf die
+Servicepauschalen des Lieferers als Höchstbetrag beschränkt.
+
+www.dimplex.de
+
+DE-11
+
+Deutsch
+
+12
+
+12
+
+Deutsch
+DE-12
+
+Table of contents
+Please Read Immediately .......................................................................................................... EN-2
+1.1
+1.2
+1.3
+1.4
+
+2
+
+Important Information:.......................................................................................................................... EN-2
+Intended Use ....................................................................................................................................... EN-2
+Legal Regulations and Directives ........................................................................................................ EN-2
+Energy-Efficient Use of the Heat Pump ............................................................................................... EN-2
+
+Purpose of the Heat Pump ........................................................................................................ EN-3
+2.1 Application ........................................................................................................................................... EN-3
+2.2 Operating Principle .............................................................................................................................. EN-3
+
+3
+
+Scope of Delivery ....................................................................................................................... EN-3
+3.1 Basic Device ........................................................................................................................................ EN-3
+3.2 Switch Box ........................................................................................................................................... EN-4
+3.3 Heat Pump Manager............................................................................................................................ EN-4
+
+4
+
+Transport..................................................................................................................................... EN-4
+
+5
+
+Set-UP.......................................................................................................................................... EN-5
+5.1 General Information ............................................................................................................................. EN-5
+5.2 Condensed Water Pipe........................................................................................................................ EN-5
+
+6
+
+Installation .................................................................................................................................. EN-5
+6.1 General Information ............................................................................................................................. EN-5
+6.2 Heating System Connection ................................................................................................................ EN-5
+6.3 Electrical Connection ........................................................................................................................... EN-6
+
+7
+
+Start-UP ....................................................................................................................................... EN-6
+7.1 General Information ............................................................................................................................. EN-6
+7.2 Preparation .......................................................................................................................................... EN-6
+7.3 Procedure ............................................................................................................................................ EN-6
+
+8
+
+Maintenance / Cleaning ............................................................................................................. EN-7
+8.1 Maintenance ........................................................................................................................................ EN-7
+8.2 Cleaning the Heating System .............................................................................................................. EN-7
+8.3 Cleaning the Air System ...................................................................................................................... EN-7
+
+9
+
+Faults / Trouble-Shooting .......................................................................................................... EN-8
+
+10 Decommissioning/Disposal ...................................................................................................... EN-8
+11 Device Information ..................................................................................................................... EN-9
+Anhang / Appendix / Annexes ............................................................................................................ A-I
+
+www.dimplex.de
+
+EN-1
+
+English
+
+1
+
+1
+
+1
+
+Please Read
+Immediately
+
+1.1
+
+Important Information:
+
+ATTENTION!
+The device is not suitable for operation with a frequency converter.
+
+ATTENTION!
+English
+
+When transporting the heat pump, ensure that it is not tilted more than
+45° (in any direction).
+
+ATTENTION!
+Do not restrict or block the area around the air intake or outlet.
+
+ATTENTION!
+Ensure that there is a clockwise rotating field: Operating the compressor
+in the wrong rotational direction could cause damage to the compressor.
+
+ATTENTION!
+Never use cleaning agents containing sand, soda, acid or chloride as
+these can damage the surfaces.
+
+ATTENTION!
+We recommend the installation of a suitable corrosion protection system
+to prevent the formation of deposits (e.g. rust) in the condenser of the
+heat pump.
+
+ATTENTION!
+Before opening the device, ensure that all circuits are isolated from the
+power supply.
+
+ATTENTION!
+Any work on the heat pump may only be performed by authorised and
+qualified after-sales service technicians.
+
+1.2
+
+Intended Use
+
+This device is only intended for use as specified by the manufacturer. Any other use beyond that intended by the manufacturer is
+prohibited. This requires the user to abide by the manufacturers
+product information. Please refrain from tampering with or altering the device.
+
+1.3
+
+Legal Regulations and
+Directives
+
+This heat pump is designed for use in a domestic environment
+according to Article 1, Paragraph 2 k) of EC directive 2006/42/EC
+(machinery directive) and is thus subject to the requirements of
+EC directive 2006/95/EC (low-voltage directive). It is thus also intended for use by non-professionals for heating shops, offices
+and other similar working environments, in agricultural establishments and in hotels, guest houses and similar / other residential
+buildings.
+The construction and design of the heat pump complies with all
+relevant EU directives, DIN/VDE regulations (see CE declaration
+of conformity).
+When connecting the heat pump to the power supply, the relevant VDE, EN and IEC standards are to be fulfilled. Any further
+connection requirements stipulated by local utility companies
+must also be observed.
+When connecting the heating system, all applicable regulations
+must also be adhered to.
+Persons, especially children, who are not capable of operating
+the device safely due to their physical, sensory or mental abilities
+or due to their inexperience or lack of knowledge, must not operate this device without supervision or instruction by the person in
+charge.
+Children must be supervised to ensure that they do not play with
+the device.
+
+1.4
+
+Energy-Efficient Use of the
+Heat Pump
+
+With the purchase of this heat pump you are helping to protect
+the environment. A prerequisite for energy-efficient operation is
+the correct design of the heat source system and heating system
+(radiators and circulation pump).
+It is particularly important for the efficiency of a heat pump to
+keep the temperature difference between heating water and heat
+source as small as possible. For this reason, it is advisable to design the heat source and heating system very carefully. A temperature difference of approx. one Kelvin increases the
+power consumption by around 2.5 %. When designing the
+heating system, it should be borne in mind that special consumers such as e.g. hot water preparation should also be considered
+and dimensioned for low temperatures. Underfloor heating
+systems (panel heating) are optimally suited for heat pump use
+on account of the low flow temperatures (30 °C to 40 °C).
+It is important to ensure that the heat exchangers are not contaminated during operation because this increases the temperature difference, in turn reducing the COP.
+Correct adjustment of the heat pump manager is also important
+for energy-efficient use of the heat pump. Further information can
+be found in the heat pump manager operating instructions.
+
+EN-2
+
+3.1
+
+2.1
+
+Purpose of the Heat
+Pump
+
+3
+
+Scope of Delivery
+
+3.1
+
+Basic Device
+
+Application
+
+The heat pump is of compact design and is supplied complete
+with the components listed below.
+
+The air-to-water heat pump is to be used exclusively for the heating of heating water. It can be used in newly built or previously
+existing heating systems.
+The heat pump is suitable for mono energy and bivalent operation down to an external temperature of -25 °C.
+Proper defrosting of the evaporator is guaranteed by maintaining
+a heating water return flow temperature of more than 18 °C during continuous operation.
+
+The refrigerant circuit is hermetically sealed. It contains the
+Kyoto protocol approved refrigerant R404A with a GWP value of
+3260. It is CFC-free, does not deplete ozone and is non-flammable.
+
+
+
+
+
+
+
+
+
+
+English
+
+2
+
+The heat pump is not designed for the increased heat consumption required when a building is being dried out. The additional
+heat consumption should be met using special devices provided
+by the customer. If a building is to be dried out in autumn or winter, we recommend installing an additional heating element
+(available as an accessory).
+
+ATTENTION!
+The device is not suitable for operation with a frequency converter.
+
+2.2
+
+Operating Principle
+
+Surrounding air is drawn in by the ventilator and fed via the evaporator (heat exchanger). The evaporator cools the air, i.e. it extracts heat from it. This extracted heat is then transferred to the
+working medium (refrigerant) in the evaporator.
+The heat is “pumped” to a higher temperature level by increasing
+its pressure with the aid of an electrically driven compressor. It is
+then transferred to the heating water using the liquifier (heat exchanger).
+Electrical energy is used to raise the temperature of the heat in
+the environment to a higher level. Because the energy extracted
+from the air is transferred to the heating water, this type of device
+is called an air-to-water heat pump.
+
+
+
+The air-to-water heat pump consists of the main components
+evaporator, ventilator and expansion valve, as well as the lownoise compressor, liquifier and electrical control system.
+
+1)
+
+Evaporator
+
+2)
+
+Check valve
+
+At low ambient temperatures, humidity accumulates on the evaporator in the form of frost reducing the transfer of heat. The evaporator is defrosted automatically by the heat pump as required.
+Steam may be emitted from the air outlet depending on the atmospheric conditions.
+
+3)
+
+Ventilator
+
+4)
+
+Switch box
+
+5)
+
+Controllers
+
+6)
+
+Filter dryer
+
+7)
+
+Liquifier
+
+8)
+
+Expansion valve
+
+9)
+
+Compressor
+
+www.dimplex.de
+
+
+
+
+
+
+
+EN-3
+
+3.2
+
+3.2
+
+Switch Box
+
+The switch box is located in the heat pump. It can be swung out
+after removing the lower front cover and loosening the fastening
+screw located in the upper right-hand corner.
+The switch box contains the supply connection terminals as well
+the power contactors and the soft starter unit.
+The plug connector for the control line is located on the base of
+the device adjacent to the cable gland in the base plate.
+
+3.3
+
+4
+
+Transport
+ATTENTION!
+
+When transporting the heat pump, ensure that it is not tilted more than
+45° (in any direction).
+Use a wooden pallet for transporting the heat pump to the final installation location. The basic device can be transported with a lift
+truck, hand truck or by means of 3/4" pipes fed through the holes
+in the base plate or frame.
+
+Heat Pump Manager
+
+English
+
+Use the heat pump manager included in the scope of supply to
+operate the air-to-water heat pump.
+The heat pump manager is a convenient electronic regulation
+and control device. It controls and monitors the entire heating
+system on the basis of the external temperature, including hot
+water preparation and safety systems.
+The customer must install the return temperature sensor and the
+external temperature sensor, which are supplied with the heat
+pump manager / with these instructions together with the necessary fixing accessories.
+The enclosed operating instructions describe the function and
+use of the heat pump manager.
+
+The heat pump and the transport pallet are joined by four transit
+bolts. These must be removed.
+Before using the transport holes in the frame, it is necessary to
+remove the lower side panel assemblies. This is done by loosening each of the two screws at the base and then withdrawing the
+panels by unhooking them from above. Rehang the panels by
+gently pushing them in an upwards direction.
+Be careful not to damage any components when inserting the
+pipes through the frame.
+At the installation location, 8 black dust caps, which are included
+in the packaging of the device, must be snapped into the transport holes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Opening the cover
+
+EN-4
+
+
+
+
+
+Closing the cover
+
+6.2
+
+5
+
+Set-UP
+
+6.2
+
+5.1
+
+General Information
+
+The heating system connections on the heat pump have a 1" external thread. Route the connection hoses out of the device in a
+downwards direction. Use a spanner to firmly grip the transitions
+when connecting the heat pump.
+Before connecting the heating water system to the heat pump,
+the heating system must be flushed to remove any impurities,
+residue from sealants, etc. Any accumulation of deposits in the
+liquifier could cause the heat pump to completely break down.
+For systems in which the heating water flow can be shut off via
+the radiator or thermostat valves, an overflow valve must be installed in a heating bypass behind the heat pump by the customer. This ensures a minimum heating water flow rate through
+the heat pump and helps to avoid faults.
+Once the heating system has been installed, it must be filled, deaerated and pressure-tested.
+
+ P
+
+Consideration must be given to the following when filling the system:
+ P
+
+ P
+
+ Untreated filling water and make-up water must be of drinking water quality (colourless, clear, free from sediments)
+ Filling water and make-up water must be pre-filtered (pore
+size max. 5µm).
+
+ P
+
+ATTENTION!
+Do not restrict or block the area around the air intake or outlet.
+
+5.2
+
+Condensed Water Pipe
+
+Condensed water that forms during operation must be drained
+off frost-free. To ensure proper drainage, the heat pump must be
+mounted horizontally. The condensed water pipe must have a
+minimum diameter of 50 mm and should be fed frost-free into a
+sewer. Do not discharge the condensate directly into clearing
+tanks or cesspits, as aggressive vapours or a condensed water
+pipe which has not been laid in a frost-free manner could destroy
+the evaporator.
+
+6
+
+Installation
+
+6.1
+
+General Information
+
+The following connections need to be established on the heat
+pump:
+ Flow and return flow of the heating system
+ Condensate outflow
+ Control line to the heat pump manager
+
+Scale formation in hot water heating systems cannot be completely avoided, but in systems with flow temperatures below
+60°C the problem can be disregarded.
+With medium and high-temperature heat pumps, temperatures
+above 60°C can be reached.
+The following standard values should therefore be adhered to
+concerning the filling water and make-up water (according to VDI
+2035 Sheet 1):
+Total heat
+output in [kW]
+up to 200
+200 to 600
+> 600
+
+Total alkaline earths
+in mol/m³ and/or
+mmol/l
+≤ 2.0
+≤ 1.5
+< 0.02
+
+Total
+hardness in dH
+
+≤ 11.2
+≤ 8.4
+< 0.11
+
+Minimum heating water flow rate
+The minimum heating water flow rate through the heat pump
+must be assured in all operating states of the heating system. This can be accomplished, for example, by installing either
+a dual differential pressureless manifold or an overflow valve.
+The procedure for adjusting an overflow valve is described in the
+Chapter Start-Up. When the minimum flow rate is undershot
+drastically, the plate steel exchanger in the refrigerating cycle
+can freeze, which can lead to total loss of the heat pump.
+
+NOTE
+The use of an overflow valve is only recommended for panel heating and
+a max. heating water flow of 1.3 m³/h. System faults may result if this is
+not observed.
+
+ Power supply
+
+www.dimplex.de
+
+EN-5
+
+English
+
+The device should always be installed on a permanently smooth,
+even and horizontal surface. The entire frame should lie directly
+on the ground to ensure a good soundproof seal and to prevent
+the water-bearing components from becoming too cold. If this is
+not the case, additional insulation measures may be necessary.
+It must be possible to carry out maintenance work without hindrance. This can be ensured by maintaining a clearance of 1.2 m
+to any fixed walls.
+
+Heating System Connection
+
+6.3
+
+Antifreeze
+A method of manual drainage (see illustration) should be provided for heat pumps which are exposed to frost. The antifreeze
+function of the heat pump manager is active whenever the heat
+pump manager and the heat circulating pump are ready for operation. If the heat pump is taken out of service or in the event of a
+power failure, the system has to be drained. The heating circuit
+should be operated with a suitable antifreeze if heat pump systems are implemented in buildings where a power failure can not
+be detected (holiday home).
+
+7
+
+Start-UP
+
+7.1
+
+General Information
+
+To ensure that start-up is performed correctly, it should only be
+carried out by an after-sales service technician authorised by the
+manufacturer. This may be a condition for extending the guarantee (see Warranty Service).
+
+7.2
+
+Preparation
+
+The following items need to be checked prior to start-up:
+
+English
+
+ The heat pump must be fully connected, as described in
+Chapter 6.
+ All valves that could impair the proper flow of the heating
+water in the heating circuit must be open.
+ The air intake and air outlet paths must be clear.
+
+
+ The ventilator must turn in the direction indicated by the arrow.
+ The settings of the heat pump manager must be adapted to
+the heating system in accordance with the controller’s operating instructions.
+
+
+
+ Ensure the condensate outflow functions.
+
+
+6.3
+
+Electrical Connection
+
+A standard four-core cable is used for connecting the heat pump
+to the power supply.
+The cable must be provided by the customer. The conductor
+cross section is selected in accordance with the power consumption of the heat pump (see Appendix Device Information) and the
+applicable VDE (EN) and VNB regulations.
+An all-pole disconnecting device with a contact gap of at least
+3 mm (e.g. utility blocking contactor or power contactor) as well
+as a 3-pole circuit breaker with common tripping for all external
+conductors must be installed in the power supply (tripping current
+in compliance with the Device Information).
+Ensure that the incoming supply has a clockwise rotating field
+when connecting multiphase devices.
+Phase sequence: L1, L2, L3.
+
+ATTENTION!
+Ensure that there is a clockwise rotating field: Operating the compressor
+in the wrong rotational direction could cause damage to the compressor.
+The control voltage is supplied via the heat pump manager.
+
+7.3
+
+Procedure
+
+The heat pump is started up via the heat pump manager. Adjustments should be made in compliance with the instructions.
+If an overflow valve is fitted to maintain the minimum heating water flow rate, the valve must be adapted to the requirements of the heating system. Incorrect adjustment can lead to
+faulty operation and increased energy consumption. We recommend carrying out the following procedure to correctly adjust the
+overflow valve:
+Close all of the heating circuits that may also be closed during
+operation (depending on the type of heat pump usage) so that
+the most unfavorable operating state - with respect to the water
+flow rate - is achieved. This normally means the heating circuits
+of the rooms on the south and west sides of the building. At least
+one heating circuit must remain open (e.g. bathroom).
+The overflow valve should be opened far enough to produce the
+maximum temperature spread between the heating flow and return flow listed in the following table for the current heat source
+temperature. The temperature spread should be measured as
+close as possible to the heat pump. The heating element of mono
+energy systems should be disconnected during start up.
+
+Heat source
+temperature
+From
+
+To
+
+Max. temperature spread
+between heating flow and return
+flow
+
+The control line (not included in scope of supply) is connected to
+the heat pump manager using the two rectangular plug connectors. Use the plug connector located on the base of the heat
+pump adjacent to the cable gland in the base plate. More detailed information can be found in the operating instructions of
+the heat pump manager.
+
+-20 °C
+
+-15 °C
+
+4K
+
+-14 °C
+
+-10 °C
+
+5K
+
+-9 °C
+
+-5 °C
+
+6K
+
+6 °C
+
+10 °C
+
+9K
+
+For detailed information, see Circuit Diagrams in the Appendix.
+
+11 °C
+
+15 °C
+
+10 K
+
+The heat pump manager has a 230 V AC-50 Hz power supply.
+Connect the controller in compliance with its own operating instructions (16 A fuse).
+
+EN-6
+
+-4 °C
+
+0 °C
+
+7K
+
+1 °C
+
+5 °C
+
+8K
+
+16 °C
+
+20 °C
+
+11 K
+
+21 °C
+
+25 °C
+
+12 K
+
+26 °C
+
+30 °C
+
+13 K
+
+31 °C
+
+35 °C
+
+14 K
+
+8.3
+
+To ensure a problem-free start-up, the following procedure is to
+be implemented:
+1)
+
+Close all consumer circuits.
+
+2)
+
+Ensure that the heat pump has the correct water flow.
+
+3)
+
+Use the manager to select the automatic operating mode.
+
+4)
+
+In the special functions menu, start the "Start-up" program.
+
+5)
+
+Wait until a return temperature of at least 25 °C has been
+reached.
+
+6)
+
+Now slowly reopen the heating circuit valves in succession
+so that the heating water flow is constantly raised by slightly
+opening the respective heating circuit. The heating water
+temperature in the buffer tank must not be allowed to drop
+below 20°C during this process. This ensures that the heat
+pump can be defrosted at any time.
+
+7)
+
+When all heat circuits are fully open and a return temperature of at least 18° C is maintained, the heat pump start-up
+is complete.
+
+8
+
+Maintenance / Cleaning
+
+8.1
+
+Maintenance
+
+To protect the paintwork, avoid leaning or putting objects on the
+device. External heat pump parts can be wiped with a damp cloth
+and domestic cleaner.
+
+ATTENTION!
+Never use cleaning agents containing sand, soda, acid or chloride as
+these can damage the surfaces.
+To prevent faults due to sediment in the heat exchanger of the
+heat pump, ensure that the heat exchanger in the heating system
+can not be contaminated. In the event that operating malfunctions due to contamination still occur, the system should be
+cleaned as described below.
+
+8.2
+
+Cleaning the Heating System
+
+The ingress of oxygen into the heating water circuit may result in
+the formation of oxidation products (rust), particularly if steel
+components are used. These products enter the heating system
+via the valves, the circulating pumps and/or plastic pipes. It is
+therefore essential - in particular with respect to the piping of underfloor heating systems - that only diffusion-proof materials are
+used.
+
+ATTENTION!
+We recommend the installation of a suitable corrosion protection system
+to prevent the formation of deposits (e.g. rust) in the condenser of the
+heat pump.
+Residue from lubricants and sealants may also contaminate the
+heating water.
+In the case of severe contamination leading to a reduction in the
+performance of the liquifier in the heat pump, the system must be
+cleaned by a heating technician.
+According to today's state of knowledge, we recommend using a
+5 % phosphoric acid solution for cleaning purposes. However, if
+cleaning needs to be performed more frequently, a 5 % formic
+acid solution should be used.
+In either case, the cleaning fluid should be at room temperature.
+We recommend flushing the heat exchanger in the direction opposite to the normal flow direction.
+To prevent acidic cleaning agents from entering the heating system circuit, we recommend connecting the flushing device directly to the flow and return flow of the liquifier of the heat pump.
+It is important that the system be thoroughly flushed using appropriate neutralising agents to prevent any damage from being
+caused by cleaning agent residue remaining in the system.
+Acids must be used with great care and all relevant regulations of
+the employers' liability insurance associations must be adhered
+to.
+If in doubt, contact the manufacturer of the chemicals!
+
+8.3
+
+Cleaning the Air System
+
+Evaporator, ventilator and condensate outflow should be cleaned
+of contamination (leaves, twigs, etc.) before the heating period.
+Do this by opening the front of the heat pump. The bottom should
+be opened first followed by the top.
+
+ATTENTION!
+Before opening the device, ensure that all circuits are isolated from the
+power supply.
+Remove and rehang the side panel assemblies as described in
+Chapter 4.
+To prevent the evaporator and the condensate tray from being
+damaged, do not use hard or sharp objects for cleaning.
+Under extreme weather conditions (e.g. snow drifts), ice may
+form on the air intake and exhaust air outlet grids. If this happens,
+the ice must be removed in the vicinity of the air intake and exhaust air outlet grids to ensure that the minimum air flow rate is
+maintained.
+
+www.dimplex.de
+
+EN-7
+
+English
+
+At hot water temperatures under 7° C, start-up is not possible.
+The water in the buffer tank must be heated to a minimum
+of 18 °C with the second heat generator.
+
+9
+
+9
+
+Faults / TroubleShooting
+
+This heat pump is a quality product and is designed for troublefree and maintenance-free operation. In the event that a fault
+should occur, it will be shown on the heat pump manager display.
+Simply consult the Faults and Trouble-shooting page in the operating instructions of the heat pump manager. If you cannot correct the fault yourself, please contact your after-sales service
+technician.
+
+English
+
+ATTENTION!
+Any work on the heat pump may only be performed by authorised and
+qualified after-sales service technicians.
+
+EN-8
+
+10 Decommissioning/
+Disposal
+Before removing the heat pump, disconnect it from the power
+source and close all valves. Observe all environmentally-relevant
+requirements regarding the recovery, recycling and disposal of
+materials and components in accordance with all applicable
+standards. Particular attention should be paid to the proper disposal of refrigerants and refrigeration oils.
+
+11
+
+11 Device Information
+Type and order code
+Design
+
+2.1
+
+Degree of protection according to EN 60 529 for compact devices
+and heating components
+
+2.2
+
+Installation location
+
+3
+
+Performance data
+
+3.1
+
+Operating temperature limits:
+
+LA 11AS
+
+Heating water flow/return flow 1
+
+°C / °C
+
+Air
+
+°C
+
+3.2
+
+Temperature spread of heating water (flow/return flow) at A7 / W35
+
+3.3
+
+Heat output / COP
+
+IP 24
+
+IP 24
+
+Outdoors
+
+Outdoors
+
+Up to 58 / above 18
+
+Up to 58 / above 18
+
+-25 bis +35
+
+-25 bis +35
+
+9.7
+
+5.0
+
+9.5
+
+5.0
+
+7.1 / 2.9
+
+6.6 / 2.7
+
+9.8 / 2.6
+
+9.7 / 2.5
+
+kW / ---
+
+8.8 / 3.2
+
+8.8 / 3.1
+
+12.2 / 3.2
+
+12.1 / 3.1
+
+at A7 / W35 2
+
+kW / ---
+
+11.3 / 3.8
+
+11.3 / 3.6
+
+15.4 / 3.7
+
+15.1 / 3.6
+
+2
+
+kW / ---
+
+at A10 / W35 2
+
+kW / ---
+
+12.2 / 4.1
+
+12.1 / 3.9
+
+at A-7 / W35 2
+
+kW / ---
+
+at A-7 / W45 2
+
+kW / ---
+
+at A2 / W35 2
+
+at A7 / W45
+3.4
+
+Sound power level
+
+dB(A)
+
+3.5
+
+Sound pressure level at a distance of 10 m
+(air outlet side)3
+
+dB(A)
+
+Heating water flow with an internal pressure
+differential of
+
+m³/h / Pa
+
+3.6
+
+LA 16AS
+
+6.4 / 2.3
+
+9.0 / 2.1
+
+9.6 / 3.1
+
+14.8 / 3.0
+16.1 / 3.8
+
+15.9 / 3.6
+
+63
+
+64
+
+33
+
+34
+
+1.0 / 3000
+
+1.9 / 10900
+
+1,4 / 4500
+
+2.6 / 14600
+
+3.7
+
+Air flow rate
+
+m³/h / Pa
+
+2500
+
+4000
+
+3.8
+
+Refrigerant; total filling weight
+
+type / kg
+
+R404A / 2,5
+
+R404A / 3.1
+
+3.9
+
+Lubricant; total filling weight
+
+type / litres
+
+Polyolester (POE)/ 1.5
+
+Polyolester (POE)/ 1.9
+
+4
+
+Dimensions, connections and weight
+
+4.1
+
+Device dimensions
+
+H x W x L cm
+
+136 x 136 x 85
+
+157 x 155 x 85
+
+4.2
+
+Device connections to heating system
+
+Inch
+
+G 1'' external
+
+G 1'' external
+
+4.3
+
+Weight of the transportable unit(s) incl. packing
+
+kg
+
+219
+
+264
+
+5
+
+Electrical Connection
+
+5.1
+
+Nominal voltage; fuse protection
+
+V/A
+
+5.2
+
+Nominal power consumption 2 A2 W35
+
+kW
+
+5.3
+
+Starting current with soft starter
+
+A
+
+5.4
+
+Nominal current A2 W35 / cosϕ
+
+A / ---
+
+6
+7
+
+Complies with the European safety regulations
+Additional model features
+
+7.1
+
+Defrosting
+
+400 / 16
+
+400 / 20
+
+2.74
+
+2.84
+
+3.81
+
+3.9
+
+23
+4.9 / 0.8
+
+25
+5.2 / 0.8
+
+4
+
+6.9 / 0.8
+
+7.1 / 0.8
+4
+
+Automatic
+
+Automatic
+
+Type of defrosting
+
+Reverse cycle
+
+Reverse cycle
+
+Defrosting tray included
+
+Yes (heated)
+
+Yes (heated)
+
+7.2
+
+Heating water in device protected against icing 5
+
+Yes
+
+Yes
+
+7.3
+
+Performance levels
+
+1
+
+1
+
+7.4
+
+Controller internal/external
+
+External
+
+External
+
+1. See operating limits diagram
+2. This data indicates the size and capacity of the system according to EN 255 and EN 14511. For an analysis of the economic and energy efficiency of the system, other parameters,
+such as, in particular, the defrosting capacity, the bivalence point and regulation, should also be taken into consideration. The specified values, e.g. A2 / W35, have the following
+meaning: 2 °C external air temperature and 35 °C heating water flow temperature.
+3. The specified sound pressure level corresponds to the operating noise of the heat pump in heating operation with a flow temperature of 35°C.
+4. See CE declaration of conformity
+5. The heat circulating pump and the heat pump controller must always be ready for operation.
+
+www.dimplex.de
+
+EN-9
+
+English
+
+1
+2
+
+11
+
+English
+EN-10
+
+Table des matières
+1
+
+A lire immédiatement !............................................................................................................... FR-2
+1.1
+1.2
+1.3
+1.4
+
+2
+
+Importantes informations ......................................................................................................................FR-2
+Utilisation conforme ..............................................................................................................................FR-2
+Dispositions légales et directives..........................................................................................................FR-2
+Utilisation de la pompe à chaleur pour économiser de l'énergie ..........................................................FR-2
+
+Utilisation de la pompe à chaleur ............................................................................................. FR-3
+2.1 Domaine d’utilisation.............................................................................................................................FR-3
+2.2 Fonctionnement ....................................................................................................................................FR-3
+
+Fournitures ................................................................................................................................. FR-3
+3.1 Appareil de base...................................................................................................................................FR-3
+3.2 Boîtier électrique...................................................................................................................................FR-4
+3.3 Gestionnaire de pompe à chaleur.........................................................................................................FR-4
+
+4
+
+Transport..................................................................................................................................... FR-4
+
+5
+
+Emplacement de montage......................................................................................................... FR-5
+5.1 Remarques d’ordre général ..................................................................................................................FR-5
+5.2 Ecoulement des condensats.................................................................................................................FR-5
+
+6
+
+Installation .................................................................................................................................. FR-5
+6.1 Remarques d’ordre général ..................................................................................................................FR-5
+6.2 Branchement côté installation de chauffage.........................................................................................FR-5
+6.3 Branchements électriques ....................................................................................................................FR-6
+
+7
+
+Mise en service........................................................................................................................... FR-7
+7.1 Remarques d’ordre général ..................................................................................................................FR-7
+7.2 Préparation ...........................................................................................................................................FR-7
+7.3 Procédures à suivre..............................................................................................................................FR-7
+
+8
+
+Nettoyage / entretien.................................................................................................................. FR-8
+8.1 Entretien ...............................................................................................................................................FR-8
+8.2 Nettoyage côté chauffage.....................................................................................................................FR-8
+8.3 Nettoyage côté air.................................................................................................................................FR-8
+
+9
+
+Défaillances/recherche de pannes ........................................................................................... FR-9
+
+10 Mise hors service / mise au rebut............................................................................................. FR-9
+11 Informations sur les appareils ................................................................................................ FR-10
+Anhang / Appendix / Annexes ............................................................................................................ A-I
+
+www.dimplex.de
+
+FR-1
+
+Français
+
+3
+
+1
+
+1
+
+A lire immédiatement !
+
+1.1
+
+Importantes informations
+
+ATTENTION !
+L’appareil ne convient pas au mode convertisseur de fréquence.
+
+ATTENTION !
+Lors du transport, l’angle d’inclinaison de la pompe à chaleur ne doit pas
+dépasser 45° (quel que soit le sens).
+
+ATTENTION !
+Les canaux d’aspiration et d’évacuation d'air ne doivent être ni rétrécis,
+ni obturés.
+
+ATTENTION !
+Français
+
+Respecter la rotation à droite du champ magnétique : Le compresseur
+peut être endommagé si le sens de rotation est le mauvais.
+
+ATTENTION !
+N’utilisez jamais de produits d’entretien contenant du sable, de la soude,
+de l’acide ou du chlore, car ils attaquent les surfaces.
+
+ATTENTION !
+Il est recommandé de faire appel à un système approprié de protection
+contre la corrosion pour éviter les dépôts (rouille par ex.) dans le
+condensateur de la pompe à chaleur.
+
+ATTENTION !
+Avant d’ouvrir l’appareil, assurez-vous que tous les circuits électriques
+sont bien hors tension.
+
+ATTENTION !
+Les travaux sur la pompe à chaleur doivent être effectués uniquement par
+des techniciens qualifiés et agréés.
+
+1.2
+
+Utilisation conforme
+
+Cet appareil ne doit être employé que selon les conditions d'utilisation prévues par le fabricant. Toute autre utilisation est considérée comme non conforme. Les descriptions accompagnant les
+produits doivent également être prises en compte. Toute modification ou transformation de l'appareil est à proscrire.
+
+1.3
+
+Dispositions légales et
+directives
+
+Cette pompe à chaleur est conçue pour une utilisation dans un
+environnement domestique selon l'article 1 (paragraphe 2 k) de
+la directive CE 2006/42/CE (directive relative aux machines) et
+est ainsi soumise aux exigences de la directive CE 2006/95/CE
+(directive Basse Tension). Elle est donc également prévue pour
+l'utilisation par des personnes non-initiées à des fins de chauffage de boutiques, bureaux et autres environnements de travail
+équivalents, dans les entreprises agricoles et dans les hôtels,
+pensions et autres lieux résidentiels.
+Lors de la construction et de la réalisation de la pompe à chaleur,
+toutes les normes CE et prescriptions DIN et VDE concernées
+ont été respectées (voir déclaration de conformité CE).
+Les normes VDE, EN et CEI correspondantes sont à respecter
+lors du branchement électrique de la pompe à chaleur. D'autre
+part, les prescriptions de branchement des exploitants de réseaux d'alimentation doivent être respectées.
+Lors du raccordement de l’installation, les prescriptions afférentes sont à respecter.
+Les personnes, en particulier les enfants, qui, compte tenu de
+leurs capacités physiques, sensorielles ou intellectuelles, ou de
+leur manque d’expérience ou de connaissances, ne sont pas en
+mesure d’utiliser l’appareil en toute sûreté, ne devraient pas le
+faire en l’absence ou sans instructions d’une personne responsable.
+Les enfants doivent être surveillés pour éviter qu’ils ne jouent
+avec l’appareil.
+
+1.4
+
+Utilisation de la pompe à
+chaleur pour économiser de
+l'énergie
+
+En utilisant cette pompe à chaleur, vous contribuez à préserver
+l'environnement. La condition de base pour un mode de fonctionnement économique en énergie est une conception correcte des
+installations de source de chaleur et d’exploitation de chaleur.
+Il est particulièrement important pour l’efficacité d’une pompe à
+chaleur de maintenir l’écart de température entre eau de
+chauffage et source de chaleur aussi petit que possible. C’est
+pourquoi, il est vivement conseillé de dimensionner précisément
+l'installation de chauffage et la source de chaleur. Une différence de température plus élevée d’un kelvin (un °C) engendre une augmentation de la consommation d’électricité
+d’env. 2,5 %. Il faut particulièrement veiller au fait que des consommateurs particuliers, comme la production d´eau chaude par
+ex., lors du dimensionnement de l’installation de chauffage,
+soient également pris en compte et dimensionnés pour des basses températures. Un chauffage au sol (chauffage par
+surfaces) convient particulièrement bien à l'utilisation d'une
+pompe à chaleur en raison des basses températures de départ
+(30 °C à 40 °C).
+Pendant le fonctionnement, veiller à ce qu’aucune impureté ne
+pénètre dans l’échangeur thermique car ceci élèverait l'écart de
+température, faisant ainsi diminuer le coefficient de performance.
+Le gestionnaire de la pompe à chaleur apporte également une
+contribution considérable à l’utilisation économique en énergie
+en cas de bon réglage. Vous trouverez d’autres informations
+dans les instructions d’utilisation du gestionnaire de pompe à
+chaleur.
+
+FR-2
+
+3.1
+
+2
+2.1
+
+Utilisation de la pompe
+à chaleur
+
+3
+
+Fournitures
+
+3.1
+
+Appareil de base
+
+Domaine d’utilisation
+
+La pompe à chaleur est livrée sous forme compacte et contient
+les composants énumérés ci-dessous.
+
+La pompe à chaleur air/eau est prévue exclusivement pour le réchauffement de l'eau de chauffage. Elle peut être utilisée sur des
+installations de chauffage existantes ou pour des installations
+nouvelles.
+La pompe à chaleur convient pour un fonctionnement en mode
+mono-énergétique et bivalent jusqu’à des températures
+extérieures de -25 °C.
+
+Le circuit réfrigérant est "hermétiquement fermé" et contient le
+fluide frigorigène fluoré R404A avec une valeur de PRG de 3260,
+répertorié dans le protocole de Kyoto. Il est sans HCFC, inoffensif pour la couche d'ozone et ininflammable.
+
+
+
+
+
+
+
+
+
+
+
+Une température du retour de l’eau de chauffage de plus de
+18 °C doit être maintenue en fonctionnement continu pour garantir un dégivrage optimal de l’évaporateur.
+
+Français
+
+La pompe à chaleur n’est pas conçue pour le besoin en chaleur
+élevé requis pour le séchage de la construction, le besoin accru
+en chaleur devra donc être assuré par des appareils spéciaux,
+côté construction. Lors d’un séchage de la construction en
+automne ou en hiver, nous vous recommandons d’installer une
+cartouche chauffante électrique supplémentaire (disponible en
+accessoire).
+
+ATTENTION !
+L’appareil ne convient pas au mode convertisseur de fréquence.
+
+2.2
+
+Fonctionnement
+
+L’air environnant est aspiré par le ventilateur puis amené par
+l’évaporateur (échangeur thermique). L’évaporateur refroidit l’air
+par extraction de chaleur. La chaleur ainsi obtenue est transmise
+au fluide utilisé (fluide frigorigène) dans l’évaporateur.
+A l’aide d’un compresseur à commande électrique, la chaleur absorbée est « pompée » à un niveau de température plus élevé
+par augmentation de pression puis délivrée via le condenseur
+(échangeur de chaleur) à l'eau de chauffage.
+Il est fait appel à l’énergie électrique pour faire passer la chaleur
+de l'environnement à un niveau de température plus élevé.
+Comme l’énergie extraite de l’air est transmise à l’eau de chauffage, on appelle cet appareil « pompe à chaleur air/eau ».
+La pompe à chaleur air-eau comprend les principaux composants comme l’évaporateur, le ventilateur et la vanne d’expansion ainsi que le compresseur peu bruyant, le condenseur et la
+commande électrique.
+A basses températures de l’environnement, de l’humidité de l’air
+s’accumule sous forme de givre sur l’évaporateur amoindrissant
+ainsi la transmission de chaleur. L’évaporateur est dégivré automatiquement par la pompe à chaleur selon les besoins. En fonction des conditions météorologiques, des nuages de vapeur peuvent apparaître au niveau de l’évacuation d’air.
+
+www.dimplex.de
+
+
+
+1)
+
+Evaporateur
+
+2)
+
+Clapet anti-retour
+
+3)
+
+Ventilateur
+
+4)
+
+Boîtier électrique
+
+5)
+
+Pressostats
+
+6)
+
+Sèche-filtre
+
+7)
+
+Condenseur
+
+8)
+
+Détendeur
+
+9)
+
+Compresseur
+
+
+
+
+
+
+
+FR-3
+
+3.2
+
+3.2
+
+Boîtier électrique
+
+Le boîtier électrique est monté dans la pompe à chaleur. Le boîtier électrique peut être rabattu après avoir retiré l’habillage frontal inférieur et dévissé la vis de fixation se trouvant en haut à
+droite.
+Dans le boîtier électrique se trouvent les bornes de branchement
+secteur ainsi que les contacteurs de puissance et l’unité de
+démarrage progressif.
+Le connecteur de la ligne de commande se trouve sur le socle de
+l’appareil à proximité immédiate du trou de passage pour câbles
+à travers le sol.
+
+3.3
+
+4
+
+Transport
+ATTENTION !
+
+Lors du transport, l’angle d’inclinaison de la pompe à chaleur ne doit pas
+dépasser 45° (quel que soit le sens).
+Le transport vers l’emplacement définitif devrait s'effectuer à
+l’aide d’une palette en bois. L’appareil de base propose plusieurs
+possibilités de transport : avec un chariot élévateur, un diable, ou
+à l’aide de tubes 3/4" que l’on passe à travers les orifices prévus
+dans la plaque de base ou dans le châssis.
+
+Gestionnaire de pompe à
+chaleur
+
+Le gestionnaire de pompe à chaleur fourni à la livraison est à utiliser pour le fonctionnement de votre pompe à chaleur air/eau.
+
+Français
+
+Le gestionnaire de pompe à chaleur est un appareil de commande et de régulation électronique facile à utiliser. Il commande
+et surveille toute l’installation de chauffage en fonction de la température extérieure, de la production d´eau chaude et des dispositifs de sécurité.
+Les sondes de température de retour et de température extérieure à monter sur l’installation y compris le matériel de fixation
+sont fournis avec ce gestionnaire et ces instructions.
+Mode de fonctionnement et utilisation du gestionnaire de pompes à chaleur sont décrits dans les instructions d’utilisation livrées avec l’appareil.
+
+La pompe à chaleur est solidement reliée à la palette de transport par l'intermédiaire de 4 dispositifs anti-basculement. Ces
+derniers doivent être retirés.
+Pour utiliser les orifices de transport dans le châssis, il est nécessaire de retirer les panneaux d'habillage du bas. Pour cela, desserrer deux vis du socle pour décrocher les plaques par le haut
+en les tirant. Pousser légèrement les plaques métalliques vers le
+haut pour les accrocher.
+Lorsque vous enfoncez les tubes porteurs à travers le châssis,
+faîtes attention à ne pas endommager de composant.
+Les 8 capuchons noirs, livrés avec l'appareil doivent être encliquetés dans les orifices de transport disponibles sur le lieu d'emplacement.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ouverture du couvercle
+
+FR-4
+
+
+
+
+
+Fermeture du couvercle
+
+6.2
+
+5.1
+
+Emplacement de
+montage
+
+6
+
+Installation
+
+6.1
+
+Remarques d’ordre général
+
+Remarques d’ordre général
+
+Les raccordements suivants doivent être réalisés sur la pompe à
+chaleur :
+
+D'une manière générale, l’appareil doit être installé sur une surface durablement plane, lisse et horizontale. Ici, le châssis devrait adhérer au sol sur tout son pourtour afin de garantir une isolation acoustique correcte et d’éviter le refroidissement des
+organes transportant l'eau. Si tel n'est pas le cas, des mesures
+d'absorption acoustique complémentaires seront éventuellement
+nécessaires. Les travaux de maintenance doivent pouvoir être
+effectués sans problème. C’est tout à fait possible si on observe
+un écartement de 1,2 m entre l’appareil et les murs.
+
+ P
+
+ P
+
+ATTENTION !
+Les canaux d’aspiration et d’évacuation d'air ne doivent être ni rétrécis,
+ni obturés.
+
+5.2
+
+ Ecoulement des condensats
+ Câble de commande vers gestionnaire de pompe à chaleur
+ Alimentation électrique
+
+6.2
+
+Branchement côté installation
+de chauffage
+
+Les raccordements côté chauffage à la pompe à chaleur sont
+pourvus de filetages extérieurs 1". Les flexibles à raccorder sont
+sortis de l'appareil par le bas. Pour raccorder la pompe à chaleur,
+il faudra contre-bloquer au niveau des traversées à l’aide d’une
+clé.
+
+ P
+
+ P
+
+ Circuits départ et retour de l’installation de chauffage
+
+Ecoulement des condensats
+
+Les condensats se formant en cours de fonctionnement doivent
+être évacués sans risque de gel. Pour garantir un écoulement irréprochable, la pompe à chaleur doit être placée à l’horizontale.
+Le tuyau d'évacuation des condensats doit avoir un diamètre
+d'au moins 50 mm et déboucher à l'abri du gel dans la canalisation des eaux usées. Ne pas diriger directement l'eau de condensation vers des bassins de décantation ou des fosses Les vapeurs corrosives ainsi qu'une conduite d'écoulement des
+condensats non protégée contre le gel peuvent causer la destruction de l'évaporateur.
+
+Avant de procéder au raccordement de la pompe à chaleur côté
+eau de chauffage, l’installation de chauffage doit être rincée pour
+éliminer d’éventuelles impuretés et les restes éventuels des matériaux d’étanchéité ou autres. Une accumulation de dépôts divers dans le condenseur est susceptible d'entraîner une défaillance totale de la pompe à chaleur. Pour des installations
+avec écoulement d’eau de chauffage muni d’arrêt, conditionné
+par les vannes à thermostat ou de radiateur, une vanne de tropplein doit être montée derrière la pompe à chaleur dans une dérivation du chauffage. Ceci garantit un débit d'eau de chauffage
+minimum via la pompe à chaleur et empêche les dysfonctionnements.
+Une fois le montage côté chauffage terminé, l’installation de
+chauffage devra être remplie, purgée et éprouvée à la pression.
+Respecter les consignes suivantes lors du remplissage de
+l'installation :
+ l'eau de remplissage et l'eau additionnelle non traitées doivent être de même qualité que l'eau potable
+(incolore, claire et sans dépôt)
+ l'eau de remplissage et l'eau additionnelle doivent être préfiltrées (écartement max. des pores 5µm).
+Il n'est pas possible d'empêcher totalement la formation de calcaire dans les installations de chauffage à eau chaude. Sa quantité est cependant négligeable pour les installations ayant des
+températures aller inférieures à 60°C.
+Les pompes à chaleur moyenne et haute température peuvent
+également atteindre des températures supérieures à 60°C.
+Les valeurs indicatives suivantes pour l'eau additionnelle et l'eau
+de remplissage doivent donc être respectées selon VDI2035
+feuillet 1 :
+Puissance calorifique
+totale en [kW]
+jusqu'à 200
+de 200 à 600
+> 600
+
+www.dimplex.de
+
+Somme des alcalinoterreux en mol/m³
+ou mmol/l
+≤ 2,0
+≤ 1,5
+< 0,02
+
+Dureté
+totale en dH
+
+≤ 11,2
+≤ 8,4
+< 0,11
+
+FR-5
+
+Français
+
+5
+
+6.3
+
+Débit d'eau de chauffage minimum
+Quel que soit l'état de fonctionnement de l'installation de chauffage, un débit d'eau de chauffage minimum doit être garanti dans
+la pompe à chaleur. Cela peut par ex. être obtenu par l'installation d'un distributeur double sans pression différentielle ou d'une
+soupape différentielle. Vous trouverez des explications quant au
+réglage d'une vanne de tropplein dans le chapitre " Mise en service ". Un dépassement drastique de la limite inférieure du débit
+minimum peut entraîner la destruction totale de la pompe à chaleur en cas de gel de l'échangeur thermique à plaques du circuit
+réfrigérant.
+
+REMARQUE
+L'utilisation
+d'une
+soupape
+différentielle
+est
+uniquement
+recommandée pour les chauffages par surfaces et pour un débit
+d'eau de chauffage max. de 1,3 m³/h. Le non-respect de cette remarque
+peut entraîner des défauts de fonctionnement de l'installation.
+
+Protection antigel
+Français
+
+Dans le cas de pompes à chaleur exposées au gel, une vidange
+manuelle du circuit de chauffage devrait être prévue. La fonction
+de protection antigel du gestionnaire de pompe à chaleur fonctionne dès que le gestionnaire de pompe à chaleur et les circulateurs de chauffage sont opérationnels. L’installation doit être vidangée en cas de mise hors service de la pompe à chaleur ou
+coupure de courant. Pour les installations de pompe à chaleur
+qui pourraient être victimes de pannes de courant non décelables (maison de vacances), le circuit de chauffage doit fonctionner avec une protection anti-gel appropriée.
+
+6.3
+
+Branchements électriques
+
+Le raccordement en puissance de la pompe à chaleur s’effectue
+via un câble à 4 fils normal, vendu dans le commerce.
+Le câble doit être mis à disposition par le client et la section du
+conducteur doit être choisie en fonction de la consommation de
+puissance de la pompe à chaleur (voir annexe informations sur
+les appareils) et selon les prescriptions VDE, EN et CEI afférentes.
+Prévoir pour l’alimentation de puissance un débranchement de
+tous les pôles avec au moins 3mm d’écartement d’ouverture de
+contact (par ex. sur le disjoncteur général ou sur le contacteur de
+puissance), ainsi qu’un coupe-circuit automatique tripolaire, avec
+déclenchement simultané de tous les conducteurs extérieurs (intensité de déclenchement conforme aux informations sur les appareils).
+Lors du raccordement, garantir la rotation à droite du champ magnétique de l’alimentation de charge.
+Ordre des phases : L1, L2, L3. L1, L2, L3.
+
+ATTENTION !
+Respecter la rotation à droite du champ magnétique : Le compresseur
+peut être endommagé si le sens de rotation est le mauvais.
+La tension de commande est amenée via le gestionnaire de
+pompe à chaleur.
+L’alimentation en courant du gestionnaire de pompe à chaleur
+avec 230 V AC-50 Hz s’effectue conformément à ses propres
+instructions de service (protection par fusibles 16 A).
+La ligne de commande (n’est pas intégrée à la fourniture) est reliée à l’aide des deux connecteurs rectangulaires au gestionnaire
+de pompe à chaleur. Dans la pompe à chaleur, utiliser le
+connecteur se trouvant directement sur le socle de l’appareil à
+proximité immédiate du trou de passage pour câbles à travers le
+sol. Des instructions plus précises se trouvent dans les instructions d'utilisation du gestionnaire de pompe à chaleur.
+
+
+
+
+
+
+FR-6
+
+Pour des informations plus détaillées, cf. schémas électriques en
+annexe.
+
+7
+
+Mise en service
+
+7.1
+
+Remarques d’ordre général
+
+Température
+de départ
+
+Pour garantir une mise en service en règle, cette dernière doit
+être effectuée par un service après-vente agréé par le constructeur. Ceci permet de prolonger la garantie sous certaines conditions (cf. Garantie).
+
+7.2
+
+Préparation
+
+de
+
+à
+
+Différence de température max.
+entre circuits départ et retour du
+chauffage
+
+-20 °C
+
+-15 °C
+
+4K
+
+-14 °C
+
+-10 °C
+
+5K
+
+-9 °C
+
+-5 °C
+
+6K
+
+-4 °C
+
+0 °C
+
+7K
+
+1 °C
+
+5 °C
+
+8K
+
+6 °C
+
+10 °C
+
+9K
+
+11 °C
+
+15 °C
+
+10 K
+
+Avant la mise en service, il est impératif de procéder aux vérifications suivantes :
+
+16 °C
+
+20 °C
+
+11 K
+
+21 °C
+
+25 °C
+
+12 K
+
+ tous les raccordements de la pompe à chaleur doivent être
+réalisés comme décrit au chapitre 6.
+
+26 °C
+
+30 °C
+
+13 K
+
+31 °C
+
+35 °C
+
+14 K
+
+ dans les circuits de chauffage et d'eau glycolée, toutes les
+vannes susceptibles de perturber l'écoulement doivent être
+ouvertes.
+ les voies d’aspiration et d'évacuation de l’air doivent être dégagées.
+ le sens de rotation du ventilateur doit correspondre à la direction de la flèche.
+ les réglages du gestionnaire de pompe à chaleur doivent
+être accordés à l'installation de chauffage conformément à
+ses instructions de service.
+ l’écoulement des condensats doit être assuré.
+
+7.3
+
+Procédures à suivre
+
+La mise en service de la pompe à chaleur s'effectue via le gestionnaire de pompe à chaleur. Les réglages doivent être effectués selon les instructions de celui-ci.
+Si le débit minimal en eau de chauffage est assuré par une
+vanne de trop-plein, il faut adapter celle-ci à l'installation de
+chauffage. Un mauvais réglage pourrait conduire à divers messages d'erreur et à une augmentation du besoin en énergie électrique. Pour régler la vanne de trop-plein correctement, nous
+vous conseillons de procéder de la manière suivante.
+Fermez tous les circuits de chauffage pouvant l'être en phase de
+fonctionnement, selon l'utilisation qu'il en est faite; ceci ayant
+pour but d'obtenir le débit d'eau le plus défavorable. En règle général, ce sont les circuits de chauffage des locaux donnant sur le
+côté sud et ouest. Au moins un des circuits de chauffage doit rester ouvert (par ex. salle de bains).
+
+Il n'est pas possible de procéder à une mise en service pour des
+températures d'eau de chauffage inférieures à 7 °C. L'eau du réservoir tampon doit être chauffée par le 2ème générateur de chaleur à une température de 18 °C minimum.
+Suivre ensuite la procédure indiquée ci-après pour procéder à
+une mise en service sans défauts :
+1)
+
+Fermer tous les circuits consommateurs.
+
+2)
+
+Garantir le débit d'eau de la pompe à chaleur.
+
+3)
+
+Sélectionner le mode " Automatique " sur le gestionnaire.
+
+4)
+
+Lancer le programme " Mise en service " dans le menu
+Fonctions spéciales.
+
+5)
+
+Attendre jusqu'à atteinte d'une température retour de 25 °C
+minimum.
+
+6)
+
+Rouvrir ensuite lentement l'un après l'autre les clapets des
+circuits de chauffage de telle sorte que le débit d'eau
+de chauffage augmente de façon régulière par la légère
+ouverture du circuit de chauffage concerné. La température de l'eau de chauffage dans le réservoir tampon ne
+doit pas descendre en dessous de 20 °C pour permettre à
+tout moment un dégivrage de la pompe à chaleur.
+
+7)
+
+La mise en service de la pompe à chaleur est terminée lorsque tous les circuits de chauffage sont complètement
+ouverts et qu'une température de retour de 18 °C minimum
+est maintenue.
+
+La vanne de trop-plein est à ouvrir au maximum de telle sorte
+que, pour la température actuelle des sources d'énergie, l'étalement maximal de température, indiqué dans le tableau, entre circuit départ et retour du chauffage, soit obtenu. Il faut mesurer
+l'étalement de température le plus près possible de la pompe à
+chaleur. Dans des installations mono-énergétiques, désactiver
+la cartouche chauffante pendant la mise en service.
+
+www.dimplex.de
+
+FR-7
+
+Français
+
+7.3
+
+8
+
+8
+
+Nettoyage / entretien
+
+8.3
+
+8.1
+
+Entretien
+
+L’évaporateur, l’aérateur et l’écoulement des condensats doivent
+être nettoyés de leurs impuretés (feuilles, branches etc.) avant la
+période de chauffage. Ouvrir la pompe à chaleur sur le côté gauche et en façade, d’abord en bas puis en haut.
+
+Il faut éviter d’appuyer ou de déposer des objets sur l’appareil
+afin de protéger la laque. Les parties extérieures de la pompe à
+chaleur peuvent être essuyées avec un linge humide et des produits à nettoyer usuels vendus dans le commerce.
+
+ATTENTION !
+N’utilisez jamais de produits d’entretien contenant du sable, de la soude,
+de l’acide ou du chlore, car ils attaquent les surfaces.
+
+Français
+
+Pour éviter des dysfonctionnements dus à des dépôts dans
+l’échangeur thermique de la pompe à chaleur, il faut veiller à ce
+que l'échangeur de chaleur dans l’installation de chauffage ne
+puisse pas s’encrasser. Si des dysfonctionnements dus à des
+impuretés devaient se produire malgré cette mesure, l'installation devra être nettoyée comme indiqué ci-après.
+
+8.2
+
+Nettoyage côté chauffage
+
+L’oxygène est susceptible d’entraîner la formation de produits
+d’oxydation (rouille) dans l’eau de chauffage, notamment lorsque
+des composants en acier sont utilisés. Ces produits d’oxydation
+gagnent le système de chauffage par les vannes, les circulateurs
+ou les tuyaux en matière plastique. C’est pourquoi il faut veiller à
+ce que l’installation reste étanche à la diffusion, notamment en
+ce qui concerne les tuyaux du chauffage au sol.
+
+ATTENTION !
+Il est recommandé de faire appel à un système approprié de protection
+contre la corrosion pour éviter les dépôts (rouille par ex.) dans le
+condensateur de la pompe à chaleur.
+Il est également possible que l’eau de chauffage soit souillée par
+des restes de graisse et d’agents d’étanchéification.
+Si en raison d’impuretés la puissance du condenseur de la
+pompe à chaleur se trouve réduite, l’installation devra être nettoyée par l’installateur.
+Dans l'état actuel des connaissances, nous conseillons de procéder au nettoyage avec de l’acide phosphorique à 5% ou, si le
+nettoyage est plus fréquent, avec de l’acide formique à 5%.
+Dans les deux cas, le liquide de nettoyage doit être à la température ambiante. Il est recommandé de nettoyer l'échangeur de
+chaleur dans le sens contraire au sens normal du débit.
+Pour éviter l’infiltration de nettoyant contenant de l’acide dans le
+circuit de l’installation de chauffage, nous vous recommandons
+de raccorder l’appareil de nettoyage directement sur le départ et
+le retour du condenseur de la pompe à chaleur.
+Il faut ensuite soigneusement rincer à l’aide de produits neutralisants adéquats, afin d’éviter tous dommages provoqués par
+d’éventuels restes de produits de nettoyage dans le système.
+Les acides doivent être utilisés avec précaution et les prescriptions des caisses de prévoyance des accidents doivent être respectées.
+En cas de doute, prendre contact avec les fabricants des produits chimiques !
+
+FR-8
+
+Nettoyage côté air
+
+ATTENTION !
+Avant d’ouvrir l’appareil, assurez-vous que tous les circuits électriques
+sont bien hors tension.
+Le démontage et l’accrochage des panneaux de façade s’effectue comme décrit au chapitre 4.
+L’utilisation d’objets pointus et durs est à éviter lors du nettoyage
+afin d´empêcher toute détérioration de l’évaporateur et de la
+cuve de condensats.
+Lors de conditions atmosphériques extrêmes (amas de neiges
+par ex.), de la glace peut se former sur les grilles d’aspiration et
+d’évacuation. Il faut libérer dans ce cas le domaine d’aspiration
+et d’évacuation de la glace et de la neige afin de pouvoir garantir
+le débit d’air minimum.
+
+10
+
+9
+
+Défaillances/recherche
+de pannes
+
+Cette pompe à chaleur est un produit de qualité et elle devrait
+fonctionner sans défauts. Si un dysfonctionnement devrait quand
+même survenir, celui-ci sera affiché sur l’écran du gestionnaire
+de pompe à chaleur. Référez-vous pour cela à la page des dysfonctionnements et de recherche de panne dans les instructions
+du gestionnaire de pompe à chaleur. Si vous n'êtes pas en mesure de remédier vous-même au dysfonctionnement, veuillez
+vous adresser au service après-vente compétent.
+
+10 Mise hors service / mise
+au rebut
+Avant de démonter la pompe à chaleur, il faut mettre la machine
+hors tension et fermer toutes les vannes. Il faut se conformer aux
+exigences relatives à l'environnement quant à la récupération, la
+réutilisation et l’élimination de consommables et de composants
+en accord avec les normes en vigueur. Une attention toute particulière doit être prêtée à l’évacuation du réfrigérant et de l’huile
+de la machine frigorifique, qui doit s’effectuer selon les règles de
+l’art.
+
+ATTENTION !
+
+Français
+
+Les travaux sur la pompe à chaleur doivent être effectués uniquement par
+des techniciens qualifiés et agréés.
+
+www.dimplex.de
+
+FR-9
+
+11
+
+11 Informations sur les
+appareils
+1
+2
+
+Désignation technique et commerciale
+Forme
+
+2.1
+
+Type de protection selon EN 60 529 pour app. compact ou élt. de chauffe
+
+2.2
+
+Emplacement
+
+3
+
+Indications de puissance
+
+3.1
+
+Température - limites d’exploitation :
+
+LA 11AS
+
+Départ/retour eau de chauffage 1
+
+°C / °C
+
+Air
+
+°C
+
+3.2
+
+Plage de température eau de chauffage pour A7 / W35
+
+3.3
+
+Capacité thermique /
+coef. de puissance
+
+LA 16AS
+
+IP 24
+
+IP 24
+
+en extérieur
+
+en extérieur
+
+jusqu’à 58 / à p. de 18
+
+jusqu’à 58 / à p. de 18
+
+entre -25 et +35
+
+entre -25 et +35
+
+9,7
+
+5,0
+
+9,5
+
+5,0
+
+7,1 / 2,9
+
+6,6 / 2,7
+
+9,8 / 2,6
+
+9,7 / 2,5
+
+pour A-7 / W35 2
+
+kW / ---
+
+pour A-7 / W45 2
+
+kW / ---
+
+2
+
+kW / ---
+
+8,8 / 3,2
+
+8,8 / 3,1
+
+12,2 / 3,2
+
+pour A7 / W35 2
+
+kW / ---
+
+11,3 / 3,8
+
+11,3 / 3,6
+
+15,4 / 3,7
+
+pour A7 / W45 2
+
+kW / ---
+
+pour A10 / W35 2
+
+kW / ---
+
+Français
+
+pour A2 / W35
+
+3.4
+
+Niveau de puissance sonore
+
+dB(A)
+
+3.5
+
+Niveau de pression sonore à 10 m de distance
+(côté évac. d’air)3
+
+dB(A)
+
+6,4 / 2,3
+
+9,0 / 2,1
+12,1 / 3,1
+15,1 / 3,6
+
+9,6 / 3,1
+12,2 / 4,1
+
+12,1 / 3,9
+
+14,8 / 3,0
+16,1 / 3,8
+
+15,9 / 3,6
+
+63
+
+64
+
+33
+
+34
+
+3.6
+
+Débit d’eau de chauffage avec pression diff. int.
+
+m³/h / Pa
+
+3.7
+
+Débit d’air
+
+m³/h / Pa
+
+1,0 / 3000
+
+1,9 / 10900
+
+1,4 / 4500
+
+3.8
+
+Fluide frigorigène ; poids au remplissage total
+
+type / kg
+
+R404A / 2,5
+
+R404A / 3,1
+
+3.9
+
+Lubrifiant - poids total au remplissage
+
+type / litres
+
+Polyolester (POE)/ 1,5
+
+Polyolester (POE)/ 1,9
+
+2500
+
+2,6 / 14600
+4000
+
+4
+
+Dimensions, raccordements et poids
+
+4.1
+
+Dimensions de l’appareil
+
+H x l x L cm
+
+136 x 136 x 85
+
+157 x 155 x 85
+
+4.2
+
+Raccordements de l’appareil pour le chauffage
+
+pouce
+
+G 1'' extérieur
+
+G 1'' extérieur
+
+4.3
+
+Poids de/des unités de transport, emballage compris
+
+kg
+
+219
+
+264
+
+5
+
+Branchements électriques
+
+5.1
+
+Tension nominale ; protection par fusibles
+
+V/A
+
+5.2
+
+Consommation nominale 2A2 W35
+
+kW
+
+5.3
+
+Courant de démarrage avec démarreur progressif
+
+A
+
+5.4
+
+Courant nominal A2 W35 / cos ϕ
+
+A / ---
+
+6
+7
+
+Conforme aux dispositions de sécurité européennes
+Autres caractéristiques techniques
+
+7.1
+
+400 / 16
+
+4,9 / 0,8
+
+Eau de chauffage dans l’appareil protégée du gel
+
+7.3
+
+Niveaux de puissance
+
+7.4
+
+Régulateur interne / externe
+
+3,81
+
+3,9
+25
+
+5,2 / 0,8
+
+6,9 / 0,8
+
+4
+
+7,1 / 0,8
+4
+
+automatique
+
+automatique
+
+inversion de circuit
+
+inversion de circuit
+
+oui (chauffée)
+
+oui (chauffée)
+
+oui
+
+oui
+
+Cuve de dégivrage disponible
+7.2
+
+2,84
+23
+
+Dégivrage
+Type de dégivrage
+
+400 / 20
+
+2.74
+
+5
+
+1
+
+1
+
+externe
+
+externe
+
+1. voir diagramme des limites d’utilisation
+2. Ces indications caractérisent la taille et le rendement de l’installation selon EN 255 et EN 14511. D’autres valeurs d’influence, notamment le comportement au dégivrage, le point
+de bivalence et la régulation sont à prendre en compte pour des considérations économiques et énergétiques. Ici, A2 / W35 signifie par ex. : température extérieure 2 °C et température départ eau de chauffage 35 °C.
+3. Le niveau de pression sonore indiqué correspond au bruit de fonctionnement de la pompe à chaleur en mode chauffage à une température aller de 35 °C.
+4. Voir déclaration de conformité CE
+5. Le circulateur de chauffage et le régulateur de la pompe à chaleur doivent toujours être prêts à fonctionner.
+
+FR-10
+
+Anhang / Appendix / Annexes
+1
+
+Maßbilder / Dimension Drawings / Schémas cotés................................................................... A-II
+1.1 Maßbild / Dimension Drawing / Schéma coté LA 11AS.......................................................................... A-II
+1.2 Maßbild / Dimension Drawing / Schéma coté LA 16AS......................................................................... A-III
+
+2
+
+Diagramme / Diagrams / Diagrammes ....................................................................................... A-IV
+2.1 Kennlinien / Characteristic Curves / Courbes caractéristiques LA 11AS...............................................A-IV
+2.2 Kennlinien / Characteristic Curves / Courbes caractéristiques LA 16AS................................................A-V
+
+Stromlaufpläne / Circuit Diagrams / Schémas électriques...................................................... A-VI
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+3.7
+3.8
+
+4
+
+Steuerung / Control / Commande LA 11AS...........................................................................................A-VI
+Last / Load / Charge LA 11AS ..............................................................................................................A-VII
+Anschlussplan / Circuit Diagram / Schéma électrique LA 11AS..........................................................A-VIII
+Legende / Legend / Légende LA 11AS..................................................................................................A-IX
+Steuerung / Control / Commande LA 16AS............................................................................................A-X
+Last / Load / Charge LA 16AS ...............................................................................................................A-XI
+Anschlussplan / Circuit Diagram / Schéma électrique LA 16AS...........................................................A-XII
+Legende / Legend / Légende LA 16AS................................................................................................A-XIII
+
+Hydraulische Prinzipschemen / Hydraulic Plumbing Diagrams / Schémas hydrauliques .A-XIV
+4.1 Monoenergetische Anlage mit einem Heizkreis / Mono energy system with one heating circuits /
+Installation mono-énergétique avec un circuits de chauffage............................................................. A-XIV
+4.2 Monoenergetische Anlage mit zwei Heizkreisen und Warmwasserbereitung / Mono energy system with
+two heating circuits and domestic hot water preparation / Installation mono-énergétique avec deux circuits
+de chauffage et production d'eau chaude sanitaire ............................................................................. A-XV
+4.3 Bivalente Anlage mit zwei Heizkreisen und Warmwasserbereitung /Bivalent system with two heating
+circuits and domestic hot water preparation / Installation bivalente avec deux circuits de chauffage et
+production d’eau chaude sanitaire...................................................................................................... A-XVI
+4.4 Legende / Legend / Légende............................................................................................................. A-XVII
+
+5
+
+Konformitätserklärung / Declaration of Conformity / Déclaration de conformité .............A-XVIII
+
+www.dimplex.de
+
+A-I
+
+Anhang · Appendix · Annexes
+
+3
+
+A-II
+(FRXOHPHQWGXFRQGHQVDW
+¡LQWPP
+
+.RQGHQVDWDEODXI
+,QQHQ¡PP
+
+
+
+&RQGHQVDWHRXWIORZ
+LQVLGH¡PP
+
+$OOHUHDXGHFKDXIIDJH
+6RUWLHGHOD3$&
+)LOHWDJHH[WpULHXU´
+
++HL]XQJVYRUODXI
++HDWLQJZDWHUIORZ
+$XVJDQJDXVGHU:3 +HDWSXPSRXWOHW
+´$XHQJHZLQGH
+´H[WHUQDOWKUHDG
+
+
+
++HDWLQJZDWHUUHWXUQIORZ 5HWRXUHDXGHFKDXIIDJH
++HDWSXPSLQOHW
+(QWUpHGDQVOD3$&
+´H[WHUQDOWKUHDG
+)LOHWDJHH[WpULHXU´
+
++HL]XQJVUFNODXI
+(LQJDQJLQGLH:3
+´$XHQJHZLQGH
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/XIWULFKWXQJ
+'LUHFWLRQRIDLUIORZ
+6HQVG pFRXOHPHQWDLU
+
+)XQGDPHQWSODQ)RXQGDWLRQSODQ3ODQGHIRQGDWLRQ
+
+%HUHLFK'XUFKIKUXQJHQ
+$UHDRIRSHQLQJVIRUKHDWLQJ 3DVVDJHVFLUFXLWGHFKDXIIDJH
++HL]NUHLV.RQGHQVDWDEODXI FLUFXLWFRQGHQVDWHGUDLQ
+pFRXOHPHQWGXFRQGHQVDW
+(OHNWURNDEHO
+HOHFWULFDOFDEOH
+FkEOHpOHFWULTXH
+
+
+6RFOH3$&
+
+%DVHRIKHDWSXPS
+
+6RFNHO:lUPHSXPSH
+
+/LJQHVpOHFWULTXHV
+
+(OHFWULFOLQHV
+
+(OHNWUROHLWXQJHQ
+
+
+
+%HGLHQVHLWH
+2SHUDWLQJVLGH
+&{WpGHFRPPDQGH
+
+/XIWULFKWXQJ
+'LUHFWLRQRIDLUIORZ
+6HQVG pFRXOHPHQWDLU
+
+1.1
+
+
+
+
+
+/XIWULFKWXQJ
+'LUHFWLRQRIDLUIORZ
+6HQVG pFRXOHPHQWDLU
+
+Anhang · Appendix · Annexes
+
+/XIWULFKWXQJ
+'LUHFWLRQRIDLUIORZ
+6HQVG pFRXOHPHQWDLU
+
+1
+
+1 Maßbilder / Dimension Drawings / Schémas cotés
+Maßbild / Dimension Drawing / Schéma coté LA 11AS
+
+www.dimplex.de
+
+
+
+
+A-III
+
+%HUHLFK'XUFKIKUXQJHQ
+$UHDRIRSHQLQJVIRUKHDWLQJ 3DVVDJHVFLUFXLWGHFKDXIIDJH
++HL]NUHLV.RQGHQVDWDEODXI FLUFXLWFRQGHQVDWHGUDLQ
+pFRXOHPHQWGXFRQGHQVDW
+(OHNWURNDEHO
+HOHFWULFDOFDEOH
+FkEOHpOHFWULTXH
+
+
+6RFOH3$&
+
+%DVHRIKHDWSXPS
+
+6RFNHO:lUPHSXPSH
+
+/LJQHVpOHFWULTXHV
+
+(OHFWULFOLQHV
+
+(OHNWUROHLWXQJHQ
+
+
+%HGLHQVHLWH
+2SHUDWLQJVLGH
+&{WpGHFRPPDQGH
+
+/XIWULFKWXQJ
+'LUHFWLRQRIDLUIORZ
+6HQVG pFRXOHPHQWDLU
+
+
+
+Anhang · Appendix · Annexes
+
+(FRXOHPHQWGXFRQGHQVDW
+¡LQWPP
+
+.RQGHQVDWDEODXI
+,QQHQ¡PP
+
+
+
+&RQGHQVDWHRXWIORZ
+LQVLGH¡PP
+
+$OOHUHDXGHFKDXIIDJH
+6RUWLHGHOD3$&
+)LOHWDJHH[WpULHXU´
+
++HL]XQJVYRUODXI
++HDWLQJZDWHUIORZ
+$XVJDQJDXVGHU:3 +HDWSXPSRXWOHW
+´$XHQJHZLQGH
+´H[WHUQDOWKUHDG
+
+
+
++HDWLQJZDWHUUHWXUQIORZ 5HWRXUHDXGHFKDXIIDJH
++HDWSXPSLQOHW
+(QWUpHGDQVOD3$&
+´H[WHUQDOWKUHDG
+)LOHWDJHH[WpULHXU´
+
++HL]XQJVUFNODXI
+(LQJDQJLQGLH:3
+´$XHQJHZLQGH
+
+
+
+
+
+
+
+
+
+
+
+/XIWULFKWXQJ
+'LUHFWLRQRIDLUIORZ
+6HQVG pFRXOHPHQWDLU
+
+
+
+
+
+/XIWULFKWXQJ
+'LUHFWLRQRIDLUIORZ
+6HQVG pFRXOHPHQWDLU
+
+1.2
+
+)XQGDPHQWSODQ)RXQGDWLRQSODQ3ODQGHIRQGDWLRQ
+
+/XIWULFKWXQJ
+'LUHFWLRQRIDLUIORZ
+6HQVG pFRXOHPHQWDLU
+
+1.2
+
+Maßbild / Dimension Drawing / Schéma coté LA 16AS
+
+2
+
+2 Diagramme / Diagrams / Diagrammes
+2.1
+
+Kennlinien / Characteristic Curves / Courbes caractéristiques LA 11AS
+
+
++HL]OHLVWXQJLQ>N:@
++HDWLQJFDSDFLW\LQ>N:@
+3XLVVDQFHGHFKDXIIDJHHQ>N:@
+
+:DVVHUDXVWULWWVWHPSHUDWXULQ>&@
+:DWHURXWOHWWHPSHUDWXUHLQ>&@
+7HPSpUDWXUHGHVRUWLHGHO HDXHQ>&@
+
+
+
+
+%HGLQJXQJHQÂ&RQGLWLRQVÂ&RQGLWLRQV
+
+
+
++HL]ZDVVHUGXUFKVDW]
++HDWLQJZDWHUIORZUDWH
+'pELWG HDXGHFKDXIIDJH
+
+
+
+PK
+
+
+
+
+
+
+
+Anhang · Appendix · Annexes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/XIWHLQWULWWVWHPSHUDWXULQ>&@Â$LULQOHWWHPSHUDWXUHLQ>&@Â7HPSpUDWXUHG HQWUpHG DLUHQ>&@
+
+
+
+/HLVWXQJVDXIQDKPHLQ>N:@ LQFO3XPSHQOHLVWXQJVDQWHLO
+3RZHUFRQVXPSWLRQLQ>N:@ LQFOSRZHULQSXWWRSXPS
+&RQVRPPDWLRQGHSXLVVDQFHHQ>N:@ \FRPSULVSDUWGHFRQVRPPDWLRQGHODSRPSH
+
+
+
+'UXFNYHUOXVWLQ>3D@
+3UHVVXUHORVVLQ>3D@
+3HUWHGHSUHVVLRQHQ>3D@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+9HUIOVVLJHU
+&RQGHQVHU
+&RQGHQVHXU
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/XIWHLQWULWWVWHPSHUDWXULQ>&@
+$LULQOHWWHPSHUDWXUHLQ>&@
+7HPSpUDWXUHG HQWUpHG DLUHQ>&@
+
+
+
+
+
+
+
+/HLVWXQJV]DKO LQFO3XPSHQOHLVWXQJVDQWHLO
+&RHIILFLHQWRISHUIRUPDQFH LQFOSRZHULQSXWWRSXPS
+&RHIILFLHQWGHSHUIRUPDQFH \FRPSULVSDUWGHFRQVRPPDWLRQGHODSRPSH
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/XIWHLQWULWWVWHPSHUDWXULQ>&@
+$LULQOHWWHPSHUDWXUHLQ>&@
+7HPSpUDWXUHG HQWUpHG DLUHQ>&@
+
+A-IV
+
+
+
+
+
+
+
+
+
++HL]ZDVVHUGXUFKIOXVVLQ>PK@
++HDWLQJZDWHUIORZUDWHLQ>PK@
+'pELWG HDXGHFKDXIIDJHHQ>PK@
+
+2.2
+
+2.2
+
+Kennlinien / Characteristic Curves / Courbes caractéristiques LA 16AS
+
+
++HL]OHLVWXQJLQ>N:@
++HDWLQJFDSDFLW\LQ>N:@
+3XLVVDQFHGHFKDXIIDJHHQ>N:@
+
+:DVVHUDXVWULWWVWHPSHUDWXULQ>&@
+:DWHURXWOHWWHPSHUDWXUHLQ>&@
+7HPSpUDWXUHGHVRUWLHGHO HDXHQ>&@
+
+
+
+%HGLQJXQJHQÂ&RQGLWLRQVÂ&RQGLWLRQV
++HL]ZDVVHUGXUFKVDW]
++HDWLQJZDWHUIORZUDWH
+'pELWG HDXGHFKDXIIDJH
+
+
+
+PK
+
+
+
+
+
+Anhang · Appendix · Annexes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/XIWHLQWULWWVWHPSHUDWXULQ>&@Â$LULQOHWWHPSHUDWXUHLQ>&@Â7HPSpUDWXUHG HQWUpHG DLUHQ>&@
+
+
+
+/HLVWXQJVDXIQDKPHLQ>N:@ LQFO3XPSHQOHLVWXQJVDQWHLO
+3RZHUFRQVXPSWLRQLQ>N:@ LQFOSRZHULQSXWWRSXPS
+&RQVRPPDWLRQGHSXLVVDQFHHQ>N:@ \FRPSULVSDUWGHFRQVRPPDWLRQGHODSRPSH
+
+
+
+
+
+
+
+
+
+
+
+'UXFNYHUOXVWLQ>3D@
+3UHVVXUHORVVLQ>3D@
+3HUWHGHSUHVVLRQHQ>3D@
+
+
+
+9HUIOVVLJHU
+&RQGHQVHU
+&RQGHQVHXU
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/XIWHLQWULWWVWHPSHUDWXULQ>&@
+$LULQOHWWHPSHUDWXUHLQ>&@
+7HPSpUDWXUHG HQWUpHG DLUHQ>&@
+
+
+
+
+
+
+/HLVWXQJV]DKO LQFO3XPSHQOHLVWXQJVDQWHLO
+&RHIILFLHQWRISHUIRUPDQFH LQFOSRZHULQSXWWRSXPS
+&RHIILFLHQWGHSHUIRUPDQFH \FRPSULVSDUWGHFRQVRPPDWLRQGHODSRPSH
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
++HL]ZDVVHUGXUFKIOXVVLQ>PK@
++HDWLQJZDWHUIORZUDWHLQ>PK@
+'pELWG HDXGHFKDXIIDJHHQ>PK@
+
+/XIWHLQWULWWVWHPSHUDWXULQ>&@
+$LULQOHWWHPSHUDWXUHLQ>&@
+7HPSpUDWXUHG HQWUpHG DLUHQ>&@
+
+www.dimplex.de
+
+A-V
+
+A-VI
+
+7RXWHVOHVVHFWLRQVPP 
+
+SRO
+SROH
+S{OHV
+
+VDQVIRQFWLRQHQFDVGHIRQFWLRQQHPHQW
+DYHFUpJXODWHXUGHSRPSHjFKDOHXU
+
+QRIXQFWLRQLQ+3FRQWUROOHUPRGH
+
+NHLQH)XQNWLRQEHL:35%HWULHE
+
+:lUPHSXPSHQUHJOHU1
++HDWSXPSFRQWUROOHU1
+5pJXODWHXUGHSRPSHjFKDOHXU1
+
+SRO
+SROH
+S{OHV
+
+3.1
+
+$OOFURVVVHFWLRQVPP
+
+Anhang · Appendix · Annexes
+
+$OOH4XHUVFKQLWWHPP
+
+6WHXHUOHLWXQJ[PP
+&RQWUROOHDG[PP
+/LJQHGHFRPPDQGH[PP
+
+3
+
+3 Stromlaufpläne / Circuit Diagrams / Schémas
+électriques
+Steuerung / Control / Commande LA 11AS
+
+1HW]0DLQV5pVHDX
+
+3(9HUWHLOHU
+3(GLVWULEXWRU
+'LVWULEXWHXU3(
+
+Anhang · Appendix · Annexes
+
+8PLQ
+/LHIHU]XVWDQG<
+$VGHOLYHUHGVWDWH<
+(WDWjODOLYUDLVRQ<
+
+3.2
+
+3.2
+Last / Load / Charge LA 11AS
+
+www.dimplex.de
+
+A-VII
+
+3.3
+
+3.3
+
+Anschlussplan / Circuit Diagram / Schéma électrique LA 11AS
+
+Anhang · Appendix · Annexes
+
+6WHXHUOHLWXQJÂ&RQWUROOHDGÂ/LJQHGHFRPPDQGH
+
+1HW]Â0DLQVÂ5pVHDX
+
+6WHXHUOHLWXQJÂ&RQWUROOHDGÂ/LJQHGHFRPPDQGH
+
+JHJQ
+\HJQ
+MDYH
+
+$GHUXQG3LQQXPPHUQ
+:LUHDQGSLQQXPEHUV
+1XPpURVGHEULQVHWGHEURFKHV
+
+:lUPHSXPSHQUHJOHU1
++HDWSXPSFRQWUROOHU1
+5pJXODWHXUGHSRPSHDFKDOHXU1
+$GHU [[ XQG3LQQXPPHUQ
+:LUH [[ DQGSLQQXPEHUV
+1XPpURVGHEULQV [[ HWGHEURFKHV
+
+9RUVLFKW.OHLQVSDQQXQJ
+&DXWLRQ([WUDORZYROWDJH
+$WWHQWLRQ7HQVLRQIDLEOH
+
+$GHU [[ XQG3LQQXPPHUQ
+:LUH [[ DQGSLQQXPEHUV
+1XPpURVGHEULQV [[ HWGHEURFKHV
+
+:lUPHSXPSHQUHJOHU1
++HDWSXPSFRQWUROOHU1
+5pJXODWHXUGHSRPSHDFKDOHXU1
+
+$GHU1ULVWVWURPORVXQGRKQH)XQNWLRQ
+&RUHQRLVGHDGDQGKDVQRIXQFWLRQ
+/HEULQQRHVWKRUVWHQVLRHWVDQVIRQFWLRQ
+
+A-VIII
+
+3.4
+
+3.4
+
+Legende / Legend / Légende LA 11AS
+
+E3
+E4
+
+Pressostat Abtauende
+Düsenringheizung Ventilator
+
+Defrost end controller
+Nozzle ring heater, ventilator
+
+Pressostat fin de dégivrage
+Chauffage à couronne perforée ventilateur
+
+F4
+F5
+F7
+F23
+
+Pressostat Hochdruck
+Pressostat Niederdruck
+Thermostat Heißgasüberwachung
+Wicklungsschutz Ventilator
+
+High-pressure switch
+Low-pressure switch
+Thermostat for hot gas monitoring
+Winding protection, ventilator
+
+Pressostat haute pression
+Pressostat basse pression
+Thermostat surveillance gaz de chauffage
+Blindage de l'enroulement ventilateur
+
+K1
+K2
+
+Schütz Verdichter
+Leistungsrelais Ventilator
+
+Contactor for compressor
+Power relay for ventilator
+
+Contacteur compresseur
+Relais de puissance du ventilateur
+
+M1
+M2
+
+Verdichter
+Ventilator
+
+Compressor
+Ventilator
+
+Compresseur
+Ventilateur
+
+N1
+N7
+
+Wärmepumpenmanager
+Sanftanlaufsteuerung
+
+Heat Pump Manager
+Soft start control
+
+Gestionnaire de pompe à chaleur
+Commande de démarrage progressif
+
+R9
+
+Frostschutzfühler Heizwasser
+
+Flow sensor, heating water
+
+Sonde antigel eau de chauffage
+
+X1
+X2
+X4
+
+Klemmenleiste: Lasteinspeisung
+Klemmenleiste: interne Verdrahtung
+Steckverbinder Steuerleitung /
+Wärmepumpe
+Steckverbinder Steuerleitung /
+Wärmepumpenmanager
+
+Terminal strip: Incoming supply to the load
+Terminal strip: Internal wiring
+Plug connector, control line /
+Heat pump
+Plug connector, control line /
+Heat pump Manager
+
+Bornier : alimentation de charge
+Bornier : câblage interne
+Connecteur de la ligne de commande /
+pompe à chaleur
+Connecteur de la ligne de commande /
+Gestionnaire de pompe à chaleur
+
+4-Wege-Umschaltventil
+
+Four-way reversing valve
+
+Vanne d’inversion 4 voies
+
+X8/-11
+
+Anhang · Appendix · Annexes
+
+Y1
+
+www.dimplex.de
+
+A-IX
+
+A-X
+
+7RXWHVOHVVHFWLRQVPP 
+
+SRO
+SROH
+S{OHV
+
+VDQVIRQFWLRQHQFDVGHIRQFWLRQQHPHQW
+DYHFUpJXODWHXUGHSRPSHjFKDOHXU
+
+QRIXQFWLRQLQ+3FRQWUROOHUPRGH
+
+NHLQH)XQNWLRQEHL:35%HWULHE
+
+:lUPHSXPSHQUHJOHU1
++HDWSXPSFRQWUROOHU1
+5pJXODWHXUGHSRPSHjFKDOHXU1
+
+SRO
+SROH
+S{OHV
+
+3.5
+
+$OOFURVVVHFWLRQVPP
+
+Anhang · Appendix · Annexes
+
+$OOH4XHUVFKQLWWHPP
+
+6WHXHUOHLWXQJ[PP
+&RQWUROOHDG[PP
+/LJQHGHFRPPDQGH[PP
+
+3.5
+
+Steuerung / Control / Commande LA 16AS
+
+1HW]0DLQV5pVHDX
+
+3(9HUWHLOHU
+3(GLVWULEXWRU
+'LVWULEXWHXU3(
+
+Anhang · Appendix · Annexes
+
+8PLQ
+/LHIHU]XVWDQG<
+$VGHOLYHUHGVWDWH<
+(WDWjODOLYUDLVRQ<
+
+3.6
+
+3.6
+Last / Load / Charge LA 16AS
+
+www.dimplex.de
+
+A-XI
+
+3.7
+
+3.7
+
+Anschlussplan / Circuit Diagram / Schéma électrique LA 16AS
+
+Anhang · Appendix · Annexes
+
+6WHXHUOHLWXQJÂ&RQWUROOHDGÂ/LJQHGHFRPPDQGH
+
+1HW]Â0DLQVÂ5pVHDX
+
+6WHXHUOHLWXQJÂ&RQWUROOHDGÂ/LJQHGHFRPPDQGH
+
+JHJQ
+\HJQ
+MDYH
+
+$GHUXQG3LQQXPPHUQ
+:LUHDQGSLQQXPEHUV
+1XPpURVGHEULQVHWGHEURFKHV
+
+:lUPHSXPSHQUHJOHU1
++HDWSXPSFRQWUROOHU1
+5pJXODWHXUGHSRPSHDFKDOHXU1
+$GHU [[ XQG3LQQXPPHUQ
+:LUH [[ DQGSLQQXPEHUV
+1XPpURVGHEULQV [[ HWGHEURFKHV
+
+9RUVLFKW.OHLQVSDQQXQJ
+&DXWLRQ([WUDORZYROWDJH
+$WWHQWLRQ7HQVLRQIDLEOH
+
+$GHU [[ XQG3LQQXPPHUQ
+:LUH [[ DQGSLQQXPEHUV
+1XPpURVGHEULQV [[ HWGHEURFKHV
+
+:lUPHSXPSHQUHJOHU1
++HDWSXPSFRQWUROOHU1
+5pJXODWHXUGHSRPSHDFKDOHXU1
+
+$GHU1ULVWVWURPORVXQGRKQH)XQNWLRQ
+&RUHQRLVGHDGDQGKDVQRIXQFWLRQ
+/HEULQQRHVWKRUVWHQVLRHWVDQVIRQFWLRQ
+
+A-XII
+
+3.8
+
+3.8
+
+Legende / Legend / Légende LA 16AS
+
+E3
+E4
+
+Pressostat Abtauende
+Düsenringheizung Ventilator
+
+Defrost end controller
+Nozzle ring heater, ventilator
+
+Pressostat fin de dégivrage
+Chauffage à couronne perforée ventilateur
+
+F4
+F5
+F7
+F23
+
+Pressostat Hochdruck
+Pressostat Niederdruck
+Thermostat Heißgasüberwachung
+Wicklungsschutz Ventilator
+
+High-pressure switch
+Low-pressure switch
+Thermostat for hot gas monitoring
+Winding protection, ventilator
+
+Pressostat haute pression
+Pressostat basse pression
+Thermostat surveillance gaz de chauffage
+Blindage de l'enroulement ventilateur
+
+K1
+K2
+
+Schütz Verdichter
+Leistungsrelais Ventilator
+
+Contactor for compressor
+Power relay for ventilator
+
+Contacteur compresseur
+Relais de puissance du ventilateur
+
+M1
+M2
+
+Verdichter
+Ventilator
+
+Compressor
+Ventilator
+
+Compresseur
+Ventilateur
+
+N1
+N7
+
+Wärmepumpenmanager
+Sanftanlaufsteuerung
+
+Heat Pump Manager
+Soft start control
+
+Gestionnaire de pompe à chaleur
+Commande de démarrage progressif
+
+R9
+
+Frostschutzfühler Heizwasser
+
+Flow sensor, heating water
+
+Sonde antigel eau de chauffage
+
+X1
+X2
+X4
+
+Klemmenleiste: Lasteinspeisung
+Klemmenleiste: interne Verdrahtung
+Steckverbinder Steuerleitung /
+Wärmepumpe
+Steckverbinder Steuerleitung /
+Wärmepumpenmanager
+
+Terminal strip: Incoming supply to the load
+Terminal strip: Internal wiring
+Plug connector, control line /
+Heat pump
+Plug connector, control line /
+Heat pump Manager
+
+Bornier : alimentation de charge
+Bornier : câblage interne
+Connecteur de la ligne de commande /
+pompe à chaleur
+Connecteur de la ligne de commande /
+Gestionnaire de pompe à chaleur
+
+4-Wege-Umschaltventil
+
+Four-way reversing valve
+
+Vanne d’inversion 4 voies
+
+X8/-11
+
+Anhang · Appendix · Annexes
+
+Y1
+
+www.dimplex.de
+
+A-XIII
+
+4
+
+4 Hydraulische Prinzipschemen / Hydraulic Plumbing
+Diagrams / Schémas hydrauliques
+Monoenergetische Anlage mit einem Heizkreis / Mono energy system
+with one heating circuits / Installation mono-énergétique avec un
+circuits de chauffage
+
+11
+
+::0
+
+
+
+7
+
+''9
+
+1%
+5
+
+1
+
+
+
+;;
+
+Anhang · Appendix · Annexes
+
+0
+
+0
+11
+
+
+
+(
+
+11
+
+7&
+
+A-XIV
+
+
+
+1%
+5
+
+7
+
+4.1
+
+4.2
+
+Monoenergetische Anlage mit zwei Heizkreisen und
+Warmwasserbereitung / Mono energy system with two heating circuits
+and domestic hot water preparation / Installation mono-énergétique
+avec deux circuits de chauffage et production d'eau chaude sanitaire
+
+(
+
+Anhang · Appendix · Annexes
+
+
+
+
+
+11
+
+1
+
+
+
+;;
+
+
+
+7
+
+1%
+5
+
+11
+
+1%
+5
+
+7
+
+4.2
+
+11
+
+::0
+
+97%
+
+7
+
+''9
+
+1%
+5
+
+0
+0
+11
+
+0
+
+7&
+
+0
+
+7&
+
+
+
+(
+
+00+
+
+11
+
+111
+00$0=
+
+5
+1%
+
+7
+
+0
+11
+
+www.dimplex.de
+
+A-XV
+
+4.3
+
+Bivalente Anlage mit zwei Heizkreisen und Warmwasserbereitung /
+Bivalent system with two heating circuits and domestic hot water
+preparation / Installation bivalente avec deux circuits de chauffage et
+production d’eau chaude sanitaire
+
+11
+
+::0
+
+97%
+
+(
+
+
+7
+
+''9
+
+1%
+5
+
+0
+111
+00$0=
+
+0
+11
+
+0
+
+0
+
+00%
+
+7&
+
+11
+(
+
+0
+
+00+
+
+7&
+
+
+
+111
+00$0=
+
+5
+1%
+
+7
+
+0
+11
+
+A-XVI
+
+
+
+11
+
+Anhang · Appendix · Annexes
+
+1
+
+
+
+;;
+
+
+
+7
+
+1%
+5
+
+11
+
+1%
+5
+
+7
+
+4.3
+
+4.4
+
+4.4
+
+Legende / Legend / Légende
+Absperrventil
+
+Shut-off valve
+
+Vanne d’arrêt
+
+Sicherheitsventilkombination
+
+Safety valve combination
+
+Jeu de vannes de sécurité
+
+Umwälzpumpe
+
+Circulating pump
+
+Circulateur
+
+Ausdehnungsgefäß
+Raumtemperaturgesteuertes Ventil
+
+Expansion vessel
+Room temperature-controlled valve
+
+Absperrventil mit Rückschlagventil
+
+Shut-off valve with check valve
+
+Vase d’expansion
+Vanne commandée par température
+ambiante
+Vanne d’arrêt avec clapet anti-retour
+
+Absperrventil mit Entwässerung
+
+Shutoff valve with drainage
+
+Vanne d’arrêt avec vidange
+
+Wärmeverbraucher
+
+Heat consumer
+
+Consommateur de chaleur
+
+Vierwegeumschaltventil
+
+Four-way reversing valve
+
+Vanne d'inversion 4 voies
+
+Temperaturfühler
+
+Temperature sensor
+
+Sonde de température
+
+Flexibler Anschlussschlauch
+
+Flexible connection hose
+
+Tuyau de raccordement flexible
+
+Rückschlagklappe
+
+Check valve
+
+Clapet anti-retour
+
+Dreiwegemischer
+
+Three-way mixer
+
+Mélangeur 3 voies
+
+Luft/Wasser-Wärmepumpe
+
+Air-to-water heat pump
+
+Pompe à chaleur air/eau
+
+Wärmepumpenmanager
+
+Heat pump manager
+
+Gestionnaire de pompe à chaleur
+
+Reihen-Pufferspeicher
+
+Buffer tank connected in series
+
+Réservoir tampon en série
+
+Warmwasserspeicher
+
+Hot water cylinder
+
+Réservoir d’eau chaude sanitaire
+
+E9
+
+Flanschheizung Warmwasser
+
+Flange heater, hot water
+
+Cartouche chauffante ECS
+
+E10.1
+
+Tauchheizkörper
+
+Immersion heater
+
+Résistance immergée
+
+E10.2
+
+Öl / Gaskessel
+
+Oil / gas boiler
+
+Chaudière fuel / gaz
+
+M13
+M15
+
+Heizungsumwälzpumpe Hauptkreis
+Heizungsumwälzpumpe 2. Heizkreis
+
+M16
+
+Zusatzumwälzpumpe
+
+Heat circulating pump for main circuit
+Heat circulating pump for heating
+circuit 2
+Auxiliary circulation pump
+
+Circulateur de chauffage circuit principal
+Circulateur de chauffage 2ème circuit de
+chauffage
+Circulateur supplémentaire
+
+M18
+
+Warmwasserladepumpe
+
+Hot water loading pump
+
+M21
+
+Mischer Hauptkreis od. 3. Heizkreis
+
+Mixer for main circuit or heating circuit 3
+
+M22
+
+Mischer 2. Heizkreis
+
+Mixer for heating circuit 2
+
+Pompe de suralimentation d'eau chaude
+sanitaire
+Mélangeur circuit principal ou 3ème
+circuit de chauffage
+Mélangeur 2ème circuit de chauffage
+
+N1
+
+Wärmepumpenmanager
+
+Heat pump manager
+
+Gestionnaire de pompe à chaleur
+
+R1
+
+Außenwandfühler
+
+External wall sensor
+
+Sonde sur mur extérieur
+
+R2
+
+Rücklauffühler
+
+Return flow sensor
+
+Sonde de retour
+
+R3
+R5
+
+Warmwasserfühler
+Temperaturfühler 2. Heizkreis
+
+Hot water sensor
+Temperature sensor for heating circuit 2
+
+Sonde sur circuit d’eau chaude sanitaire
+Sonde de température 2ème circuit de
+chauffage
+
+www.dimplex.de
+
+A-XVII
+
+Anhang · Appendix · Annexes
+
+0
+
+5
+
+5 Konformitätserklärung / Declaration of Conformity /
+Déclaration de conformité
+EG - Konformitätserklärung
+EC Declaration of Conformity
+Déclaration de conformité CE
+Der Unterzeichnete
+The undersigned
+L’entreprise soussignée,
+
+Glen Dimplex Deutschland GmbH
+Geschäftsbereich Dimplex
+Am Goldenen Feld 18
+D - 95326 Kulmbach
+
+bestätigt hiermit, dass das (die)
+nachfolgend bezeichnete(n) Gerät(e)
+den nachfolgenden einschlägigen EGRichtlinien entspricht. Bei jeder
+Änderung des (der) Gerät(e)s verliert
+diese Erklärung ihre Gültigkeit.
+
+hereby certifies that the following
+device(s) complies/comply with the
+applicable EU directives. This
+certification loses its validity if the
+device(s) is/are modified.
+
+Bezeichnung:
+Designation:
+Désignation:
+
+Typ:
+Type(s):
+Type(s):
+
+Wärmepumpen
+Heat pumps
+Pompes à chaleur
+
+certifie par la présente que le(s)
+appareil(s) décrit(s) ci-dessous sont
+conformes aux directives CE
+afférentes. Toute modification effectuée
+sur l’(les) appareil(s) entraîne
+l’annulation de la validité de cette
+déclaration.
+
+Anhang · Appendix · Annexes
+
+LA 11AS
+LA 16AS
+LA 20AS
+LA 24AS
+LA 28AS
+
+EG-Richtlinien
+Niederspannungsrichtlinie 2006/96/EG
+EMV-Richtlinie 2004/108/EG
+Druckgeräterichtlinie 97/23/EG
+
+EC Directives
+Low voltage directive 2006/95/EC
+EMC directive 2004/108/EC
+Pressure equipment directive 97/23/EC
+
+Directives CEE
+Directive Basse Tension 2006/95/CE
+Directive CEM 2004/108/CE
+Directive Équipement Sous Pression
+97/23/CE
+
+Angewandte Normen
+
+Applied standards
+
+Normes appliquées
+
+EN 60335-1:2002+A11+A1+A12+Corr.+A2:2006
+EN 60335-1/A13:2008
+EN 60335-2-40:2003+A11+A12+A1+Corr.+A2:2009
+EN 55014-1:2006
+EN 55014-2:1997+A1:2001
+EN 61000-3-2:2006
+EN 61000-3-3:1995+A1:2001+A2:2005
+EN 378-1:2008, EN 378-2:2008+A1:2009, EN 378-3:2008, EN 378-4:2008
+EN 14511-1:2007, EN 14511-2:2007, EN 14511-3:2007+EN 14511-3:2007/AC:2008, EN 14511-4: 2007
+DIN 8901:2002
+BGR 500 (D), SVTI (CH)
+Conformity assessment procedure
+according to pressure equipment
+directive:
+Module
+A
+
+Procédure d’évaluation de la
+conformité selon la directive
+Équipements Sous Pression:
+Module A
+
+CE-Zeichen angebracht:
+2002
+
+CE mark added:
+2002
+
+Marquage CE:
+2002
+
+Die EG-Konformitätserklärung wurde
+ausgestellt.
+
+EC declaration of conformity issued
+on.
+
+La déclaration de conformité CE a
+été délivrée le.
+
+Kulmbach, 08.12.2010
+
+Klaus Jürgen Nickolaus
+Kaufm. Leiter/Finance Director
+
+Konformitätsbewertungsverfahren
+nach Druckgeräterichtlinie:
+Modul
+
+A
+
+LA 11-28AS.doc
+
+A-XVIII
+
+Edgar Timm
+Technischer Leiter/Technical Director
+
+Anhang · Appendix · Annexes
+
+5
+
+www.dimplex.de
+
+A-XIX
+
+5
+
+Anhang · Appendix · Annexes
+
+A-XX
+
+Anhang · Appendix · Annexes
+
+5
+
+www.dimplex.de
+
+A-XXI
+
+Glen Dimplex Deutschland GmbH
+Geschäftsbereich Dimplex
+Am Goldenen Feld 18
+D-95326 Kulmbach
+
+Irrtümer und Änderungen vorbehalten.
+Subject to alterations and errors.
+Sous réserve d’erreurs et modifications.
++49 (0) 9221 709 565
+www.dimplex.de
+
+

@@ -1,0 +1,498 @@
+{
+ "Statusmeldungen": {
+  "0": {
+   "LM": "Aus",
+   "H": "Aus",
+   "J": ""
+  },
+  "1": {
+   "LM": "Aus",
+   "H": "Wärmepumpe Ein Heizen",
+   "J": ""
+  },
+  "2": {
+   "LM": "Heizen",
+   "H": "Wärmepumpe Ein Heizen",
+   "J": ""
+  },
+  "3": {
+   "LM": "Schwimmbad",
+   "H": "Wärmepumpe Ein Schwimmbad",
+   "J": ""
+  },
+  "4": {
+   "LM": "Warmwasser",
+   "H": "Wärmepumpe Ein Warmwasser",
+   "J": ""
+  },
+  "5": {
+   "LM": "Kühlen",
+   "H": "Wärmepumpe Ein Heizen + 2.Wärmeerzeuger",
+   "J": ""
+  },
+  "6": {
+   "LM": "",
+   "H": "Wärmepumpe Ein Schwimmbad + 2.Wärmeerzeuger",
+   "J": ""
+  },
+  "7": {
+   "LM": "",
+   "H": "Wärmepumpe Ein Warmwasser + 2.Wärmeerzeuger",
+   "J": ""
+  },
+  "8": {
+   "LM": "",
+   "H": "Primärpumpenvorlauf",
+   "J": ""
+  },
+  "9": {
+   "LM": "",
+   "H": "Heizung Spülen",
+   "J": ""
+  },
+  "10": {
+   "LM": "Abtauen",
+   "H": "Sperre (siehe Wert für Sperren J-Software)",
+   "J": ""
+  },
+  "11": {
+   "LM": "Durchflussüberwachung",
+   "H": "Untere Einsatzgrenze",
+   "J": ""
+  },
+  "12": {
+   "LM": "",
+   "H": "Niederdruckgrenze",
+   "J": ""
+  },
+  "13": {
+   "LM": "",
+   "H": "Niederdruckabschaltung",
+   "J": ""
+  },
+  "14": {
+   "LM": "",
+   "H": "Hochdrucksicherung",
+   "J": ""
+  },
+  "15": {
+   "LM": "",
+   "H": "Schaltspielsperre",
+   "J": ""
+  },
+  "16": {
+   "LM": "",
+   "H": "Mindeststandzeit",
+   "J": ""
+  },
+  "17": {
+   "LM": "",
+   "H": "Netzbelastung",
+   "J": ""
+  },
+  "18": {
+   "LM": "",
+   "H": "Durchflussüberwachung",
+   "J": ""
+  },
+  "19": {
+   "LM": "",
+   "H": "2.Wärmeerzeuger",
+   "J": ""
+  },
+  "20": {
+   "LM": "",
+   "H": "Niederdruck Sole",
+   "J": ""
+  },
+  "21": {
+   "LM": "",
+   "H": "Wärmepumpe Ein Abtauen",
+   "J": ""
+  },
+  "22": {
+   "LM": "",
+   "H": "Obere Einsatzgrenze",
+   "J": ""
+  },
+  "23": {
+   "LM": "",
+   "H": "Sperre Extern",
+   "J": ""
+  },
+  "24": {
+   "LM": "Verzögerung Betriebsmodusumschaltung",
+   "H": "Betriebsmodus Kühlung",
+   "J": ""
+  },
+  "25": {
+   "LM": "",
+   "H": "Frostschutz Kälte",
+   "J": ""
+  },
+  "26": {
+   "LM": "",
+   "H": "Vorlaufgrenze",
+   "J": ""
+  },
+  "27": {
+   "LM": "",
+   "H": "Taupunktwächter",
+   "J": ""
+  },
+  "28": {
+   "LM": "",
+   "H": "Taupunkt",
+   "J": ""
+  },
+  "29": {
+   "LM": "",
+   "H": "Kühlen passiv",
+   "J": ""
+  },
+  "30": {
+   "LM": "Sperre (siehe Wert für Sperren L-Software)",
+   "H": "",
+   "J": ""
+  }
+ },
+ "Sperren": {
+  "0": {
+   "LM": "",
+   "J": "",
+   "H": ""
+  },
+  "1": {
+   "LM": "",
+   "J": "Einsatzgrenze HT",
+   "H": "Außentemperatur"
+  },
+  "2": {
+   "LM": "Volumenstrom",
+   "J": "Einsatzgrenze WP",
+   "H": "Bivalent-Alternativ"
+  },
+  "3": {
+   "LM": "",
+   "J": "Regenerativ",
+   "H": "Bivalent-Regenerativ"
+  },
+  "4": {
+   "LM": "",
+   "J": "",
+   "H": "Rücklauf"
+  },
+  "5": {
+   "LM": "Funktionskontrolle",
+   "J": "Warmwasser Nacherwärmung",
+   "H": "Warmwasser"
+  },
+  "6": {
+   "LM": "Einsatzgrenze HT",
+   "J": "Systemkontrolle",
+   "H": "Systemkontrolle"
+  },
+  "7": {
+   "LM": "Systemkontrolle",
+   "J": "EVU-Sperre",
+   "H": "EVU-Sperre"
+  },
+  "8": {
+   "LM": "Verzögerung Umschaltung Kühlen",
+   "J": "",
+   "H": ""
+  },
+  "9": {
+   "LM": "Pumpenvorlauf",
+   "J": "Hochdruck",
+   "H": ""
+  },
+  "10": {
+   "LM": "Mindeststandzeit",
+   "J": "Niederdruck",
+   "H": ""
+  },
+  "11": {
+   "LM": "Netzbelastung",
+   "J": "Durchfluss",
+   "H": ""
+  },
+  "12": {
+   "LM": "Schaltspielsperre",
+   "J": "Sanftanlasser",
+   "H": ""
+  },
+  "13": {
+   "LM": "Warmwasser Nacherwärmung",
+   "J": "",
+   "H": ""
+  },
+  "14": {
+   "LM": "Regenerativ",
+   "J": "",
+   "H": ""
+  },
+  "15": {
+   "LM": "EVU-Sperre",
+   "J": "",
+   "H": ""
+  },
+  "16": {
+   "LM": "Sanftanlasser",
+   "J": "",
+   "H": ""
+  },
+  "17": {
+   "LM": "Durchfluss",
+   "J": "",
+   "H": ""
+  },
+  "18": {
+   "LM": "Einsatzgrenze Wärmepumpe",
+   "J": "",
+   "H": ""
+  },
+  "19": {
+   "LM": "Hochdruck",
+   "J": "",
+   "H": ""
+  },
+  "20": {
+   "LM": "Niederdruck",
+   "J": "",
+   "H": ""
+  },
+  "21": {
+   "LM": "Einsatzgrenze Wärmequelle",
+   "J": "",
+   "H": ""
+  },
+  "23": {
+   "LM": "System Grenze",
+   "J": "",
+   "H": ""
+  },
+  "24": {
+   "LM": "Last Primärkreis",
+   "J": "",
+   "H": ""
+  },
+  "25": {
+   "LM": "Sperre Extern",
+   "J": "",
+   "H": ""
+  },
+  "31": {
+   "LM": "Aufwärmen",
+   "J": "",
+   "H": ""
+  },
+  "33": {
+   "LM": "EvD Initialisierung",
+   "J": "",
+   "H": ""
+  },
+  "34": {
+   "LM": "2.Wärmeerzeuger freigegeben",
+   "J": "",
+   "H": ""
+  },
+  "35": {
+   "LM": "Störung (siehe Wert für Störmeldungen)",
+   "J": "",
+   "H": ""
+  },
+  "36": {
+   "LM": "",
+   "J": "Pumpenvorlauf",
+   "H": ""
+  },
+  "37": {
+   "LM": "",
+   "J": "Mindeststandzeit",
+   "H": ""
+  },
+  "38": {
+   "LM": "",
+   "J": "Netzbelastung",
+   "H": ""
+  },
+  "39": {
+   "LM": "",
+   "J": "Schaltspielsperre",
+   "H": ""
+  },
+  "40": {
+   "LM": "",
+   "J": "Einsatzgrenze Wärmequelle",
+   "H": ""
+  },
+  "41": {
+   "LM": "",
+   "J": "Sperre Extern",
+   "H": ""
+  },
+  "42": {
+   "LM": "",
+   "J": "2.Wärmeerzeuger",
+   "H": ""
+  },
+  "43": {
+   "LM": "",
+   "J": "Störung (siehe Wert für Störmeldungen)",
+   "H": ""
+  }
+ },
+ "Störmeldungen": {
+  "0": {
+   "LM": "kein Fehler",
+   "H": "kein Fehler",
+   "J": ""
+  },
+  "1": {
+   "LM": "Fehler N17.1",
+   "H": "",
+   "J": ""
+  },
+  "2": {
+   "LM": "Fehler N17.2",
+   "H": "",
+   "J": ""
+  },
+  "3": {
+   "LM": "Fehler N17.3",
+   "H": "Last Verdichter",
+   "J": ""
+  },
+  "4": {
+   "LM": "Fehler N17.4",
+   "H": "Codierung",
+   "J": ""
+  },
+  "5": {
+   "LM": "",
+   "H": "Niederdruck",
+   "J": ""
+  },
+  "6": {
+   "LM": "Elektronisches Ex.Ventil",
+   "H": "Frostschutz",
+   "J": ""
+  },
+  "7": {
+   "LM": "",
+   "H": "Aussenfühler Kurzschluss oder Bruch",
+   "J": ""
+  },
+  "8": {
+   "LM": "",
+   "H": "Rücklauffühler Kurzschluss oder Bruch",
+   "J": ""
+  },
+  "9": {
+   "LM": "",
+   "H": "Warmwasserfühler Kurzschluss oder Bruch",
+   "J": ""
+  },
+  "10": {
+   "LM": "WPIO",
+   "H": "Frostschutzfühler Kurzschluss oder Bruch",
+   "J": ""
+  },
+  "11": {
+   "LM": "",
+   "H": "2.Heizkreis Fühler Kurzschluss oder Bruch",
+   "J": ""
+  },
+  "12": {
+   "LM": "Inverter",
+   "H": "Eingefrierschutzfühler Kurzschluss oder Bruch",
+   "J": ""
+  },
+  "13": {
+   "LM": "WQIF",
+   "H": "Niederdruck Sole",
+   "J": ""
+  },
+  "14": {
+   "LM": "",
+   "H": "Motorschutz Primär",
+   "J": ""
+  },
+  "15": {
+   "LM": "Sensorik",
+   "H": "Durchfluss",
+   "J": ""
+  },
+  "16": {
+   "LM": "Niederdruck Sole",
+   "H": "Warmwasser",
+   "J": ""
+  },
+  "17": {
+   "LM": "",
+   "H": "Hochdruck",
+   "J": ""
+  },
+  "19": {
+   "LM": "!Primärkreis",
+   "H": "Heissgasthermostat",
+   "J": ""
+  },
+  "20": {
+   "LM": "!Abtauen",
+   "H": "Einsatzgrenze Kühlung",
+   "J": ""
+  },
+  "21": {
+   "LM": "!Niederdruck Sole",
+   "H": "",
+   "J": ""
+  },
+  "22": {
+   "LM": "!Warmwasser",
+   "H": "",
+   "J": ""
+  },
+  "23": {
+   "LM": "!Last Verdichter",
+   "H": "Temperatur Differenz",
+   "J": ""
+  },
+  "24": {
+   "LM": "!Codierung",
+   "H": "",
+   "J": ""
+  },
+  "25": {
+   "LM": "!Niederdruck",
+   "H": "",
+   "J": ""
+  },
+  "26": {
+   "LM": "!Frostschutz",
+   "H": "",
+   "J": ""
+  },
+  "28": {
+   "LM": "!Hochdruck",
+   "H": "",
+   "J": ""
+  },
+  "29": {
+   "LM": "!Temperatur Differenz",
+   "H": "",
+   "J": ""
+  },
+  "30": {
+   "LM": "!Heisgasthermostat",
+   "H": "",
+   "J": ""
+  },
+  "31": {
+   "LM": "!Durchfluss",
+   "H": "",
+   "J": ""
+  }
+ }
+}

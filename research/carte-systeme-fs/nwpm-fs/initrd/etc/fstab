@@ -1,0 +1,7 @@
+none              /proc                    proc     rw	0 0
+/dev/mtdblock3    /usr/flashdisk           jffs2    rw	0 0
+/dev/mtdblock2    /var/backup              minix    rw,user,noauto 0 0
+/usr/flashdisk/dev/romapps.img  /usr/local cramfs   rw,loop,noauto 0 0
+/usr/flashdisk    /usr/local/root/flash    none     rw,bind,noauto 0 0
+none		  /initrd/tmp		   tmpfs    rw  0 0
+

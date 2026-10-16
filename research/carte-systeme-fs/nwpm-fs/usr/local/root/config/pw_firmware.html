@@ -1,0 +1,95 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+</head>
+
+<body>
+
+<center>
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr> 
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_administrator.html">General</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_network.html">Network</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_pcocom.html">pCO Com</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_snmp.html">SNMP</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_bacnet.html">BACNet</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="scanplugins.cgi">Plugins</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_users.html">Users</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_tlefts.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="seltab">Firmware</td>
+    <td class="imagetab"><img src="/config/img/pw_trights.jpg" width="12" height="20" border="0" alt="margin"></td>
+  </tr>
+</table>
+
+<div id="list-menu">
+
+<div style="padding: 20px; padding-bottom: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">pCOWeb Firmware upgrade</div>
+
+<div style="padding-left: 10px">
+<div style="color: #000000; padding-left: 20px; font-size: 14px">
+To upgrade the whole firmware, pCOWeb needs to upload two files:<br>
+<div style='padding-left: 30px; padding-bottom: 10px'>
+(A): FLASH_APPS_Axxx.BIN</br>
+(B): FLASH_SYS_Byyy.BIN</br>
+</div>
+</div>
+
+<div style="font-size: 16px; font-weight: bold; color: #FF0000; text-align: center">!!BE CAREFUL!!</div>
+<div style="font-size: 14px; font-weight: bold; color: #FF0000; text-align: center">During the firmware upgrade pCOWeb MUST be never powered down,<br>
+otherwise pCOWeb might become not working and you should send back to<br>
+Carel for reprogramming with the factory equipments.</div>
+<br>
+<form style="color: #000000; padding-left: 10px" name="upload_form" method="post" enctype="multipart/form-data" action="/config/upload.cgi" onSubmit="window.open('pre-upload.cgi','PrepareUpload','height=500, width=900,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); document.upload_form.submit();">
+  <input style="width: 200px" type="file" name="image"><br>
+  <input style="width: 100px; margin-left: 20px; margin-top: 10px" type="submit" value="Submit">
+</form>
+
+</div>
+
+<div style="padding: 20px; padding-bottom: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">pCO Application Upgrade</div>
+
+<div style="padding-left: 10px">
+
+<div style="color: #000000; padding-left: 20px">
+To upgrade the pCO application you need:<br>
+<div style='padding-left: 30px; padding-bottom: 20px'>
+1. A pCO with bios version >= 4.10 to automatically switch from Carel protocol to pCOLoad protocol, or an application that has the capability to switch the protocol on serial 1 (BMS) when the pCOWeb sets to 1 a supervised digital variable;</br>
+2. To copy all the application files (.iup,.blb,.bin...) to the card using the FTP protocol into the directory <i>/usr/local/root/flash/http/pCO_Application</i>. N.B. pCOWeb <b>doesn't support GRT files</b>.</br>
+</div>
+Refer to the pCOWeb manual for any further informations.
+</div>
+<br>
+<div style="font-size: 16px; font-weight: bold; color: #FF0000; text-align: center">!!BE CAREFUL!!</div>
+<div style="font-size: 14px; font-weight: bold; color: #FF0000; text-align: center">During the pCO application upgrade pCOWeb will shut down all the unused services.<br>
+Those services will be again available as soon as the upload finishes.<br>
+</div>
+<br>
+<center>
+<input style="width: 300px; margin-left: 20px; margin-top: 10px" type="submit" value="Update pCO Application"  onClick="window.open('pw_param_pcoload.html','pCOAppLoad','height=600, width=900,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes')">
+</center>
+</div>
+</div>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+</body>
+</html>

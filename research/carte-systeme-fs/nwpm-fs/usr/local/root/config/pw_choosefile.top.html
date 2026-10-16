@@ -1,0 +1,44 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>Choose a file to configure</title>
+
+<script type="text/javascript">
+
+function radio_button_checker()
+{
+var radio_choice = '';
+
+// Loop from zero to the one minus the number of radio button selections
+for (counter = 0; counter < form1.choosedfile.length; counter++)
+{
+// If a radio button has been selected it will return true
+// (If not it will return false)
+if (form1.choosedfile[counter].checked)
+radio_choice = form1.choosedfile[counter].value;
+}
+
+return radio_choice;
+}
+
+</script>
+
+
+</head>
+
+<body bgcolor="#ffffff" style="margin: 0px; border: 0px; padding: 0px;">
+<table style="width: 100%; border: 0px; vertical-align: middle;" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr style="background-image: url('/config/img/pw_background_logo.jpg');">
+      <td style="width: 435px; height: 112px; text-align: left;"><img style="width: 435px; height: 112px" alt="Logo pCOWeb" src="/config/img/pw_logo.jpg"></td>
+      <td style="height: 112px;"></td>
+    </tr>
+    <tr style="height: 4px; background-image: url('/config/img/pw_shadow.jpg')">
+     <td colspan="2" rowspan="1"><img style="width: 1px; height: 4px" alt="Shadow" src="/config/img/pw_shadow.jpg" border="0"></td>
+    </tr>
+  </tbody>
+</table>
+
+<br>

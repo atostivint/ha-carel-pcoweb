@@ -1,0 +1,47 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<PCOWEB>
+  <SYSTEM>
+    <HOSTNAME></HOSTNAME>
+    <DATE></DATE>
+    <IP_ADDRESS></IP_ADDRESS>
+    <MAC_ADDRESS></MAC_ADDRESS>
+    <UPTIME></UPTIME>
+    <SYS_VERSION></SYS_VERSION>
+    <APP_VERSION></APP_VERSION>
+    <SEPARATOR_CHAR>.</SEPARATOR_CHAR>
+  </SYSTEM>
+  <PCO>
+    <PCONAME>Template Sample</PCONAME>
+    <PCOID>1</PCOID>
+    <DIGITAL>
+      <VARIABLE>
+        <INDEX>1</INDEX>
+        <VALUE></VALUE>
+      </VARIABLE>
+      <VARIABLE>
+        <INDEX>2</INDEX>
+        <VALUE></VALUE>
+      </VARIABLE>
+    </DIGITAL>
+    <INTEGER>
+      <VARIABLE>
+        <INDEX>1</INDEX>
+        <VALUE></VALUE>
+      </VARIABLE>
+      <VARIABLE>
+        <INDEX>2</INDEX>
+        <VALUE></VALUE>
+      </VARIABLE>
+    </INTEGER>
+    <ANALOG>
+      <VARIABLE>
+        <INDEX>1</INDEX>
+        <VALUE></VALUE>
+      </VARIABLE>
+      <VARIABLE>
+        <INDEX>2</INDEX>
+        <VALUE></VALUE>
+      </VARIABLE>
+    </ANALOG>
+  </PCO>
+</PCOWEB>

@@ -1,0 +1,112 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/cbgtagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="/config/style.css" type="text/css">
+  <title>BACnet Configuration</title>
+</head>
+
+<body>
+
+<center>
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr> 
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_administrator.html">General</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_network.html">Network</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_pcocom.html">pCO Com</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_snmp.html">SNMP</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_tlefts.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="seltab">BACnet</td>
+    <td class="imagetab"><img src="/config/img/pw_trights.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="scanplugins.cgi">Plugins</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_users.html">Users</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_firmware.html">Firmware</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+  </tr>
+</table>
+
+<div id="list-menu">
+<div id="network-menu">
+
+<ul>
+  <li style="padding-top: 10px; padding-left: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Device Properties</li>
+</ul>
+
+<div style="padding-left: 30px; font-size: 14px">
+  <div style="font-weight: bold; display: inline;">BACnet LAN Type: </div><%getdb('cbgcfg','lantype')%><br>
+  <div style="font-weight: bold; display: inline;">BACnetIP UDP: </div><%getdb('cbgcfg','bipudp')%> hexadecimal<br>
+  <div style="font-weight: bold; display: inline;">pCOWeb Device Inst: </div><%getdb('cbgcfg','ourinstance')%><br>
+  <div style="font-weight: bold; display: inline;">Description: </div><%getdb('cbgcfg','ourdescription')%><br>
+  <div style="font-weight: bold; display: inline;">Location: </div><%getdb('cbgcfg','ourlocation')%><br>
+  <div style="font-weight: bold; display: inline;">APDU Timeout: </div><%getdb('cbgcfg','apduto')%> milliseconds<br>
+  <div style="font-weight: bold; display: inline;">APDU Retries: </div><%getdb('cbgcfg','apduretries')%><br>
+  <div style="font-weight: bold; display: inline;">Password for Restart: </div><%getdb('cbgcfg','password')%><br>
+</div>
+
+<ul>
+  <li style="padding-top: 10px; padding-left: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Alarm Parameters</li>
+</ul>
+
+<div style="padding-left: 30px; font-size: 14px">
+  <div style="font-weight: bold; display: inline;">Alarming Enabled: </div><%getdb('cbgcfg','alarmenable')%><br>
+  <div style="font-weight: bold; display: inline;">Broadcast Alarms: </div><%getdb('cbgcfg','alarmbcast')%><br>
+  <div style="font-weight: bold; display: inline;">Alarm Destination Device Inst: </div><%getdb('cbgcfg','alarmdestdevice')%><br>
+  <div style="font-weight: bold; display: inline;">Alarm Process Id: </div><%getdb('cbgcfg','alarmdestprocid')%><br>
+</div>
+
+<ul>
+  <li style="padding-top: 10px; padding-left: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Clock Parameters</li>
+</ul>
+
+<div style="padding-left: 30px; font-size: 14px">
+  <div style="font-weight: bold; display: inline;">Daylight Saving Time: </div><%getdb('cbgcfg','dstflag')%><br>
+  <div style="font-weight: bold; display: inline;">UTC offset: </div><%getdb('cbgcfg','utcoffset')%> minutes<br>
+  <div style="font-weight: bold; display: inline;">Interval to send WhoIs: </div><%getdb('cbgcfg','whoisinterval')%> minutes (0=none)<br>
+</div>
+
+<ul>
+  <li style="padding-top: 10px; padding-left: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">BBMD Parameters</li>
+</ul>
+
+<div style="padding-left: 30px; font-size: 14px">
+  <div style="font-weight: bold; display: inline;">IP Address for BBMD: </div><%getdb('cbgcfg','bbmd')%><br>
+  <div style="font-weight: bold; display: inline;">Foreign Device Time-To-Live: </div><%getdb('cbgcfg','timetolive')%> seconds<br>
+</div>
+
+
+<ul>
+  <li style="padding-top: 10px; padding-left: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">pCO Mapping Parameters</li>
+</ul>
+
+<div style="padding-left: 30px; font-size: 14px">
+  <div style="font-weight: bold; display: inline;">Maximum Mapped pCO Analogs: </div><%getdb('cbgcfg','mappedanalogs')%><br>
+  <div style="font-weight: bold; display: inline;">Maximum Mapped pCO Integers: </div><%getdb('cbgcfg','mappedintegers')%><br>
+  <div style="font-weight: bold; display: inline;">Maximum Mapped pCO Digitals: </div><%getdb('cbgcfg','mappeddigitals')%><br>
+</div>
+
+</div>
+
+<ul><li><a href="pw_bacnet.html">Back to BACnet config page</a></li></ul>
+</div>
+
+</center>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+/dev/mtdblock1 / cramfs ro 0 0
+/dev/initrd /initrd ext2 rw 0 0
+none /proc proc rw 0 0
+/initrd/dev/mtdblock3 /usr/flashdisk jffs2 rw 0 0
+none /initrd/tmp tmpfs rw 0 0
+/usr/flashdisk/dev/romapps.img /usr/local cramfs rw,loop=/dev/loop0 0 0
+/usr/flashdisk /usr/local/root/flash none rw,bind 0 0

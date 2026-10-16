@@ -1,0 +1,553 @@
+DIR            /bin
+?other       /dev -> /initrd/dev
+?other       /etc -> /initrd/etc
+DIR            /flash
+DIR            /home
+DIR            /home/arm
+DIR            /home/arm/glibc
+DIR            /home/arm/glibc/arm-linux-glibc
+DIR            /home/arm/glibc/arm-linux-glibc/etc
+      3966  /home/arm/glibc/arm-linux-glibc/etc/ld.so.cache
+        14  /home/arm/glibc/arm-linux-glibc/etc/ld.so.conf
+DIR            /initrd
+DIR            /initrd/dev
+DIR            /initrd/etc
+       170  /initrd/etc/bash.bashrc
+       373  /initrd/etc/fstab
+        79  /initrd/etc/ftpusers
+       590  /initrd/etc/gettydefs
+       570  /initrd/etc/group
+        26  /initrd/etc/host.conf
+        25  /initrd/etc/hosts
+      1110  /initrd/etc/hosts.access
+       203  /initrd/etc/hosts.allow
+        75  /initrd/etc/hosts.deny
+       357  /initrd/etc/hosts.equiv
+       134  /initrd/etc/hosts.lpd
+       552  /initrd/etc/inetd.conf
+      3527  /initrd/etc/inetd.conf_old
+?other       /initrd/etc/init.d -> rc.d/init.d
+       945  /initrd/etc/inittab
+        60  /initrd/etc/ioctl.save
+        83  /initrd/etc/issue
+?other       /initrd/etc/ld.so.cache -> ../home/arm/glibc/arm-linux-glibc/etc/ld.so.cache
+?other       /initrd/etc/ld.so.conf -> ../home/arm/glibc/arm-linux-glibc/etc/ld.so.conf
+      4458  /initrd/etc/mime.types
+         0  /initrd/etc/motd
+       292  /initrd/etc/mtab
+       202  /initrd/etc/networks
+      1286  /initrd/etc/nsswitch.conf
+       216  /initrd/etc/ntp.conf
+       216  /initrd/etc/ntp.conf-eth0.sv
+       315  /initrd/etc/passwd
+       315  /initrd/etc/passwd.OLD
+       306  /initrd/etc/passwd.dfl
+       943  /initrd/etc/profile
+       595  /initrd/etc/protocols
+DIR            /initrd/etc/rc.d
+DIR            /initrd/etc/rc.d/init.d
+       442  /initrd/etc/rc.d/init.d/cbg
+       533  /initrd/etc/rc.d/init.d/chketh0d
+      1034  /initrd/etc/rc.d/init.d/events
+DIR            /initrd/etc/rc.d/init.d/functions
+      1208  /initrd/etc/rc.d/init.d/functions/functions
+      1121  /initrd/etc/rc.d/init.d/functions/highlight
+       518  /initrd/etc/rc.d/init.d/halt
+       947  /initrd/etc/rc.d/init.d/inetd
+       571  /initrd/etc/rc.d/init.d/logger
+      1197  /initrd/etc/rc.d/init.d/net
+       741  /initrd/etc/rc.d/init.d/pcod
+       463  /initrd/etc/rc.d/init.d/pcoftppushd
+       456  /initrd/etc/rc.d/init.d/pcoledd
+       504  /initrd/etc/rc.d/init.d/pcomaild
+       566  /initrd/etc/rc.d/init.d/pcotrapd
+       565  /initrd/etc/rc.d/init.d/snmpd
+       531  /initrd/etc/rc.d/init.d/switch_reboot
+       467  /initrd/etc/rc.d/init.d/syslog
+      4403  /initrd/etc/rc.d/init.d/thttpd
+     19047  /initrd/etc/rc.d/init.d/usercfg
+       770  /initrd/etc/rc.d/init.d/userscript
+       469  /initrd/etc/rc.d/init.d/watchdogd
+       485  /initrd/etc/rc.d/init.d/webud
+      4685  /initrd/etc/rc.d/rc
+       490  /initrd/etc/rc.d/rc.local
+     12688  /initrd/etc/rc.d/rc.sysinit
+DIR            /initrd/etc/rc.d/rc0.d
+?other       /initrd/etc/rc.d/rc0.d/S01halt -> ../init.d/halt
+DIR            /initrd/etc/rc.d/rc2.d
+?other       /initrd/etc/rc.d/rc2.d/K10userscript -> ../init.d/userscript
+?other       /initrd/etc/rc.d/rc2.d/K20chketh0d -> ../init.d/chketh0d
+?other       /initrd/etc/rc.d/rc2.d/K20logger -> ../init.d/logger
+?other       /initrd/etc/rc.d/rc2.d/K20pcoftppushd -> ../init.d/pcoftppushd
+?other       /initrd/etc/rc.d/rc2.d/K20pcomaild -> ../init.d/pcomaild
+?other       /initrd/etc/rc.d/rc2.d/K22cgb -> ../init.d/cbg
+?other       /initrd/etc/rc.d/rc2.d/K23switch_reboot -> ../init.d/switch_reboot
+?other       /initrd/etc/rc.d/rc2.d/K25pcotrapd -> ../init.d/pcotrapd
+?other       /initrd/etc/rc.d/rc2.d/K35pcoledd -> ../init.d/pcoledd
+?other       /initrd/etc/rc.d/rc2.d/K37snmpd -> ../init.d/snmpd
+?other       /initrd/etc/rc.d/rc2.d/K40thttpd -> ../init.d/thttpd
+?other       /initrd/etc/rc.d/rc2.d/K45webud -> ../init.d/webud
+?other       /initrd/etc/rc.d/rc2.d/K60pcod -> ../init.d/pcod
+?other       /initrd/etc/rc.d/rc2.d/K70inetd -> ../init.d/inetd
+?other       /initrd/etc/rc.d/rc2.d/K80net -> ../init.d/net
+?other       /initrd/etc/rc.d/rc2.d/K99syslog -> ../init.d/syslog
+?other       /initrd/etc/rc.d/rc2.d/S70usercfg -> ../init.d/usercfg
+?other       /initrd/etc/rc.d/rc2.d/S80net -> ../init.d/net
+?other       /initrd/etc/rc.d/rc2.d/S88syslog -> ../init.d/syslog
+?other       /initrd/etc/rc.d/rc2.d/S90inetd -> ../init.d/inetd
+?other       /initrd/etc/rc.d/rc2.d/S90pcoledd -> ../init.d/pcoledd
+?other       /initrd/etc/rc.d/rc2.d/S90webud -> ../init.d/webud
+?other       /initrd/etc/rc.d/rc2.d/S91pcod -> ../init.d/pcod
+?other       /initrd/etc/rc.d/rc2.d/S92snmpd -> ../init.d/snmpd
+?other       /initrd/etc/rc.d/rc2.d/S93thttpd -> ../init.d/thttpd
+?other       /initrd/etc/rc.d/rc2.d/S96events -> ../init.d/events
+?other       /initrd/etc/rc.d/rc2.d/S96switch_reboot -> ../init.d/switch_reboot
+?other       /initrd/etc/rc.d/rc2.d/S97cbg -> ../init.d/cbg
+?other       /initrd/etc/rc.d/rc2.d/S98chketh0d -> ../init.d/chketh0d
+?other       /initrd/etc/rc.d/rc2.d/S98logger -> ../init.d/logger
+?other       /initrd/etc/rc.d/rc2.d/S99local -> ../rc.local
+?other       /initrd/etc/rc.d/rc2.d/S99userscript -> ../init.d/userscript
+DIR            /initrd/etc/rc.d/rc3.d
+?other       /initrd/etc/rc.d/rc3.d/K10emergency -> /etc/rc.d/rc3.d/S10emergency
+     10280  /initrd/etc/rc.d/rc3.d/S10emergency
+DIR            /initrd/etc/rc.d/rc4.d
+?other       /initrd/etc/rc.d/rc4.d/K80watchdogd -> ../init.d/watchdogd
+?other       /initrd/etc/rc.d/rc4.d/S80watchdogd -> ../init.d/watchdogd
+DIR            /initrd/etc/rc.d/rc6.d
+?other       /initrd/etc/rc.d/rc6.d/S01reboot -> ../init.d/halt
+        64  /initrd/etc/resolv.conf
+        13  /initrd/etc/resolv.conf-eth0.sv
+       743  /initrd/etc/rpc
+      5580  /initrd/etc/services
+        18  /initrd/etc/shells
+DIR            /initrd/etc/sysconfig
+       120  /initrd/etc/sysconfig/network
+       503  /initrd/etc/syslog.conf
+         0  /initrd/etc/wtmplock
+DIR            /initrd/root
+?other       /initrd/root/dev -> /dev
+DIR            /initrd/tmp
+         0  /initrd/tmp/.enable_bacnet
+         0  /initrd/tmp/.enable_ftp
+         0  /initrd/tmp/.enable_ftppush
+         0  /initrd/tmp/.enable_logger
+         0  /initrd/tmp/.enable_plugins
+         0  /initrd/tmp/.enable_snmp
+         0  /initrd/tmp/.enable_telnet
+         0  /initrd/tmp/boot.log
+      5564  /initrd/tmp/bootmsg
+     58568  /initrd/tmp/messages
+DIR            /initrd/tmp/pCO_Application
+         0  /initrd/tmp/secure
+        23  /initrd/tmp/snmpd.log
+         0  /initrd/tmp/snmptraps.log
+DIR            /initrd/var
+DIR            /initrd/var/backup
+DIR            /initrd/var/config
+      4675  /initrd/var/config/snmpd.conf
+DIR            /initrd/var/empty
+DIR            /initrd/var/lib
+DIR            /initrd/var/lib/dhcpc
+       136  /initrd/var/lib/dhcpc/dhcpcd-eth0.cache
+       404  /initrd/var/lib/dhcpc/dhcpcd-eth0.info
+       404  /initrd/var/lib/dhcpc/dhcpcd-eth0.info.old
+?other       /initrd/var/lib/pcmcia -> /tmp
+?other       /initrd/var/lock -> /tmp
+?other       /initrd/var/log -> /tmp
+?other       /initrd/var/net-snmp -> /usr/local/root/flash/etc/sysconfig
+DIR            /initrd/var/run
+         2  /initrd/var/run/.swchecked
+         4  /initrd/var/run/dhcpcd-eth0.pid
+         4  /initrd/var/run/httpservices.pid
+     24470  /initrd/var/run/httpservices.rc
+         4  /initrd/var/run/klogd.pid
+         3  /initrd/var/run/pcoledd.pid
+        16  /initrd/var/run/runlevel.dir
+         4  /initrd/var/run/syslogd.pid
+      1536  /initrd/var/run/utmp
+?other       /initrd/var/spool -> /tmp
+?other       /initrd/var/tmp -> /tmp
+DIR            /initrd/var_old
+DIR            /lib
+DIR            /mnt
+DIR            /mnt/ram
+DIR            /mnt/rom
+DIR            /proc
+DIR            /rom
+?other       /root -> /initrd/root
+DIR            /run
+DIR            /sbin
+?other       /tmp -> /initrd/tmp
+DIR            /usr
+DIR            /usr/bin
+         7  /usr/block0_release
+DIR            /usr/flashdisk
+DIR            /usr/flashdisk/bin_users
+DIR            /usr/flashdisk/cache
+DIR            /usr/flashdisk/dev
+DIR            /usr/flashdisk/etc
+DIR            /usr/flashdisk/etc/rc_users
+DIR            /usr/flashdisk/etc/sysconfig
+    159232  /usr/flashdisk/etc/sysconfig/cbg.dat
+       384  /usr/flashdisk/etc/sysconfig/cbgcfg
+      4096  /usr/flashdisk/etc/sysconfig/cbgnc.dat
+       105  /usr/flashdisk/etc/sysconfig/clockcfg
+        35  /usr/flashdisk/etc/sysconfig/commcfg
+DIR            /usr/flashdisk/etc/sysconfig/conf_users
+        90  /usr/flashdisk/etc/sysconfig/ftppush.conf
+        64  /usr/flashdisk/etc/sysconfig/ifcfg
+       300  /usr/flashdisk/etc/sysconfig/logcfg
+       156  /usr/flashdisk/etc/sysconfig/notifycfg
+        68  /usr/flashdisk/etc/sysconfig/pcoload.conf
+       257  /usr/flashdisk/etc/sysconfig/snmp
+       308  /usr/flashdisk/etc/sysconfig/snmpd.conf
+         0  /usr/flashdisk/etc/sysconfig/snmptrap
+        23  /usr/flashdisk/etc/sysconfig/ssmtp.conf
+        57  /usr/flashdisk/etc/sysconfig/userspwd
+DIR            /usr/flashdisk/http
+DIR            /usr/flashdisk/http/admin
+        20  /usr/flashdisk/http/admin/.htpasswd
+       404  /usr/flashdisk/http/admin/index.html
+      3493  /usr/flashdisk/http/index.html
+DIR            /usr/flashdisk/http/index_img
+       657  /usr/flashdisk/http/index_img/pw_background_logo.jpg
+     10988  /usr/flashdisk/http/index_img/pw_logo.jpg
+      3949  /usr/flashdisk/http/index_img/pw_logo_carel.jpg
+       298  /usr/flashdisk/http/index_img/pw_shadow.jpg
+        70  /usr/flashdisk/http/index_img/pw_square.gif
+DIR            /usr/flashdisk/http/log
+?other       /usr/flashdisk/http/pCO_Application -> /initrd/tmp/pCO_Application/
+DIR            /usr/flashdisk/http/plugins
+      1029  /usr/flashdisk/http/template.xml
+DIR            /usr/flashdisk/usr-cgi
+DIR            /usr/lib
+DIR            /usr/local
+DIR            /usr/local/bin
+     52328  /usr/local/bin/busybox
+    203672  /usr/local/bin/cbg
+?other       /usr/local/bin/ftpput -> busybox
+     93776  /usr/local/bin/logger
+     51520  /usr/local/bin/pcod
+     31372  /usr/local/bin/pcoftppushd
+     17612  /usr/local/bin/pcoget
+     13244  /usr/local/bin/pcoledd
+     11908  /usr/local/bin/pcoload
+     40348  /usr/local/bin/pcomaild
+?other       /usr/local/bin/pcoset -> pcoget
+     30640  /usr/local/bin/pcotrapd
+?other       /usr/local/bin/sed -> busybox
+?other       /usr/local/bin/spcoledd -> pcoledd
+     33988  /usr/local/bin/ssmtp
+     11776  /usr/local/bin/switch_reboot
+     11408  /usr/local/bin/testapp
+     10980  /usr/local/bin/watchdogd
+     14708  /usr/local/bin/webud
+DIR            /usr/local/etc
+DIR            /usr/local/etc/rc.d
+DIR            /usr/local/etc/rc.d/init.d
+       442  /usr/local/etc/rc.d/init.d/cbg
+       533  /usr/local/etc/rc.d/init.d/chketh0d
+      1034  /usr/local/etc/rc.d/init.d/events
+DIR            /usr/local/etc/rc.d/init.d/functions
+      1208  /usr/local/etc/rc.d/init.d/functions/functions
+      1121  /usr/local/etc/rc.d/init.d/functions/highlight
+       518  /usr/local/etc/rc.d/init.d/halt
+       947  /usr/local/etc/rc.d/init.d/inetd
+       571  /usr/local/etc/rc.d/init.d/logger
+      1197  /usr/local/etc/rc.d/init.d/net
+       741  /usr/local/etc/rc.d/init.d/pcod
+       463  /usr/local/etc/rc.d/init.d/pcoftppushd
+       456  /usr/local/etc/rc.d/init.d/pcoledd
+       504  /usr/local/etc/rc.d/init.d/pcomaild
+       566  /usr/local/etc/rc.d/init.d/pcotrapd
+       565  /usr/local/etc/rc.d/init.d/snmpd
+       531  /usr/local/etc/rc.d/init.d/switch_reboot
+       467  /usr/local/etc/rc.d/init.d/syslog
+      4403  /usr/local/etc/rc.d/init.d/thttpd
+     19047  /usr/local/etc/rc.d/init.d/usercfg
+       770  /usr/local/etc/rc.d/init.d/userscript
+       469  /usr/local/etc/rc.d/init.d/watchdogd
+       485  /usr/local/etc/rc.d/init.d/webud
+       490  /usr/local/etc/rc.d/rc.local
+DIR            /usr/local/etc/rc.d/rc2.d
+?other       /usr/local/etc/rc.d/rc2.d/K10userscript -> ../init.d/userscript
+?other       /usr/local/etc/rc.d/rc2.d/K20chketh0d -> ../init.d/chketh0d
+?other       /usr/local/etc/rc.d/rc2.d/K20logger -> ../init.d/logger
+?other       /usr/local/etc/rc.d/rc2.d/K20pcoftppushd -> ../init.d/pcoftppushd
+?other       /usr/local/etc/rc.d/rc2.d/K20pcomaild -> ../init.d/pcomaild
+?other       /usr/local/etc/rc.d/rc2.d/K22cgb -> ../init.d/cbg
+?other       /usr/local/etc/rc.d/rc2.d/K23switch_reboot -> ../init.d/switch_reboot
+?other       /usr/local/etc/rc.d/rc2.d/K25pcotrapd -> ../init.d/pcotrapd
+?other       /usr/local/etc/rc.d/rc2.d/K35pcoledd -> ../init.d/pcoledd
+?other       /usr/local/etc/rc.d/rc2.d/K37snmpd -> ../init.d/snmpd
+?other       /usr/local/etc/rc.d/rc2.d/K40thttpd -> ../init.d/thttpd
+?other       /usr/local/etc/rc.d/rc2.d/K45webud -> ../init.d/webud
+?other       /usr/local/etc/rc.d/rc2.d/K60pcod -> ../init.d/pcod
+?other       /usr/local/etc/rc.d/rc2.d/K70inetd -> ../init.d/inetd
+?other       /usr/local/etc/rc.d/rc2.d/K80net -> ../init.d/net
+?other       /usr/local/etc/rc.d/rc2.d/K99syslog -> ../init.d/syslog
+?other       /usr/local/etc/rc.d/rc2.d/S70usercfg -> ../init.d/usercfg
+?other       /usr/local/etc/rc.d/rc2.d/S80net -> ../init.d/net
+?other       /usr/local/etc/rc.d/rc2.d/S88syslog -> ../init.d/syslog
+?other       /usr/local/etc/rc.d/rc2.d/S90inetd -> ../init.d/inetd
+?other       /usr/local/etc/rc.d/rc2.d/S90pcoledd -> ../init.d/pcoledd
+?other       /usr/local/etc/rc.d/rc2.d/S90webud -> ../init.d/webud
+?other       /usr/local/etc/rc.d/rc2.d/S91pcod -> ../init.d/pcod
+?other       /usr/local/etc/rc.d/rc2.d/S92snmpd -> ../init.d/snmpd
+?other       /usr/local/etc/rc.d/rc2.d/S93thttpd -> ../init.d/thttpd
+?other       /usr/local/etc/rc.d/rc2.d/S96events -> ../init.d/events
+?other       /usr/local/etc/rc.d/rc2.d/S96switch_reboot -> ../init.d/switch_reboot
+?other       /usr/local/etc/rc.d/rc2.d/S97cbg -> ../init.d/cbg
+?other       /usr/local/etc/rc.d/rc2.d/S98chketh0d -> ../init.d/chketh0d
+?other       /usr/local/etc/rc.d/rc2.d/S98logger -> ../init.d/logger
+?other       /usr/local/etc/rc.d/rc2.d/S99local -> ../rc.local
+?other       /usr/local/etc/rc.d/rc2.d/S99userscript -> ../init.d/userscript
+DIR            /usr/local/etc/rc.d/rc3.d
+?other       /usr/local/etc/rc.d/rc3.d/K10emergency -> /etc/rc.d/rc3.d/S10emergency
+     10280  /usr/local/etc/rc.d/rc3.d/S10emergency
+DIR            /usr/local/etc/rc.d/rc4.d
+?other       /usr/local/etc/rc.d/rc4.d/K80watchdogd -> ../init.d/watchdogd
+?other       /usr/local/etc/rc.d/rc4.d/S80watchdogd -> ../init.d/watchdogd
+DIR            /usr/local/lib
+?other       /usr/local/lib/libpcoload.so -> libpcoload.so.1
+?other       /usr/local/lib/libpcoload.so.1 -> libpcoload.so.1.3
+    183992  /usr/local/lib/libpcoload.so.1.3
+DIR            /usr/local/net-snmp-arm
+DIR            /usr/local/net-snmp-arm/lib
+     28892  /usr/local/net-snmp-arm/lib/carelPcoEth.so
+       734  /usr/local/net-snmp-arm/lib/libnetsnmp.la
+?other       /usr/local/net-snmp-arm/lib/libnetsnmp.so -> libnetsnmp.so.5.0.9
+?other       /usr/local/net-snmp-arm/lib/libnetsnmp.so.5 -> libnetsnmp.so.5.0.9
+    456928  /usr/local/net-snmp-arm/lib/libnetsnmp.so.5.0.9
+       769  /usr/local/net-snmp-arm/lib/libnetsnmpagent.la
+?other       /usr/local/net-snmp-arm/lib/libnetsnmpagent.so -> libnetsnmpagent.so.5.0.9
+?other       /usr/local/net-snmp-arm/lib/libnetsnmpagent.so.5 -> libnetsnmpagent.so.5.0.9
+     94712  /usr/local/net-snmp-arm/lib/libnetsnmpagent.so.5.0.9
+       783  /usr/local/net-snmp-arm/lib/libnetsnmphelpers.la
+?other       /usr/local/net-snmp-arm/lib/libnetsnmphelpers.so -> libnetsnmphelpers.so.5.0.9
+?other       /usr/local/net-snmp-arm/lib/libnetsnmphelpers.so.5 -> libnetsnmphelpers.so.5.0.9
+     72964  /usr/local/net-snmp-arm/lib/libnetsnmphelpers.so.5.0.9
+       762  /usr/local/net-snmp-arm/lib/libnetsnmpmibs.la
+?other       /usr/local/net-snmp-arm/lib/libnetsnmpmibs.so -> libnetsnmpmibs.so.5.0.9
+?other       /usr/local/net-snmp-arm/lib/libnetsnmpmibs.so.5 -> libnetsnmpmibs.so.5.0.9
+    185624  /usr/local/net-snmp-arm/lib/libnetsnmpmibs.so.5.0.9
+DIR            /usr/local/net-snmp-arm/sbin
+     26016  /usr/local/net-snmp-arm/sbin/snmpd
+DIR            /usr/local/net-snmp-arm/share
+DIR            /usr/local/net-snmp-arm/share/snmp
+DIR            /usr/local/net-snmp-arm/share/snmp/mibs
+       328  /usr/local/net-snmp-arm/share/snmp/mibs/.index
+      7265  /usr/local/net-snmp-arm/share/snmp/mibs/CAREL-PCOETH-MIB.txt
+      8263  /usr/local/net-snmp-arm/share/snmp/mibs/SNMPv2-CONF.txt
+     29305  /usr/local/net-snmp-arm/share/snmp/mibs/SNMPv2-MIB.txt
+      8924  /usr/local/net-snmp-arm/share/snmp/mibs/SNMPv2-SMI.txt
+     38034  /usr/local/net-snmp-arm/share/snmp/mibs/SNMPv2-TC.txt
+      5775  /usr/local/net-snmp-arm/share/snmp/mibs/SNMPv2-TM.txt
+      2163  /usr/local/net-snmp-arm/share/snmp/mibs/UCD-DEMO-MIB.txt
+      3198  /usr/local/net-snmp-arm/share/snmp/mibs/UCD-DISKIO-MIB.txt
+      3010  /usr/local/net-snmp-arm/share/snmp/mibs/UCD-DLMOD-MIB.txt
+      8118  /usr/local/net-snmp-arm/share/snmp/mibs/UCD-IPFWACC-MIB.txt
+     34561  /usr/local/net-snmp-arm/share/snmp/mibs/UCD-SNMP-MIB.txt
+        10  /usr/local/net-snmp-arm/share/snmp/snmp.conf
+?other       /usr/local/net-snmp-arm/share/snmp/snmpd.conf -> /var/config/snmpd.conf
+      3224  /usr/local/net-snmp-arm/share/snmp/snmpd.conf.in
+      1274  /usr/local/net-snmp-arm/share/snmp/snmpd.confv1.in
+DIR            /usr/local/root
+?other       /usr/local/root/admin -> flash/http/admin/
+         7  /usr/local/root/apps_release
+     22088  /usr/local/root/cbgtagfilt
+DIR            /usr/local/root/config
+?other       /usr/local/root/config/.htpasswd -> /usr/local/root/flash/http/admin/.htpasswd
+       626  /usr/local/root/config/adjustattrib.cgi
+       801  /usr/local/root/config/adminpage.html
+      2275  /usr/local/root/config/alarm_msg.html
+       109  /usr/local/root/config/backup.cgi
+        58  /usr/local/root/config/badarg.err.html
+        64  /usr/local/root/config/baduser.err.html
+       281  /usr/local/root/config/carel.bottom.html
+      1050  /usr/local/root/config/carel.inc.html
+      3285  /usr/local/root/config/changepassword.cgi
+      2123  /usr/local/root/config/checklog.cgi
+       968  /usr/local/root/config/chgpwd.inc.html
+      2298  /usr/local/root/config/clearflashdisk.cgi
+      1510  /usr/local/root/config/dlflash.cgi
+      1661  /usr/local/root/config/flash.cgi
+      2404  /usr/local/root/config/flashfmt.cgi
+     35914  /usr/local/root/config/hostcfg.html
+DIR            /usr/local/root/config/img
+      3015  /usr/local/root/config/img/btl.jpg
+       158  /usr/local/root/config/img/digits.bmp
+       980  /usr/local/root/config/img/green.gif
+       657  /usr/local/root/config/img/pw_background_logo.jpg
+     10988  /usr/local/root/config/img/pw_logo.jpg
+      3949  /usr/local/root/config/img/pw_logo_carel.jpg
+      5763  /usr/local/root/config/img/pw_pcoweb_small.jpg
+      1643  /usr/local/root/config/img/pw_progbar.gif
+       298  /usr/local/root/config/img/pw_shadow.jpg
+        70  /usr/local/root/config/img/pw_square.gif
+       327  /usr/local/root/config/img/pw_tgtabbk.jpg
+       449  /usr/local/root/config/img/pw_tinter.jpg
+       453  /usr/local/root/config/img/pw_tleftg.jpg
+       373  /usr/local/root/config/img/pw_tlefts.jpg
+       412  /usr/local/root/config/img/pw_trightg.jpg
+       396  /usr/local/root/config/img/pw_trights.jpg
+       974  /usr/local/root/config/img/red.gif
+       965  /usr/local/root/config/img/undefined.gif
+      2404  /usr/local/root/config/img/valid-html401.png
+       974  /usr/local/root/config/img/yellow.gif
+       281  /usr/local/root/config/index.html
+      2331  /usr/local/root/config/install-plugin.sh
+      1973  /usr/local/root/config/kill.cgi
+      1673  /usr/local/root/config/latest_csv.cgi
+       966  /usr/local/root/config/leftbar.css
+     51448  /usr/local/root/config/log_snmp.txt
+      3655  /usr/local/root/config/loglist.cgi
+     24528  /usr/local/root/config/notifycfg.cgi
+       854  /usr/local/root/config/pcoload.cgi
+      1258  /usr/local/root/config/pcoload.top.html
+       724  /usr/local/root/config/pcoload_view.cgi
+       708  /usr/local/root/config/pre-upload.cgi
+       521  /usr/local/root/config/printenv.cgi
+      5395  /usr/local/root/config/pw_administrator.html
+      9192  /usr/local/root/config/pw_bacnet.html
+      6558  /usr/local/root/config/pw_bresult.html
+      3178  /usr/local/root/config/pw_changeusers.html
+      2045  /usr/local/root/config/pw_choose_html_smtp.cgi
+      1984  /usr/local/root/config/pw_choose_xml_ftpp.cgi
+      1956  /usr/local/root/config/pw_choose_xml_smtp.cgi
+       208  /usr/local/root/config/pw_choosefile.bottom.html
+      1435  /usr/local/root/config/pw_choosefile.top.html
+     55465  /usr/local/root/config/pw_clockcfg.html
+      1641  /usr/local/root/config/pw_contact.html
+      5207  /usr/local/root/config/pw_demo.cgi
+      6668  /usr/local/root/config/pw_demo.html
+      2885  /usr/local/root/config/pw_events.html
+      5897  /usr/local/root/config/pw_firmware.html
+      1266  /usr/local/root/config/pw_header.html
+      2356  /usr/local/root/config/pw_http_options.html
+      3252  /usr/local/root/config/pw_ifconfig-done.html
+      1132  /usr/local/root/config/pw_lastgraph.html
+      1910  /usr/local/root/config/pw_left_bar.html
+     25263  /usr/local/root/config/pw_logcfg.html
+      5582  /usr/local/root/config/pw_logemail.html
+     32323  /usr/local/root/config/pw_main.html
+      8052  /usr/local/root/config/pw_network.html
+     58704  /usr/local/root/config/pw_notifymap_analog.html
+     58794  /usr/local/root/config/pw_notifymap_digital.html
+     58654  /usr/local/root/config/pw_notifymap_integer.html
+      5682  /usr/local/root/config/pw_notifymap_scheduled.html
+      3919  /usr/local/root/config/pw_param_pcoload.html
+      5893  /usr/local/root/config/pw_pcocom.html
+      7702  /usr/local/root/config/pw_pcocomm.html
+      1525  /usr/local/root/config/pw_ping.html
+      3109  /usr/local/root/config/pw_plugins.html
+      2856  /usr/local/root/config/pw_plugins.inc.html
+      1220  /usr/local/root/config/pw_rescue.html
+       776  /usr/local/root/config/pw_result_wh_r.html
+     12902  /usr/local/root/config/pw_snmp.html
+      2104  /usr/local/root/config/pw_test.html
+      3570  /usr/local/root/config/pw_users.html
+      3171  /usr/local/root/config/pw_view_network.cgi
+       924  /usr/local/root/config/restart.cgi
+      1267  /usr/local/root/config/result.html
+       598  /usr/local/root/config/result_wh.html
+      2406  /usr/local/root/config/scaninstallplugins.cgi
+      1506  /usr/local/root/config/scanplugins.cgi
+      7011  /usr/local/root/config/schedulercfg.cgi
+       294  /usr/local/root/config/setpasswd.cgi
+       188  /usr/local/root/config/showinfo.cgi
+      9029  /usr/local/root/config/snmptrap.cgi
+      7806  /usr/local/root/config/snmptrapmap.cgi
+      2430  /usr/local/root/config/snmpv3cmd.cgi
+      2805  /usr/local/root/config/softupdate.cgi
+      7721  /usr/local/root/config/style.css
+      3014  /usr/local/root/config/tip_centerwindow.js
+      2424  /usr/local/root/config/tip_followscroll.js
+     10755  /usr/local/root/config/trapcfg.cgi
+      2374  /usr/local/root/config/updatecsv.cgi
+       228  /usr/local/root/config/upload.bot.inc.html
+     17300  /usr/local/root/config/upload.cgi
+       897  /usr/local/root/config/upload.proc.inc.html
+       433  /usr/local/root/config/upload.top.inc.html
+     32232  /usr/local/root/config/wz_tooltip.js
+    131892  /usr/local/root/config.tar.gz
+DIR            /usr/local/root/defadmin
+        20  /usr/local/root/defadmin/.htpasswd
+       404  /usr/local/root/defadmin/index.html
+      3493  /usr/local/root/defindex.html
+DIR            /usr/local/root/defindex_img
+       657  /usr/local/root/defindex_img/pw_background_logo.jpg
+     10988  /usr/local/root/defindex_img/pw_logo.jpg
+      3949  /usr/local/root/defindex_img/pw_logo_carel.jpg
+       298  /usr/local/root/defindex_img/pw_shadow.jpg
+        70  /usr/local/root/defindex_img/pw_square.gif
+      1029  /usr/local/root/deftemplate.xml
+DIR            /usr/local/root/flash
+DIR            /usr/local/root/flash/bin_users
+DIR            /usr/local/root/flash/cache
+DIR            /usr/local/root/flash/dev
+DIR            /usr/local/root/flash/etc
+DIR            /usr/local/root/flash/etc/rc_users
+DIR            /usr/local/root/flash/etc/sysconfig
+    159232  /usr/local/root/flash/etc/sysconfig/cbg.dat
+       384  /usr/local/root/flash/etc/sysconfig/cbgcfg
+      4096  /usr/local/root/flash/etc/sysconfig/cbgnc.dat
+       105  /usr/local/root/flash/etc/sysconfig/clockcfg
+        35  /usr/local/root/flash/etc/sysconfig/commcfg
+DIR            /usr/local/root/flash/etc/sysconfig/conf_users
+        90  /usr/local/root/flash/etc/sysconfig/ftppush.conf
+        64  /usr/local/root/flash/etc/sysconfig/ifcfg
+       300  /usr/local/root/flash/etc/sysconfig/logcfg
+       156  /usr/local/root/flash/etc/sysconfig/notifycfg
+        68  /usr/local/root/flash/etc/sysconfig/pcoload.conf
+       257  /usr/local/root/flash/etc/sysconfig/snmp
+       308  /usr/local/root/flash/etc/sysconfig/snmpd.conf
+         0  /usr/local/root/flash/etc/sysconfig/snmptrap
+        23  /usr/local/root/flash/etc/sysconfig/ssmtp.conf
+        57  /usr/local/root/flash/etc/sysconfig/userspwd
+DIR            /usr/local/root/flash/http
+DIR            /usr/local/root/flash/http/admin
+        20  /usr/local/root/flash/http/admin/.htpasswd
+       404  /usr/local/root/flash/http/admin/index.html
+      3493  /usr/local/root/flash/http/index.html
+DIR            /usr/local/root/flash/http/index_img
+       657  /usr/local/root/flash/http/index_img/pw_background_logo.jpg
+     10988  /usr/local/root/flash/http/index_img/pw_logo.jpg
+      3949  /usr/local/root/flash/http/index_img/pw_logo_carel.jpg
+       298  /usr/local/root/flash/http/index_img/pw_shadow.jpg
+        70  /usr/local/root/flash/http/index_img/pw_square.gif
+DIR            /usr/local/root/flash/http/log
+?other       /usr/local/root/flash/http/pCO_Application -> /initrd/tmp/pCO_Application/
+DIR            /usr/local/root/flash/http/plugins
+      1029  /usr/local/root/flash/http/template.xml
+DIR            /usr/local/root/flash/usr-cgi
+?other       /usr/local/root/http -> flash/http
+       364  /usr/local/root/index.html
+     26312  /usr/local/root/pcotagfilt
+?other       /usr/local/root/usr-cgi -> flash/usr-cgi/
+DIR            /usr/local/sbin
+       635  /usr/local/sbin/chketh0.sh
+     15500  /usr/local/sbin/flashdisk
+     14584  /usr/local/sbin/genimage
+       749  /usr/local/sbin/htpasswdd.rc
+     24470  /usr/local/sbin/httpservices.rc
+       814  /usr/local/sbin/reboot.sh
+     16168  /usr/local/sbin/str2image
+       481  /usr/local/sbin/switch_reboot.rc
+     73724  /usr/local/sbin/thttpd
+       973  /usr/local/sbin/trap.rc
+      1488  /usr/local/sbin/uploadprep.sh
+?other       /usr/net-snmp-arm -> local/net-snmp-arm
+DIR            /usr/rescue
+DIR            /usr/rescue/cgi-bin
+      3978  /usr/rescue/cgi-bin/cgiservices
+      9272  /usr/rescue/cgi-bin/doformat.cgi
+      1117  /usr/rescue/cgi-bin/rescue.cgi
+     17300  /usr/rescue/cgi-bin/upload.cgi
+     17925  /usr/rescue/defindex.html
+DIR            /usr/rescue/http
+?other       /usr/rescue/http/index.html -> ../index.html
+       739  /usr/rescue/index.html
+DIR            /usr/sbin
+DIR            /usr/share
+?other       /var -> /initrd/var

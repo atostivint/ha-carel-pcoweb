@@ -1,0 +1,41 @@
+#!/bin/bash
+
+PATH=$PATH:/usr/net-snmp-arm/bin:/usr/net-snmp-arm/sbin
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+	showMsg "Starting pcod..."
+	touch /var/log/snmptraps.log
+	chown carel:carel /var/log/snmptraps.log
+
+	if [ "$UID" = "0" ]; then
+		chmod 0660 /dev/ttyAM0
+		chown root:tty /dev/ttyAM0
+	fi
+	chown .carel /usr/local/bin/pcod
+	chmod g+s /usr/local/bin/pcod
+#	(su carel -c pcod) > /dev/null
+	pcod > /dev/null
+	showStatus "$?"
+	;;
+    stop)
+	showMsg "Stopping pcod..."
+	id=$(pidof pcod)
+	kill $id
+	showStatus "kill$id"
+        ;;
+    restart)
+	$0 stop
+	$0 start
+	;;
+    status)
+	echo "pcod:    " $(pidof pcod)
+	;;
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

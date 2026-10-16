@@ -1,0 +1,33 @@
+#!/bin/bash
+
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/net-snmp-arm/lib
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+if [ ! -f /tmp/.enable_logger ]; then exit 1; fi
+
+case "$1" in
+    start)
+	showMsg "Starting logger..."
+	(logger & ) >/dev/null 2>&1
+	#logger & 
+	showStatus "$?"
+	;;
+    stop)
+	showMsg "Stopping logger..."
+	id=$(pidof logger)
+	kill $id
+	showStatus "kill$id"
+        ;;
+    restart)
+	$0 stop
+	$0 start
+	;;
+    status)
+	echo "pcod:    " $(pidof logger)
+	;;
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

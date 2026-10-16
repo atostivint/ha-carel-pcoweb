@@ -1,0 +1,77 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- v13 19.04.2016 -->
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="../style/style.css" type="text/css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+
+<body bgcolor="#ffffff" style="margin: 0px; border: 0px; padding: 0px;">
+
+<table style="width: 100%; border: 0px; vertical-align: middle;" cellpadding="0" cellspacing="0">
+
+</table>
+<div>
+<form id="network-menu" method="POST" action="http_options.html">
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">HTTP server options</li>
+</ul>
+<table style="width: 600px; padding-left: 20px; padding-top: 10px" cellpadding="0" cellspacing="0">
+  <tbody style="font-size: 14px;">
+  <tr>
+    <td style="width: 150px">HTTP port</td>
+    <td style="width: 200px"><input type="text" size="8" name="?script:setdb('ifcfg','HTTP_PORT')" value="<%getdb('ifcfg','HTTP_PORT')%>"> (default 80)</td>
+	<td style="width: 200px">
+		<input type="radio" name="?script:setdb('ifcfg','http_enable')" value="1" id='en1b' onclick="Check_EnVar('1')" <%checkdbradio('ifcfg','http_enable','1')%>><script>document.write(Enabled);</script>
+		<input type="radio" name="?script:setdb('ifcfg','http_enable')" value="0" id='en1a' onclick="Check_EnVar('1')" <%checkdbradio('ifcfg','http_enable','0')%>><script>document.write(Disabled);</script>
+    </td>
+	</tr>
+   <script type="text/javascript">
+   var enabled1="<%getdb('ifcfg','http_enable')%>";
+    if ( enabled1 == "") {
+    enabled1="1";
+    document.getElementById("en1a").checked=true;
+    }
+    document.getElementById("var1en"+enabled1).selected=true;
+    Check_EnVar('1');
+</script>
+  <tr>
+    <td style="width: 150px">FTP port</td>
+    <td style="width: 200px"><input type="text" size="8" name="?script:setdb('ifcfg','FTP_PORT')" value="<%getdb('ifcfg','FTP_PORT')%>"> (default 21)</td>
+	<td style="width: 200px">
+		<input type="radio" name="?script:setdb('ifcfg','ftp_enable')" value="1" id='en2b' onclick="Check_EnVar('2')" <%checkdbradio('ifcfg','ftp_enable','1')%>><script>document.write(Enabled);</script>
+		<input type="radio" name="?script:setdb('ifcfg','ftp_enable')" value="0" id='en2a' onclick="Check_EnVar('2')" <%checkdbradio('ifcfg','ftp_enable','0')%>><script>document.write(Disabled);</script>
+    </td>
+  </tr>
+  <script type="text/javascript">
+   var enabled2="<%getdb('ifcfg','ftp_enable')%>";
+    if ( enabled2 == "") {
+    enabled2="1";
+    document.getElementById("en2a").checked=true;
+    }
+    document.getElementById("var2en"+enabled2).selected=true;
+    Check_EnVar('2');
+</script>
+</table>
+
+<ul style="width: 650px; margin-left: 20px">
+    <li style="font-size: 10px; font-weight: bold">Use carefully, configuring the http server port with a wrong value you may no longer be able to access the web server; if the card is working with "Factory Parameters" this parameter is ignored.</li>
+</ul>
+<div style="text-decoration: none; padding-left: 10px; padding-bottom: 10px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+<input id="speichern" class="submit" type="submit" value=>
+<script type="text/javascript">
+document.getElementById('speichern').value=Speichern;
+</script>
+</div>
+
+</form>
+</div>
+<div style="text-decoration: none; padding-left: 10px; padding-bottom: 10px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+  <a href="javascript:window.close();">Close Window</a>
+</div>
+</body>
+</html>

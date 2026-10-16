@@ -1,0 +1,2031 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- v15 26.11.2018 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <meta http-equiv="refresh" content="30;URL=j_operatingdata.html">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=''><img id="logo" src="../index_img/logo.gif" border="0" height='' width='' alt=''></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,9)%>;
+            date[1]=<%var(0,3,7)%>;
+            date[2]=<%var(0,3,10)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,5)%>;
+            time[1]=<%var(0,3,6)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id=hilfe class="oben" rel="nofollow" target="_blank" href=''><script>document.write(Hilfe);</script></a>
+<a id=mail class="oben" rel="nofollow" href=''><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+var oem = '<%getdb('userpage','user_oem')%>';
+var allon = '<%getdb('userpage','all_on')%>';
+var tempreg = '<%getdb('userpage','variable_reg_temp')%>';
+var tempsw = '<%getdb('userpage','variable_sw_temp')%>';
+var tempsol = '<%getdb('userpage','variable_sol_temp')%>';
+var tempvl = '<%getdb('userpage','variable_vl_temp')%>';
+var temprl = '<%getdb('userpage','variable_rl_temp')%>';
+var valreg = '<%getdb('userpage','variable_1_enabled')%>';
+var valsw = '<%getdb('userpage','variable_2_enabled')%>';
+var valsol = '<%getdb('userpage','variable_3_enabled')%>';
+var valvl = '<%getdb('userpage','variable_4_enabled')%>';
+var valrl = '<%getdb('userpage','variable_5_enabled')%>';
+var D18 = '<%var(0,1,18)%>'; <!-- Drucksensoren rat o. mA -->
+var D82 = '<%var(0,1,82)%>'; <!-- Solarregler -->
+var D83 = '<%var(0,1,83)%>';
+var D86 = '<%var(0,1,86)%>'; <!-- Aufbau hydraulisch 0:mitM13; 1:mitM16 -->
+var D87 = '<%var(0,1,87)%>';
+var D88 = '<%var(0,1,88)%>';
+var D89 = '<%var(0,1,89)%>';
+var D90 = '<%var(0,1,90)%>';
+var D91 = '<%var(0,1,91)%>';
+var D93 = '<%var(0,1,93)%>';
+var D94 = '<%var(0,1,94)%>';
+var D95 = '<%var(0,1,95)%>';
+var D97 = '<%var(0,1,97)%>';
+var D98 = '<%var(0,1,98)%>';
+var D110 = '<%var(0,1,110)%>'; <!-- Drucksensoren vorhanden -->
+var D141 = '<%var(0,1,141)%>';
+var D142 = '<%var(0,1,142)%>';
+var D145 = '<%var(0,1,145)%>';
+var D146 = '<%var(0,1,146)%>';
+var D147 = '<%var(0,1,147)%>';
+var D148 = '<%var(0,1,148)%>';
+var D167 = '<%var(0,1,167)%>';
+var D168 = '<%var(0,1,168)%>';
+var D169 = '<%var(0,1,169)%>';
+var D170 = '<%var(0,1,170)%>'; <!-- pCOe N17.4 -->
+var D174 = '<%var(0,1,174)%>'; <!-- pCOLarge -->
+var D178 = '<%var(0,1,178)%>';
+var D184 = '<%var(0,1,184)%>';
+var D199 = '<%var(0,1,199)%>';
+var A1 = <%var(0,2,1)%>.toFixed(1);
+var A2 = <%var(0,2,2)%>.toFixed(1);  <!-- Rücklauftemperatur/Vorlauftemperatur -->
+var A3 = <%var(0,2,3)%>.toFixed(1); <!-- Warmwassertemperatur -->
+var A4 = <%var(0,2,4)%>.toFixed(1);
+var A5 = <%var(0,2,5)%>.toFixed(1); <!-- Vorlauftemperatur/Rücklauftemperatur -->
+var A6 = <%var(0,2,6)%>.toFixed(1);
+var A6ratR404 = (((((((A6*10)-100)*173)/800)/10)*10)/10).toFixed(1);
+var A6ratR410 = (((((((A6*10)-100)*345)/800)/10)*10)/10).toFixed(1);
+var A6mAR404 = (((((((A6*10)-200)*173)/800)/10)*10)/10).toFixed(1);
+var A6mAR410 = (((((((A6*10)-200)*345)/800)/10)*10)/10).toFixed(1);
+var A7 = <%var(0,2,7)%>.toFixed(1);
+var A8 = <%var(0,2,8)%>.toFixed(1);
+var A8ratR404 = (((((((A8*10)-100)*345)/800)/10)*10)/10).toFixed(1);
+var A8ratR410 = (((((((A8*10)-100)*450)/800)/10)*10)/10).toFixed(1);
+var A8mAR404 = (((((((A8*10)-200)*345)/800)/10)*10)/10).toFixed(1);
+var A8mAR410 = (((((((A8*10)-200)*450)/800)/10)*10)/10).toFixed(1);
+var A9 = <%var(0,2,9)%>.toFixed(1);
+var A10 = <%var(0,2,10)%>.toFixed(1);
+var A11 = <%var(0,2,11)%>.toFixed(1);
+var A12 = <%var(0,2,12)%>.toFixed(1);
+var A13 = <%var(0,2,13)%>.toFixed(1);
+var A14 = <%var(0,2,14)%>.toFixed(1);
+var A16 = <%var(0,2,16)%>.toFixed(1);
+var A17 = <%var(0,2,17)%>.toFixed(1); <!-- Vorlauftemperatur -->
+var A18 = <%var(0,2,18)%>.toFixed(1);
+var A19 = <%var(0,2,19)%>.toFixed(1);
+var A20 = <%var(0,2,20)%>.toFixed(1);
+var A21 = <%var(0,2,21)%>.toFixed(1); <!-- Vorlauftemperatur Sole -->
+var A22 = <%var(0,2,22)%>.toFixed(1);
+var A23 = <%var(0,2,23)%>.toFixed(1);
+var A24 = <%var(0,2,24)%>.toFixed(1);
+var A25 = <%var(0,2,25)%>.toFixed(1);
+var A26 = <%var(0,2,26)%>.toFixed(1);
+var A45 = <%var(0,2,45)%>;
+var A58 = <%var(0,2,58)%>.toFixed(1); <!-- Warmwassersolltemperatur -->
+var A60 = <%var(0,2,60)%>;
+var A61 = <%var(0,2,61)%>;
+var A62 = <%var(0,2,62)%>;
+var bios = Math.round(A62*10)/100;
+var A63 = <%var(0,2,63)%>;
+var boot = Math.round(A63*10)/100;
+var A64 = <%var(0,2,64)%>;
+var A65 = <%var(0,2,65)%>;
+var A66 = <%var(0,2,66)%>;
+var A67 = <%var(0,2,67)%>;
+var A68 = <%var(0,2,68)%>;
+var sw = ((A65*10000000)+(A66*100000)+(A67*1000)+(A68*10));
+var A101 = <%var(0,2,101)%>.toFixed(1);
+var I1 = <%var(0,3,1)%>;
+var I2 = <%var(0,3,2)%>;  <!-- 0:ohne(Heizen und Kühlen); 1:mit(Heizen und Kühlen); 2:ohne(nur Heizen) -->
+var I14 = <%var(0,3,14)%>; <!-- Betriebsmodus -->
+var I39 = <%var(0,3,39)%>;
+var I50 = <%var(0,3,50)%>;
+var I50dez = (I50).toFixed(1); <!-- Schwimmbad Solltemperatur -->
+var I64 = <%var(0,3,64)%>;
+var I105 = <%var(0,3,105)%>; 
+var I117 = <%var(0,3,117)%>; <!-- 1.Heizkreis -->
+var I118 = <%var(0,3,118)%>; <!-- 2.Heizkreis -->
+var I119 = <%var(0,3,119)%>; <!-- 3.Heizkreis -->
+var I121 = <%var(0,3,121)%>; <!-- Schwimmbad -->
+var I122 = <%var(0,3,122)%>; <!-- Warmwasser -->
+var I137 = '<%var(0,3,137)%>';
+var I138 = '<%var(0,3,138)%>';
+var I139 = '<%var(0,3,139)%>';
+var I140 = '<%var(0,3,140)%>';
+var I141 = '<%var(0,3,141)%>';
+var I142 = '<%var(0,3,142)%>';
+var I143 = '<%var(0,3,143)%>';
+var I158 = '<%var(0,3,158)%>';
+var I158dez = ((I158)/10).toFixed(1);
+var I160 = '<%var(0,3,160)%>';
+var I160dez = ((I160)/10).toFixed(1);
+var I161 = '<%var(0,3,161)%>';
+var I161con = (Math.floor(I161/10));
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="j_index.html" id="startseite" title=''><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="j_clock.html" id="einstellungen" title=''><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="j_operatingdata.html" id="betriebsdaten" class="aktiv" title=''><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="j_history.html" id="historie" title=''><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="j_settings.html" id="service" title=''><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="j_contact.html" id="AZKontakt" title=''><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+var anz = '<%getdb('userpage','user_oem')%>';
+if (anz == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<a href="j_user_operatingdata.html" id="user_operatingdata" title=''><script>document.writeln(Betriebsdaten);document.write(Konfiguration);</script></a>
+<script type="text/javascript">
+ document.getElementById('user_operatingdata').title=Betriebsdaten;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1>
+<script>document.writeln(Betriebsdaten);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+ <tbody>
+  <tr class="header">
+   <td bgcolor="#dddddd" width="50%">
+    <h3>
+    <script>document.write(Beschreibung);</script></h3>
+   </td>
+   <td align="right" bgcolor="#dddddd" width="30%">
+    <h3>
+    <script>document.writeln(AktuellerWert);</script></h3>
+   </td>
+   <td bgcolor="#dddddd" width="15%"></td>
+   <td bgcolor="#dddddd" width="5%"></td>
+  </tr>
+<!-- Aussentemperatur -->
+<tr>
+ <td><script>document.write(Aussentemperatur);</script></td>
+ <td align='right'><script>document.write(A1);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+
+<!-- Vorlauftemperatur Software >= L23.0 -->
+<tr id=anz_vl_L23>
+ <td><script>document.write(Vorlauftemperatur);</script></td>
+ <td align='right'><script>document.write(A5);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((sw >= 12230000  && valvl == 0) | allon == 1)
+document.getElementById('anz_vl_L23').value = "<%CurrUnit.anz_vl_L23%>";
+else
+document.getElementById('anz_vl_L23').style.display = 'none';
+</script>
+
+<!-- Vorlauftemperatur pcol0, Software < L23.0 -->
+<tr id=anz_vl_pcol0>
+ <td><script>document.write(Vorlauftemperatur);</script></td>
+ <td align='right'><script>document.write(A5);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((A5 > -50)&&(D174 == 0 && sw < 12230000)) && (valvl == 0))|(allon == 1))
+document.getElementById('anz_vl_pcol0').value = "<%CurrUnit.anz_vl_pcol0%>";
+else
+document.getElementById('anz_vl_pcol0').style.display = 'none';
+</script>
+
+<!-- Vorlauftemperatur pcol1 mit M13, ohne K+H | K+H und Kühlen, Software < L23.0 -->
+<tr id=anz_vl_pcol1>
+ <td><script>document.write(Vorlauftemperatur);</script></td>
+ <td align='right'><script>document.write(A5);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((((A5 > -50)&&(D174 == 1)&&(D86 == 0))&&((I2 == 0)|((I2 == 1)&&(I14 == 5))))&&(sw < 12230000)) && (valvl == 0))|(allon == 1))
+document.getElementById('anz_vl_pcol1').value = "<%CurrUnit.anz_vl_pcol1%>";
+else
+document.getElementById('anz_vl_pcol1').style.display = 'none';
+</script>
+
+<!-- Vorlauftemperatur pcol1 mit M13, ohne nur Heizen und mit im Modus Heizen, Software < L23.0 -->
+<tr id=anz_vl_pcol1_1>
+ <td><script>document.write(Vorlauftemperatur);</script></td>
+ <td align='right'><script>document.write(A2);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((((A2 > -50)&&(D174 == 1)&&(D86 == 0))&&((I2 == 2)|((I2 == 1)&&(I14 < 5))))&&(sw < 12230000)) && (valvl == 0))|(allon == 1))
+document.getElementById('anz_vl_pcol1_1').value = "<%CurrUnit.anz_vl_pcol1_1%>";
+else
+document.getElementById('anz_vl_pcol1_1').style.display = 'none';
+</script>
+
+<!-- Vorlauftemperatur pcol1 mit M16, ohne K+H | K+H und Kühlen, Software < L23.0 -->
+<tr id=anz_vl_pcol1_2>
+ <td><script>document.write(Vorlauftemperatur);</script></td>
+ <td align='right'><script>document.write(A5);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((((A5 > -50)&&(D174 == 1)&&(D86 == 1))&&((I2 == 0)|((I2 == 1)&&(I14 == 5))))&&(sw < 12230000)) && (valvl == 0))|(allon == 1))
+document.getElementById('anz_vl_pcol1_2').value = "<%CurrUnit.anz_vl_pcol1_2%>";
+else
+document.getElementById('anz_vl_pcol1_2').style.display = 'none';
+</script>
+
+<!-- Vorlauftemperatur pcol1 mit M16, ohne nur Heizen und im Modus Heizen, Software < L23.0 -->
+<tr id=anz_vl_pcol1_3>
+ <td><script>document.write(Vorlauftemperatur);</script></td>
+ <td align='right'><script>document.write(A17);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((((A17 > -50)&&(D174 == 1)&&(D86 == 1))&&((I2 == 2)|((I2 == 1)&&(I14 < 5))))&&(sw < 12230000)) && (valvl == 0))|(allon == 1))
+document.getElementById('anz_vl_pcol1_3').value = "<%CurrUnit.anz_vl_pcol1_3%>";
+else
+document.getElementById('anz_vl_pcol1_3').style.display = 'none';
+</script>
+
+<!-- Vorlauf Temperatur konfiguriert-->
+<tr id=anz_variable_4_enabled>
+ <td><script>document.write(Vorlauftemperatur);</script></td>
+ <td align='right'><script>if (tempvl == 2)
+						document.write(A2);
+						if (tempvl == 3)
+						document.write(A3);
+						if (tempvl == 4)
+						document.write(A4);
+						if (tempvl == 5)
+						document.write(A5);
+						if (tempvl == 6)
+						document.write(A6);
+						if (tempvl == 7)
+						document.write(A7);
+						if (tempvl == 8)
+						document.write(A8);
+						if (tempvl == 9)
+						document.write(A9);
+						if (tempvl == 10)
+						document.write(A10);
+						if (tempvl == 18)
+						document.write(A18);
+						if (tempvl == 19)
+						document.write(A19);
+						if (tempvl == 20)
+						document.write(A20);
+						if (tempvl == 21)
+						document.write(A21);
+						if (tempvl == 22)
+						document.write(A22);
+						if (tempvl == 23)
+						document.write(A23);
+						if (tempvl == 24)
+						document.write(A24);
+						if (tempvl == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (valvl == 1)
+ document.getElementById('anz_variable_4_enabled').value = "<%CurrUnit.anz_variable_4_enabled%>";
+ else
+ document.getElementById('anz_variable_4_enabled').style.display = 'none';
+</script>
+
+<!-- Heizung Anforderung -->
+<tr>
+ <td><script>document.write(HeizungAnforderung);</script></td>
+ <td align='right'><script>if (D146 == 0)
+                           document.writeln(Nein);
+                           if (D146 == 1)
+                           document.writeln(Ja);</script></td>
+                   <script>if (D141 == 0)
+                           document.writeln();
+                           if (D141 == 1)
+                           document.writeln(L11091);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+
+<!-- Leistungsstufe Heizen -->
+<tr id=anz_lst_h>
+ <td><script>document.write(Leistungsstufe);</script></td>
+ <td align='right'><script>if (A60 == 0.0)
+                           document.writeln("0");
+                           if (A60 == 0.1)
+                           document.write("1");
+                           if (A60 == 0.2)
+                           document.write("2");
+                           if (A60 == 0.3)
+                           document.write("3");</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((I14 < 5)|(allon == 1))
+document.getElementById('anz_lst_h').value = "<%CurrUnit.anz_lst_h%>";
+else
+document.getElementById('anz_lst_h').style.display = 'none';
+</script>
+
+<!-- 1.Heizkreis -->
+<tr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<tr>
+ <td><script>document.write(HkEins);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+
+<!-- Ruecklauftemperatur Software >= L23.0  -->
+<tr id=anz_rl_L23>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A2);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((sw >= 12230000  && valrl == 0) | allon == 1)
+document.getElementById('anz_rl_L23').value = "<%CurrUnit.anz_rl_L23%>";
+else
+document.getElementById('anz_rl_L23').style.display = 'none';
+</script>
+
+<!-- Ruecklauftemperatur pcol0, Software < L23.0  -->
+<tr id=anz_rl_pcol0>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A2);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((A2 > -50)&&(D174 == 0 && sw < 12230000)) && (valrl == 0))|(allon == 1))
+document.getElementById('anz_rl_pcol0').value = "<%CurrUnit.anz_rl_pcol0%>";
+else
+document.getElementById('anz_rl_pcol0').style.display = 'none';
+</script>
+
+<!-- Rücklauftemperatur pcol1 mit M13, ohne K+H | K+H und Kühlen, Software < L23.0 -->
+<tr id=anz_rl_pcol1>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A2);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((((A2 > -50)&&(D174 == 1)&&(D86 == 0))&&((I2 == 0)|((I2 == 1)&&(I14 == 5))))&&(sw < 12230000)) && (valrl == 0))|(allon == 1))
+document.getElementById('anz_rl_pcol1').value = "<%CurrUnit.anz_rl_pcol1%>";
+else
+document.getElementById('anz_rl_pcol1').style.display = 'none';
+</script>
+
+<!-- Rücklauftemperatur pcol1 mit M13, ohne nur Heizen und mit im Modus Heizen, Software < L23.0 -->
+<tr id=anz_rl_pcol1_1>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A5);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((((A5 > -50)&&(D174 == 1)&&(D86 == 0))&&((I2 == 2)|((I2 == 1)&&(I14 < 5))))&&(sw < 12230000)) && (valrl == 0))|(allon == 1))
+document.getElementById('anz_rl_pcol1_1').value = "<%CurrUnit.anz_rl_pcol1_1%>";
+else
+document.getElementById('anz_rl_pcol1_1').style.display = 'none';
+</script>
+
+<!-- Rücklauftemperatur pcol1 mit M16, alle, Software < L23.0 -->
+<tr id=anz_rl_pcol1_2>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A2);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((A2 > -50)&&(D174 == 1)&&(D86 == 1)&&(sw < 12230000)) && (valrl == 0))|(allon == 1))
+document.getElementById('anz_rl_pcol1_2').value = "<%CurrUnit.anz_rl_pcol1_2%>";
+else
+document.getElementById('anz_rl_pcol1_2').style.display = 'none';
+</script>
+
+<!-- Rücklauf Temperatur konfiguriert-->
+<tr id=anz_variable_5_enabled>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>if (temprl == 2)
+						document.write(A2);
+						if (temprl == 3)
+						document.write(A3);
+						if (temprl == 4)
+						document.write(A4);
+						if (temprl == 5)
+						document.write(A5);
+						if (temprl == 6)
+						document.write(A6);
+						if (temprl == 7)
+						document.write(A7);
+						if (temprl == 8)
+						document.write(A8);
+						if (temprl == 9)
+						document.write(A9);
+						if (temprl == 10)
+						document.write(A10);
+						if (temprl == 18)
+						document.write(A18);
+						if (temprl == 19)
+						document.write(A19);
+						if (temprl == 20)
+						document.write(A20);
+						if (temprl == 21)
+						document.write(A21);
+						if (temprl == 22)
+						document.write(A22);
+						if (temprl == 23)
+						document.write(A23);
+						if (temprl == 24)
+						document.write(A24);
+						if (temprl == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (valrl == 1)
+ document.getElementById('anz_variable_5_enabled').value = "<%CurrUnit.anz_variable_5_enabled%>";
+ else
+ document.getElementById('anz_variable_5_enabled').style.display = 'none';
+</script>
+
+<!-- Ruecklaufsolltemperatur -->
+<tr>
+ <td>&nbsp;&nbsp;<script>document.write(Solltemperatur);</script></td>
+ <td align='right'><%var(0,2,53)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+
+<!-- 2.Heizkreis -->
+<tr id=anz_hk2_hr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<script>
+if ((I118 > 0)|(allon == 1))
+document.getElementById('anz_hk2_hr').value = "<%CurrUnit.anz_hk2_hr%>";
+else
+document.getElementById('anz_hk2_hr').style.display = 'none';
+</script>
+<tr id=anz_hk2>
+ <td><script>document.write(HkZwei);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((I118 > 0)|(allon == 1))
+document.getElementById('anz_hk2').value = "<%CurrUnit.anz_hk2%>";
+else
+document.getElementById('anz_hk2').style.display = 'none';
+</script>
+
+<!-- Minimale Temperatur 2.Gemischter Kreis -->
+<tr id=anz_z_hk2_min>
+ <td>&nbsp;&nbsp;<script>document.write(MiniTempGKZwei);</script></td>
+ <td align='right'><%var(0,2,56)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((I117 == 3)|(I118 > 1))&&(I14 == 5))|(allon == 1))
+document.getElementById('anz_z_hk2_min').value = "<%CurrUnit.anz_z_hk2_min%>";
+else
+document.getElementById('anz_z_hk2_min').style.display = 'none';
+</script>
+
+<!-- Temperatur 2.HK pcol0 -->
+<tr id=anz_e_b6_pcl0>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A6);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((I118 > 0)&&(D174 == 0)&&(sw < 12230000))|(allon == 1))
+document.getElementById('anz_e_b6_pcl0').value = "<%CurrUnit.anz_e_b6_pcl0%>";
+else
+document.getElementById('anz_e_b6_pcl0').style.display = 'none';
+</script>
+
+<!-- Temperatur 2.HK pcol1 -->
+<tr id='anz_e_b9_pcl1'>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A9);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((((I118 > 0)&&(D174 == 1))&&(sw < 12230000))|((I118 > 0)&&(sw >= 12230000)))|(allon == 1))
+document.getElementById('anz_e_b9_pcl1').value = "<%CurrUnit.anz_e_b9_pcl1%>";
+else
+document.getElementById('anz_e_b9_pcl1').style.display = 'none';
+</script>
+
+<!-- Solltemperatur 2.HK -->
+<tr id=anz_p_hk2>
+ <td>&nbsp;&nbsp;<script>document.write(Solltemperatur);</script></td>
+ <td align='right'><%var(0,2,54)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((I118 > 0)|(allon == 1))
+document.getElementById('anz_p_hk2').value = "<%CurrUnit.anz_p_hk2%>";
+else
+document.getElementById('anz_p_hk2').style.display = 'none';
+</script>
+
+<!-- 3.Heizkreis -->
+<tr id=anz_hk3_hr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<script>
+if ((I119 > 0)|(allon == 1))
+document.getElementById('anz_hk3_hr').value = "<%CurrUnit.anz_hk3_hr%>";
+else
+document.getElementById('anz_hk3_hr').style.display = 'none';
+</script>
+<tr id=anz_hk3>
+ <td><script>document.write(HkDrei);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((I119 > 0)|(allon == 1))
+document.getElementById('anz_hk3').value = "<%CurrUnit.anz_hk3%>";
+else
+document.getElementById('anz_hk3').style.display = 'none';
+</script>
+
+<!-- Minimale Temperatur 3.Gemischter Kreis -->
+<tr id=anz_z_hk3_min>
+ <td>&nbsp;&nbsp;<script>document.write(MiniTempGKDrei);</script></td>
+ <td align='right'><%var(0,2,57)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((I119 > 1)&&(I14 == 5))|(allon == 1))
+document.getElementById('anz_z_hk3_min').value = "<%CurrUnit.anz_z_hk3_min%>";
+else
+document.getElementById('anz_z_hk3_min').style.display = 'none';
+</script>
+
+<!-- Temperatur 3.HK pcol0 -->
+<tr id=anz_e_b8_pcl0>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A8);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((I119 > 0)&&(D174 == 0)&&(sw < 12230000))|(allon == 1))
+document.getElementById('anz_e_b8_pcl0').value = "<%CurrUnit.anz_e_b8_pcl0%>";
+else
+document.getElementById('anz_e_b8_pcl0').style.display = 'none';
+</script>
+
+<!-- Temperatur 3.HK pcol1 -->
+<tr id=anz_e_b10_pcl1>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A10);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((((I119 > 0)&&(D174 == 1))&&(sw < 12230000))|((I119 > 0)&&(sw >= 12230000)))|(allon == 1))
+document.getElementById('anz_e_b10_pcl1').value = "<%CurrUnit.anz_e_b10_pcl1%>";
+else
+document.getElementById('anz_e_b10_pcl1').style.display = 'none';
+</script>
+
+<!-- Temperatur 3.HK pcoe4 -->
+<tr id=anz_e4_b4_pce4>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((I119 > 1)&&(D170 == 1)&&(A25 > -30))&&(sw < 12230000))|(allon == 1))
+document.getElementById('anz_e4_b4_pce4').value = "<%CurrUnit.anz_e4_b4_pce4%>";
+else
+document.getElementById('anz_e4_b4_pce4').style.display = 'none';
+</script>
+
+<!-- Solltemperatur 3.HK -->
+<tr id=anz_p_hk3>
+ <td>&nbsp;&nbsp;<script>document.write(Solltemperatur);</script></td>
+ <td align='right'><%var(0,2,55)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((I119 > 0)|(allon == 1))
+document.getElementById('anz_p_hk3').value = "<%CurrUnit.anz_p_hk3%>";
+else
+document.getElementById('anz_p_hk3').style.display = 'none';
+</script>
+
+<!-- Warmwasser -->
+<tr id=anz_ww_hr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<script>
+if ((((D93 == 1)&&(D94 == 1)&&(sw < 12090000))|((I122 > 0)&&(sw >= 12090000)))|(allon == 1))
+document.getElementById('anz_ww_hr').value = "<%CurrUnit.anz_ww_hr%>";
+else
+document.getElementById('anz_ww_hr').style.display = 'none';
+</script>
+<tr id=anz_ww>
+ <td><script>document.write(Warmwasser);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((((D93 == 1)&&(D94 == 1)&&(sw < 12090000))|((I122 > 0)&&(sw >= 12090000)))|(allon == 1))
+document.getElementById('anz_ww').value = "<%CurrUnit.anz_ww%>";
+else
+document.getElementById('anz_ww').style.display = 'none';
+</script>
+
+<!-- Temperatur Warmwasser -->
+<tr id=anz_A3>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A3);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((D93 == 1)&&(D94 == 1)&&(sw < 12090000))|((I122 == 1)&&(sw >= 12090000)))|(allon == 1))
+document.getElementById('anz_A3').value = "<%CurrUnit.anz_A3%>";
+else
+document.getElementById('anz_A3').style.display = 'none';
+</script>
+
+<!-- Solltemperatur Warmwasser -->
+<tr id=anz_A58>
+ <td>&nbsp;&nbsp;<script>document.write(Solltemperatur);</script></td>
+ <td align='right'><script>document.write(A58);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((D93 == 1)&&(D94 == 1)&&(sw < 12090000))|((I122 == 1)&&(sw >= 12090000)))|(allon == 1))
+document.getElementById('anz_A58').value = "<%CurrUnit.anz_A58%>";
+else
+document.getElementById('anz_A58').style.display = 'none';
+</script>
+
+<!-- Warmwasser Anforderung-->
+<tr id=anz_D147>
+ <td>&nbsp;&nbsp;<script>document.write(WarmwasserAnforderung);</script></td>
+ <td align='right'><script> if (D147 == 0)
+							document.writeln(Nein);
+                            if (D147 == 1)
+                            document.writeln(Ja);</script>
+                   <script> if (D142 == 0)
+                            document.writeln();
+                            if (D142 == 1)
+                            document.writeln(T_Reg);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((((D93 == 1)&&(sw < 12090000))|((I122 > 0)&&(sw >= 12090000)))|(allon == 1))
+document.getElementById('anz_D147').value = "<%CurrUnit.anz_D147%>";
+else
+document.getElementById('anz_D147').style.display = 'none';
+</script>
+
+<!-- Schwimmbad -->
+<tr id=anz_sb_hr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<script>
+if ((((D97 == 1)&&(sw < 12090000))|((I121 > 0)&&(sw >= 12090000)))|(valsw == 1)|(allon == 1))
+document.getElementById('anz_sb_hr').value = "<%CurrUnit.anz_sb_hr%>";
+else
+document.getElementById('anz_sb_hr').style.display = 'none';
+</script>
+<tr id=anz_sb>
+ <td><script>document.write(Schwimmbad);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((((D97 == 1)&&(sw < 12090000))|((I121 > 0)&&(sw >= 12090000)))|(valsw == 1)|(allon == 1))
+document.getElementById('anz_sb').value = "<%CurrUnit.anz_sb%>";
+else
+document.getElementById('anz_sb').style.display = 'none';
+</script>
+
+<!-- Schwimmbad Temperatur -->
+<tr id=anz_A18>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A18);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((((D97 == 1)&&(D98 == 1)&&(sw < 12090000))|((I121 == 1)&&(sw >= 12090000)))&&(valsw == 0))|(allon == 1))
+document.getElementById('anz_A18').value = "<%CurrUnit.anz_A18%>";
+else
+document.getElementById('anz_A18').style.display = 'none';
+</script>
+
+<!-- Schwimmbad Temperatur konfiguriert-->
+<tr id=anz_variable_2_enabled>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>if (tempsw == 3)
+						document.write(A3);
+						if (tempsw == 4)
+						document.write(A4);
+						if (tempsw == 5)
+						document.write(A5);
+						if (tempsw == 6)
+						document.write(A6);
+						if (tempsw == 7)
+						document.write(A7);
+						if (tempsw == 8)
+						document.write(A8);
+						if (tempsw == 9)
+						document.write(A9);
+						if (tempsw == 10)
+						document.write(A10);
+						if (tempsw == 18)
+						document.write(A18);
+						if (tempsw == 19)
+						document.write(A19);
+						if (tempsw == 20)
+						document.write(A20);
+						if (tempsw == 21)
+						document.write(A21);
+						if (tempsw == 22)
+						document.write(A22);
+						if (tempsw == 23)
+						document.write(A23);
+						if (tempsw == 24)
+						document.write(A24);
+						if (tempsw == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (valsw == 1)
+ document.getElementById('anz_variable_2_enabled').value = "<%CurrUnit.anz_variable_2_enabled%>";
+ else
+ document.getElementById('anz_variable_2_enabled').style.display = 'none';
+</script>
+
+<!-- Solltemperatur Schwimmbad -->
+<tr id=anz_I50>
+ <td>&nbsp;&nbsp;<script>document.write(Solltemperatur);</script></td>
+ <td align='right'><script>document.write(I50dez);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((D97 == 1)&&(D98 == 1)&&(sw < 12090000))|((I121 == 1)&&(sw >= 12090000)))|(valsw == 1)|(allon == 1))
+document.getElementById('anz_I50').value = "<%CurrUnit.anz_I50%>";
+else
+document.getElementById('anz_I50').style.display = 'none';
+</script>
+
+<!-- Schwimmbad Anforderung -->
+<tr id=anz_D148>
+ <td>&nbsp;&nbsp;<script>document.write(SchwimmbadAnforderung);</script></td>
+ <td align='right'><script>if (D148 == 0)
+                           document.writeln(Nein);
+                           if (D148 == 1)
+                           document.writeln(Ja);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((((D97 == 1)&&(sw < 12090000))|((I121 > 0)&&(sw >= 12090000)))|(valsw == 1)|(allon == 1))
+document.getElementById('anz_D148').value = "<%CurrUnit.anz_D148%>";
+else
+document.getElementById('anz_D148').style.display = 'none';
+</script>
+
+<!-- Solarspeicher -->
+<tr id=anz_solar_hr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<script>
+   if (D82 == 1 | valsol == 1)
+document.getElementById('anz_solar_hr').value = "<%CurrUnit.anz_solar_hr%>";
+else
+document.getElementById('anz_solar_hr').style.display = 'none';
+</script>
+<tr id=anz_solar>
+ <td><script>document.write(Solarspeicher);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+   if (D82 == 1 | valsol == 1)
+   document.getElementById('anz_solar').value = "<%CurrUnit.anz_solar%>";
+   else
+   document.getElementById('anz_solar').style.display = 'none';
+</script>
+
+<!-- Solarspeicher -->
+<tr id=anz_e4_b1>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+   if (D82 == 1 | allon == 1 && valsol == 0)
+   document.getElementById('anz_e4_b1').value = "<%CurrUnit.anz_e4_b1%>";
+   else
+   document.getElementById('anz_e4_b1').style.display = 'none';
+</script>
+
+<!-- Solarspeicher Temperatur-->
+<tr id=anz_A23>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A23);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+   if (D82 == 1 | allon == 1 && valsol == 0)
+   document.getElementById('anz_A23').value = "<%CurrUnit.anz_A23%>";
+   else
+   document.getElementById('anz_A23').style.display = 'none';
+</script>
+
+<!-- Temperatur Speicher Solar konfiguriert-->
+<tr id=anz_variable_3_enabled>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>if (tempsol == 3)
+						document.write(A3);
+						if (tempsol == 4)
+						document.write(A4);
+						if (tempsol == 5)
+						document.write(A5);
+						if (tempsol == 6)
+						document.write(A6);
+						if (tempsol == 7)
+						document.write(A7);
+						if (tempsol == 8)
+						document.write(A8);
+						if (tempsol == 9)
+						document.write(A9);
+						if (tempsol == 10)
+						document.write(A10);
+						if (tempsol == 18)
+						document.write(A18);
+						if (tempsol == 19)
+						document.write(A19);
+						if (tempsol == 20)
+						document.write(A20);
+						if (tempsol == 21)
+						document.write(A21);
+						if (tempsol == 22)
+						document.write(A22);
+						if (tempsol == 23)
+						document.write(A23);
+						if (tempsol == 24)
+						document.write(A24);
+						if (tempsol == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (valsol == 1)
+ document.getElementById('anz_variable_3_enabled').value = "<%CurrUnit.anz_variable_3_enabled%>";
+ else
+ document.getElementById('anz_variable_3_enabled').style.display = 'none';
+</script>
+
+<!-- Kollektortemperatur Software < L23.0 -->
+<tr id=anz_e_b10>
+ <td>&nbsp;&nbsp;<script>document.write(Kollektortemperatur);</script></td>
+ <td align='right'><script>document.write(A10);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+   if (((D82 == 1)&&(sw < 12230000))|(allon == 1))
+   document.getElementById('anz_e_b10').value = "<%CurrUnit.anz_e_b10%>";
+   else
+   document.getElementById('anz_e_b10').style.display = 'none';
+</script>
+
+<!-- Kollektortemperatur Software >= L23.0 -->
+<tr id=anz_e_A26>
+ <td>&nbsp;&nbsp;<script>document.write(Kollektortemperatur);</script></td>
+ <td align='right'><script>document.write(A26);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+   if (((D82 == 1)&&(sw >= 12230000))|(allon == 1))
+   document.getElementById('anz_e_A26').value = "<%CurrUnit.anz_e_A26%>";
+   else
+   document.getElementById('anz_e_A26').style.display = 'none';
+</script>
+
+<!-- Regenerativ -->
+<tr id=anz_reg_hr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<script>
+if (((I1 == 4)|(I1 == 3 && sw > 11010000))|valreg == 1)
+document.getElementById('anz_reg_hr').value = "<%CurrUnit.anz_reg_hr%>";
+else
+document.getElementById('anz_reg_hr').style.display = 'none';
+</script>
+<tr id=anz_reg>
+ <td><script>document.write(Regenerativ);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if (((I1 == 4)|(I1 == 3 && sw > 11010000))|valreg == 1)
+document.getElementById('anz_reg').value = "<%CurrUnit.anz_reg%>";
+else
+document.getElementById('anz_reg').style.display = 'none';
+</script>
+
+<!-- Temperatur Speicher Regenerativ pcol0 oder pcol1 ohne drs-->
+<tr id=anz_biv_reg_pcl0>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A8);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((((I1 == 4)|(I1 == 3 && sw > 11010000))&&(D174 == 0)|(D174 == 1 && D110 == 0))&& valreg == 0)| allon == 1)
+document.getElementById('anz_biv_reg_pcl0').value = "<%CurrUnit.anz_biv_reg_pcl0%>";
+else
+document.getElementById('anz_biv_reg_pcl0').style.display = 'none';
+</script>
+
+<!-- Temperatur Speicher Regenerativ pcol1 -->
+<tr id=anz_biv_reg_pcl1>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A10);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((I1 == 4)|(I1 == 3 && sw > 11010000)&&(D174 == 1 && D110 == 1))&& valreg == 0)| allon == 1)
+document.getElementById('anz_biv_reg_pcl1').value = "<%CurrUnit.anz_biv_reg_pcl1%>";
+else
+document.getElementById('anz_biv_reg_pcl1').style.display = 'none';
+</script>
+
+<!-- Temperatur Speicher Regenerativ pce4 -->
+<tr id=anz_biv_reg_pce4>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(A26);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((((I1 == 4)|(I1 == 3 && sw > 11010000)&&(D170 == 1))&& valreg == 0)| allon == 1)
+document.getElementById('anz_biv_reg_pce4').value = "<%CurrUnit.anz_biv_reg_pce4%>";
+else
+document.getElementById('anz_biv_reg_pce4').style.display = 'none';
+</script>
+
+<!-- Temperatur Speicher Regenerativ konfiguriert-->
+<tr id=anz_variable_1_enabled>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>if (tempreg == 3)
+						document.write(A3);
+						if (tempreg == 4)
+						document.write(A4);
+						if (tempreg == 5)
+						document.write(A5);
+						if (tempreg == 6)
+						document.write(A6);
+						if (tempreg == 7)
+						document.write(A7);
+						if (tempreg == 8)
+						document.write(A8);
+						if (tempreg == 9)
+						document.write(A9);
+						if (tempreg == 10)
+						document.write(A10);
+						if (tempreg == 18)
+						document.write(A18);
+						if (tempreg == 19)
+						document.write(A19);
+						if (tempreg == 20)
+						document.write(A20);
+						if (tempreg == 21)
+						document.write(A21);
+						if (tempreg == 22)
+						document.write(A22);
+						if (tempreg == 23)
+						document.write(A23);
+						if (tempreg == 24)
+						document.write(A24);
+						if (tempreg == 25)
+						document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+ if (valreg == 1)
+ document.getElementById('anz_variable_1_enabled').value = "<%CurrUnit.anz_variable_1_enabled%>";
+ else
+ document.getElementById('anz_variable_1_enabled').style.display = 'none';
+</script>
+
+<!-- Kühlung -->
+<tr id=anz_cooling_hr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<script>
+if (((D91 == 1)&&(I14 == 5))|(allon == 1))
+document.getElementById('anz_cooling_hr').value = "<%CurrUnit.anz_cooling_hr%>";
+else
+document.getElementById('anz_cooling_hr').style.display = 'none';
+</script>
+<tr id=anz_cooling>
+ <td><script>document.write(Kuehlung);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if (((D91 == 1)&&(I14 == 5))|(allon == 1))
+document.getElementById('anz_cooling').value = "<%CurrUnit.anz_cooling%>";
+else
+document.getElementById('anz_cooling').style.display = 'none';
+</script>
+
+<!-- Rücklauftemperatur Kühlen passiv -->
+<tr id=anz_p_kuehlpassiv1>
+ <td>&nbsp;&nbsp;<script>document.write(RLTempKp);</script></td>
+ <td align='right'><%var(0,2,20)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((D91 == 1)&&(I14 == 5))|(allon == 1))
+document.getElementById('anz_p_kuehlpassiv1').value = "<%CurrUnit.anz_p_kuehlpassiv1%>";
+else
+document.getElementById('anz_p_kuehlpassiv1').style.display = 'none';
+</script>
+
+<!-- Vorlauftemperatur Kühlen passiv -->
+<tr id=anz_p_kuehlpassiv2>
+ <td>&nbsp;&nbsp;<script>document.write(VlTempKp);</script></td>
+ <td align='right'><%var(0,2,19)%></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((D91 == 1)&&(I14 == 5))|(allon == 1))
+document.getElementById('anz_p_kuehlpassiv2').value = "<%CurrUnit.anz_p_kuehlpassiv2%>";
+else
+document.getElementById('anz_p_kuehlpassiv2').style.display = 'none';
+</script>
+
+<!-- Anforderung Kühlung -->
+<tr id=anz_D145>
+ <td>&nbsp;&nbsp;<script>document.write(AnforderungKuehlung);</script></td>
+ <td align='right'><script>if (D145 == 0)
+                           document.writeln(Nein);
+                           if (D145 == 1)
+                           document.writeln(Ja)</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((((D90 == 1)|(D91 == 1))&&(I14 == 5))|(allon == 1))
+document.getElementById('anz_D145').value = "<%CurrUnit.anz_D145%>";
+else
+document.getElementById('anz_D145').style.display = 'none';
+</script>
+
+<!-- Leistungsstufe Kühlen -->
+<tr id=anz_kf_lsk>
+ <td>&nbsp;&nbsp;<script>document.write(Leistungsstufe);</script></td>
+ <td align='right'><script>if (A61 == 0.0)
+                           document.writeln("0");
+                           if (A61 == 0.1)
+                           document.write("1");
+                           if (A61 == 0.2)
+                           document.write("2");
+                           if (A61 == 0.3)
+                           document.write("3");</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((((D90 == 1)|(D91 == 1))&&(I14 == 5))|(allon == 1))
+document.getElementById('anz_kf_lsk').value = "<%CurrUnit.anz_kf_lsk%>";
+else
+document.getElementById('anz_kf_lsk').style.display = 'none';
+</script>
+
+<!-- Raum -->
+<tr id=anz_raum_hr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<script>
+if ((I117 == 3 | I118 > 1 | I119 > 1 | I39 == 2)|(allon == 1))
+document.getElementById('anz_raum_hr').value = "<%CurrUnit.anz_raum_hr%>";
+else
+document.getElementById('anz_raum_hr').style.display = 'none';
+</script>
+<tr id=anz_raum>
+ <td><script>document.write(Raum);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if (((I117 == 3 | I118 > 1 | I119 > 1 | I39 == 2) && (I137 != 0))|(allon == 1))
+document.getElementById('anz_raum').value = "<%CurrUnit.anz_raum%>";
+else
+document.getElementById('anz_raum').style.display = 'none';
+</script>
+
+<!-- Raum -->
+<tr id=anz_raum_rtm_econ>
+ <td><script>document.writeln(Raum);document.write(I161con);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((sw >= 12230000 && I137 == 0 && (I117 == 3 | I118 > 1 | I119 > 1 | I39 == 2))|(allon == 1))
+document.getElementById('anz_raum_rtm_econ').value = "<%CurrUnit.anz_raum_rtm_econ%>";
+else
+document.getElementById('anz_raum_rtm_econ').style.display = 'none';
+</script>
+
+<!-- Raumtemperatur RTM Econ-->
+<tr id=anz_rtm_econ_temp>
+ <td>&nbsp;&nbsp;<script>document.write(Temperatur);</script></td>
+ <td align='right'><script>document.write(I158dez);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((sw >= 12230000 && I137 == 0 && (I117 == 3 | I118 > 1 | I119 > 1 | I39 == 2))|(allon == 1))
+document.getElementById('anz_rtm_econ_temp').value = "<%CurrUnit.anz_rtm_econ_temp%>";
+else
+document.getElementById('anz_rtm_econ_temp').style.display = 'none';
+</script>
+
+<!-- Raumfeuchte RTM Econ -->
+<tr id=anz_rtm_econ_hum>
+ <td>&nbsp;&nbsp;<script>document.write(Feuchte);</script></td>
+ <td align='right'><script>document.write(I160dez);</script></td>
+ <td><script>document.writeln(L02371);</script></td>
+ <td></td>
+</tr>
+<script>
+if ((sw >= 12230000 && I137 == 0 && (I117 == 3 | I118 > 1 | I119 > 1 | I39 == 2))|(allon == 1))
+document.getElementById('anz_rtm_econ_hum').value = "<%CurrUnit.anz_rtm_econ_hum%>";
+else
+document.getElementById('anz_rtm_econ_hum').style.display = 'none';
+</script>
+
+<!-- Raumtemperatur über Fühler R13/RT/RTH -->
+<tr id=anz_hk1_rt_R13>
+ <td>&nbsp;&nbsp;<script>document.writeln(Temperatur);</script></td>
+ <td align='right'><script>document.write(A11);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((sw >= 12230000 && I39 == 2 && I137 > 0)|(sw < 12230000 && I39 == 2))|(allon == 1))
+document.getElementById('anz_hk1_rt_R13').value = "<%CurrUnit.anz_hk1_rt_R13%>";
+else
+document.getElementById('anz_hk1_rt_R13').style.display = 'none';
+</script>
+
+<!-- Raumfeuchte RTH sw > 12230000 -->
+<tr id=anz_hk1_rt_RTH>
+ <td>&nbsp;&nbsp;<script>document.writeln(Feuchte);</script></td>
+ <td align='right'><script>document.write(A13);</script></td>
+ <td><script>document.writeln(L02371);</script></td>
+ <td></td>
+</tr>
+<script>
+if ((sw >= 12230000 && I39 == 2 && I137 > 0 && A13 > 12)|(allon == 1))
+document.getElementById('anz_hk1_rt_RTH').value = "<%CurrUnit.anz_hk1_rt_RTH%>";
+else
+document.getElementById('anz_hk1_rt_RTH').style.display = 'none';
+</script>
+
+<!-- Raumtemperatur über Fühler R13 pcl0 -->
+<tr id=anz_hk1_rt_pcl0>
+ <td>&nbsp;&nbsp;<script>document.writeln(Temperatur);</script></td>
+ <td align='right'><script>document.write(A8);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((sw < 12230000 && I39 == 2 && D174 == 0 && D184 == 0)|(allon == 1))
+document.getElementById('anz_hk1_rt_pcl0').value = "<%CurrUnit.anz_hk1_rt_pcl0%>";
+else
+document.getElementById('anz_hk1_rt_pcl0').style.display = 'none';
+</script>
+
+<!-- Raumtemperatur über Fühler pcl1 -->
+<tr id=anz_hk1_rt_pcl1>
+ <td>&nbsp;&nbsp;<script>document.writeln(Temperatur);</script></td>
+ <td align='right'><script>document.write(A10);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((I39 == 2 && D174 == 1 && A10 > 0)|(allon == 1))
+document.getElementById('anz_hk1_rt_pcl1').value = "<%CurrUnit.anz_hk1_rt_pcl1%>";
+else
+document.getElementById('anz_hk1_rt_pcl1').style.display = 'none';
+</script>
+
+<!-- Raumtemperatur pcl1 und pce4 -->
+<tr id=anz_hk1_rt_pce4>
+ <td>&nbsp;&nbsp;<script>document.writeln(Temperatur);</script></td>
+ <td align='right'><script>document.write(A25);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((I39 == 2 && D170 == 1 && A25 > 0)|(allon == 1))
+document.getElementById('anz_hk1_rt_pce4').value = "<%CurrUnit.anz_hk1_rt_pce4%>";
+else
+document.getElementById('anz_hk1_rt_pce4').style.display = 'none';
+</script>
+
+<!-- Raumtemperatur 1 über RKS -->
+<tr id=anz_rt1_e1b1_pce1>
+ <td>&nbsp;&nbsp;<script>document.writeln(Temperatur);</script>1</td>
+ <td align='right'><script>document.write(A11);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((sw < 12230000 && D167 == 1 && (I117 == 3 | I118 == 2 | I118 == 3)|(sw >= 12230000 && (I138 == 1 | I140 == 1)))|(allon == 1))
+document.getElementById('anz_rt1_e1b1_pce1').value = "<%CurrUnit.anz_rt1_e1b1_pce1%>";
+else
+document.getElementById('anz_rt1_e1b1_pce1').style.display = 'none';
+</script>
+
+<!-- Raumfeuchte 1 über RKS -->
+<tr id=anz_ft1_e1b3_pce1>
+ <td>&nbsp;&nbsp;<script>document.writeln(Feuchte);</script>1</td>
+ <td align='right'><script>document.write(A13);</script></td>
+ <td><script>document.writeln(L02371);</script></td>
+ <td></td>
+</tr>
+<script>
+if ((sw < 12230000 && D167 == 1 && (I117 == 3 | I118 == 2 | I118 == 3)|(sw >= 12230000 && (I138 == 1 | I140 == 1)))|(allon == 1))
+document.getElementById('anz_ft1_e1b3_pce1').value = "<%CurrUnit.anz_ft1_e1b3_pce1%>";
+else
+document.getElementById('anz_ft1_e1b3_pce1').style.display = 'none';
+</script>
+
+<!-- Raumtemperatur 2 über RKS -->
+<tr id=anz_rt2_e1b2_pce1>
+ <td>&nbsp;&nbsp;<script>document.writeln(Temperatur);</script>2</td>
+ <td align='right'><script>document.write(A12);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if ((sw < 12230000 && D167 == 1 && (I119 == 2 | I119 == 3)|(sw >= 12230000 && I142 == 1))|(allon == 1))
+document.getElementById('anz_rt2_e1b2_pce1').value = "<%CurrUnit.anz_rt2_e1b2_pce1%>";
+else
+document.getElementById('anz_rt2_e1b2_pce1').style.display = 'none';
+</script>
+
+<!-- Raumfeuchte 2 über RKS -->
+<tr id=anz_ft1_e1b4_pce1>
+ <td>&nbsp;&nbsp;<script>document.writeln(Feuchte);</script>2</td>
+ <td align='right'><script>document.write(A14);</script></td>
+ <td><script>document.writeln(L02371);</script></td>
+ <td></td>
+</tr>
+<script>
+if ((sw < 12230000 && D167 == 1 && (I119 == 2 | I119 == 3)|(sw >= 12230000 && (I140 == 1 | I142 == 1)))|(allon == 1))
+document.getElementById('anz_ft1_e1b4_pce1').value = "<%CurrUnit.anz_ft1_e1b4_pce1%>";
+else
+document.getElementById('anz_ft1_e1b4_pce1').style.display = 'none';
+</script>
+
+<!-- Wärmepumpe -->
+<tr>
+ <td colspan='4'><hr></hr></td>
+</tr>
+<tr>
+ <td><script>document.write(Waermepumpe);</script></td>
+ <td align='right'></td>
+ <td></td>
+ <td></td>
+</tr>
+ 
+<!-- Wärmequelleneintritt -->
+<tr id=anz_nd_b6_wqe_pcol1>
+ <td>&nbsp;&nbsp;<script>document.write(Wuelleneintritt);</script></td>
+ <td align='right'><script>document.write(A6);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((D174 == 1)&&(D110 == 1)&6&(D178 == 1)&&((A45 == 0.3)|(A45 == 0.4)|(A45 == 0.6)|(A45 == 0.9)))|(allon == 1))
+document.getElementById('anz_nd_b6_wqe_pcol1').value = "<%CurrUnit.anz_nd_b6_wqe_pcol1%>";
+else
+document.getElementById('anz_nd_b6_wqe_pcol1').style.display = 'none';
+</script>
+
+<!-- Wärmequellenaustritt / Eingefrierschutzfühler / Rücklauf Sole -->
+<tr id=anz_nd_b7_wqa_pcol1>
+ <td>&nbsp;&nbsp;<script>document.write(Wuellenaustritt);</script></td>
+ <td align='right'><script>document.write(A7);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((A45 == 0.3)|(A45 == 0.4)|(A45 == 0.6)|(A45 == 0.9))|(allon == 1))
+document.getElementById('anz_nd_b7_wqa_pcol1').value = "<%CurrUnit.anz_nd_b7_wqa_pcol1%>";
+else
+document.getElementById('anz_nd_b7_wqa_pcol1').style.display = 'none';
+</script>
+
+<!-- Vorlauffühler Sole -->
+<tr id=anz_A24>
+ <td>&nbsp;&nbsp;<script>document.writeln(Vorlauftemperatur);document.write(Sole);</script></td>
+ <td align='right'><script>document.write(A21);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((D169 == 1)&&(A21 > -20)&&((A45 == 0.4)|(A45 == 0.6)))|(allon == 1))
+document.getElementById('anz_A24').value = "<%CurrUnit.anz_A24%>";
+else
+document.getElementById('anz_A24').style.display = 'none';
+</script>
+
+<!-- Heissgastemperatur -->
+<tr id=anz_wp_rv>
+ <td>&nbsp;&nbsp;<script>document.write(Heissgastemperatur);</script></td>
+ <td align='right'><script>document.write(A16);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((A45 == 0.5)|(A45 == 0.6)&&(A16 > 0))|(allon == 1))
+document.getElementById('anz_wp_rv').value = "<%CurrUnit.anz_wp_rv%>";
+else
+document.getElementById('anz_wp_rv').style.display = 'none';
+</script>
+
+<!-- Abtauendefühler -->
+<tr id=anz_A7>
+ <td>&nbsp;&nbsp;<script>document.write(Abtauendefuehler);</script></td>
+ <td align='right'><script>document.write(A7);</script></td>
+ <td>&deg;C</td>
+ <td></td>
+</tr>
+<script>
+if (((A45 == 0.7)&&(A7 > 0))|(allon == 1))
+document.getElementById('anz_A7').value = "<%CurrUnit.anz_A7%>";
+else
+document.getElementById('anz_A7').style.display = 'none';
+</script>
+
+<!-- Hochdrucksensor mit A8ratR404 -->
+<tr id=anz_A8ratR404>
+ <td>&nbsp;&nbsp;<script>document.write(Hochdrucksensor);</script></td>
+ <td align='right'><script>document.write(A8ratR404);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D110 == 1)&&(D18 == 1)&&(D199 == 0)&&(sw < 12220900))|(allon == 1))
+document.getElementById('anz_A8ratR404').value = "<%CurrUnit.anz_A8ratR404%>";
+else
+document.getElementById('anz_A8ratR404').style.display = 'none';
+</script>
+
+<!-- Hochdrucksensor mit A8ratR410 -->
+<tr id=anz_A8ratR410>
+ <td>&nbsp;&nbsp;<script>document.write(Hochdrucksensor);</script></td>
+ <td align='right'><script>document.write(A8ratR410);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D110 == 1)&&(D18 == 1)&&(D199 == 1)&&(sw < 12220900))|(allon == 1))
+document.getElementById('anz_A8ratR410').value = "<%CurrUnit.anz_A8ratR410%>";
+else
+document.getElementById('anz_A8ratR410').style.display = 'none';
+</script>
+
+<!-- Hochdrucksensor mit A8mAR404 -->
+<tr id=anz_A8mAR404>
+ <td>&nbsp;&nbsp;<script>document.write(Hochdrucksensor);</script></td>
+ <td align='right'><script>document.write(A8mAR404);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D110 == 1)&&(D18 == 0)&&(D199 == 0)&&(sw < 12220900))|(allon == 1))
+document.getElementById('anz_A8mAR404').value = "<%CurrUnit.anz_A8mAR404%>";
+else
+document.getElementById('anz_A8mAR404').style.display = 'none';
+</script>
+
+<!-- Hochdrucksensor mit A8mAR410 -->
+<tr id=anz_A8mAR410>
+ <td>&nbsp;&nbsp;<script>document.write(Hochdrucksensor);</script></td>
+ <td align='right'><script>document.write(A8mAR410);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D110 == 1)&&(D18 == 0)&&(D199 == 1)&&(sw < 12220900))|(allon == 1))
+document.getElementById('anz_A8mAR410').value = "<%CurrUnit.anz_A8mAR410%>";
+else
+document.getElementById('anz_A8mAR410').style.display = 'none';
+</script>
+
+<!-- Hochdrucksensor mit Druckwert -->
+<tr id=anz_A8>
+ <td>&nbsp;&nbsp;<script>document.write(Hochdrucksensor);</script></td>
+ <td align='right'><script>document.write(A8);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D110 == 1)&&(sw >= 12220900))|(allon == 1))
+document.getElementById('anz_A8').value = "<%CurrUnit.anz_A8%>";
+else
+document.getElementById('anz_A8').style.display = 'none';
+</script>
+
+<!-- Niederdrucksensor mit A6ratR404 -->
+<tr id=anz_A6ratR404>
+ <td>&nbsp;&nbsp;<script>document.write(Niederdrucksensor);</script></td>
+ <td align='right'><script>document.write(A6ratR404);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D110 == 1)&&(D18 == 1)&&(D199 == 0)&&(D178 == 0)&&(sw < 12220900))|(allon == 1))
+document.getElementById('anz_A6ratR404').value = "<%CurrUnit.anz_A6ratR404%>";
+else
+document.getElementById('anz_A6ratR404').style.display = 'none';
+</script>
+
+<!-- Niederdrucksensor mit A6ratR410 -->
+<tr id=anz_A6ratR410>
+ <td>&nbsp;&nbsp;<script>document.write(Niederdrucksensor);</script></td>
+ <td align='right'><script>document.write(A6ratR410);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D110 == 1)&&(D18 == 1)&&(D199 == 1)&&(D178 == 0)&&(sw < 12220900))|(allon == 1))
+document.getElementById('anz_A6ratR410').value = "<%CurrUnit.anz_A6ratR410%>";
+else
+document.getElementById('anz_A6ratR410').style.display = 'none';
+</script>
+
+<!-- Niederdrucksensor mit A6mAR404 -->
+<tr id=anz_A6mAR404>
+ <td>&nbsp;&nbsp;<script>document.write(Niederdrucksensor);</script></td>
+ <td align='right'><script>document.write(A6mAR404);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D110 == 1)&&(D18 == 0)&&(D199 == 0)&&(D178 == 0)&&(sw < 12220900))|(allon == 1))
+document.getElementById('anz_A6mAR404').value = "<%CurrUnit.anz_A6mAR404%>";
+else
+document.getElementById('anz_A6mAR404').style.display = 'none';
+</script>
+
+<!-- Niederdrucksensor mit A6mAR410 -->
+<tr id=anz_A6mAR410>
+ <td>&nbsp;&nbsp;<script>document.write(Niederdrucksensor);</script></td>
+ <td align='right'><script>document.write(A6mAR410);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D110 == 1)&&(D18 == 0)&&(D199 == 1)&&(D178 == 0)&&(sw < 12220900))|(allon == 1))
+document.getElementById('anz_A6mAR410').value = "<%CurrUnit.anz_A6mAR410%>";
+else
+document.getElementById('anz_A6mAR410').style.display = 'none';
+</script>
+
+<!-- Niederdrucksensor mit E-Exp -->
+<tr id=anz_EVD_Sh_Evap_Pres_A_pcol1>
+ <td>&nbsp;&nbsp;<script>document.write(Niederdrucksensor);</script></td>
+ <td align='right'><script>document.write(A101);</script></td>
+ <td>bar</td>
+ <td></td>
+</tr>
+<script>
+if (((D178 == 1)|(D110 == 1)&&(sw >= 12220900))|(allon == 1))
+document.getElementById('anz_EVD_Sh_Evap_Pres_A_pcol1').value = "<%CurrUnit.anz_EVD_Sh_Evap_Pres_A_pcol1%>";
+else
+document.getElementById('anz_EVD_Sh_Evap_Pres_A_pcol1').style.display = 'none';
+</script>
+
+<!-- Codierung -->
+<tr id=anz_codierung>
+ <td>&nbsp;&nbsp;<script>document.write(Codierung);</script></td>
+ <td align='right'><script>if (A45 == 0.0)
+                           document.writeln(T2530);
+                           if (A45 == 0.1)
+                           document.writeln(T2531);
+                           if (A45 == 0.2)
+                           document.writeln(T2532);
+                           if (A45 == 0.3)
+                           document.writeln(T2533);
+                           if (A45 == 0.4)
+                           document.writeln(T2534);
+                           if (A45 == 0.5)
+                           document.writeln(T2535);
+                           if (A45 == 0.6)
+                           document.writeln(T2536);
+                           if (A45 == 0.7)
+                           document.writeln(T2537);
+                           if (A45 == 0.8)
+                           document.writeln(T2538);
+                           if (A45 == 0.9)
+                           document.writeln(T2539);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if (A45 < 1.0)
+document.getElementById('anz_codierung').value = "<%CurrUnit.anz_codierung%>";
+else
+document.getElementById('anz_codierung').style.display = 'none';
+</script>
+
+<!-- Regelung Kühlen Allgemein -->
+<tr id=anz_D167>
+ <td>&nbsp;&nbsp;<script>document.writeln(Kuehlmodul);document.write(Allgemein);</script></td>
+ <td align='right'><script>if (D167 == 0)
+                           document.writeln(Nein);
+                           if (D167 == 1)
+                           document.writeln(Ja);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if (((D90 == 0)&&(A66 > 0.2))|(allon == 1))
+document.getElementById('anz_D167').value = "<%CurrUnit.anz_D167%>";
+else
+document.getElementById('anz_D167').style.display = 'none';
+</script>
+
+<!-- Regelung Kühlen Aktiv -->
+<tr id=anz_D168>
+ <td>&nbsp;&nbsp;<script>document.writeln(Kuehlmodul);document.write(Aktiv);</script></td>
+ <td align='right'><script>if (D168 == 0)
+                           document.writeln(Nein);
+                           if (D168 == 1)
+                           document.writeln(Ja);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if (((D90 == 0)&&(A66 > 0.2))|(allon == 1))
+document.getElementById('anz_D168').value = "<%CurrUnit.anz_D168%>";
+else
+document.getElementById('anz_D168').style.display = 'none';
+</script>
+
+<!-- Regelung Kühlen Passiv -->
+<tr id=anz_D169>
+ <td>&nbsp;&nbsp;<script>document.writeln(Kuehlmodul);document.write(Passiv);</script></td>
+ <td align='right'><script>if (D169 == 0)
+                           document.writeln(Nein);
+                           if (D169 == 1)
+                           document.writeln(Ja);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if (((D91 == 1)&&(A66 > 0.2))|(allon == 1))
+document.getElementById('anz_D169').value = "<%CurrUnit.anz_D169%>";
+else
+document.getElementById('anz_D169').style.display = 'none';
+</script>
+
+<!-- Regelung Solarmodul -->
+<tr id=anz_D82>
+ <td>&nbsp;&nbsp;<script>document.writeln(Kuehlmodul);document.write(Passiv);</script></td>
+ <td align='right'><script>if (D170 == 0)
+                           document.writeln(Nein);
+                           if (D170 == 1)
+                           document.writeln(Ja);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<script>
+if ((D82 == 1)|(allon == 1))
+document.getElementById('anz_D82').value = "<%CurrUnit.anz_D82%>";
+else
+document.getElementById('anz_D82').style.display = 'none';
+</script>
+
+<!-- Software J -->
+<tr id=anz_software_j>
+ <td><script>document.writeln(Software);document.writeln(sw);</script></td>
+ <td>
+  <table border="0" width="99%">
+   <tbody>
+    <tr>
+     <td width="33%"><strong>BIOS</strong><br>
+      <script>document.write(bios);</script>
+     </td>
+     <td width="33%"><strong>BOOT</strong><br>
+      <script>document.write(boot);</script>
+     </td>
+     <td width="33%"><strong>SOFTWARE</strong><br>
+      <script>   if (A64 == 0.1)
+                 document.write("WPM");
+                 if (A64 == 0.2)
+                 document.write("WPM_K");
+                 if (A64 == 0.3)
+                 document.write("WPM_KP");
+                 if (A65 == 0.9)
+                 document.writeln("_I");
+                 if (A65 == 1.0)
+                 document.write("_J");
+                 if (A65 == 1.1)
+                 document.write("_K");
+                 if (A65 == 1.2)
+                 document.write("_L");
+                 if (A65 == 1.3)
+                 document.write("_M");
+                 if (A65 == 1.4)
+                 document.write("_N");
+                 if (A65 == 1.5)
+                 document.write("_O");
+                 if (A65 == 1.6)
+                 document.write("_P");
+                 if (A65 == 1.7)
+                 document.write("_Q");
+                 if (A65 == 1.8)
+                 document.write("_R");
+                 if (A65 == 1.9)
+                 document.write("_S");
+                 if (A65 == 2.0)
+                 document.write("_T");
+                 if (A65 == 2.1)
+                 document.write("_U");
+                 if (A65 == 2.2)
+                 document.write("_V");
+                 if (A65 == 2.3)
+                 document.write("_W");
+                 if (A65 == 2.4)
+                 document.write("_X");
+                 if (A65 == 2.5)
+                 document.write("_Y");
+                 if (A65 == 2.6)
+                 document.write("_Z");
+                 var version=new Array(0);
+                 version[0]=A66*10;
+                 for (i=0;i<3;i++) {if (version[i]<10) version[i]="0"+version[i]}
+                 document.write(version);
+                 if (A67 == 0.1)
+                 document.write("a");
+                 if (A67 == 0.2)
+                 document.write("b");
+                 if (A67 == 0.3)
+                 document.write("c");
+                 if (A67 == 0.4)
+                 document.write("d");
+                 if (A67 == 0.5)
+                 document.write("e");
+                 if (A67 == 0.6)
+                 document.write("f");
+                 if (A67 == 0.7)
+                 document.write("g");
+                 if (A67 == 0.8)
+                 document.write("h");
+                 if (A67 == 0.9)
+                 document.write("i");
+                 if (A67 == 1.0)
+                 document.write("j");
+                 if (A67 == 1.1)
+                 document.write("k");
+                 if (A67 == 1.2)
+                 document.write("l");
+                 if (A67 == 1.3)
+                 document.write("m");
+                 if (A67 == 1.4)
+                 document.write("n");
+                 if (A67 == 1.5)
+                 document.write("o");
+                 if (A67 == 1.6)
+                 document.write("p");
+                 if (A67 == 1.7)
+                 document.write("q");
+                 if (A67 == 1.8)
+                 document.write("r");
+                 if (A67 == 1.9)
+                 document.write("s");
+                 if (A67 == 2.0)
+                 document.write("t");
+                 if (A67 == 2.1)
+                 document.write("u");
+                 if (A67 == 2.2)
+                 document.write("v");
+                 if (A67 == 2.3)
+                 document.write("w");
+                 if (A67 == 2.4)
+                 document.write("x");
+                 if (A67 == 2.5)
+                 document.write("y");
+                 if (A67 == 2.6)
+                 document.write("z");</script>
+     </td>
+    </tr>
+   </tbody>
+  </table>
+ </td>
+</tr>
+<script>
+if (sw < 12200000)
+document.getElementById('anz_software_j').value = "<%CurrUnit.anz_software_j%>";
+else
+document.getElementById('anz_software_j').style.display = 'none';
+</script>
+<!-- Software L -->
+<tr id=anz_software_l>
+ <td><script>document.writeln(Software);</script></td>
+ <td>
+  <table border="0" width="99%">
+   <tbody>
+    <tr>
+     <td width="33%"><strong>BIOS</strong><br>
+      <script>document.write(bios);</script>
+     </td>
+     <td width="33%"><strong>BOOT</strong><br>
+      <script>document.write(boot);</script>
+     </td>
+     <td width="33%"><strong>SOFTWARE</strong><br>
+      <script>   if (A64 == 0.1)
+                 document.write("WPM");
+                 if (A64 == 0.2)
+                 document.write("WPM_K");
+                 if (A64 == 0.3)
+                 document.write("WPM_KP");
+                 if (A65 == 0.9)
+                 document.write("_I");
+                 if (A65 == 1.0)
+                 document.write("_J");
+                 if (A65 == 1.1)
+                 document.write("_K");
+                 if (A65 == 1.2)
+                 document.write("_L");
+                 if (A65 == 1.3)
+                 document.write("_M");
+                 if (A65 == 1.4)
+                 document.write("_N");
+                 if (A65 == 1.5)
+                 document.write("_O");
+                 if (A65 == 1.6)
+                 document.write("_P");
+                 if (A65 == 1.7)
+                 document.write("_Q");
+                 if (A65 == 1.8)
+                 document.write("_R");
+                 if (A65 == 1.9)
+                 document.write("_S");
+                 if (A65 == 2.0)
+                 document.write("_T");
+                 if (A65 == 2.1)
+                 document.write("_U");
+                 if (A65 == 2.2)
+                 document.write("_V");
+                 if (A65 == 2.3)
+                 document.write("_W");
+                 if (A65 == 2.4)
+                 document.write("_X");
+                 if (A65 == 2.5)
+                 document.write("_Y");
+                 if (A65 == 2.6)
+                 document.write("_Z");
+                 var version=new Array(0);
+                 version[0]=A66*10;
+                 for (i=0;i<3;i++) {if (version[i]<10) version[i]="0"+version[i]}
+                 document.write(version);</script>.<script>
+                 var index=A67*10;
+				 document.write(index);
+                 if (A68 == 0.1)
+                 document.write("a");
+                 if (A68 == 0.2)
+                 document.write("b");
+                 if (A68 == 0.3)
+                 document.write("c");
+                 if (A68 == 0.4)
+                 document.write("d");
+                 if (A68 == 0.5)
+                 document.write("e");
+                 if (A68 == 0.6)
+                 document.write("f");
+                 if (A68 == 0.7)
+                 document.write("g");
+                 if (A68 == 0.8)
+                 document.write("h");
+                 if (A68 == 0.9)
+                 document.write("i");
+                 if (A68 == 1.0)
+                 document.write("j");
+                 if (A68 == 1.1)
+                 document.write("k");
+                 if (A68 == 1.2)
+                 document.write("l");
+                 if (A68 == 1.3)
+                 document.write("m");
+                 if (A68 == 1.4)
+                 document.write("n");
+                 if (A68 == 1.5)
+                 document.write("o");
+                 if (A68 == 1.6)
+                 document.write("p");
+                 if (A68 == 1.7)
+                 document.write("q");
+                 if (A68 == 1.8)
+                 document.write("r");
+                 if (A68 == 1.9)
+                 document.write("s");
+                 if (A68 == 2.0)
+                 document.write("t");
+                 if (A68 == 2.1)
+                 document.write("u");
+                 if (A68 == 2.2)
+                 document.write("v");
+                 if (A68 == 2.3)
+                 document.write("w");
+                 if (A68 == 2.4)
+                 document.write("x");
+                 if (A68 == 2.5)
+                 document.write("y");
+                 if (A68 == 2.6)
+                 document.write("z");
+				 </script>
+     </td>
+    </tr>
+   </tbody>
+  </table>
+ </td>
+</tr>
+<script>
+if (sw >= 12200000)
+document.getElementById('anz_software_l').value = "<%CurrUnit.anz_software_l%>";
+else
+document.getElementById('anz_software_l').style.display = 'none';
+</script>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=''>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

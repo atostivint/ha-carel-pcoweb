@@ -1,0 +1,181 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/cbgtagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="/config/style.css" type="text/css">
+  <title>BACnet Configuration</title>
+</head>
+
+<body>
+
+<center>
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr> 
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_administrator.html">General</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_network.html">Network</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_pcocom.html">pCO Com</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_snmp.html">SNMP</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_tlefts.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="seltab">BACNet</td>
+    <td class="imagetab"><img src="/config/img/pw_trights.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="scanplugins.cgi">Plugins</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_users.html">Users</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_firmware.html">Firmware</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+  </tr>
+</table>
+
+<div id="list-menu">
+
+<form id="network-menu" method="POST" action="pw_bresult.html">
+
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Device Properties</li>
+</ul>
+
+<table>
+<tbody style="font-size: 14px;">
+  <tr>
+    <td class="list_input">BACnet LAN Type</td>
+    <td><input type="radio" name="?script:setdb('cbgcfg','lantype')"      value="BIP" <%getdb('cbgcfg','lantypebip')%>> BACnetIP  <input type="radio" name="?script:setdb('cbgcfg','lantype')"      value="Eth" <%getdb('cbgcfg','lantypeeth')%>> BACnet Ethernet</td>
+  </tr>
+  <tr>
+    <td class="list_input">BACnetIP UDP</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','bipudp')"      value="<%getdb('cbgcfg','bipudp')%>" maxlength="4"> hexadecimal</td>
+  </tr>
+  <tr>
+    <td class="list_input">pCOWeb Device Inst</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','ourinstance')" value="<%getdb('cbgcfg','ourinstance')%>" maxlength="10"> (0 to 4194303)</td>
+  </tr>
+  <tr>
+    <td class="list_input">Description</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','ourdescription')"     value="<%getdb('cbgcfg','ourdescription')%>" maxlength="65"></td>
+  </tr>
+  <tr>
+    <td class="list_input">Location</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','ourlocation')"     value="<%getdb('cbgcfg','ourlocation')%>" maxlength="65"></td>
+  </tr>
+  <tr>
+    <td class="list_input">APDU Timeout</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','apduto')"  value="<%getdb('cbgcfg','apduto')%>" maxlength="10"> milliseconds</td>
+  </tr>
+  <tr>
+    <td class="list_input">APDU Retries</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','apduretries')"  value="<%getdb('cbgcfg','apduretries')%>" maxlength="3"></td>
+  </tr>
+  <tr>
+    <td class="list_input">Password for Restart</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','password')"     value="<%getdb('cbgcfg','password')%>"  maxlength="9"></td>
+  </tr>
+</table>
+
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Alarm Parameters</li>
+</ul>
+
+<table>
+<tbody style="font-size: 14px;">
+  <tr>
+    <td class="list_input">Alarming Enabled</td>
+    <td><input type="radio" name="?script:setdb('cbgcfg','alarmenable')"      value="Yes" <%getdb('cbgcfg','alarmenableyes')%>> Yes  <input type="radio" name="?script:setdb('cbgcfg','alarmenable')"      value="No"  <%getdb('cbgcfg','alarmenableno')%>> No</td>
+  </tr>
+  <tr>
+    <td class="list_input">Broadcast Alarms</td>
+    <td><input type="radio" name="?script:setdb('cbgcfg','alarmbcast')"      value="Yes" <%getdb('cbgcfg','alarmbcastyes')%>> Yes  <input type="radio" name="?script:setdb('cbgcfg','alarmbcast')"      value="No"  <%getdb('cbgcfg','alarmbcastno')%>> No</td>
+  </tr>
+  <tr>
+    <td class="list_input">Alarm Destination Device Inst</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','alarmdestdevice')"      value="<%getdb('cbgcfg','alarmdestdevice')%>"  maxlength="10"> (0 to 4194303)</td>
+  </tr>
+  <tr>
+    <td class="list_input">Alarm Process Id</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','alarmdestprocid')"     value="<%getdb('cbgcfg','alarmdestprocid')%>" maxlength="10"></td>
+  </tr>
+</table>
+
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Clock Parameters</li>
+</ul>
+
+<table>
+<tbody style="font-size: 14px;">
+  <tr>
+    <td class="list_input">Daylight Saving Time</td>
+    <td><input type="radio" name="?script:setdb('cbgcfg','dstflag')"      value="Yes" <%getdb('cbgcfg','dstflagyes')%>> Yes  <input type="radio" name="?script:setdb('cbgcfg','dstflag')"      value="No" <%getdb('cbgcfg','dstflagno')%>> No</td>
+  </tr>
+  <tr>
+    <td class="list_input">UTC offset</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','utcoffset')"     value="<%getdb('cbgcfg','utcoffset')%>" maxlength="4"> minutes (-720 to +720)</td>
+  </tr>
+  <tr>
+    <td class="list_input">Interval to send WhoIs</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','whoisinterval')"     value="<%getdb('cbgcfg','whoisinterval')%>" maxlength="3"> minutes (0=none)</td>
+  </tr>
+</table>
+
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">BBMD Properties</li>
+</ul>
+
+<table>
+<tbody style="font-size: 14px;">
+  <tr>
+    <td class="list_input"><div style="padding-left:10px">IP Address for BBMD*</div></td>
+    <td><input type="text" name="?script:setdb('cbgcfg','bbmd')"     value="<%getdb('cbgcfg','bbmd')%>" maxlength="15"> (blank or none=none)</td>
+  </tr>
+  <tr>
+    <td class="list_input"><div style="padding-left:10px">Foreign Device Time-To-Live*</div></td>
+    <td><input type="text" name="?script:setdb('cbgcfg','timetolive')"     value="<%getdb('cbgcfg','timetolive')%>" maxlength="10"> seconds</td>
+  </tr>
+</table>
+<table>
+<tbody style="font-size: 14px;">
+  <tr>
+    <td class="list_input"><div style="width:500"><br>*Required if pCOWeb must register as a Foreign Device with a BBMD</div></td>
+  </tr>
+</table>
+
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">pCO Mapping Parameters</li>
+</ul>
+
+<table>
+<tbody style="font-size: 14px;">
+  <tr>
+    <td class="list_input">Maximum Mapped pCO Analogs</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','mappedanalogs')"     value="<%getdb('cbgcfg','mappedanalogs')%>" maxlength="3"> (0 to 207)</td>
+  </tr>
+  <tr>
+    <td class="list_input">Maximum Mapped pCO Integers</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','mappedintegers')"     value="<%getdb('cbgcfg','mappedintegers')%>" maxlength="3"> (0 to 207)</td>
+  </tr>
+  <tr>
+    <td class="list_input">Maximum Mapped pCO Digitals</td>
+    <td><input type="text" name="?script:setdb('cbgcfg','mappeddigitals')"     value="<%getdb('cbgcfg','mappeddigitals')%>" maxlength="3"> (0 to 207)</td>
+  </tr>
+</table>
+<!--  <input type="hidden" name="?script:rccmd('flush_flash')" value="0"> -->
+  <input style="width: 100px; margin-left: 20px; margin-top: 10px" type="submit" value="Submit">
+</form>
+</div>
+</center>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+</body>
+</html>

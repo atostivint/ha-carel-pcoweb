@@ -1,0 +1,44 @@
+# tcpd configuration file (ftp://ftp.pld.org.pl/software/tcpd/)
+# $Id: hosts.access,v 1.3 2000/05/15 09:25:45 misiek Exp $
+#
+
+sshd		syslog local1.notice,defaultallow
+
+sshdfwd-6125	syslog local1.notice
+	ALLOW 127.0.0.1
+
+printenv.sh	syslog local1.notice
+	ALLOW 127.0.0.1 | refuse_wait 0 | setenv ABC DEF, setenv 'A B' 'D F', banner 'sleep 1000', user fujiwara, group dialer, twist '/usr/libexec/printenv.sh2'
+
+sshdfwd-8000	syslog local1.notice
+	ALLOW 127.0.0.1
+
+sshdfwd-X11	severity local1.notice
+	ALLOW 127.0.0.1
+
+telnetd		syslog local1.notice,defaultallow,ident,refuse_wait 2,rfc1413_timeout 0
+	ALLOW	ALL
+#	ALLOW	| 127.0.0.1 | | twist '/usr/sbin/ftpd -l -A'
+
+#	ALLOW	inet#spacecraft.f.rcac.tdi.co.jp
+#	ALLOW	3ffe:501:c0b:a0::/64
+#	DENY	ALL | syslog daemon.notice
+test-relay	syslog local2.notice
+	ALLOW	127.0.0.1
+
+ftpd		syslog local1.notice,defaultallow,ident
+	ALLOW	ALL
+
+tcp-env		syslog local1.notice,defaultallow
+	ALLOW	ALL
+#	ALLOW 127.0.0.1 | | setenv RELAYCLIENT NOTHING
+jserver		syslog local1.notice
+	ALLOW	ALL
+#	ALLOW localhost
+#	ALLOW spacecraft.f.rcac.tdi.co.jp
+
+#ALL defaultdeny
+ALL defaultallow
+#
+#
+#

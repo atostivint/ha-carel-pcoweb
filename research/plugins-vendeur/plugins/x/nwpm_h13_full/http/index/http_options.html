@@ -1,0 +1,47 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!-- h12 27.03.2013 -->
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="../style/style.css" type="text/css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/language.js"></script> 
+</head>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+
+<body bgcolor="#ffffff" style="margin: 0px; border: 0px; padding: 0px;">
+
+<table style="width: 100%; border: 0px; vertical-align: middle;" cellpadding="0" cellspacing="0">
+
+</table>
+<div>
+<form id="network-menu" method="POST" action="http_options.html">
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">HTTP server options</li>
+</ul>
+<table style="width: 600px; padding-left: 20px; padding-top: 10px" cellpadding="0" cellspacing="0">
+  <tbody style="font-size: 14px;">
+  <tr>
+    <td style="width: 200px">Http default port(*)</td>
+    <td style="width: 200px"><input type="text" name="?script:setdb('ifcfg','HTTP_PORT')" value="<%getdb('ifcfg','HTTP_PORT')%>"></td>
+  </tr>
+</table>
+
+<ul style="width: 650px; margin-left: 20px">
+    <li style="font-size: 10px; font-weight: bold">(*) Use carefully, configuring the http server port with a wrong value you may no longer be able to access the web server; if the card is working with "Factory Parameters" this parameter is ignored. If empty, the port is 80.</li>
+</ul>
+<div style="text-decoration: none; padding-left: 10px; padding-bottom: 10px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+<input id="speichern" class="submit" type="submit" value=>
+<script type="text/javascript">
+document.getElementById('speichern').value=Speichern;
+</script>
+</div>
+
+</form>
+</div>
+<div style="text-decoration: none; padding-left: 10px; padding-bottom: 10px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+  <a href="javascript:window.close();">Close Window</a>
+</div>
+</body>
+</html>

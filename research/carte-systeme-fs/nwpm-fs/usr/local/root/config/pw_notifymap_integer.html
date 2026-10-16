@@ -1,0 +1,977 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>Integer Variables Notifications</title>
+  <script type="text/javascript">
+	function View_Event() {
+
+		var Get_Event=new Array();
+		var Get_Trap=new Array();
+		var Get_Email=new Array();
+		var Get_FtpPush=new Array();
+
+		Get_Event[0]="<%getdb('notifycfg','notify_21_enabled')%>";
+		Get_Event[1]="<%getdb('notifycfg','notify_22_enabled')%>";
+		Get_Event[2]="<%getdb('notifycfg','notify_23_enabled')%>";
+		Get_Event[3]="<%getdb('notifycfg','notify_24_enabled')%>";
+		Get_Event[4]="<%getdb('notifycfg','notify_25_enabled')%>";
+		Get_Event[5]="<%getdb('notifycfg','notify_26_enabled')%>";
+		Get_Event[6]="<%getdb('notifycfg','notify_27_enabled')%>";
+		Get_Event[7]="<%getdb('notifycfg','notify_28_enabled')%>";
+		Get_Event[8]="<%getdb('notifycfg','notify_29_enabled')%>";
+		Get_Event[9]="<%getdb('notifycfg','notify_210_enabled')%>";
+		Get_Event[10]="<%getdb('notifycfg','notify_211_enabled')%>";
+		Get_Event[11]="<%getdb('notifycfg','notify_212_enabled')%>";
+		Get_Event[12]="<%getdb('notifycfg','notify_213_enabled')%>";
+		Get_Event[13]="<%getdb('notifycfg','notify_214_enabled')%>";
+		Get_Event[14]="<%getdb('notifycfg','notify_215_enabled')%>";
+		Get_Event[15]="<%getdb('notifycfg','notify_216_enabled')%>";
+		Get_Event[16]="<%getdb('notifycfg','notify_217_enabled')%>";
+		Get_Event[17]="<%getdb('notifycfg','notify_218_enabled')%>";
+		Get_Event[18]="<%getdb('notifycfg','notify_219_enabled')%>";
+		Get_Event[19]="<%getdb('notifycfg','notify_220_enabled')%>";
+		Get_Event[20]="<%getdb('notifycfg','notify_221_enabled')%>";
+		Get_Event[21]="<%getdb('notifycfg','notify_222_enabled')%>";
+		Get_Event[22]="<%getdb('notifycfg','notify_223_enabled')%>";
+		Get_Event[23]="<%getdb('notifycfg','notify_224_enabled')%>";
+		Get_Event[24]="<%getdb('notifycfg','notify_225_enabled')%>";
+		Get_Event[25]="<%getdb('notifycfg','notify_226_enabled')%>";
+		Get_Event[26]="<%getdb('notifycfg','notify_227_enabled')%>";
+		Get_Event[27]="<%getdb('notifycfg','notify_228_enabled')%>";
+		Get_Event[28]="<%getdb('notifycfg','notify_229_enabled')%>";
+		Get_Event[29]="<%getdb('notifycfg','notify_230_enabled')%>";
+		Get_Event[30]="<%getdb('notifycfg','notify_231_enabled')%>";
+		Get_Event[31]="<%getdb('notifycfg','notify_232_enabled')%>";
+		Get_Event[32]="<%getdb('notifycfg','notify_233_enabled')%>";
+		Get_Event[33]="<%getdb('notifycfg','notify_234_enabled')%>";
+		Get_Event[34]="<%getdb('notifycfg','notify_235_enabled')%>";
+		Get_Event[35]="<%getdb('notifycfg','notify_236_enabled')%>";
+		Get_Event[36]="<%getdb('notifycfg','notify_237_enabled')%>";
+		Get_Event[37]="<%getdb('notifycfg','notify_238_enabled')%>";
+		Get_Event[38]="<%getdb('notifycfg','notify_239_enabled')%>";
+		Get_Event[39]="<%getdb('notifycfg','notify_240_enabled')%>";
+		Get_Event[40]="<%getdb('notifycfg','notify_241_enabled')%>";
+		Get_Event[41]="<%getdb('notifycfg','notify_242_enabled')%>";
+		Get_Event[42]="<%getdb('notifycfg','notify_243_enabled')%>";
+		Get_Event[43]="<%getdb('notifycfg','notify_244_enabled')%>";
+		Get_Event[44]="<%getdb('notifycfg','notify_245_enabled')%>";
+		Get_Event[45]="<%getdb('notifycfg','notify_246_enabled')%>";
+		Get_Event[46]="<%getdb('notifycfg','notify_247_enabled')%>";
+		Get_Event[47]="<%getdb('notifycfg','notify_248_enabled')%>";
+		Get_Event[48]="<%getdb('notifycfg','notify_249_enabled')%>";
+		Get_Event[49]="<%getdb('notifycfg','notify_250_enabled')%>";
+		Get_Event[50]="<%getdb('notifycfg','notify_251_enabled')%>";
+		Get_Event[51]="<%getdb('notifycfg','notify_252_enabled')%>";
+		Get_Event[52]="<%getdb('notifycfg','notify_253_enabled')%>";
+		Get_Event[53]="<%getdb('notifycfg','notify_254_enabled')%>";
+		Get_Event[54]="<%getdb('notifycfg','notify_255_enabled')%>";
+		Get_Event[55]="<%getdb('notifycfg','notify_256_enabled')%>";
+		Get_Event[56]="<%getdb('notifycfg','notify_257_enabled')%>";
+		Get_Event[57]="<%getdb('notifycfg','notify_258_enabled')%>";
+		Get_Event[58]="<%getdb('notifycfg','notify_259_enabled')%>";
+		Get_Event[59]="<%getdb('notifycfg','notify_260_enabled')%>";
+		Get_Event[60]="<%getdb('notifycfg','notify_261_enabled')%>";
+		Get_Event[61]="<%getdb('notifycfg','notify_262_enabled')%>";
+		Get_Event[62]="<%getdb('notifycfg','notify_263_enabled')%>";
+		Get_Event[63]="<%getdb('notifycfg','notify_264_enabled')%>";
+		Get_Event[64]="<%getdb('notifycfg','notify_265_enabled')%>";
+		Get_Event[65]="<%getdb('notifycfg','notify_266_enabled')%>";
+		Get_Event[66]="<%getdb('notifycfg','notify_267_enabled')%>";
+		Get_Event[67]="<%getdb('notifycfg','notify_268_enabled')%>";
+		Get_Event[68]="<%getdb('notifycfg','notify_269_enabled')%>";
+		Get_Event[69]="<%getdb('notifycfg','notify_270_enabled')%>";
+		Get_Event[70]="<%getdb('notifycfg','notify_271_enabled')%>";
+		Get_Event[71]="<%getdb('notifycfg','notify_272_enabled')%>";
+		Get_Event[72]="<%getdb('notifycfg','notify_273_enabled')%>";
+		Get_Event[73]="<%getdb('notifycfg','notify_274_enabled')%>";
+		Get_Event[74]="<%getdb('notifycfg','notify_275_enabled')%>";
+		Get_Event[75]="<%getdb('notifycfg','notify_276_enabled')%>";
+		Get_Event[76]="<%getdb('notifycfg','notify_277_enabled')%>";
+		Get_Event[77]="<%getdb('notifycfg','notify_278_enabled')%>";
+		Get_Event[78]="<%getdb('notifycfg','notify_279_enabled')%>";
+		Get_Event[79]="<%getdb('notifycfg','notify_280_enabled')%>";
+		Get_Event[80]="<%getdb('notifycfg','notify_281_enabled')%>";
+		Get_Event[81]="<%getdb('notifycfg','notify_282_enabled')%>";
+		Get_Event[82]="<%getdb('notifycfg','notify_283_enabled')%>";
+		Get_Event[83]="<%getdb('notifycfg','notify_284_enabled')%>";
+		Get_Event[84]="<%getdb('notifycfg','notify_285_enabled')%>";
+		Get_Event[85]="<%getdb('notifycfg','notify_286_enabled')%>";
+		Get_Event[86]="<%getdb('notifycfg','notify_287_enabled')%>";
+		Get_Event[87]="<%getdb('notifycfg','notify_288_enabled')%>";
+		Get_Event[88]="<%getdb('notifycfg','notify_289_enabled')%>";
+		Get_Event[89]="<%getdb('notifycfg','notify_290_enabled')%>";
+		Get_Event[90]="<%getdb('notifycfg','notify_291_enabled')%>";
+		Get_Event[91]="<%getdb('notifycfg','notify_292_enabled')%>";
+		Get_Event[92]="<%getdb('notifycfg','notify_293_enabled')%>";
+		Get_Event[93]="<%getdb('notifycfg','notify_294_enabled')%>";
+		Get_Event[94]="<%getdb('notifycfg','notify_295_enabled')%>";
+		Get_Event[95]="<%getdb('notifycfg','notify_296_enabled')%>";
+		Get_Event[96]="<%getdb('notifycfg','notify_297_enabled')%>";
+		Get_Event[97]="<%getdb('notifycfg','notify_298_enabled')%>";
+		Get_Event[98]="<%getdb('notifycfg','notify_299_enabled')%>";
+		Get_Event[99]="<%getdb('notifycfg','notify_2100_enabled')%>";
+		Get_Event[100]="<%getdb('notifycfg','notify_2101_enabled')%>";
+		Get_Event[101]="<%getdb('notifycfg','notify_2102_enabled')%>";
+		Get_Event[102]="<%getdb('notifycfg','notify_2103_enabled')%>";
+		Get_Event[103]="<%getdb('notifycfg','notify_2104_enabled')%>";
+		Get_Event[104]="<%getdb('notifycfg','notify_2105_enabled')%>";
+		Get_Event[105]="<%getdb('notifycfg','notify_2106_enabled')%>";
+		Get_Event[106]="<%getdb('notifycfg','notify_2107_enabled')%>";
+		Get_Event[107]="<%getdb('notifycfg','notify_2108_enabled')%>";
+		Get_Event[108]="<%getdb('notifycfg','notify_2109_enabled')%>";
+		Get_Event[109]="<%getdb('notifycfg','notify_2110_enabled')%>";
+		Get_Event[110]="<%getdb('notifycfg','notify_2111_enabled')%>";
+		Get_Event[111]="<%getdb('notifycfg','notify_2112_enabled')%>";
+		Get_Event[112]="<%getdb('notifycfg','notify_2113_enabled')%>";
+		Get_Event[113]="<%getdb('notifycfg','notify_2114_enabled')%>";
+		Get_Event[114]="<%getdb('notifycfg','notify_2115_enabled')%>";
+		Get_Event[115]="<%getdb('notifycfg','notify_2116_enabled')%>";
+		Get_Event[116]="<%getdb('notifycfg','notify_2117_enabled')%>";
+		Get_Event[117]="<%getdb('notifycfg','notify_2118_enabled')%>";
+		Get_Event[118]="<%getdb('notifycfg','notify_2119_enabled')%>";
+		Get_Event[119]="<%getdb('notifycfg','notify_2120_enabled')%>";
+		Get_Event[120]="<%getdb('notifycfg','notify_2121_enabled')%>";
+		Get_Event[121]="<%getdb('notifycfg','notify_2122_enabled')%>";
+		Get_Event[122]="<%getdb('notifycfg','notify_2123_enabled')%>";
+		Get_Event[123]="<%getdb('notifycfg','notify_2124_enabled')%>";
+		Get_Event[124]="<%getdb('notifycfg','notify_2125_enabled')%>";
+		Get_Event[125]="<%getdb('notifycfg','notify_2126_enabled')%>";
+		Get_Event[126]="<%getdb('notifycfg','notify_2127_enabled')%>";
+		Get_Event[127]="<%getdb('notifycfg','notify_2128_enabled')%>";
+		Get_Event[128]="<%getdb('notifycfg','notify_2129_enabled')%>";
+		Get_Event[129]="<%getdb('notifycfg','notify_2130_enabled')%>";
+		Get_Event[130]="<%getdb('notifycfg','notify_2131_enabled')%>";
+		Get_Event[131]="<%getdb('notifycfg','notify_2132_enabled')%>";
+		Get_Event[132]="<%getdb('notifycfg','notify_2133_enabled')%>";
+		Get_Event[133]="<%getdb('notifycfg','notify_2134_enabled')%>";
+		Get_Event[134]="<%getdb('notifycfg','notify_2135_enabled')%>";
+		Get_Event[135]="<%getdb('notifycfg','notify_2136_enabled')%>";
+		Get_Event[136]="<%getdb('notifycfg','notify_2137_enabled')%>";
+		Get_Event[137]="<%getdb('notifycfg','notify_2138_enabled')%>";
+		Get_Event[138]="<%getdb('notifycfg','notify_2139_enabled')%>";
+		Get_Event[139]="<%getdb('notifycfg','notify_2140_enabled')%>";
+		Get_Event[140]="<%getdb('notifycfg','notify_2141_enabled')%>";
+		Get_Event[141]="<%getdb('notifycfg','notify_2142_enabled')%>";
+		Get_Event[142]="<%getdb('notifycfg','notify_2143_enabled')%>";
+		Get_Event[143]="<%getdb('notifycfg','notify_2144_enabled')%>";
+		Get_Event[144]="<%getdb('notifycfg','notify_2145_enabled')%>";
+		Get_Event[145]="<%getdb('notifycfg','notify_2146_enabled')%>";
+		Get_Event[146]="<%getdb('notifycfg','notify_2147_enabled')%>";
+		Get_Event[147]="<%getdb('notifycfg','notify_2148_enabled')%>";
+		Get_Event[148]="<%getdb('notifycfg','notify_2149_enabled')%>";
+		Get_Event[149]="<%getdb('notifycfg','notify_2150_enabled')%>";
+		Get_Event[150]="<%getdb('notifycfg','notify_2151_enabled')%>";
+		Get_Event[151]="<%getdb('notifycfg','notify_2152_enabled')%>";
+		Get_Event[152]="<%getdb('notifycfg','notify_2153_enabled')%>";
+		Get_Event[153]="<%getdb('notifycfg','notify_2154_enabled')%>";
+		Get_Event[154]="<%getdb('notifycfg','notify_2155_enabled')%>";
+		Get_Event[155]="<%getdb('notifycfg','notify_2156_enabled')%>";
+		Get_Event[156]="<%getdb('notifycfg','notify_2157_enabled')%>";
+		Get_Event[157]="<%getdb('notifycfg','notify_2158_enabled')%>";
+		Get_Event[158]="<%getdb('notifycfg','notify_2159_enabled')%>";
+		Get_Event[159]="<%getdb('notifycfg','notify_2160_enabled')%>";
+		Get_Event[160]="<%getdb('notifycfg','notify_2161_enabled')%>";
+		Get_Event[161]="<%getdb('notifycfg','notify_2162_enabled')%>";
+		Get_Event[162]="<%getdb('notifycfg','notify_2163_enabled')%>";
+		Get_Event[163]="<%getdb('notifycfg','notify_2164_enabled')%>";
+		Get_Event[164]="<%getdb('notifycfg','notify_2165_enabled')%>";
+		Get_Event[165]="<%getdb('notifycfg','notify_2166_enabled')%>";
+		Get_Event[166]="<%getdb('notifycfg','notify_2167_enabled')%>";
+		Get_Event[167]="<%getdb('notifycfg','notify_2168_enabled')%>";
+		Get_Event[168]="<%getdb('notifycfg','notify_2169_enabled')%>";
+		Get_Event[169]="<%getdb('notifycfg','notify_2170_enabled')%>";
+		Get_Event[170]="<%getdb('notifycfg','notify_2171_enabled')%>";
+		Get_Event[171]="<%getdb('notifycfg','notify_2172_enabled')%>";
+		Get_Event[172]="<%getdb('notifycfg','notify_2173_enabled')%>";
+		Get_Event[173]="<%getdb('notifycfg','notify_2174_enabled')%>";
+		Get_Event[174]="<%getdb('notifycfg','notify_2175_enabled')%>";
+		Get_Event[175]="<%getdb('notifycfg','notify_2176_enabled')%>";
+		Get_Event[176]="<%getdb('notifycfg','notify_2177_enabled')%>";
+		Get_Event[177]="<%getdb('notifycfg','notify_2178_enabled')%>";
+		Get_Event[178]="<%getdb('notifycfg','notify_2179_enabled')%>";
+		Get_Event[179]="<%getdb('notifycfg','notify_2180_enabled')%>";
+		Get_Event[180]="<%getdb('notifycfg','notify_2181_enabled')%>";
+		Get_Event[181]="<%getdb('notifycfg','notify_2182_enabled')%>";
+		Get_Event[182]="<%getdb('notifycfg','notify_2183_enabled')%>";
+		Get_Event[183]="<%getdb('notifycfg','notify_2184_enabled')%>";
+		Get_Event[184]="<%getdb('notifycfg','notify_2185_enabled')%>";
+		Get_Event[185]="<%getdb('notifycfg','notify_2186_enabled')%>";
+		Get_Event[186]="<%getdb('notifycfg','notify_2187_enabled')%>";
+		Get_Event[187]="<%getdb('notifycfg','notify_2188_enabled')%>";
+		Get_Event[188]="<%getdb('notifycfg','notify_2189_enabled')%>";
+		Get_Event[189]="<%getdb('notifycfg','notify_2190_enabled')%>";
+		Get_Event[190]="<%getdb('notifycfg','notify_2191_enabled')%>";
+		Get_Event[191]="<%getdb('notifycfg','notify_2192_enabled')%>";
+		Get_Event[192]="<%getdb('notifycfg','notify_2193_enabled')%>";
+		Get_Event[193]="<%getdb('notifycfg','notify_2194_enabled')%>";
+		Get_Event[194]="<%getdb('notifycfg','notify_2195_enabled')%>";
+		Get_Event[195]="<%getdb('notifycfg','notify_2196_enabled')%>";
+		Get_Event[196]="<%getdb('notifycfg','notify_2197_enabled')%>";
+		Get_Event[197]="<%getdb('notifycfg','notify_2198_enabled')%>";
+		Get_Event[198]="<%getdb('notifycfg','notify_2199_enabled')%>";
+		Get_Event[199]="<%getdb('notifycfg','notify_2200_enabled')%>";
+		Get_Event[200]="<%getdb('notifycfg','notify_2201_enabled')%>";
+		Get_Event[201]="<%getdb('notifycfg','notify_2202_enabled')%>";
+		Get_Event[202]="<%getdb('notifycfg','notify_2203_enabled')%>";
+		Get_Event[203]="<%getdb('notifycfg','notify_2204_enabled')%>";
+		Get_Event[204]="<%getdb('notifycfg','notify_2205_enabled')%>";
+		Get_Event[205]="<%getdb('notifycfg','notify_2206_enabled')%>";
+		Get_Event[206]="<%getdb('notifycfg','notify_2207_enabled')%>";
+		Get_Trap[0]="<%getdb('notifycfg','handler_21_trap')%>";
+		Get_Trap[1]="<%getdb('notifycfg','handler_22_trap')%>";
+		Get_Trap[2]="<%getdb('notifycfg','handler_23_trap')%>";
+		Get_Trap[3]="<%getdb('notifycfg','handler_24_trap')%>";
+		Get_Trap[4]="<%getdb('notifycfg','handler_25_trap')%>";
+		Get_Trap[5]="<%getdb('notifycfg','handler_26_trap')%>";
+		Get_Trap[6]="<%getdb('notifycfg','handler_27_trap')%>";
+		Get_Trap[7]="<%getdb('notifycfg','handler_28_trap')%>";
+		Get_Trap[8]="<%getdb('notifycfg','handler_29_trap')%>";
+		Get_Trap[9]="<%getdb('notifycfg','handler_210_trap')%>";
+		Get_Trap[10]="<%getdb('notifycfg','handler_211_trap')%>";
+		Get_Trap[11]="<%getdb('notifycfg','handler_212_trap')%>";
+		Get_Trap[12]="<%getdb('notifycfg','handler_213_trap')%>";
+		Get_Trap[13]="<%getdb('notifycfg','handler_214_trap')%>";
+		Get_Trap[14]="<%getdb('notifycfg','handler_215_trap')%>";
+		Get_Trap[15]="<%getdb('notifycfg','handler_216_trap')%>";
+		Get_Trap[16]="<%getdb('notifycfg','handler_217_trap')%>";
+		Get_Trap[17]="<%getdb('notifycfg','handler_218_trap')%>";
+		Get_Trap[18]="<%getdb('notifycfg','handler_219_trap')%>";
+		Get_Trap[19]="<%getdb('notifycfg','handler_220_trap')%>";
+		Get_Trap[20]="<%getdb('notifycfg','handler_221_trap')%>";
+		Get_Trap[21]="<%getdb('notifycfg','handler_222_trap')%>";
+		Get_Trap[22]="<%getdb('notifycfg','handler_223_trap')%>";
+		Get_Trap[23]="<%getdb('notifycfg','handler_224_trap')%>";
+		Get_Trap[24]="<%getdb('notifycfg','handler_225_trap')%>";
+		Get_Trap[25]="<%getdb('notifycfg','handler_226_trap')%>";
+		Get_Trap[26]="<%getdb('notifycfg','handler_227_trap')%>";
+		Get_Trap[27]="<%getdb('notifycfg','handler_228_trap')%>";
+		Get_Trap[28]="<%getdb('notifycfg','handler_229_trap')%>";
+		Get_Trap[29]="<%getdb('notifycfg','handler_230_trap')%>";
+		Get_Trap[30]="<%getdb('notifycfg','handler_231_trap')%>";
+		Get_Trap[31]="<%getdb('notifycfg','handler_232_trap')%>";
+		Get_Trap[32]="<%getdb('notifycfg','handler_233_trap')%>";
+		Get_Trap[33]="<%getdb('notifycfg','handler_234_trap')%>";
+		Get_Trap[34]="<%getdb('notifycfg','handler_235_trap')%>";
+		Get_Trap[35]="<%getdb('notifycfg','handler_236_trap')%>";
+		Get_Trap[36]="<%getdb('notifycfg','handler_237_trap')%>";
+		Get_Trap[37]="<%getdb('notifycfg','handler_238_trap')%>";
+		Get_Trap[38]="<%getdb('notifycfg','handler_239_trap')%>";
+		Get_Trap[39]="<%getdb('notifycfg','handler_240_trap')%>";
+		Get_Trap[40]="<%getdb('notifycfg','handler_241_trap')%>";
+		Get_Trap[41]="<%getdb('notifycfg','handler_242_trap')%>";
+		Get_Trap[42]="<%getdb('notifycfg','handler_243_trap')%>";
+		Get_Trap[43]="<%getdb('notifycfg','handler_244_trap')%>";
+		Get_Trap[44]="<%getdb('notifycfg','handler_245_trap')%>";
+		Get_Trap[45]="<%getdb('notifycfg','handler_246_trap')%>";
+		Get_Trap[46]="<%getdb('notifycfg','handler_247_trap')%>";
+		Get_Trap[47]="<%getdb('notifycfg','handler_248_trap')%>";
+		Get_Trap[48]="<%getdb('notifycfg','handler_249_trap')%>";
+		Get_Trap[49]="<%getdb('notifycfg','handler_250_trap')%>";
+		Get_Trap[50]="<%getdb('notifycfg','handler_251_trap')%>";
+		Get_Trap[51]="<%getdb('notifycfg','handler_252_trap')%>";
+		Get_Trap[52]="<%getdb('notifycfg','handler_253_trap')%>";
+		Get_Trap[53]="<%getdb('notifycfg','handler_254_trap')%>";
+		Get_Trap[54]="<%getdb('notifycfg','handler_255_trap')%>";
+		Get_Trap[55]="<%getdb('notifycfg','handler_256_trap')%>";
+		Get_Trap[56]="<%getdb('notifycfg','handler_257_trap')%>";
+		Get_Trap[57]="<%getdb('notifycfg','handler_258_trap')%>";
+		Get_Trap[58]="<%getdb('notifycfg','handler_259_trap')%>";
+		Get_Trap[59]="<%getdb('notifycfg','handler_260_trap')%>";
+		Get_Trap[60]="<%getdb('notifycfg','handler_261_trap')%>";
+		Get_Trap[61]="<%getdb('notifycfg','handler_262_trap')%>";
+		Get_Trap[62]="<%getdb('notifycfg','handler_263_trap')%>";
+		Get_Trap[63]="<%getdb('notifycfg','handler_264_trap')%>";
+		Get_Trap[64]="<%getdb('notifycfg','handler_265_trap')%>";
+		Get_Trap[65]="<%getdb('notifycfg','handler_266_trap')%>";
+		Get_Trap[66]="<%getdb('notifycfg','handler_267_trap')%>";
+		Get_Trap[67]="<%getdb('notifycfg','handler_268_trap')%>";
+		Get_Trap[68]="<%getdb('notifycfg','handler_269_trap')%>";
+		Get_Trap[69]="<%getdb('notifycfg','handler_270_trap')%>";
+		Get_Trap[70]="<%getdb('notifycfg','handler_271_trap')%>";
+		Get_Trap[71]="<%getdb('notifycfg','handler_272_trap')%>";
+		Get_Trap[72]="<%getdb('notifycfg','handler_273_trap')%>";
+		Get_Trap[73]="<%getdb('notifycfg','handler_274_trap')%>";
+		Get_Trap[74]="<%getdb('notifycfg','handler_275_trap')%>";
+		Get_Trap[75]="<%getdb('notifycfg','handler_276_trap')%>";
+		Get_Trap[76]="<%getdb('notifycfg','handler_277_trap')%>";
+		Get_Trap[77]="<%getdb('notifycfg','handler_278_trap')%>";
+		Get_Trap[78]="<%getdb('notifycfg','handler_279_trap')%>";
+		Get_Trap[79]="<%getdb('notifycfg','handler_280_trap')%>";
+		Get_Trap[80]="<%getdb('notifycfg','handler_281_trap')%>";
+		Get_Trap[81]="<%getdb('notifycfg','handler_282_trap')%>";
+		Get_Trap[82]="<%getdb('notifycfg','handler_283_trap')%>";
+		Get_Trap[83]="<%getdb('notifycfg','handler_284_trap')%>";
+		Get_Trap[84]="<%getdb('notifycfg','handler_285_trap')%>";
+		Get_Trap[85]="<%getdb('notifycfg','handler_286_trap')%>";
+		Get_Trap[86]="<%getdb('notifycfg','handler_287_trap')%>";
+		Get_Trap[87]="<%getdb('notifycfg','handler_288_trap')%>";
+		Get_Trap[88]="<%getdb('notifycfg','handler_289_trap')%>";
+		Get_Trap[89]="<%getdb('notifycfg','handler_290_trap')%>";
+		Get_Trap[90]="<%getdb('notifycfg','handler_291_trap')%>";
+		Get_Trap[91]="<%getdb('notifycfg','handler_292_trap')%>";
+		Get_Trap[92]="<%getdb('notifycfg','handler_293_trap')%>";
+		Get_Trap[93]="<%getdb('notifycfg','handler_294_trap')%>";
+		Get_Trap[94]="<%getdb('notifycfg','handler_295_trap')%>";
+		Get_Trap[95]="<%getdb('notifycfg','handler_296_trap')%>";
+		Get_Trap[96]="<%getdb('notifycfg','handler_297_trap')%>";
+		Get_Trap[97]="<%getdb('notifycfg','handler_298_trap')%>";
+		Get_Trap[98]="<%getdb('notifycfg','handler_299_trap')%>";
+		Get_Trap[99]="<%getdb('notifycfg','handler_2100_trap')%>";
+		Get_Trap[100]="<%getdb('notifycfg','handler_2101_trap')%>";
+		Get_Trap[101]="<%getdb('notifycfg','handler_2102_trap')%>";
+		Get_Trap[102]="<%getdb('notifycfg','handler_2103_trap')%>";
+		Get_Trap[103]="<%getdb('notifycfg','handler_2104_trap')%>";
+		Get_Trap[104]="<%getdb('notifycfg','handler_2105_trap')%>";
+		Get_Trap[105]="<%getdb('notifycfg','handler_2106_trap')%>";
+		Get_Trap[106]="<%getdb('notifycfg','handler_2107_trap')%>";
+		Get_Trap[107]="<%getdb('notifycfg','handler_2108_trap')%>";
+		Get_Trap[108]="<%getdb('notifycfg','handler_2109_trap')%>";
+		Get_Trap[109]="<%getdb('notifycfg','handler_2110_trap')%>";
+		Get_Trap[110]="<%getdb('notifycfg','handler_2111_trap')%>";
+		Get_Trap[111]="<%getdb('notifycfg','handler_2112_trap')%>";
+		Get_Trap[112]="<%getdb('notifycfg','handler_2113_trap')%>";
+		Get_Trap[113]="<%getdb('notifycfg','handler_2114_trap')%>";
+		Get_Trap[114]="<%getdb('notifycfg','handler_2115_trap')%>";
+		Get_Trap[115]="<%getdb('notifycfg','handler_2116_trap')%>";
+		Get_Trap[116]="<%getdb('notifycfg','handler_2117_trap')%>";
+		Get_Trap[117]="<%getdb('notifycfg','handler_2118_trap')%>";
+		Get_Trap[118]="<%getdb('notifycfg','handler_2119_trap')%>";
+		Get_Trap[119]="<%getdb('notifycfg','handler_2120_trap')%>";
+		Get_Trap[120]="<%getdb('notifycfg','handler_2121_trap')%>";
+		Get_Trap[121]="<%getdb('notifycfg','handler_2122_trap')%>";
+		Get_Trap[122]="<%getdb('notifycfg','handler_2123_trap')%>";
+		Get_Trap[123]="<%getdb('notifycfg','handler_2124_trap')%>";
+		Get_Trap[124]="<%getdb('notifycfg','handler_2125_trap')%>";
+		Get_Trap[125]="<%getdb('notifycfg','handler_2126_trap')%>";
+		Get_Trap[126]="<%getdb('notifycfg','handler_2127_trap')%>";
+		Get_Trap[127]="<%getdb('notifycfg','handler_2128_trap')%>";
+		Get_Trap[128]="<%getdb('notifycfg','handler_2129_trap')%>";
+		Get_Trap[129]="<%getdb('notifycfg','handler_2130_trap')%>";
+		Get_Trap[130]="<%getdb('notifycfg','handler_2131_trap')%>";
+		Get_Trap[131]="<%getdb('notifycfg','handler_2132_trap')%>";
+		Get_Trap[132]="<%getdb('notifycfg','handler_2133_trap')%>";
+		Get_Trap[133]="<%getdb('notifycfg','handler_2134_trap')%>";
+		Get_Trap[134]="<%getdb('notifycfg','handler_2135_trap')%>";
+		Get_Trap[135]="<%getdb('notifycfg','handler_2136_trap')%>";
+		Get_Trap[136]="<%getdb('notifycfg','handler_2137_trap')%>";
+		Get_Trap[137]="<%getdb('notifycfg','handler_2138_trap')%>";
+		Get_Trap[138]="<%getdb('notifycfg','handler_2139_trap')%>";
+		Get_Trap[139]="<%getdb('notifycfg','handler_2140_trap')%>";
+		Get_Trap[140]="<%getdb('notifycfg','handler_2141_trap')%>";
+		Get_Trap[141]="<%getdb('notifycfg','handler_2142_trap')%>";
+		Get_Trap[142]="<%getdb('notifycfg','handler_2143_trap')%>";
+		Get_Trap[143]="<%getdb('notifycfg','handler_2144_trap')%>";
+		Get_Trap[144]="<%getdb('notifycfg','handler_2145_trap')%>";
+		Get_Trap[145]="<%getdb('notifycfg','handler_2146_trap')%>";
+		Get_Trap[146]="<%getdb('notifycfg','handler_2147_trap')%>";
+		Get_Trap[147]="<%getdb('notifycfg','handler_2148_trap')%>";
+		Get_Trap[148]="<%getdb('notifycfg','handler_2149_trap')%>";
+		Get_Trap[149]="<%getdb('notifycfg','handler_2150_trap')%>";
+		Get_Trap[150]="<%getdb('notifycfg','handler_2151_trap')%>";
+		Get_Trap[151]="<%getdb('notifycfg','handler_2152_trap')%>";
+		Get_Trap[152]="<%getdb('notifycfg','handler_2153_trap')%>";
+		Get_Trap[153]="<%getdb('notifycfg','handler_2154_trap')%>";
+		Get_Trap[154]="<%getdb('notifycfg','handler_2155_trap')%>";
+		Get_Trap[155]="<%getdb('notifycfg','handler_2156_trap')%>";
+		Get_Trap[156]="<%getdb('notifycfg','handler_2157_trap')%>";
+		Get_Trap[157]="<%getdb('notifycfg','handler_2158_trap')%>";
+		Get_Trap[158]="<%getdb('notifycfg','handler_2159_trap')%>";
+		Get_Trap[159]="<%getdb('notifycfg','handler_2160_trap')%>";
+		Get_Trap[160]="<%getdb('notifycfg','handler_2161_trap')%>";
+		Get_Trap[161]="<%getdb('notifycfg','handler_2162_trap')%>";
+		Get_Trap[162]="<%getdb('notifycfg','handler_2163_trap')%>";
+		Get_Trap[163]="<%getdb('notifycfg','handler_2164_trap')%>";
+		Get_Trap[164]="<%getdb('notifycfg','handler_2165_trap')%>";
+		Get_Trap[165]="<%getdb('notifycfg','handler_2166_trap')%>";
+		Get_Trap[166]="<%getdb('notifycfg','handler_2167_trap')%>";
+		Get_Trap[167]="<%getdb('notifycfg','handler_2168_trap')%>";
+		Get_Trap[168]="<%getdb('notifycfg','handler_2169_trap')%>";
+		Get_Trap[169]="<%getdb('notifycfg','handler_2170_trap')%>";
+		Get_Trap[170]="<%getdb('notifycfg','handler_2171_trap')%>";
+		Get_Trap[171]="<%getdb('notifycfg','handler_2172_trap')%>";
+		Get_Trap[172]="<%getdb('notifycfg','handler_2173_trap')%>";
+		Get_Trap[173]="<%getdb('notifycfg','handler_2174_trap')%>";
+		Get_Trap[174]="<%getdb('notifycfg','handler_2175_trap')%>";
+		Get_Trap[175]="<%getdb('notifycfg','handler_2176_trap')%>";
+		Get_Trap[176]="<%getdb('notifycfg','handler_2177_trap')%>";
+		Get_Trap[177]="<%getdb('notifycfg','handler_2178_trap')%>";
+		Get_Trap[178]="<%getdb('notifycfg','handler_2179_trap')%>";
+		Get_Trap[179]="<%getdb('notifycfg','handler_2180_trap')%>";
+		Get_Trap[180]="<%getdb('notifycfg','handler_2181_trap')%>";
+		Get_Trap[181]="<%getdb('notifycfg','handler_2182_trap')%>";
+		Get_Trap[182]="<%getdb('notifycfg','handler_2183_trap')%>";
+		Get_Trap[183]="<%getdb('notifycfg','handler_2184_trap')%>";
+		Get_Trap[184]="<%getdb('notifycfg','handler_2185_trap')%>";
+		Get_Trap[185]="<%getdb('notifycfg','handler_2186_trap')%>";
+		Get_Trap[186]="<%getdb('notifycfg','handler_2187_trap')%>";
+		Get_Trap[187]="<%getdb('notifycfg','handler_2188_trap')%>";
+		Get_Trap[188]="<%getdb('notifycfg','handler_2189_trap')%>";
+		Get_Trap[189]="<%getdb('notifycfg','handler_2190_trap')%>";
+		Get_Trap[190]="<%getdb('notifycfg','handler_2191_trap')%>";
+		Get_Trap[191]="<%getdb('notifycfg','handler_2192_trap')%>";
+		Get_Trap[192]="<%getdb('notifycfg','handler_2193_trap')%>";
+		Get_Trap[193]="<%getdb('notifycfg','handler_2194_trap')%>";
+		Get_Trap[194]="<%getdb('notifycfg','handler_2195_trap')%>";
+		Get_Trap[195]="<%getdb('notifycfg','handler_2196_trap')%>";
+		Get_Trap[196]="<%getdb('notifycfg','handler_2197_trap')%>";
+		Get_Trap[197]="<%getdb('notifycfg','handler_2198_trap')%>";
+		Get_Trap[198]="<%getdb('notifycfg','handler_2199_trap')%>";
+		Get_Trap[199]="<%getdb('notifycfg','handler_2200_trap')%>";
+		Get_Trap[200]="<%getdb('notifycfg','handler_2201_trap')%>";
+		Get_Trap[201]="<%getdb('notifycfg','handler_2202_trap')%>";
+		Get_Trap[202]="<%getdb('notifycfg','handler_2203_trap')%>";
+		Get_Trap[203]="<%getdb('notifycfg','handler_2204_trap')%>";
+		Get_Trap[204]="<%getdb('notifycfg','handler_2205_trap')%>";
+		Get_Trap[205]="<%getdb('notifycfg','handler_2206_trap')%>";
+		Get_Trap[206]="<%getdb('notifycfg','handler_2207_trap')%>";
+		Get_Email[0]="<%getdb('notifycfg','handler_21_email')%>";
+		Get_Email[1]="<%getdb('notifycfg','handler_22_email')%>";
+		Get_Email[2]="<%getdb('notifycfg','handler_23_email')%>";
+		Get_Email[3]="<%getdb('notifycfg','handler_24_email')%>";
+		Get_Email[4]="<%getdb('notifycfg','handler_25_email')%>";
+		Get_Email[5]="<%getdb('notifycfg','handler_26_email')%>";
+		Get_Email[6]="<%getdb('notifycfg','handler_27_email')%>";
+		Get_Email[7]="<%getdb('notifycfg','handler_28_email')%>";
+		Get_Email[8]="<%getdb('notifycfg','handler_29_email')%>";
+		Get_Email[9]="<%getdb('notifycfg','handler_210_email')%>";
+		Get_Email[10]="<%getdb('notifycfg','handler_211_email')%>";
+		Get_Email[11]="<%getdb('notifycfg','handler_212_email')%>";
+		Get_Email[12]="<%getdb('notifycfg','handler_213_email')%>";
+		Get_Email[13]="<%getdb('notifycfg','handler_214_email')%>";
+		Get_Email[14]="<%getdb('notifycfg','handler_215_email')%>";
+		Get_Email[15]="<%getdb('notifycfg','handler_216_email')%>";
+		Get_Email[16]="<%getdb('notifycfg','handler_217_email')%>";
+		Get_Email[17]="<%getdb('notifycfg','handler_218_email')%>";
+		Get_Email[18]="<%getdb('notifycfg','handler_219_email')%>";
+		Get_Email[19]="<%getdb('notifycfg','handler_220_email')%>";
+		Get_Email[20]="<%getdb('notifycfg','handler_221_email')%>";
+		Get_Email[21]="<%getdb('notifycfg','handler_222_email')%>";
+		Get_Email[22]="<%getdb('notifycfg','handler_223_email')%>";
+		Get_Email[23]="<%getdb('notifycfg','handler_224_email')%>";
+		Get_Email[24]="<%getdb('notifycfg','handler_225_email')%>";
+		Get_Email[25]="<%getdb('notifycfg','handler_226_email')%>";
+		Get_Email[26]="<%getdb('notifycfg','handler_227_email')%>";
+		Get_Email[27]="<%getdb('notifycfg','handler_228_email')%>";
+		Get_Email[28]="<%getdb('notifycfg','handler_229_email')%>";
+		Get_Email[29]="<%getdb('notifycfg','handler_230_email')%>";
+		Get_Email[30]="<%getdb('notifycfg','handler_231_email')%>";
+		Get_Email[31]="<%getdb('notifycfg','handler_232_email')%>";
+		Get_Email[32]="<%getdb('notifycfg','handler_233_email')%>";
+		Get_Email[33]="<%getdb('notifycfg','handler_234_email')%>";
+		Get_Email[34]="<%getdb('notifycfg','handler_235_email')%>";
+		Get_Email[35]="<%getdb('notifycfg','handler_236_email')%>";
+		Get_Email[36]="<%getdb('notifycfg','handler_237_email')%>";
+		Get_Email[37]="<%getdb('notifycfg','handler_238_email')%>";
+		Get_Email[38]="<%getdb('notifycfg','handler_239_email')%>";
+		Get_Email[39]="<%getdb('notifycfg','handler_240_email')%>";
+		Get_Email[40]="<%getdb('notifycfg','handler_241_email')%>";
+		Get_Email[41]="<%getdb('notifycfg','handler_242_email')%>";
+		Get_Email[42]="<%getdb('notifycfg','handler_243_email')%>";
+		Get_Email[43]="<%getdb('notifycfg','handler_244_email')%>";
+		Get_Email[44]="<%getdb('notifycfg','handler_245_email')%>";
+		Get_Email[45]="<%getdb('notifycfg','handler_246_email')%>";
+		Get_Email[46]="<%getdb('notifycfg','handler_247_email')%>";
+		Get_Email[47]="<%getdb('notifycfg','handler_248_email')%>";
+		Get_Email[48]="<%getdb('notifycfg','handler_249_email')%>";
+		Get_Email[49]="<%getdb('notifycfg','handler_250_email')%>";
+		Get_Email[50]="<%getdb('notifycfg','handler_251_email')%>";
+		Get_Email[51]="<%getdb('notifycfg','handler_252_email')%>";
+		Get_Email[52]="<%getdb('notifycfg','handler_253_email')%>";
+		Get_Email[53]="<%getdb('notifycfg','handler_254_email')%>";
+		Get_Email[54]="<%getdb('notifycfg','handler_255_email')%>";
+		Get_Email[55]="<%getdb('notifycfg','handler_256_email')%>";
+		Get_Email[56]="<%getdb('notifycfg','handler_257_email')%>";
+		Get_Email[57]="<%getdb('notifycfg','handler_258_email')%>";
+		Get_Email[58]="<%getdb('notifycfg','handler_259_email')%>";
+		Get_Email[59]="<%getdb('notifycfg','handler_260_email')%>";
+		Get_Email[60]="<%getdb('notifycfg','handler_261_email')%>";
+		Get_Email[61]="<%getdb('notifycfg','handler_262_email')%>";
+		Get_Email[62]="<%getdb('notifycfg','handler_263_email')%>";
+		Get_Email[63]="<%getdb('notifycfg','handler_264_email')%>";
+		Get_Email[64]="<%getdb('notifycfg','handler_265_email')%>";
+		Get_Email[65]="<%getdb('notifycfg','handler_266_email')%>";
+		Get_Email[66]="<%getdb('notifycfg','handler_267_email')%>";
+		Get_Email[67]="<%getdb('notifycfg','handler_268_email')%>";
+		Get_Email[68]="<%getdb('notifycfg','handler_269_email')%>";
+		Get_Email[69]="<%getdb('notifycfg','handler_270_email')%>";
+		Get_Email[70]="<%getdb('notifycfg','handler_271_email')%>";
+		Get_Email[71]="<%getdb('notifycfg','handler_272_email')%>";
+		Get_Email[72]="<%getdb('notifycfg','handler_273_email')%>";
+		Get_Email[73]="<%getdb('notifycfg','handler_274_email')%>";
+		Get_Email[74]="<%getdb('notifycfg','handler_275_email')%>";
+		Get_Email[75]="<%getdb('notifycfg','handler_276_email')%>";
+		Get_Email[76]="<%getdb('notifycfg','handler_277_email')%>";
+		Get_Email[77]="<%getdb('notifycfg','handler_278_email')%>";
+		Get_Email[78]="<%getdb('notifycfg','handler_279_email')%>";
+		Get_Email[79]="<%getdb('notifycfg','handler_280_email')%>";
+		Get_Email[80]="<%getdb('notifycfg','handler_281_email')%>";
+		Get_Email[81]="<%getdb('notifycfg','handler_282_email')%>";
+		Get_Email[82]="<%getdb('notifycfg','handler_283_email')%>";
+		Get_Email[83]="<%getdb('notifycfg','handler_284_email')%>";
+		Get_Email[84]="<%getdb('notifycfg','handler_285_email')%>";
+		Get_Email[85]="<%getdb('notifycfg','handler_286_email')%>";
+		Get_Email[86]="<%getdb('notifycfg','handler_287_email')%>";
+		Get_Email[87]="<%getdb('notifycfg','handler_288_email')%>";
+		Get_Email[88]="<%getdb('notifycfg','handler_289_email')%>";
+		Get_Email[89]="<%getdb('notifycfg','handler_290_email')%>";
+		Get_Email[90]="<%getdb('notifycfg','handler_291_email')%>";
+		Get_Email[91]="<%getdb('notifycfg','handler_292_email')%>";
+		Get_Email[92]="<%getdb('notifycfg','handler_293_email')%>";
+		Get_Email[93]="<%getdb('notifycfg','handler_294_email')%>";
+		Get_Email[94]="<%getdb('notifycfg','handler_295_email')%>";
+		Get_Email[95]="<%getdb('notifycfg','handler_296_email')%>";
+		Get_Email[96]="<%getdb('notifycfg','handler_297_email')%>";
+		Get_Email[97]="<%getdb('notifycfg','handler_298_email')%>";
+		Get_Email[98]="<%getdb('notifycfg','handler_299_email')%>";
+		Get_Email[99]="<%getdb('notifycfg','handler_2100_email')%>";
+		Get_Email[100]="<%getdb('notifycfg','handler_2101_email')%>";
+		Get_Email[101]="<%getdb('notifycfg','handler_2102_email')%>";
+		Get_Email[102]="<%getdb('notifycfg','handler_2103_email')%>";
+		Get_Email[103]="<%getdb('notifycfg','handler_2104_email')%>";
+		Get_Email[104]="<%getdb('notifycfg','handler_2105_email')%>";
+		Get_Email[105]="<%getdb('notifycfg','handler_2106_email')%>";
+		Get_Email[106]="<%getdb('notifycfg','handler_2107_email')%>";
+		Get_Email[107]="<%getdb('notifycfg','handler_2108_email')%>";
+		Get_Email[108]="<%getdb('notifycfg','handler_2109_email')%>";
+		Get_Email[109]="<%getdb('notifycfg','handler_2110_email')%>";
+		Get_Email[110]="<%getdb('notifycfg','handler_2111_email')%>";
+		Get_Email[111]="<%getdb('notifycfg','handler_2112_email')%>";
+		Get_Email[112]="<%getdb('notifycfg','handler_2113_email')%>";
+		Get_Email[113]="<%getdb('notifycfg','handler_2114_email')%>";
+		Get_Email[114]="<%getdb('notifycfg','handler_2115_email')%>";
+		Get_Email[115]="<%getdb('notifycfg','handler_2116_email')%>";
+		Get_Email[116]="<%getdb('notifycfg','handler_2117_email')%>";
+		Get_Email[117]="<%getdb('notifycfg','handler_2118_email')%>";
+		Get_Email[118]="<%getdb('notifycfg','handler_2119_email')%>";
+		Get_Email[119]="<%getdb('notifycfg','handler_2120_email')%>";
+		Get_Email[120]="<%getdb('notifycfg','handler_2121_email')%>";
+		Get_Email[121]="<%getdb('notifycfg','handler_2122_email')%>";
+		Get_Email[122]="<%getdb('notifycfg','handler_2123_email')%>";
+		Get_Email[123]="<%getdb('notifycfg','handler_2124_email')%>";
+		Get_Email[124]="<%getdb('notifycfg','handler_2125_email')%>";
+		Get_Email[125]="<%getdb('notifycfg','handler_2126_email')%>";
+		Get_Email[126]="<%getdb('notifycfg','handler_2127_email')%>";
+		Get_Email[127]="<%getdb('notifycfg','handler_2128_email')%>";
+		Get_Email[128]="<%getdb('notifycfg','handler_2129_email')%>";
+		Get_Email[129]="<%getdb('notifycfg','handler_2130_email')%>";
+		Get_Email[130]="<%getdb('notifycfg','handler_2131_email')%>";
+		Get_Email[131]="<%getdb('notifycfg','handler_2132_email')%>";
+		Get_Email[132]="<%getdb('notifycfg','handler_2133_email')%>";
+		Get_Email[133]="<%getdb('notifycfg','handler_2134_email')%>";
+		Get_Email[134]="<%getdb('notifycfg','handler_2135_email')%>";
+		Get_Email[135]="<%getdb('notifycfg','handler_2136_email')%>";
+		Get_Email[136]="<%getdb('notifycfg','handler_2137_email')%>";
+		Get_Email[137]="<%getdb('notifycfg','handler_2138_email')%>";
+		Get_Email[138]="<%getdb('notifycfg','handler_2139_email')%>";
+		Get_Email[139]="<%getdb('notifycfg','handler_2140_email')%>";
+		Get_Email[140]="<%getdb('notifycfg','handler_2141_email')%>";
+		Get_Email[141]="<%getdb('notifycfg','handler_2142_email')%>";
+		Get_Email[142]="<%getdb('notifycfg','handler_2143_email')%>";
+		Get_Email[143]="<%getdb('notifycfg','handler_2144_email')%>";
+		Get_Email[144]="<%getdb('notifycfg','handler_2145_email')%>";
+		Get_Email[145]="<%getdb('notifycfg','handler_2146_email')%>";
+		Get_Email[146]="<%getdb('notifycfg','handler_2147_email')%>";
+		Get_Email[147]="<%getdb('notifycfg','handler_2148_email')%>";
+		Get_Email[148]="<%getdb('notifycfg','handler_2149_email')%>";
+		Get_Email[149]="<%getdb('notifycfg','handler_2150_email')%>";
+		Get_Email[150]="<%getdb('notifycfg','handler_2151_email')%>";
+		Get_Email[151]="<%getdb('notifycfg','handler_2152_email')%>";
+		Get_Email[152]="<%getdb('notifycfg','handler_2153_email')%>";
+		Get_Email[153]="<%getdb('notifycfg','handler_2154_email')%>";
+		Get_Email[154]="<%getdb('notifycfg','handler_2155_email')%>";
+		Get_Email[155]="<%getdb('notifycfg','handler_2156_email')%>";
+		Get_Email[156]="<%getdb('notifycfg','handler_2157_email')%>";
+		Get_Email[157]="<%getdb('notifycfg','handler_2158_email')%>";
+		Get_Email[158]="<%getdb('notifycfg','handler_2159_email')%>";
+		Get_Email[159]="<%getdb('notifycfg','handler_2160_email')%>";
+		Get_Email[160]="<%getdb('notifycfg','handler_2161_email')%>";
+		Get_Email[161]="<%getdb('notifycfg','handler_2162_email')%>";
+		Get_Email[162]="<%getdb('notifycfg','handler_2163_email')%>";
+		Get_Email[163]="<%getdb('notifycfg','handler_2164_email')%>";
+		Get_Email[164]="<%getdb('notifycfg','handler_2165_email')%>";
+		Get_Email[165]="<%getdb('notifycfg','handler_2166_email')%>";
+		Get_Email[166]="<%getdb('notifycfg','handler_2167_email')%>";
+		Get_Email[167]="<%getdb('notifycfg','handler_2168_email')%>";
+		Get_Email[168]="<%getdb('notifycfg','handler_2169_email')%>";
+		Get_Email[169]="<%getdb('notifycfg','handler_2170_email')%>";
+		Get_Email[170]="<%getdb('notifycfg','handler_2171_email')%>";
+		Get_Email[171]="<%getdb('notifycfg','handler_2172_email')%>";
+		Get_Email[172]="<%getdb('notifycfg','handler_2173_email')%>";
+		Get_Email[173]="<%getdb('notifycfg','handler_2174_email')%>";
+		Get_Email[174]="<%getdb('notifycfg','handler_2175_email')%>";
+		Get_Email[175]="<%getdb('notifycfg','handler_2176_email')%>";
+		Get_Email[176]="<%getdb('notifycfg','handler_2177_email')%>";
+		Get_Email[177]="<%getdb('notifycfg','handler_2178_email')%>";
+		Get_Email[178]="<%getdb('notifycfg','handler_2179_email')%>";
+		Get_Email[179]="<%getdb('notifycfg','handler_2180_email')%>";
+		Get_Email[180]="<%getdb('notifycfg','handler_2181_email')%>";
+		Get_Email[181]="<%getdb('notifycfg','handler_2182_email')%>";
+		Get_Email[182]="<%getdb('notifycfg','handler_2183_email')%>";
+		Get_Email[183]="<%getdb('notifycfg','handler_2184_email')%>";
+		Get_Email[184]="<%getdb('notifycfg','handler_2185_email')%>";
+		Get_Email[185]="<%getdb('notifycfg','handler_2186_email')%>";
+		Get_Email[186]="<%getdb('notifycfg','handler_2187_email')%>";
+		Get_Email[187]="<%getdb('notifycfg','handler_2188_email')%>";
+		Get_Email[188]="<%getdb('notifycfg','handler_2189_email')%>";
+		Get_Email[189]="<%getdb('notifycfg','handler_2190_email')%>";
+		Get_Email[190]="<%getdb('notifycfg','handler_2191_email')%>";
+		Get_Email[191]="<%getdb('notifycfg','handler_2192_email')%>";
+		Get_Email[192]="<%getdb('notifycfg','handler_2193_email')%>";
+		Get_Email[193]="<%getdb('notifycfg','handler_2194_email')%>";
+		Get_Email[194]="<%getdb('notifycfg','handler_2195_email')%>";
+		Get_Email[195]="<%getdb('notifycfg','handler_2196_email')%>";
+		Get_Email[196]="<%getdb('notifycfg','handler_2197_email')%>";
+		Get_Email[197]="<%getdb('notifycfg','handler_2198_email')%>";
+		Get_Email[198]="<%getdb('notifycfg','handler_2199_email')%>";
+		Get_Email[199]="<%getdb('notifycfg','handler_2200_email')%>";
+		Get_Email[200]="<%getdb('notifycfg','handler_2201_email')%>";
+		Get_Email[201]="<%getdb('notifycfg','handler_2202_email')%>";
+		Get_Email[202]="<%getdb('notifycfg','handler_2203_email')%>";
+		Get_Email[203]="<%getdb('notifycfg','handler_2204_email')%>";
+		Get_Email[204]="<%getdb('notifycfg','handler_2205_email')%>";
+		Get_Email[205]="<%getdb('notifycfg','handler_2206_email')%>";
+		Get_Email[206]="<%getdb('notifycfg','handler_2207_email')%>";
+		Get_FtpPush[0]="<%getdb('notifycfg','handler_21_ftppush')%>";
+		Get_FtpPush[1]="<%getdb('notifycfg','handler_22_ftppush')%>";
+		Get_FtpPush[2]="<%getdb('notifycfg','handler_23_ftppush')%>";
+		Get_FtpPush[3]="<%getdb('notifycfg','handler_24_ftppush')%>";
+		Get_FtpPush[4]="<%getdb('notifycfg','handler_25_ftppush')%>";
+		Get_FtpPush[5]="<%getdb('notifycfg','handler_26_ftppush')%>";
+		Get_FtpPush[6]="<%getdb('notifycfg','handler_27_ftppush')%>";
+		Get_FtpPush[7]="<%getdb('notifycfg','handler_28_ftppush')%>";
+		Get_FtpPush[8]="<%getdb('notifycfg','handler_29_ftppush')%>";
+		Get_FtpPush[9]="<%getdb('notifycfg','handler_210_ftppush')%>";
+		Get_FtpPush[10]="<%getdb('notifycfg','handler_211_ftppush')%>";
+		Get_FtpPush[11]="<%getdb('notifycfg','handler_212_ftppush')%>";
+		Get_FtpPush[12]="<%getdb('notifycfg','handler_213_ftppush')%>";
+		Get_FtpPush[13]="<%getdb('notifycfg','handler_214_ftppush')%>";
+		Get_FtpPush[14]="<%getdb('notifycfg','handler_215_ftppush')%>";
+		Get_FtpPush[15]="<%getdb('notifycfg','handler_216_ftppush')%>";
+		Get_FtpPush[16]="<%getdb('notifycfg','handler_217_ftppush')%>";
+		Get_FtpPush[17]="<%getdb('notifycfg','handler_218_ftppush')%>";
+		Get_FtpPush[18]="<%getdb('notifycfg','handler_219_ftppush')%>";
+		Get_FtpPush[19]="<%getdb('notifycfg','handler_220_ftppush')%>";
+		Get_FtpPush[20]="<%getdb('notifycfg','handler_221_ftppush')%>";
+		Get_FtpPush[21]="<%getdb('notifycfg','handler_222_ftppush')%>";
+		Get_FtpPush[22]="<%getdb('notifycfg','handler_223_ftppush')%>";
+		Get_FtpPush[23]="<%getdb('notifycfg','handler_224_ftppush')%>";
+		Get_FtpPush[24]="<%getdb('notifycfg','handler_225_ftppush')%>";
+		Get_FtpPush[25]="<%getdb('notifycfg','handler_226_ftppush')%>";
+		Get_FtpPush[26]="<%getdb('notifycfg','handler_227_ftppush')%>";
+		Get_FtpPush[27]="<%getdb('notifycfg','handler_228_ftppush')%>";
+		Get_FtpPush[28]="<%getdb('notifycfg','handler_229_ftppush')%>";
+		Get_FtpPush[29]="<%getdb('notifycfg','handler_230_ftppush')%>";
+		Get_FtpPush[30]="<%getdb('notifycfg','handler_231_ftppush')%>";
+		Get_FtpPush[31]="<%getdb('notifycfg','handler_232_ftppush')%>";
+		Get_FtpPush[32]="<%getdb('notifycfg','handler_233_ftppush')%>";
+		Get_FtpPush[33]="<%getdb('notifycfg','handler_234_ftppush')%>";
+		Get_FtpPush[34]="<%getdb('notifycfg','handler_235_ftppush')%>";
+		Get_FtpPush[35]="<%getdb('notifycfg','handler_236_ftppush')%>";
+		Get_FtpPush[36]="<%getdb('notifycfg','handler_237_ftppush')%>";
+		Get_FtpPush[37]="<%getdb('notifycfg','handler_238_ftppush')%>";
+		Get_FtpPush[38]="<%getdb('notifycfg','handler_239_ftppush')%>";
+		Get_FtpPush[39]="<%getdb('notifycfg','handler_240_ftppush')%>";
+		Get_FtpPush[40]="<%getdb('notifycfg','handler_241_ftppush')%>";
+		Get_FtpPush[41]="<%getdb('notifycfg','handler_242_ftppush')%>";
+		Get_FtpPush[42]="<%getdb('notifycfg','handler_243_ftppush')%>";
+		Get_FtpPush[43]="<%getdb('notifycfg','handler_244_ftppush')%>";
+		Get_FtpPush[44]="<%getdb('notifycfg','handler_245_ftppush')%>";
+		Get_FtpPush[45]="<%getdb('notifycfg','handler_246_ftppush')%>";
+		Get_FtpPush[46]="<%getdb('notifycfg','handler_247_ftppush')%>";
+		Get_FtpPush[47]="<%getdb('notifycfg','handler_248_ftppush')%>";
+		Get_FtpPush[48]="<%getdb('notifycfg','handler_249_ftppush')%>";
+		Get_FtpPush[49]="<%getdb('notifycfg','handler_250_ftppush')%>";
+		Get_FtpPush[50]="<%getdb('notifycfg','handler_251_ftppush')%>";
+		Get_FtpPush[51]="<%getdb('notifycfg','handler_252_ftppush')%>";
+		Get_FtpPush[52]="<%getdb('notifycfg','handler_253_ftppush')%>";
+		Get_FtpPush[53]="<%getdb('notifycfg','handler_254_ftppush')%>";
+		Get_FtpPush[54]="<%getdb('notifycfg','handler_255_ftppush')%>";
+		Get_FtpPush[55]="<%getdb('notifycfg','handler_256_ftppush')%>";
+		Get_FtpPush[56]="<%getdb('notifycfg','handler_257_ftppush')%>";
+		Get_FtpPush[57]="<%getdb('notifycfg','handler_258_ftppush')%>";
+		Get_FtpPush[58]="<%getdb('notifycfg','handler_259_ftppush')%>";
+		Get_FtpPush[59]="<%getdb('notifycfg','handler_260_ftppush')%>";
+		Get_FtpPush[60]="<%getdb('notifycfg','handler_261_ftppush')%>";
+		Get_FtpPush[61]="<%getdb('notifycfg','handler_262_ftppush')%>";
+		Get_FtpPush[62]="<%getdb('notifycfg','handler_263_ftppush')%>";
+		Get_FtpPush[63]="<%getdb('notifycfg','handler_264_ftppush')%>";
+		Get_FtpPush[64]="<%getdb('notifycfg','handler_265_ftppush')%>";
+		Get_FtpPush[65]="<%getdb('notifycfg','handler_266_ftppush')%>";
+		Get_FtpPush[66]="<%getdb('notifycfg','handler_267_ftppush')%>";
+		Get_FtpPush[67]="<%getdb('notifycfg','handler_268_ftppush')%>";
+		Get_FtpPush[68]="<%getdb('notifycfg','handler_269_ftppush')%>";
+		Get_FtpPush[69]="<%getdb('notifycfg','handler_270_ftppush')%>";
+		Get_FtpPush[70]="<%getdb('notifycfg','handler_271_ftppush')%>";
+		Get_FtpPush[71]="<%getdb('notifycfg','handler_272_ftppush')%>";
+		Get_FtpPush[72]="<%getdb('notifycfg','handler_273_ftppush')%>";
+		Get_FtpPush[73]="<%getdb('notifycfg','handler_274_ftppush')%>";
+		Get_FtpPush[74]="<%getdb('notifycfg','handler_275_ftppush')%>";
+		Get_FtpPush[75]="<%getdb('notifycfg','handler_276_ftppush')%>";
+		Get_FtpPush[76]="<%getdb('notifycfg','handler_277_ftppush')%>";
+		Get_FtpPush[77]="<%getdb('notifycfg','handler_278_ftppush')%>";
+		Get_FtpPush[78]="<%getdb('notifycfg','handler_279_ftppush')%>";
+		Get_FtpPush[79]="<%getdb('notifycfg','handler_280_ftppush')%>";
+		Get_FtpPush[80]="<%getdb('notifycfg','handler_281_ftppush')%>";
+		Get_FtpPush[81]="<%getdb('notifycfg','handler_282_ftppush')%>";
+		Get_FtpPush[82]="<%getdb('notifycfg','handler_283_ftppush')%>";
+		Get_FtpPush[83]="<%getdb('notifycfg','handler_284_ftppush')%>";
+		Get_FtpPush[84]="<%getdb('notifycfg','handler_285_ftppush')%>";
+		Get_FtpPush[85]="<%getdb('notifycfg','handler_286_ftppush')%>";
+		Get_FtpPush[86]="<%getdb('notifycfg','handler_287_ftppush')%>";
+		Get_FtpPush[87]="<%getdb('notifycfg','handler_288_ftppush')%>";
+		Get_FtpPush[88]="<%getdb('notifycfg','handler_289_ftppush')%>";
+		Get_FtpPush[89]="<%getdb('notifycfg','handler_290_ftppush')%>";
+		Get_FtpPush[90]="<%getdb('notifycfg','handler_291_ftppush')%>";
+		Get_FtpPush[91]="<%getdb('notifycfg','handler_292_ftppush')%>";
+		Get_FtpPush[92]="<%getdb('notifycfg','handler_293_ftppush')%>";
+		Get_FtpPush[93]="<%getdb('notifycfg','handler_294_ftppush')%>";
+		Get_FtpPush[94]="<%getdb('notifycfg','handler_295_ftppush')%>";
+		Get_FtpPush[95]="<%getdb('notifycfg','handler_296_ftppush')%>";
+		Get_FtpPush[96]="<%getdb('notifycfg','handler_297_ftppush')%>";
+		Get_FtpPush[97]="<%getdb('notifycfg','handler_298_ftppush')%>";
+		Get_FtpPush[98]="<%getdb('notifycfg','handler_299_ftppush')%>";
+		Get_FtpPush[99]="<%getdb('notifycfg','handler_2100_ftppush')%>";
+		Get_FtpPush[100]="<%getdb('notifycfg','handler_2101_ftppush')%>";
+		Get_FtpPush[101]="<%getdb('notifycfg','handler_2102_ftppush')%>";
+		Get_FtpPush[102]="<%getdb('notifycfg','handler_2103_ftppush')%>";
+		Get_FtpPush[103]="<%getdb('notifycfg','handler_2104_ftppush')%>";
+		Get_FtpPush[104]="<%getdb('notifycfg','handler_2105_ftppush')%>";
+		Get_FtpPush[105]="<%getdb('notifycfg','handler_2106_ftppush')%>";
+		Get_FtpPush[106]="<%getdb('notifycfg','handler_2107_ftppush')%>";
+		Get_FtpPush[107]="<%getdb('notifycfg','handler_2108_ftppush')%>";
+		Get_FtpPush[108]="<%getdb('notifycfg','handler_2109_ftppush')%>";
+		Get_FtpPush[109]="<%getdb('notifycfg','handler_2110_ftppush')%>";
+		Get_FtpPush[110]="<%getdb('notifycfg','handler_2111_ftppush')%>";
+		Get_FtpPush[111]="<%getdb('notifycfg','handler_2112_ftppush')%>";
+		Get_FtpPush[112]="<%getdb('notifycfg','handler_2113_ftppush')%>";
+		Get_FtpPush[113]="<%getdb('notifycfg','handler_2114_ftppush')%>";
+		Get_FtpPush[114]="<%getdb('notifycfg','handler_2115_ftppush')%>";
+		Get_FtpPush[115]="<%getdb('notifycfg','handler_2116_ftppush')%>";
+		Get_FtpPush[116]="<%getdb('notifycfg','handler_2117_ftppush')%>";
+		Get_FtpPush[117]="<%getdb('notifycfg','handler_2118_ftppush')%>";
+		Get_FtpPush[118]="<%getdb('notifycfg','handler_2119_ftppush')%>";
+		Get_FtpPush[119]="<%getdb('notifycfg','handler_2120_ftppush')%>";
+		Get_FtpPush[120]="<%getdb('notifycfg','handler_2121_ftppush')%>";
+		Get_FtpPush[121]="<%getdb('notifycfg','handler_2122_ftppush')%>";
+		Get_FtpPush[122]="<%getdb('notifycfg','handler_2123_ftppush')%>";
+		Get_FtpPush[123]="<%getdb('notifycfg','handler_2124_ftppush')%>";
+		Get_FtpPush[124]="<%getdb('notifycfg','handler_2125_ftppush')%>";
+		Get_FtpPush[125]="<%getdb('notifycfg','handler_2126_ftppush')%>";
+		Get_FtpPush[126]="<%getdb('notifycfg','handler_2127_ftppush')%>";
+		Get_FtpPush[127]="<%getdb('notifycfg','handler_2128_ftppush')%>";
+		Get_FtpPush[128]="<%getdb('notifycfg','handler_2129_ftppush')%>";
+		Get_FtpPush[129]="<%getdb('notifycfg','handler_2130_ftppush')%>";
+		Get_FtpPush[130]="<%getdb('notifycfg','handler_2131_ftppush')%>";
+		Get_FtpPush[131]="<%getdb('notifycfg','handler_2132_ftppush')%>";
+		Get_FtpPush[132]="<%getdb('notifycfg','handler_2133_ftppush')%>";
+		Get_FtpPush[133]="<%getdb('notifycfg','handler_2134_ftppush')%>";
+		Get_FtpPush[134]="<%getdb('notifycfg','handler_2135_ftppush')%>";
+		Get_FtpPush[135]="<%getdb('notifycfg','handler_2136_ftppush')%>";
+		Get_FtpPush[136]="<%getdb('notifycfg','handler_2137_ftppush')%>";
+		Get_FtpPush[137]="<%getdb('notifycfg','handler_2138_ftppush')%>";
+		Get_FtpPush[138]="<%getdb('notifycfg','handler_2139_ftppush')%>";
+		Get_FtpPush[139]="<%getdb('notifycfg','handler_2140_ftppush')%>";
+		Get_FtpPush[140]="<%getdb('notifycfg','handler_2141_ftppush')%>";
+		Get_FtpPush[141]="<%getdb('notifycfg','handler_2142_ftppush')%>";
+		Get_FtpPush[142]="<%getdb('notifycfg','handler_2143_ftppush')%>";
+		Get_FtpPush[143]="<%getdb('notifycfg','handler_2144_ftppush')%>";
+		Get_FtpPush[144]="<%getdb('notifycfg','handler_2145_ftppush')%>";
+		Get_FtpPush[145]="<%getdb('notifycfg','handler_2146_ftppush')%>";
+		Get_FtpPush[146]="<%getdb('notifycfg','handler_2147_ftppush')%>";
+		Get_FtpPush[147]="<%getdb('notifycfg','handler_2148_ftppush')%>";
+		Get_FtpPush[148]="<%getdb('notifycfg','handler_2149_ftppush')%>";
+		Get_FtpPush[149]="<%getdb('notifycfg','handler_2150_ftppush')%>";
+		Get_FtpPush[150]="<%getdb('notifycfg','handler_2151_ftppush')%>";
+		Get_FtpPush[151]="<%getdb('notifycfg','handler_2152_ftppush')%>";
+		Get_FtpPush[152]="<%getdb('notifycfg','handler_2153_ftppush')%>";
+		Get_FtpPush[153]="<%getdb('notifycfg','handler_2154_ftppush')%>";
+		Get_FtpPush[154]="<%getdb('notifycfg','handler_2155_ftppush')%>";
+		Get_FtpPush[155]="<%getdb('notifycfg','handler_2156_ftppush')%>";
+		Get_FtpPush[156]="<%getdb('notifycfg','handler_2157_ftppush')%>";
+		Get_FtpPush[157]="<%getdb('notifycfg','handler_2158_ftppush')%>";
+		Get_FtpPush[158]="<%getdb('notifycfg','handler_2159_ftppush')%>";
+		Get_FtpPush[159]="<%getdb('notifycfg','handler_2160_ftppush')%>";
+		Get_FtpPush[160]="<%getdb('notifycfg','handler_2161_ftppush')%>";
+		Get_FtpPush[161]="<%getdb('notifycfg','handler_2162_ftppush')%>";
+		Get_FtpPush[162]="<%getdb('notifycfg','handler_2163_ftppush')%>";
+		Get_FtpPush[163]="<%getdb('notifycfg','handler_2164_ftppush')%>";
+		Get_FtpPush[164]="<%getdb('notifycfg','handler_2165_ftppush')%>";
+		Get_FtpPush[165]="<%getdb('notifycfg','handler_2166_ftppush')%>";
+		Get_FtpPush[166]="<%getdb('notifycfg','handler_2167_ftppush')%>";
+		Get_FtpPush[167]="<%getdb('notifycfg','handler_2168_ftppush')%>";
+		Get_FtpPush[168]="<%getdb('notifycfg','handler_2169_ftppush')%>";
+		Get_FtpPush[169]="<%getdb('notifycfg','handler_2170_ftppush')%>";
+		Get_FtpPush[170]="<%getdb('notifycfg','handler_2171_ftppush')%>";
+		Get_FtpPush[171]="<%getdb('notifycfg','handler_2172_ftppush')%>";
+		Get_FtpPush[172]="<%getdb('notifycfg','handler_2173_ftppush')%>";
+		Get_FtpPush[173]="<%getdb('notifycfg','handler_2174_ftppush')%>";
+		Get_FtpPush[174]="<%getdb('notifycfg','handler_2175_ftppush')%>";
+		Get_FtpPush[175]="<%getdb('notifycfg','handler_2176_ftppush')%>";
+		Get_FtpPush[176]="<%getdb('notifycfg','handler_2177_ftppush')%>";
+		Get_FtpPush[177]="<%getdb('notifycfg','handler_2178_ftppush')%>";
+		Get_FtpPush[178]="<%getdb('notifycfg','handler_2179_ftppush')%>";
+		Get_FtpPush[179]="<%getdb('notifycfg','handler_2180_ftppush')%>";
+		Get_FtpPush[180]="<%getdb('notifycfg','handler_2181_ftppush')%>";
+		Get_FtpPush[181]="<%getdb('notifycfg','handler_2182_ftppush')%>";
+		Get_FtpPush[182]="<%getdb('notifycfg','handler_2183_ftppush')%>";
+		Get_FtpPush[183]="<%getdb('notifycfg','handler_2184_ftppush')%>";
+		Get_FtpPush[184]="<%getdb('notifycfg','handler_2185_ftppush')%>";
+		Get_FtpPush[185]="<%getdb('notifycfg','handler_2186_ftppush')%>";
+		Get_FtpPush[186]="<%getdb('notifycfg','handler_2187_ftppush')%>";
+		Get_FtpPush[187]="<%getdb('notifycfg','handler_2188_ftppush')%>";
+		Get_FtpPush[188]="<%getdb('notifycfg','handler_2189_ftppush')%>";
+		Get_FtpPush[189]="<%getdb('notifycfg','handler_2190_ftppush')%>";
+		Get_FtpPush[190]="<%getdb('notifycfg','handler_2191_ftppush')%>";
+		Get_FtpPush[191]="<%getdb('notifycfg','handler_2192_ftppush')%>";
+		Get_FtpPush[192]="<%getdb('notifycfg','handler_2193_ftppush')%>";
+		Get_FtpPush[193]="<%getdb('notifycfg','handler_2194_ftppush')%>";
+		Get_FtpPush[194]="<%getdb('notifycfg','handler_2195_ftppush')%>";
+		Get_FtpPush[195]="<%getdb('notifycfg','handler_2196_ftppush')%>";
+		Get_FtpPush[196]="<%getdb('notifycfg','handler_2197_ftppush')%>";
+		Get_FtpPush[197]="<%getdb('notifycfg','handler_2198_ftppush')%>";
+		Get_FtpPush[198]="<%getdb('notifycfg','handler_2199_ftppush')%>";
+		Get_FtpPush[199]="<%getdb('notifycfg','handler_2200_ftppush')%>";
+		Get_FtpPush[200]="<%getdb('notifycfg','handler_2201_ftppush')%>";
+		Get_FtpPush[201]="<%getdb('notifycfg','handler_2202_ftppush')%>";
+		Get_FtpPush[202]="<%getdb('notifycfg','handler_2203_ftppush')%>";
+		Get_FtpPush[203]="<%getdb('notifycfg','handler_2204_ftppush')%>";
+		Get_FtpPush[204]="<%getdb('notifycfg','handler_2205_ftppush')%>";
+		Get_FtpPush[205]="<%getdb('notifycfg','handler_2206_ftppush')%>";
+		Get_FtpPush[206]="<%getdb('notifycfg','handler_2207_ftppush')%>";
+
+		for (var i=0; i < 207; i++) {
+		  
+			if (Get_Event[i]=="1")
+				document.getElementById("valore"+i).innerHTML="Y";
+			else
+				document.getElementById("valore"+i).innerHTML="-";
+
+			if (Get_Trap[i]=="1")
+				document.getElementById("trap"+i).innerHTML="T";
+			else
+				document.getElementById("trap"+i).innerHTML="-";
+
+			if (Get_Email[i]=="1")
+				document.getElementById("email"+i).innerHTML="E";
+			else
+				document.getElementById("email"+i).innerHTML="-";
+
+			if (Get_FtpPush[i]=="1")
+				document.getElementById("ftpp"+i).innerHTML="F";
+			else
+				document.getElementById("ftpp"+i).innerHTML="-";
+	  }
+   }
+
+function popitup(url,name)
+
+{
+    newwindow=window.open(url,name,'height=700, width=700,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes');
+        if (window.focus) {newwindow.focus()}
+        return false;
+}
+
+function generate(min,max,style) {
+    var style;
+    document.write("\n<tr class="+style+">");
+    document.write("\n<td class=Col1>"+min+"-"+max+"<\/td>");
+    for ( var row=min; row <= max; row++) {
+        document.write("\n<td class=Col2><ul class=events>");
+        document.write("\t\n<li class='general_event'><a href=# ");
+        document.write("title=\'Integer Variable "+row);
+        document.write("\' onclick='return popitup(\"notifycfg.cgi?type=2&amp;var="+row+"\",\"NotifyEditor2\")' id='valore");
+        document.write(row-1+"'><\/a><\/li>");
+        document.write("\n\t<li class='Trap_event'><a href=# ");
+        document.write("title='Integer Variable "+row);
+        document.write("' onclick='return popitup(\"notifycfg.cgi?type=2&amp;var="+row+"\",\"NotifyEditor2\")' id='trap");
+        document.write(row-1+"'><\/a><\/li>");
+        document.write("\n\t<li class='Email_event'><a href=# ");
+        document.write("title='Integer Variable "+row);
+        document.write("' onclick='return popitup(\"notifycfg.cgi?type=2&amp;var="+row+"\",\"NotifyEditor2\")' id='email");
+        document.write(row-1+"'><\/a><\/li>");
+        document.write("\n\t<li class='FtpPush_event'><a href=# ");
+        document.write("title='Integer Variable "+row);
+        document.write("' onclick='return popitup(\"notifycfg.cgi?type=2&amp;var="+row+"\",\"NotifyEditor2\")' id='ftpp");
+        document.write(row-1+"'><\/a><\/li><\/td>");
+    }
+    document.write("<\/tr>");
+}
+
+  </script>
+</head>
+
+<body bgcolor='#ffffff' style="margin: 0px; border: 0px; padding: 0px;" onLoad="View_Event();">
+
+<table style="width: 100%; border: 0px; vertical-align: middle;" cellpadding="0" cellspacing="0">
+  <tbody>
+	<tr style="background-image: url('img/pw_background_logo.jpg');">
+	  <td style="width: 435px; height: 112px; text-align: left;"><img style="width: 435px; height: 112px" alt="Logo pCOWeb" src="img/pw_logo.jpg"></td>
+	  <td style="height: 112px;"><%title%></td>
+	</tr>
+	<tr style="height: 4px; background-image: url('img/pw_shadow.jpg')">
+	 <td colspan="2" rowspan="1"><img style="width: 1px; height: 4px; border: 0px" alt="Shadow" src="img/pw_shadow.jpg"></td>
+	</tr>
+  </tbody>
+</table>
+
+<center>
+<div id="trapmap" style="padding: 10px">
+<table class=var1 style="text-align: center; border: 2px; padding: 5px; background-color: #f1f1f1">
+  <tr>
+	<td><a href="pw_notifymap_digital.html"><font style="font-weight: bold">Digital Variables</font></a><td>
+	<td><a href="pw_notifymap_analog.html"><font style="font-weight: bold">Analog Variables</font></a><td>
+	<td><a href="pw_notifymap_integer.html"><font style="color: red; font-weight: bold">Integer Variables</font></a><td>
+	<td><a href="pw_notifymap_scheduled.html"><font style="font-weight: bold">Timed events</font></a><td>
+  </tr>
+</table>
+
+<table class=var1>
+  <tr class=Head1>
+        <td class=Head1>Variable Idx</td>
+        <td class=Head2 colspan="40">Integer Variables</td>
+  </tr>
+  <script type="text/javascript">
+    generate(1,40,"Row4");
+    generate(41,80,"Row3");
+    generate(81,120,"Row4");
+    generate(121,160,"Row3");
+    generate(161,200,"Row4");
+    generate(201,207,"Row3");
+  </script>
+</table>
+
+<br>
+</div>
+
+<table style="color: black; font-size: 12px; padding: 10px; width: 700px">
+	<tr>
+    		<td colspan="2" style="background-color: #cococo; color: white; font-weight: bold; width: 100%; font-size: 12px; font-style: normal; text-align: center; border: 0px solid white; padding: 3px;">Legenda</td>
+	</tr>
+	<tr>
+        	<td class="general_event" style="font-weight: bold; width: 150px; padding: 0px; margin: 0px;">Y = General Enable</td>
+		<td style="width: 480px; padding: 0px; padding: 0px; margin: 0px;">Enable all the events (Trap, Email, Ftp push..) configured</td>
+	</tr>
+	<tr>
+    		<td class="Trap_event" style="font-weight: bold padding: 0px; margin: 0px;">T = Trap SNMP</td>
+		<td style="width: 480px; padding: 0px; margin: 0px;">Enable Trap sending</td>
+	</tr>
+	<tr>
+		<td class="Email_event" style="font-weight: bold padding: 0px; margin: 0px;">E = E-mail</td>
+    		<td style="width: 480px; padding: 0px; margin: 0px;">Enable E-Mail sending</td>
+	</tr>
+	<tr>
+    		<td class="FtpPush_event" style="font-weight: bold padding: 0px; margin: 0px;">F = Ftp Push</td>
+    		<td style="width: 480px; padding: 0px; margin: 0px;">Enable FTP PUSH management</td>
+    </tr>
+</table>
+</center>
+
+<div style="text-decoration: none; padding: 10px; border: 0px; vertical-align: bottom; text-align: center; text-decoration: none;">
+  <a href="javascript:window.close();">Close Window</a>
+</div>
+
+</body>
+</html>

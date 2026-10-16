@@ -1,0 +1,918 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- h13 26.02.2014 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,31)%>;
+            date[1]=<%var(0,3,29)%>;
+            date[2]=<%var(0,3,32)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,27)%>;
+            time[1]=<%var(0,3,28)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id=hilfe class="oben" rel="nofollow" target="_blank" href=><script>document.write(Hilfe);</script></a>
+<a id=mail class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="h_index.html" id="startseite" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="h_clock.html" id="einstellungen" class="aktiv" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="h_operatingdata.html" id="betriebsdaten" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="h_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="h_service.html" id="service" title=><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="h_contact.html" id="AZKontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+var anz = '<%getdb('userpage','user_oem')%>';
+if (anz == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<a href="h_network.html" id="network" title=><script>document.write(Network);</script></a>
+<script type="text/javascript">
+document.getElementById('network').title=Network;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+<li>
+<a href="h_clock.html" id="uhrzeit" title=><script>document.write(Uhrzeit);</script></a>
+<script type="text/javascript">
+document.getElementById('uhrzeit').title=Uhrzeit;
+</script>
+</li>
+<!-- Modus ohne Kühlung -->
+<li id=anz_modus>
+<a href="h_modus.html" id="modus" title=><script>document.write(Modus);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('modus').title=Modus;
+  var Val = parseInt("<%var(0,1,176)%>");
+  if (Val == 1)
+  document.getElementById('anz_modus').style.display = 'none';
+  else
+  document.getElementById('anz_modus').value = "<%CurrUnit.anz_modus%>";
+</script>
+<!-- Modus mit Kühlung -->
+<li id=anz_modus_k>
+<a href="h_modus_k.html" id="modus_k" title=><script>document.write(Modus);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('modus_k').title=Modus;
+  var Val = parseInt("<%var(0,1,176)%>");
+  if (Val == 1)
+  document.getElementById('anz_modus_k').value = "<%CurrUnit.anz_modus_k%>";
+  else
+  document.getElementById('anz_modus_k').style.display = 'none';
+</script>
+<!-- 1.HK inaktiv -->
+<li id=anz_hk1>
+<a href="h_hkone.html" id="hkone" title=><script>document.write(HkEins);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hkone').title=HkEins;
+var Val = parseInt("<%var(0,3,64)%>");
+  if (Val > 2)
+  document.getElementById('anz_hk1').value = "<%CurrUnit.anz_hk1%>";
+  else
+  document.getElementById('anz_hk1').style.display = 'none';
+</script>
+
+<!-- 1.HK aktiv -->
+<li class="aktiv" id=anz_hk1_aktiv>
+<a href="h_hkone.html" id="hkone" title=><script>document.write(HkEins);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hkone').title=HkEins;
+var Val = parseInt("<%var(0,3,64)%>");
+  if ((Val == 1)|(Val == 2))
+  document.getElementById('anz_hk1_aktiv').value = "<%CurrUnit.anz_hk1_aktiv%>";
+  else
+  document.getElementById('anz_hk1_aktiv').style.display = 'none';
+</script>
+
+<!-- 1.HK Einstellungen -->
+<ul id='anz_raum' class='zwei'>
+<li>
+ <form method=post action="h_hkone_set.html" name="ParamsForm">
+  <input type='text' size='2' value='' id='T_HAND_STQ' name='' style='display:none'>
+  <input id="Einstellungenone" value= title= name="Raumtemperatur" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+</ul>
+<script type="text/javascript">
+document.getElementById('Einstellungenone').value=Raumtemperatur;
+document.getElementById('Einstellungenone').title=Raumtemperatur;
+var Val = parseInt("<%var(0,3,16)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+    if ((Val == 2)&&((Val1 == 1)|(Val1 == 2)))
+    document.getElementById('anz_raum').value = "<%CurrUnit.anz_raum%>";
+    else
+    document.getElementById('anz_raum').style.display = 'none';
+</script>
+
+<!-- 1.HK Absenkung -->
+<ul class="zwei" id="anz_hk1_abs">
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='1' id='T_HAND_STQ' name='?script:var(0,3,64,1,1)' style='display:none'>
+  <input id="Absenkunghkone" value= title= name="Absenkungone" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('Absenkunghkone').value=Absenkung;
+   document.getElementById('Absenkunghkone').title=Absenkung;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,41)%>");
+   if (((Val == 1)|(Val == 2))&&(Val1 == 1))
+   document.getElementById('anz_hk1_abs').value = "<%CurrUnit.anz_hk1_abs%>";
+   else
+   document.getElementById('anz_hk1_abs').style.display = 'none';
+</script>
+
+<!-- 1.HK Anhebung -->
+<ul class="zwei" id=anz_hk1_anh>
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='2' id='T_HAND_STQ' name='?script:var(0,3,64,2,2)' style='display:none'>
+  <input id="Anhebunghkone" value= title= name="Anhebungone" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('Anhebunghkone').value=Anhebung;
+   document.getElementById('Anhebunghkone').title=Anhebung;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,41)%>");
+   if (((Val == 1)|(Val == 2))&&(Val1 == 1))
+   document.getElementById('anz_hk1_anh').value = "<%CurrUnit.anz_hk1_anh%>";
+   else
+   document.getElementById('anz_hk1_anh').style.display = 'none';
+</script>
+
+<!-- 2.HK aktiv -->
+<li class="aktiv" id=anz_hk2_aktiv>
+<a href="h_hktwo.html" id="hktwo" title=><script>document.write(HkZwei);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hktwo').title=HkZwei;
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,171)%>");
+   if (((Val == 3)|(Val == 4))&&(Val1 == 1))
+   document.getElementById('anz_hk2_aktiv').value = "<%CurrUnit.anz_hk2_aktiv%>";
+   else
+   document.getElementById('anz_hk2_aktiv').style.display = 'none';
+</script>
+<!-- 2.HK Einstellung -->
+<ul class="zwei" id=anz_hk2_set>
+<li>
+ <form method=post action="h_hk_set.html" name="ParamsForm">
+  <input type='text' size='2' value='2' id='T_HAND_STQ' name='?script:var(0,3,81,2,2)' style='display:none'>
+  <input id="Einstelltwo" value= title= name="Einstellungen" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+</ul>
+<script type="text/javascript">
+document.getElementById('Einstelltwo').value=Einstellungen;
+document.getElementById('Einstelltwo').title=Einstellungen;
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,171)%>");
+   if (((Val == 3)|(Val == 4))&&(Val1 == 1))
+   document.getElementById('anz_hk2_set').value = "<%CurrUnit.anz_hk2_set%>";
+   else
+   document.getElementById('anz_hk2_set').style.display = 'none';
+</script>
+<!-- 2.HK Absenkung -->
+<ul class="zwei" id="anz_hk2_abs">
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='3' id='T_HAND_STQ' name='?script:var(0,3,64,3,3)' style='display:none'>
+  <input id="Absenkunghktwo" value= title= name="Absenkungtwo" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('Absenkunghktwo').value=Absenkung;
+   document.getElementById('Absenkunghktwo').title=Absenkung;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,171)%>");
+   if (((Val == 3)|(Val == 4))&&(Val1 == 1))
+   document.getElementById('anz_hk2_abs').value = "<%CurrUnit.anz_hk2_abs%>";
+   else
+   document.getElementById('anz_hk2_abs').style.display = 'none';
+</script>
+
+<!-- 2.HK Anhebung -->
+<ul class="zwei" id=anz_hk2_anh>
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='4' id='T_HAND_STQ' name='?script:var(0,3,64,4,4)' style='display:none'>
+  <input id="Anhebunghktwo" value= title= name="Anhebungtwo" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('Anhebunghktwo').value=Anhebung;
+   document.getElementById('Anhebunghktwo').title=Anhebung;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,171)%>");
+   if (((Val == 3)|(Val == 4))&&(Val1 == 1))
+   document.getElementById('anz_hk2_anh').value = "<%CurrUnit.anz_hk2_anh%>";
+   else
+   document.getElementById('anz_hk2_anh').style.display = 'none';
+</script>
+
+<!-- 2.HK inaktiv -->
+<li id=anz_hk2>
+<a href="h_hktwo.html" id="hktwo" title=><script>document.write(HkZwei);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hktwo').title=HkZwei;
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,171)%>");
+   if (((Val < 3)|(Val > 4))&&(Val1 == 1))
+   document.getElementById('anz_hk2').value = "<%CurrUnit.anz_hk2%>";
+   else
+   document.getElementById('anz_hk2').style.display = 'none';
+</script>
+
+<!-- 3.HK aktiv -->
+<li class="aktiv" id=anz_hk3_aktiv>
+<a href="h_hkthree.html" id="hkthree" title=><script>document.write(HkDrei);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hkthree').title=HkDrei;
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,52)%>");
+   if (((Val == 5)|(Val == 6))&&(Val1 == 1))
+   document.getElementById('anz_hk3_aktiv').value = "<%CurrUnit.anz_hk3_aktiv%>";
+   else
+   document.getElementById('anz_hk3_aktiv').style.display = 'none';
+</script>
+<!-- 3.HK Einstellung -->
+<ul class="zwei" id=anz_hk3_set>
+<li>
+ <form method=post action="h_hk_set.html" name="ParamsForm">
+  <input type='text' size='2' value='3' id='T_HAND_STQ' name='?script:var(0,3,81,3,3)' style='display:none'>
+  <input id="Einstellthree" value= title= name="Einstellungen" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+ </form>
+</li>
+</ul>
+<script type="text/javascript">
+document.getElementById('Einstellthree').value=Einstellungen;
+document.getElementById('Einstellthree').title=Einstellungen;
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,52)%>");
+   if (((Val == 5)|(Val == 6))&&(Val1 == 1))
+   document.getElementById('anz_hk3_set').value = "<%CurrUnit.anz_hk3_set%>";
+   else
+   document.getElementById('anz_hk3_set').style.display = 'none';
+</script>
+<!-- 3.HK Absenkung -->
+<ul class="zwei" id=anz_hk3_abs>
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='5' id='T_HAND_STQ' name='?script:var(0,3,64,5,5)' style='display:none'>
+  <input id="Absenkunghkthree" value= title= name="Absenkungthree" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('Absenkunghkthree').value=Absenkung;
+   document.getElementById('Absenkunghkthree').title=Absenkung;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,52)%>");
+   if (((Val == 5)|(Val == 6))&&(Val1 == 1))
+   document.getElementById('anz_hk3_abs').value = "<%CurrUnit.anz_hk3_abs%>";
+   else
+   document.getElementById('anz_hk3_abs').style.display = 'none';
+</script>
+
+<!-- 3.HK Anhebung -->
+<ul class="zwei" id=anz_hk3_anh>
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='6' id='T_HAND_STQ' name='?script:var(0,3,64,6,6)' style='display:none'>
+  <input id="Anhebunghkthree" value= title= name="Anhebungthree" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('Anhebunghkthree').value=Anhebung;
+   document.getElementById('Anhebunghkthree').title=Anhebung;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,52)%>");
+   if (((Val == 5)|(Val == 6))&&(Val1 == 1))
+   document.getElementById('anz_hk3_anh').value = "<%CurrUnit.anz_hk3_anh%>";
+   else
+   document.getElementById('anz_hk3_anh').style.display = 'none';
+</script>
+
+<!-- 3.HK inaktiv -->
+<li id=anz_hk3>
+<a href="h_hkthree.html" id="hkthree" title=><script>document.write(HkDrei);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hkthree').title=HkDrei;
+var Val = parseInt("<%var(0,3,64)%>");
+   Val1 = parseInt("<%var(0,1,52)%>");
+   if (((Val < 5)|(Val > 6))&&(Val1 == 1))
+   document.getElementById('anz_hk3').value = "<%CurrUnit.anz_hk3%>";
+   else
+   document.getElementById('anz_hk3').style.display = 'none';
+</script>
+
+<!-- Kühlen aktiv -->
+<li class="aktiv" id=anz_cooling_aktiv>
+<a href="h_cooling.html" id="cooling" title=><script>document.write(Kuehlen);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('cooling').title=Kuehlen;
+var Val = parseInt("<%var(0,1,176)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+   if ((Val == 1)&&(Val1 == 11))
+   document.getElementById('anz_cooling_aktiv').value = "<%CurrUnit.anz_cooling_aktiv%>";
+   else
+   document.getElementById('anz_cooling_aktiv').style.display = 'none';
+</script>
+
+<!-- Kühlen Sperre aktiv -->
+<ul class="zwei" id=anz_cooling_sperre>
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='11' id='T_HAND_STQ' name='?script:var(0,3,64,11,11)' style='display:none'>
+  <input id="kuehlensperre" value= title= name="KuehlenSperre" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('kuehlensperre').value=Sperre;
+   document.getElementById('kuehlensperre').title=Sperre;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,1,176)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+   if ((Val == 1)&&(Val1 == 11))
+   document.getElementById('anz_cooling_sperre').value = "<%CurrUnit.anz_cooling_sperre%>";
+   else
+   document.getElementById('anz_cooling_sperre').style.display = 'none';
+</script>
+
+<!-- Kühlen inaktiv -->
+<li id=anz_cooling>
+<a href="h_cooling.html" id="cooling" title=><script>document.write(Kuehlen);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('cooling').title=Kuehlen;
+var Val = parseInt("<%var(0,1,176)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+   if ((Val == 1)&&((Val1 < 11)|(Val1 > 11)))
+   document.getElementById('anz_cooling').value = "<%CurrUnit.anz_cooling%>";
+   else
+   document.getElementById('anz_cooling').style.display = 'none';
+</script>
+
+<!-- Warmwasser aktiv -->
+<li class="aktiv" id=anz_wwbaktiv>
+<a href="h_hotwater.html" id="hotwater" title=><script>document.write(Warmwasser);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hotwater').title=Warmwasser;
+var Val = parseInt("<%var(0,1,42)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+    if ((Val == 1)&&((Val1 == 7)|(Val1 == 8)|(Val1 == 12)))
+   document.getElementById('anz_wwbaktiv').value = "<%CurrUnit.anz_wwbaktiv%>";
+   else
+   document.getElementById('anz_wwbaktiv').style.display = 'none';
+</script>
+
+<!-- Warmwasser Sperre -->
+<ul class="zwei" id=anz_wwb_sp>
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='7' id='T_HAND_STQ' name='?script:var(0,3,64,7,7)' style='display:none'>
+  <input id="sperrewarmwasser" value= title= name="SperreWarmwasser" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('sperrewarmwasser').value=Sperre;
+   document.getElementById('sperrewarmwasser').title=Sperre;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,1,42)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+    if ((Val == 1)&&((Val1 == 7)|(Val1 == 8)))
+   document.getElementById('anz_wwb_sp').value = "<%CurrUnit.anz_wwb_sp%>";
+   else
+   document.getElementById('anz_wwb_sp').style.display = 'none';
+</script>
+
+<!-- Warmwasser Th. Desinf. -->
+<ul class="zwei" id=anz_wwb_desinf>
+<li>
+ <form method=post action="h_dataload_two.html" name="ParamsForm">
+  <input type='text' size='2' value='8' id='T_HAND_STQ' name='?script:var(0,3,64,8,8)' style='display:none'>
+  <input id="thermdesinf" value= title= name="ThermDesinfWarmwasser" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('thermdesinf').value=ThDesinfektionkurz;
+   document.getElementById('thermdesinf').title=ThDesinfektionkurz;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,1,42)%>");
+   Val1 = parseInt("<%var(0,1,43)%>");
+   Val2 = parseInt("<%var(0,1,44)%>");
+   Val3 = parseInt("<%var(0,3,5)%>");
+   Val4 = parseInt("<%var(0,3,64)%>");
+   if ((Val == 1)&&(Val1 == 1)&&((Val2 == 1)|(Val3 == 2)|(Val == 3))&&((Val4 == 7)|(Val4 == 8)))
+   document.getElementById('anz_wwb_desinf').value = "<%CurrUnit.anz_wwb_desinf%>";
+   else
+   document.getElementById('anz_wwb_desinf').style.display = 'none';
+</script>
+
+<!-- Warmwasser inaktiv -->
+<li id=anz_wwb>
+<a href="h_hotwater.html" id="hotwater" title=><script>document.write(Warmwasser);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('hotwater').title=Warmwasser;
+var Val = parseInt("<%var(0,1,42)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+   if ((Val == 0)|(Val1 == 7)|(Val1 == 8))
+   document.getElementById('anz_wwb').style.display = 'none';
+   else
+   document.getElementById('anz_wwb').value = "<%CurrUnit.anz_wwb%>";
+</script>
+
+<!-- Schwimmbad aktiv -->
+<li id=anz_sbbaktiv class="aktiv">
+<a href="h_poolwater.html" id="schwimmbad" title=><script>document.write(Schwimmbad);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('schwimmbad').title=Schwimmbad;
+var Val = parseInt("<%var(0,1,46)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+   if ((Val == 1)&&((Val1 == 9)|(Val1 == 10)))
+   document.getElementById('anz_sbbaktiv').value = "<%CurrUnit.anz_sbbaktiv%>";
+   else
+   document.getElementById('anz_sbbaktiv').style.display = 'none';
+</script>
+
+<ul class="zwei" id=anz_sbb_sp>
+<li>
+ <form method=post action="h_dataload.html" name="ParamsForm">
+  <input type='text' size='2' value='9' id='T_HAND_STQ' name='?script:var(0,3,64,9,9)' style='display:none'>
+  <input id="sperreschwimmbad" value= title= name="SperreSchwimmbad" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" type="submit">
+   <script type="text/javascript">
+   document.getElementById('sperreschwimmbad').value=Sperre;
+   document.getElementById('sperreschwimmbad').title=Sperre;
+   </script>
+ </form>
+</li>
+</ul>
+<script>
+var Val = parseInt("<%var(0,1,46)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+   if ((Val == 1)&&((Val1 == 9)|(Val1 == 10)))
+   document.getElementById('anz_sbb_sp').value = "<%CurrUnit.anz_sbb_sp%>";
+   else
+   document.getElementById('anz_sbb_sp').style.display = 'none';
+</script>
+
+<!-- Schwimmbad inaktiv -->
+<li id=anz_sbb>
+<a href="h_poolwater.html" id="schwimmbad" title=><script>document.write(Schwimmbad);</script></a>
+</li>
+<script type="text/javascript">
+document.getElementById('schwimmbad').title=Schwimmbad;
+var Val = parseInt("<%var(0,1,46)%>");
+   Val1 = parseInt("<%var(0,3,64)%>");
+   if ((Val == 1)&&((Val1 < 9)|(Val1 > 10)))
+   document.getElementById('anz_sbb').value = "<%CurrUnit.anz_sbb%>";
+   else
+   document.getElementById('anz_sbb').style.display = 'none';
+</script>
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1>
+<script>document.writeln(Einstellungen);</script> -
+<script>var Val = parseInt("<%var(0,3,64)%>");
+                         if (Val == 0)
+                         document.write("-");
+                         if (Val == 1)
+                         document.write("1.");
+                         if (Val == 2)
+                         document.write("1.");
+                         if (Val == 3)
+                         document.write("2.");
+                         if (Val == 4)
+                         document.write("2.");
+                         if (Val == 5)
+                         document.write("3.");
+                         if (Val == 6)
+                         document.write("3.");
+                         if (Val == 7)
+                         document.writeln(Warmwasser);
+                         if (Val == 9)
+                         document.writeln(Schwimmbad);
+                         if (Val == 11)
+                         document.writeln(DynamischeKuehlung);
+                         if (Val == 12)
+                         document.writeln(Zirkulation);
+                         if (Val == 13)
+                         document.writeln(Ventilator);</script>
+                         <script>var Val = parseInt("<%var(0,3,64)%>");
+                         if ((Val == 0)|(Val ==1)|(Val == 2)|(Val == 3)|(Val == 4)|(Val == 5)|(Val == 6))
+                         document.writeln(Heizkreis);
+                         else
+                         document.write();</script>
+                        <script>var Val = parseInt("<%var(0,3,64)%>");
+                        if (Val == 0)
+                        document.writeln("- - -");
+                        if (Val == 1)
+                        document.writeln(Absenkung);
+                        if (Val == 2)
+                        document.writeln(Anhebung);
+                        if (Val == 3)
+                        document.writeln(Absenkung);
+                        if (Val == 4)
+                        document.writeln(Anhebung);
+                        if (Val == 5)
+                        document.writeln(Absenkung);
+                        if (Val == 6)
+                        document.writeln(Anhebung);
+                        if (Val == 7)
+                        document.writeln(Sperre);
+                        if (Val == 9)
+                        document.writeln(Sperre);
+                        if (Val == 11)
+                        document.writeln(Sperre);
+                        if (Val == 13)
+                        document.writeln(Absenkung);</script>
+                        <script>var Val = parseInt("<%var(0,1,125)%>");
+                        if (Val == 0)
+                        document.write();
+                        if (Val == 1)
+                        document.write(Aktiv);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+<form method=post action="h_dataload.html" name="ParamsForm">
+  <tbody>
+    <tr class="header">
+      <td bgcolor="#dddddd" width="55%">
+      <h3>
+      <script>document.write(Beschreibung);</script></h3>
+      </td>
+      <td align="right" bgcolor="#dddddd" width="25%">
+      <h3>
+      <script>document.writeln(AktuellerWert);</script></h3>
+      </td>
+      <td bgcolor="#dddddd" width="15%"></td>
+      <td bgcolor="#dddddd" width="5%"></td>
+    </tr>
+  <tr>
+    <td><script>document.writeln(StartZeitEins);</script></td>
+    <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_hk1_abs_st_h1' name='?script:var(0,3,65,0,23)'>:<input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_hk1_abs_st_m1' name='?script:var(0,3,66,0,59)'></td>
+    <td><script>document.write(Uhr);</script></td>
+  </tr>
+  <script>var p_hk_abs_st_h1=new Array(2);
+              p_hk_abs_st_h1[0]=<%var(0,3,65)%>;
+              p_hk_abs_st_h1[1]=<%var(0,3,66)%>;
+              for (i=0;i<2;i++) {if (p_hk_abs_st_h1[i]<10) p_hk_abs_st_h1[i]="0"+p_hk_abs_st_h1[i]}
+          document.getElementById('p_hk1_abs_st_h1').value=p_hk_abs_st_h1[0];
+          document.getElementById('p_hk1_abs_st_m1').value=p_hk_abs_st_h1[1];
+  </script>
+  <tr>
+    <td><script>document.writeln(EndeZeitEins);</script></td>
+    <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_hk1_abs_end_h1' name='?script:var(0,3,67,0,23)'>:<input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_hk1_abs_end_m1' name='?script:var(0,3,68,0,59)'></td>
+    <td><script>document.write(Uhr);</script></td>
+  </tr>
+  <script>var p_hk_abs_end_h1=new Array(2);
+                  p_hk_abs_end_h1[0]=<%var(0,3,67)%>;
+                  p_hk_abs_end_h1[1]=<%var(0,3,68)%>;
+                  for (i=0;i<2;i++) {if (p_hk_abs_end_h1[i]<10) p_hk_abs_end_h1[i]="0"+p_hk_abs_end_h1[i]}
+          document.getElementById('p_hk1_abs_end_h1').value=p_hk_abs_end_h1[0];
+          document.getElementById('p_hk1_abs_end_m1').value=p_hk_abs_end_h1[1];
+  </script>
+  <tr>
+    <td><script>document.writeln(StartZeitZwei);</script></td>
+    <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_hk1_abs_st_h2' name='?script:var(0,3,69,0,23)'>:<input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_hk1_abs_st_m2' name='?script:var(0,3,70,0,59)'></td>
+    <td><script>document.write(Uhr);</script></td>
+  </tr>
+  <script>var p_hk1_abs_st_h2=new Array(2);
+              p_hk1_abs_st_h2[0]=<%var(0,3,69)%>;
+              p_hk1_abs_st_h2[1]=<%var(0,3,70)%>;
+              for (i=0;i<2;i++) {if (p_hk1_abs_st_h2[i]<10) p_hk1_abs_st_h2[i]="0"+p_hk1_abs_st_h2[i]}
+          document.getElementById('p_hk1_abs_st_h2').value=p_hk1_abs_st_h2[0];
+          document.getElementById('p_hk1_abs_st_m2').value=p_hk1_abs_st_h2[1];
+  </script>
+  <tr>
+    <td><script>document.writeln(EndeZeitZwei);</script></td>
+    <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_hk1_abs_end_h2' name='?script:var(0,3,71,0,23)'>:<input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_hk1_abs_end_m2' name='?script:var(0,3,72,0,59)'></td>
+    <td><script>document.write(Uhr);</script></td>
+  </tr>
+  <script>var p_hk_abs_end_h2=new Array(2);
+              p_hk_abs_end_h2[0]=<%var(0,3,71)%>;
+              p_hk_abs_end_h2[1]=<%var(0,3,72)%>;
+              for (i=0;i<2;i++) {if (p_hk_abs_end_h2[i]<10) p_hk_abs_end_h2[i]="0"+p_hk_abs_end_h2[i]}
+          document.getElementById('p_hk1_abs_end_h2').value=p_hk_abs_end_h2[0];
+          document.getElementById('p_hk1_abs_end_m2').value=p_hk_abs_end_h2[1];
+  </script>
+  <tr id=einstell_wert>
+    <td><script>var Val = parseInt("<%var(0,3,64)%>");
+                if (Val == 0)
+                document.write("- - -");
+                if (Val == 1)
+                document.write(Absenkwert);
+                if (Val == 2)
+                document.write(Anhebwert);
+                if (Val == 3)
+                document.write(Absenkwert);
+                if (Val == 4)
+                document.write(Anhebwert);
+                if (Val == 5)
+                document.write(Absenkwert);
+                if (Val == 6)
+                document.write(Anhebwert);
+                </script></td>
+    <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_diff' name='?script:var(0,3,80,0,19)'></td>
+    <td>K</td>
+  </tr>
+  <script>var Val = parseInt("<%var(0,3,64)%>");
+             Val1 = <%var(0,2,58)%>*10;
+    if (((Val == 3)|(Val == 4)|(Val == 5)|(Val == 6))|(((Val == 1)|(Val == 2)|(Val == 3)|(Val == 4)|(Val == 5)|(Val == 6))&&(Val1 > 60)))
+    document.getElementById('einstell_wert').value = "<%CurrUnit.einstell_wert%>";
+    else
+    document.getElementById('einstell_wert').style.display = 'none';
+    var ind = parseInt("<%var(0,3,80)%>");
+    document.getElementById('p_diff').value=ind;
+  </script>
+  <tr id=anz_wert>
+    <td><script>var Val = parseInt("<%var(0,3,64)%>");
+                if (Val == 0)
+                document.write("- - -");
+                if (Val == 1)
+                document.write(Absenkwert);
+                if (Val == 2)
+                document.write(Anhebwert);
+                if (Val == 3)
+                document.write(Absenkwert);
+                if (Val == 4)
+                document.write(Anhebwert);
+                if (Val == 5)
+                document.write(Absenkwert);
+                if (Val == 6)
+                document.write(Anhebwert);
+                </script></td>
+    <td align='right'><%var(0,3,80)%></td>
+    <td>K</td>
+  </tr>
+  <script>var Val = parseInt("<%var(0,3,64)%>");
+             Val1 = <%var(0,2,58)%>*10;
+    if (((Val == 3)|(Val == 4)|(Val == 5)|(Val == 6))|(((Val == 1)|(Val == 2)|(Val == 3)|(Val == 4)|(Val == 5)|(Val == 6))&&(Val1 < 61)))
+    document.getElementById('anz_wert').value = "<%CurrUnit.anz_wert%>";
+    else
+    document.getElementById('anz_wert').style.display = 'none';
+  </script>
+  <tr>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="3"> <table width="100%">
+        <tr>
+          <td width="13%"><div align="center"><script>document.writeln(Montag);</script></div></td>
+          <td width="13%"><div align="center"><script>document.writeln(Dienstag);</script></div></td>
+          <td width="13%"><div align="center"><script>document.writeln(Mittwoch);</script></div></td>
+          <td width="13%"><div align="center"><script>document.writeln(Donnerstag);</script></div></td>
+          <td width="13%"><div align="center"><script>document.writeln(Freitag);</script></div></td>
+          <td width="13%"><div align="center"><script>document.writeln(Samstag);</script></div></td>
+          <td width="13%"><div align="center"><script>document.writeln(Sonntag);</script></div></td>
+        </tr>
+
+        <tr>
+          <td id=anz_sper_mo>
+           <div align="center">
+              <select class='inputline2'id='p_hk1_abs_mo' name='?script:var(0,3,74,0,3)'>
+                <option value=0 <%assint(var(0,3,74),"SELECTED","","","")%>><script>document.writeln(Ja);</script></option>
+                <option value=1 <%assint(var(0,3,74),"","SELECTED","","")%>><script>document.writeln(Nein);</script></option>
+                <option value=2 <%assint(var(0,3,74),"","","SELECTED","")%>><script>document.writeln(ZeitEins);</script></option>
+                <option value=3 <%assint(var(0,3,74),"","","","SELECTED")%>><script>document.writeln(ZeitZwei);</script></option>
+              </select>
+            </div>
+            <script>var ind = parseInt("<%var(0,3,74)%>");
+                 document.getElementById('p_hk1_abs_mo').options[ind].selected=true;
+            </script>
+            </td>
+
+          <td id=anz_sper_di><div align="center">
+              <select class='inputline2' id='p_hk1_abs_di' name='?script:var(0,3,75,0,3)'>
+                <option value=0 <%assint(var(0,3,75),"SELECTED","","","")%>><script>document.writeln(Ja);</script></option>
+                <option value=1 <%assint(var(0,3,75),"","SELECTED","","")%>><script>document.writeln(Nein);</script></option>
+                <option value=2 <%assint(var(0,3,75),"","","SELECTED","")%>><script>document.writeln(ZeitEins);</script></option>
+                <option value=3 <%assint(var(0,3,75),"","","","SELECTED")%>><script>document.writeln(ZeitZwei);</script></option>
+              </select>
+              <script>var ind = parseInt("<%var(0,3,75)%>");
+                 document.getElementById('p_hk1_abs_di').options[ind].selected=true;
+              </script>
+            </div></td>
+
+          <td id=anz_sper_mi><div align="center">
+              <select class='inputline2' id='p_hk1_abs_mi' name='?script:var(0,3,76,0,3)'>
+                <option value=0 <%assint(var(0,3,76),"SELECTED","","","")%>><script>document.writeln(Ja);</script></option>
+                <option value=1 <%assint(var(0,3,76),"","SELECTED","","")%>><script>document.writeln(Nein);</script></option>
+                <option value=2 <%assint(var(0,3,76),"","","SELECTED","")%>><script>document.writeln(ZeitEins);</script></option>
+                <option value=3 <%assint(var(0,3,76),"","","","SELECTED")%>><script>document.writeln(ZeitZwei);</script></option>
+              </select>
+              <script>var ind = parseInt("<%var(0,3,76)%>");
+                 document.getElementById('p_hk1_abs_mi').options[ind].selected=true;
+              </script>
+            </div></td>
+
+          <td id=anz_sper_do><div align="center">
+              <select class='inputline2' id='p_hk1_abs_do' name='?script:var(0,3,77,0,3)'>
+                <option value=0 <%assint(var(0,3,77),"SELECTED","","","")%>><script>document.writeln(Ja);</script></option>
+                <option value=1 <%assint(var(0,3,77),"","SELECTED","","")%>><script>document.writeln(Nein);</script></option>
+                <option value=2 <%assint(var(0,3,77),"","","SELECTED","")%>><script>document.writeln(ZeitEins);</script></option>
+                <option value=3 <%assint(var(0,3,77),"","","","SELECTED")%>><script>document.writeln(ZeitZwei);</script></option>
+              </select>
+              <script>var ind = parseInt("<%var(0,3,77)%>");
+                 document.getElementById('p_hk1_abs_do').options[ind].selected=true;
+              </script>
+            </div></td>
+
+            <td id=anz_sper_fr><div align="center">
+              <select class='inputline2' id='p_hk1_abs_fr' name='?script:var(0,3,78,0,3)'>
+                <option value=0 <%assint(var(0,3,78),"SELECTED","","","")%>><script>document.writeln(Ja);</script></option>
+                <option value=1 <%assint(var(0,3,78),"","SELECTED","","")%>><script>document.writeln(Nein);</script></option>
+                <option value=2 <%assint(var(0,3,78),"","","SELECTED","")%>><script>document.writeln(ZeitEins);</script></option>
+                <option value=3 <%assint(var(0,3,78),"","","","SELECTED")%>><script>document.writeln(ZeitZwei);</script></option>
+              </select>
+              <script>var ind = parseInt("<%var(0,3,78)%>");
+                 document.getElementById('p_hk1_abs_fr').options[ind].selected=true;
+              </script>
+            </div></td>
+
+          <td id=anz_sper_sa><div align="center">
+              <select class='inputline2' id='p_hk1_abs_sa' name='?script:var(0,3,79,0,3)'>
+                <option value=0 <%assint(var(0,3,79),"SELECTED","","","")%>><script>document.writeln(Ja);</script></option>
+                <option value=1 <%assint(var(0,3,79),"","SELECTED","","")%>><script>document.writeln(Nein);</script></option>
+                <option value=2 <%assint(var(0,3,79),"","","SELECTED","")%>><script>document.writeln(ZeitEins);</script></option>
+                <option value=3 <%assint(var(0,3,79),"","","","SELECTED")%>><script>document.writeln(ZeitZwei);</script></option>
+              </select>
+              <script>var ind = parseInt("<%var(0,3,79)%>");
+                 document.getElementById('p_hk1_abs_sa').options[ind].selected=true;
+              </script>
+            </div></td>
+
+          <td id=anz_sper_so><div align="center">
+              <select class='inputline2' id='p_hk1_abs_so' name='?script:var(0,3,73,0,3)'>
+                <option value=0 <%assint(var(0,3,73),"SELECTED","","","")%>><script>document.writeln(Ja);</script></option>
+                <option value=1 <%assint(var(0,3,73),"","SELECTED","","")%>><script>document.writeln(Nein);</script></option>
+                <option value=2 <%assint(var(0,3,73),"","","SELECTED","")%>><script>document.writeln(ZeitEins);</script></option>
+                <option value=3 <%assint(var(0,3,73),"","","","SELECTED")%>><script>document.writeln(ZeitZwei);</script></option>
+              </select>
+              <script>var ind = parseInt("<%var(0,3,73)%>");
+                 document.getElementById('p_hk1_abs_so').options[ind].selected=true;
+              </script>
+            </div></td>
+         </tr>
+        </table></td>
+  </tr>
+<tr>
+ <td>&nbsp;</td>
+ <td></td>
+ <td></td>
+ <td></td>
+</tr>
+</tbody>
+  <tr>
+    <td align="center" colspan=4><input id="abbrechen" class="submit" type="button" onclick='document.location="h_data.html"' value=>
+      &nbsp;&nbsp;<input id="speichern" class="submit" type="submit" value=>
+         <script type="text/javascript">
+         document.getElementById('abbrechen').value=Abbrechen;
+         document.getElementById('speichern').value=Speichern;
+         </script>
+    </td>
+  </tr>
+</form>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+#!/bin/bash
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+	showMsg "Starting pcoledd..."
+	(su -c pcoledd carel) >/dev/null
+	showStatus "$?"
+	;;
+    stop)
+	showMsg "Stopping pcoledd..."
+	id=$(pidof pcoledd)
+	kill $id
+	showStatus "kill$id"
+        ;;
+    restart)
+	$0 stop
+	$0 start
+	;;
+    status)
+	echo "pcoledd: " $(pidof pcoledd)
+	;;
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

@@ -1,0 +1,75 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>Change Users password</title>
+</head>
+
+<body bgcolor='#ffffff' style="margin: 0px; border: 0px; padding: 0px;">
+
+<table style="width: 100%; border: 0px; vertical-align: middle;" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr style="background-image: url('img/pw_background_logo.jpg');">
+      <td><img style="width: 435px; height: 112px" alt="Logo pCOWeb" src="img/pw_logo.jpg"></td>
+      <td style="height: 112px"></td>
+    </tr>
+    <tr style="height: 4px; background-image: url('img/pw_shadow.jpg')">
+     <td colspan="2" rowspan="1"><img style="width: 1px; height: 4px" alt="Shadow" src="img/pw_shadow.jpg" border="0"></td>
+    </tr>
+  </tbody>
+</table>
+
+<div id="trapmap">
+
+<form id="network-menu" method="POST" action="pw_changeusers.html">
+
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Operating system users list</li>
+</ul>
+
+<!--<center>-->
+<table class=var1 style="width: 600px; padding: 10px" cellpadding="0" cellspacing="0">
+  <tbody style="font-size: 14px;">
+  <tr class=Head1>
+    <td class=Head1 style="width: 200px">Description</td>
+    <td class=Head1 style="width: 200px">Username</td>
+    <td class=Head1 style="width: 200px">Password</td>
+  </tr>
+  <tr class=Row1>
+    <td class=Col2 style="width: 200px">System Administrator</td>
+    <td class=Col2 style="width: 200px">root</td>
+    <td><input type="text" name="?script:setdb('userspwd','PROOT')" value="<%getdb('userspwd','PROOT')%>"></td>
+    <!--<td class=Col2 style="width: 200px"><%getdb('userspwd','PROOT')%></td>-->
+  </tr>
+  <tr class=Row2>
+    <td class=Col2 style="width: 200px">WEB Administrator</td>
+    <td class=Col2 style="width: 200px">httpadmin</td>
+    <td><input type="text" name="?script:setdb('userspwd','PHTTP')" value="<%getdb('userspwd','PHTTP')%>"></td>
+    <!--<td class=Col2 style="width: 200px"><%getdb('userspwd','PHTTP')%></td>-->
+  </tr>
+  <tr class=Row1>
+    <td class=Col2 style="width: 200px">PLC User</td>
+    <td class=Col2 style="width: 200px">carel</td>
+    <td><input type="text" name="?script:setdb('userspwd','PCAREL')" value="<%getdb('userspwd','PCAREL')%>"></td>
+    <!--<td class=Col2 style="width: 200px"><%getdb('userspwd','PCAREL')%></td>-->
+  </tr>
+  <tr class=Row2>
+    <td class=Col2 style="width: 200px">Guest User</td>
+    <td class=Col2 style="width: 200px">guest</td>
+    <td><input type="text" name="?script:setdb('userspwd','PGUEST')" value="<%getdb('userspwd','PGUEST')%>"></td>
+    <!--<td class=Col2 style="width: 200px"><%getdb('userspwd','PGUEST')%></td>-->
+  </tr>
+</table>
+
+  <input style="width: 100px; margin-left: 20px; margin-top: 10px" type="submit" value="Submit">
+</form>
+
+</div>
+<div style="text-decoration: none; padding-left: 10px; padding-bottom: 10px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+  <a href="javascript:window.close();">Close Window</a>
+</div>
+</body>
+</html>
+

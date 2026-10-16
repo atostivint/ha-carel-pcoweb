@@ -1,0 +1,148 @@
+#!/bin/bash
+#
+# rc            This file is responsible for starting/stopping
+#               services when the runlevel changes. It is also
+#               responsible for the very first setup of basic
+#               things, such as setting the hostname.
+#
+# Original Author:       
+#               Miquel van Smoorenburg, <miquels@drinkel.nl.mugnet.org>
+#
+# Modifications for Carel pCOWeb:
+#               Gabriele Brugnoni, <gabrielebrugnoni@dveprojects.com>
+############################################################################
+
+# Now find out what the current and what the previous runlevel are.
+echo "Executing /etc/rc.d/rc"
+PATH=$PATH:/usr/local/bin:/usr/local/sbin
+export PATH
+argv1="$1"
+set `/sbin/runlevel`
+runlevel=$2
+previous=$1
+export runlevel previous
+
+swRed=`echo -e "\033[31m"`
+swGreen=`echo -e "\033[1m\033[32m"`
+swNorm=`echo -e "\033[m"`
+msgOk=`echo -e "[\033[1m\033[32mOK\033[m]"`
+msgError=`echo -e "[\033[31mError\033[m]"`
+msgBad=`echo -e "[\033[31mBad\033[m]"`
+
+CONFIRM=
+
+
+# Get first argument. Set new runlevel to this argument.
+[ -n "$argv1" ] && runlevel="$argv1"
+
+# Tell linuxconf what runlevel we are in
+
+if [ ! -d /var/run ]; then
+    mkdir /var/run
+    echo "Created directory /var/run"
+fi
+
+echo "/etc/rc.d/rc$runlevel.d" > /var/run/runlevel.dir
+echo "Wrote /etc/rc.d/rc$runlevel.d into /var/run/runlevel.dir"
+
+echo "$swGreen""ENTERING RUNLEVEL $runlevel from $previous""$swNorm"
+echo "Executing /etc/rc.d/rc prev=$previous cur=$runlevel" >> /var/log/bootmsg
+
+# First stop services from previous runlevel
+# Is there an rc directory for old runlevel?
+if [ -d /etc/rc.d/rc$previous.d ]; then
+
+	# Now run the STOP scripts.
+	echo "rc: running stop on /etc/rc.d/rc$previous.d/ scripts" >> /var/log/bootmsg
+	for i in /etc/rc.d/rc$previous.d/K*; do
+		echo "iwdog" > /proc/hwio
+		# Check if the script is there.
+		[ ! -f $i ] && continue
+		echo "Stopping $i:" >> /var/log/bootmsg 2>&1
+		$i stop 2>>/var/log/bootmsg | tee -a /var/log/bootmsg 
+		echo "end stop section" >> /var/log/bootmsg
+	done
+fi
+
+#
+# If runlevel is 2,
+# mount the flash filesystem and verify the romapps.img file.
+#####################################################################
+if test "$runlevel" = "2"; then
+	#  Ensure that flash is mounted
+	echo "Mounting firmware" >> /var/log/bootmsg
+	mount -a
+	printf "%-59s" "Verify firmware image file..."
+	frmOk="No"
+	image="/usr/flashdisk/dev/romapps.img"
+	if [ -f "$image" ]; then
+		x1=`cksum "$image" 2>>/var/log/bootmsg`
+		x2=`cat "$image".chk 2>>/var/log/bootmsg`
+		# If checksum are different, check for image.kernel file,
+		# to see if lenght are the same
+		if [ "$x1" != "$x2" ]; then
+			if [ -f "$image".kernel -a \
+			     "`cat "$image".kernel 2>>/var/log/bootmsg`" = "`find "$image" -maxdepth 0 -printf "%s\n" 2>>/var/log/bootmsg`" ]; then
+				frmOk="Yes"
+				cksum "$image" > "$image".chk
+				echo -n "[$swGreen""NewVerOK""$swNorm] "
+			else
+				echo -n "[$swRed""BadCheck""$swNorm] "
+			fi
+		else
+			echo -n "[$swGreen""CRC GOOD""$swNorm] "
+			frmOk="Yes"
+		fi
+		test -f "$image".kernel && rm -f "$image".kernel
+	else
+		echo -n "[$swRed""NotFound""$swNorm] "
+	fi
+	if [ "$frmOk" = "Yes" ]; then
+		mount /usr/local 2>>/var/log/bootmsg
+		mount /usr/local/root/flash 2>>/var/log/bootmsg
+		if [ $? -ne 0 ]; then
+			frmOk="No"
+		fi
+	fi
+	
+	if [ "$frmOk" != "Yes" ]; then
+		echo "$msgError"
+		echo "Problem while mounting system devices" >> /var/log/bootmsg
+		echo "Switching to runlevel 3 - EMERGENCY" >> /var/log/bootmsg
+		echo $swRed "Switching to runlevel 3 - EMERGENCY" $swNorm
+		telinit 3
+		exit 0
+	else
+	    echo "$msgOk"
+	    # find and delete all the core files previously generated
+	    echo "Cleaning the flash from unused files"
+	    find /usr/local/root/flash -name core 2>/dev/null | xargs --no-run-if-empty rm -f
+	fi
+	
+	# If runlevel is 2 and not in NFS mode,
+	# update the init.d and rc2.d from firmware flash
+	if test ! -f /root/this-is-nfs; then
+		printf "%-70s" "Updating /etc directory from application flash..."
+		echo "Updating /etc directory from application flash" >> /var/log/bootmsg
+		cp -dpR /usr/local/etc/. /etc
+		echo "$msgOk"
+	fi
+fi
+
+# Then starts all services of new runlevel
+# Is there an rc directory for this new runlevel?
+if [ -d /etc/rc.d/rc$runlevel.d ]; then
+
+	# Now run the START scripts.
+	echo "rc: starting /etc/init.d scripts" >> /var/log/bootmsg
+	for i in /etc/rc.d/rc$runlevel.d/S*; do
+		echo "iwdog" > /proc/hwio
+		# Check if the script is there.
+		[ ! -f $i ] && continue
+		# Bring the subsystem up.
+		#echo "Starting up $i"
+		echo "Starting up $i:" >> /var/log/bootmsg 2>&1
+		$i start 2>>/var/log/bootmsg | tee -a /var/log/bootmsg 
+		echo "end start section" >> /var/log/bootmsg
+	done
+fi

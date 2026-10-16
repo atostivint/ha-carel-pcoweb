@@ -1,0 +1,76 @@
+/* --- ANGABEN FÜR DIE STARTSEITE --- */
+
+/* --- Inneres Rahmenelement der Startseite (Bereich der dunkelgraue Kästen) --- */
+div.zentral_index {
+        position: relative;
+        height: 199px;
+        padding: 1px 0px 0px 0px;
+        width: 901px;
+}
+div.zentral_index div.bild {
+        float: left; height: 198px; overflow: hidden;
+}
+div.zentral_index div.bildtext {
+        float: left; height: 176px; width: 276px;
+        margin: 0px 0px 0px 2px; padding: 10px;
+        border: 1px solid #B3B3B3; background-color: #666666;
+        font-family: verdana, helvetica, sans-serif; font-size: 80%; color: #FFFFFF;
+}
+div.zentral_index div.bildtext h1 {
+        font-size: 130%; font-weight: normal; margin: 0px 0px 0.5em 0px;
+}
+
+/* --- Produktlinks Startseite --- */
+div.produktlinks {
+        float: left;
+        width: 143px; height: 86px; overflow: auto;
+        margin: 2px 0px 0px 2px; padding: 10px 0px 0px 5px;
+        font-family: tahoma, helvetica, sans-serif; font-size: 70%;
+}
+div.produktlinks a {
+        color: #FFFFFF; text-decoration: none;
+}
+div.produktlinks a:hover {
+        text-decoration: underline;
+}
+div.produktlinks ul.csc-bulletlist {
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px 0px;
+}
+
+div.produktlinks ul.csc-bulletlist li {
+        list-style: none;
+        display: block;
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px 0px;
+}
+
+/* --- Fusszeile Startseite --- */
+div.fusszeile {
+        margin: 10px 0px 0px 50px; padding: 0px 0px 0px 7px;
+        font-family: verdana, helvetica, sans-serif; font-size: 60%; font-weight: bold;
+}
+div.fusszeile p.bodytext {
+        margin-top: 0px;
+        padding-top: 0px;
+}
+
+div.fusszeile p.bodytext a {
+        color: #CF3030; text-decoration: none; margin-right: 1.5em;
+        background-image: url(../index_img/li_rot.gif); background-repeat: no-repeat; padding-left: 15px;
+}
+div.fusszeile p.bodytext a:hover {
+        text-decoration: underline;
+}
+
+
+/* --- Quickfinder Startseite --- */
+select.quickfinder {
+        font-family:verdana; font-size:70%;
+        width:200px;
+}
+div.quickfinder {
+        width: 945px;
+        text-align: right;
+        font-family: verdana, helvetica, sans-serif; font-size: 100%;
+}

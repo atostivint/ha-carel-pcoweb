@@ -1,0 +1,26 @@
+h,nom,type,acces,section,snmp
+57,Warmwassertermostat,boolean,R,Entrées (Eingänge),oui
+58,Schwimmbadthermostat,boolean,R,Entrées (Eingänge),oui
+56,EVU-Sperre,boolean,R,Entrées (Eingänge),oui
+63,Sperre Extern,boolean,R,Entrées (Eingänge),oui
+80,Verdichter 1,Boolean,R,Sorties (Ausgänge),oui
+81,Verdichter 2,Boolean,R,Sorties (Ausgänge),oui
+82,Primärpumpe (M11) / Ventilator (M2),Boolean,R,Sorties (Ausgänge),oui
+83,2.Wärmeerzeuger (E10),Boolean,R,Sorties (Ausgänge),oui
+84,Heizungspumpe (M13),Boolean,R,Sorties (Ausgänge),oui
+85,Warmwasserpumpe (M18),Boolean,R,Sorties (Ausgänge),oui
+86,Mischer (M21) Auf,Boolean,R,Sorties (Ausgänge),oui
+87,Mischer (M21) ZU,Boolean,R,Sorties (Ausgänge),oui
+88,Zusatzumwälzpumpe (M16),Boolean,R,Sorties (Ausgänge),oui
+89,Flanschheizung (E9),Boolean,R,Sorties (Ausgänge),oui
+90,Heizungspumpe (M15),Boolean,R,Sorties (Ausgänge),oui
+91,Mischer (M22) Auf,Boolean,R,Sorties (Ausgänge),oui
+92,Mischer (M22) Zu,Boolean,R,Sorties (Ausgänge),oui
+95,Schwimmbadpumpe (M19),Boolean,R,Sorties (Ausgänge),oui
+-,Sammelstörmeldung (H5),Boolean,R,Sorties (Ausgänge),non
+94,Heizungspumpe (M14),Boolean,R,Sorties (Ausgänge),oui
+99,Kühlpumpe (M17),Boolean,R,Sorties (Ausgänge),oui
+-,Heizungspumpe (M20),Boolean,R,Sorties (Ausgänge),non
+96,Umschaltung Raumthermostate Heizen/Kühlen (N9),Boolean,R,Sorties (Ausgänge),oui
+98,Primärpumpe Kühlen (M12),Boolean,R,Sorties (Ausgänge),oui
+-,Solarpumpe (M23),Boolean,R,Sorties (Ausgänge),non

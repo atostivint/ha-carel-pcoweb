@@ -1,0 +1,15 @@
+logger_enabled=0
+time_scheduler=0
+gzip_enabled=0
+variable_1_enabled=0
+variable_2_enabled=0
+variable_3_enabled=0
+variable_4_enabled=0
+variable_5_enabled=0
+variable_6_enabled=0
+variable_7_enabled=0
+variable_8_enabled=0
+variable_9_enabled=0
+variable_10_enabled=0
+graph_1_variable=0
+enable_log_sending=0

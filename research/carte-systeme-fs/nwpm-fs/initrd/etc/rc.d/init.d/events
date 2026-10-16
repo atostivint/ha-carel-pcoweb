@@ -1,0 +1,54 @@
+#!/bin/bash
+
+PATH=$PATH:/usr/net-snmp-arm/bin:/usr/net-snmp-arm/sbin
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/net-snmp-arm/lib
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+	showMsg "Starting pcomaild..."
+	pcomaild > /dev/null
+	showStatus "$?"
+
+	showMsg "Starting pcotrapd..."
+	pcotrapd > /dev/null
+	showStatus "$?"
+
+	showMsg "Starting pcoftppushd..."
+	pcoftppushd > /dev/null
+	showStatus "$?"
+
+	;;
+    stop)
+	showMsg "Stopping events handlers..."
+	id=$(pidof pcomaild pcotrapd pcoftppushd)
+	kill $id
+	showStatus "kill$id"
+
+# 	showMsg "Stopping pcotrapd..."
+# 	id=$(pidof pcotrapd)
+# 	kill $id
+# 	showStatus "kill$id"
+# 
+# 	showMsg "Stopping pcoftppushd..."
+# 	id=$(pidof pcoftppushd)
+# 	kill $id
+# 	showStatus "kill$id"
+# 
+        ;;
+    restart)
+	$0 stop
+	$0 start
+	;;
+    status)
+	echo "pcomaild:    " $(pidof pcomaild)
+	echo "pcotrapd:    " $(pidof pcotrapd)
+	echo "pcoftppushd: " $(pidof pcoftppushd)
+	;;
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

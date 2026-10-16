@@ -1,0 +1,29 @@
+#!/bin/bash
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+	showMsg "Starting watchdogd..."
+	(su -c watchdogd carel) > /dev/null
+	showStatus "$?"
+	;;
+    stop)
+	showMsg "Stopping watchdogd..."
+	id=$(pidof watchdogd)
+	kill $id
+	showStatus "kill$id"
+        ;;
+    restart)
+	$0 stop
+	$0 start
+	;;
+    status)
+	echo "watchdogd: " $(pidof watchdogd)
+	;;
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

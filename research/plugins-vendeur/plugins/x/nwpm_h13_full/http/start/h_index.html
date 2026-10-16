@@ -1,0 +1,387 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <meta http-equiv="refresh" content="60;URL=h_start_operatingdata.html">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript">
+         var lang = parseInt("<%var(0,3,10)%>");
+         language = "<script type=text/javascript src=../lang/" + "0" + lang + "_language.js>";
+         document.write(language);
+  </script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div><!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,31)%>;
+            date[1]=<%var(0,3,29)%>;
+            date[2]=<%var(0,3,32)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,27)%>;
+            time[1]=<%var(0,3,28)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche"><a id=mail class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="h_index.html" id="startseite" class="aktiv" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="h_start_operatingdata.html" id="betriebsdaten" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="h_start_outputs.html" id="ausgaenge" title=><script>document.write(Ausgaenge);</script></a>
+<script type="text/javascript">
+document.getElementById('ausgaenge').title=Ausgaenge;
+</script>
+<a href="h_start_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="h_start_contact.html" id="Kontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('kontakt').title=Kontakt;
+  var Contact = '<%getdb('userpage','user_company')%>';
+     Contact2 = '<%getdb('userpage','user_company2')%>';
+     Contact3 = '<%getdb('userpage','user_street')%>';
+     Contact4 = '<%getdb('userpage','user_country')%>';
+     Contact5 = '<%getdb('userpage','user_city')%>';
+     Contact6 = '<%getdb('userpage','user_zipcode')%>';
+     Contact7 = '<%getdb('userpage','user_heatpump')%>';
+  if ((Contact == '')|(Contact2 == '')|(Contact3 == '')|(Contact4 == '')|(Contact5 == '')|(Contact6 == '')|(Contact7 == ''))
+   document.getElementById('Kontakt').style.display = 'none';
+  else
+   document.getElementById('Kontakt').value = "<%CurrUnit.Kontakt%>";
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<a href="../index/h_clock.html" id="einstellungen" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+<script>document.writeln(Waermepumpe);</script><br>
+<%getdb('userpage','user_heatpump')%>
+</ul>
+<br>
+<ul class="eins">
+<script>document.writeln(Baujahr);</script><br>
+<%getdb('userpage','user_manufacture')%>
+</ul>
+<br>
+<ul class="eins">
+<script>document.writeln(Pufferspeicher);</script><br>
+<%getdb('userpage','user_buffertank')%>
+</ul>
+<br>
+<ul class="eins">
+<script>document.writeln(Warmwasser);</script><br>
+<%getdb('userpage','user_hwatercylinder')%>
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1>
+<center>
+<script>document.writeln(PST1);</script>
+<script>var codierung=<%var(0,2,53)%>;
+                                 var codierung10=codierung*10;
+                                 if (codierung10 == 0)
+                                 document.writeln(T2530);
+                                 if (codierung10 == 1)
+                                 document.writeln(T2531);
+                                 if (codierung10 == 2)
+                                 document.writeln(T2532);
+                                 if (codierung10 == 3)
+                                 document.writeln(T2533);
+                                 if (codierung10 == 4)
+                                 document.writeln(T2534);
+                                 if (codierung10 == 5)
+                                 document.writeln(T2535);
+                                 if (codierung10 == 6)
+                                 document.writeln(T2536);
+                                 if (codierung10 == 7)
+                                 document.writeln(T2537);
+                                 if (codierung10 == 8)
+                                 document.writeln(T2538);
+                                 if (codierung10 == 9)
+                                 document.writeln(T2539);</script></center></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+  <tbody>
+  <tr>
+    <td><div align="center" valign="middle"><font size="4"><strong><script>document.writeln(Aussentemperatur);</script><%var(0,2,27)%>&deg;C</strong></font></div></td>
+  </tr>
+  <tr>
+    <td><div align="center" valign="middle"><font size="4"><strong>
+    <script>var z_hswstatus=<%var(0,2,14)%>;
+            var z_hswstatus10=z_hswstatus*10;
+                if (z_hswstatus10 == 0)
+                document.writeln();
+                if (z_hswstatus10 == 1)
+                document.writeln(WPEin);
+                if (z_hswstatus10 == 2)
+                document.writeln(WPEin);
+                if (z_hswstatus10 == 3)
+                document.writeln(WPEin);
+                if (z_hswstatus10 == 4)
+                document.writeln(WPEin);
+                if (z_hswstatus10 == 5)
+                document.writeln(WPEin);
+                if (z_hswstatus10 == 6)
+                document.writeln(WPEin);
+                if (z_hswstatus10 == 7)
+                document.writeln(WPEin);
+                if (z_hswstatus10 == 8)
+                document.writeln(Primaerpumpenvorlauf);
+                if (z_hswstatus10 == 9)
+                document.writeln(HeizungSpuelen);
+                if (z_hswstatus10 == 10)
+                document.writeln(Sperre);
+                if (z_hswstatus10 == 11)
+                document.writeln(UntereEinsatzgrenze);
+                if (z_hswstatus10 == 12)
+                document.writeln(Niederdruckgrenze);
+                if (z_hswstatus10 == 13)
+                document.writeln(Niederdruckabschaltung);
+                if (z_hswstatus10 == 14)
+                document.writeln(Hochdrucksicherung);
+                if (z_hswstatus10 == 15)
+                document.writeln(Schaltspielsperre);
+                if (z_hswstatus10 == 16)
+                document.writeln(Mindeststandzeit);
+                if (z_hswstatus10 == 17)
+                document.writeln(Netzbelastung);
+                if (z_hswstatus10 == 18)
+                document.writeln(Durchflussueberwachung);
+                if (z_hswstatus10 == 19)
+                document.writeln(WPgesperrt);
+                if (z_hswstatus10 == 20)
+                document.writeln(NiederdruckSole);
+                if (z_hswstatus10 == 21)
+                document.writeln(Abtauen);
+                if (z_hswstatus10 == 22)
+                document.writeln(ObereEinsatzgrenze);
+                if (z_hswstatus10 == 23)
+                document.writeln(SperreExtern);
+                if (z_hswstatus10 == 24)
+                document.writeln(BAKuehlung);
+                if (z_hswstatus10 == 25)
+                document.writeln(FrostschutzKaelte);
+                if (z_hswstatus10 == 26)
+                document.writeln(Vorlaufgrenze);
+                if (z_hswstatus10 == 27)
+                document.writeln(Taupunktwaechter);
+                if (z_hswstatus10 == 28)
+                document.writeln(Taupunkt);
+                if (z_hswstatus10 == 29)
+                document.writeln(Kuehlenpassiv);
+                if (z_hswstatus10 == 30)
+                document.writeln();
+                if (z_hswstatus10 == 31)
+                document.writeln();</script>
+    <script>var z_sp_wert=<%var(0,2,94)%>;
+            var z_sp_wert10=z_sp_wert*10;
+                if (z_sp_wert10 == 0)
+                document.write();
+                if (z_sp_wert10 == 1)
+                document.writeln(Aussentemperatur);
+                if (z_sp_wert10 == 2)
+                document.writeln(BivalentAlternativ);
+                if (z_sp_wert10 == 3)
+                document.writeln(BivalentRegenerativ);
+                if (z_sp_wert10 == 4)
+                document.writeln(BivalentAlternativ);
+                if (z_sp_wert10 == 5)
+                document.writeln(Warmwasser);
+                if (z_sp_wert10 == 6)
+                document.writeln(Systemkontrolle);
+                if (z_sp_wert10 == 7)
+                document.writeln(EVU);
+                if (z_sp_wert10 == 8)
+                document.writeln(Abtauen);</script>
+        </strong>
+       </font>
+      </div>
+     </td>
+  </tr>
+  <tr>
+     <td><div align="center"><font size="4"><strong>
+         <script>var z_hswstatus2=<%var(0,2,14)%>;
+                 var z_hswstatus210=z_hswstatus2*10;
+                 if (z_hswstatus210 == 0)
+                 document.writeln(WPAus);
+                 if (z_hswstatus210 == 1)
+                 document.writeln(VerdichterEins);
+                 if (z_hswstatus210 == 2)
+                 document.writeln(Heizen);
+                 if (z_hswstatus210 == 3)
+                 document.writeln(Schwimmbad);
+                 if (z_hswstatus210 == 4)
+                 document.writeln(Warmwasser);
+                 if (z_hswstatus210 == 5)
+                 document.writeln(und);
+                 if (z_hswstatus210 == 6)
+                 document.writeln(und);
+                 if (z_hswstatus210 == 7)
+                 document.writeln(und);
+                 if (z_hswstatus210 == 8)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 9)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 10)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 11)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 12)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 13)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 14)
+                 document.writeln(WPAus);
+                 if (z_hswstatus210 == 15)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 16)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 17)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 18)
+                 document.writeln(WPEin);
+                 if (z_hswstatus210 == 19)
+                 document.writeln(WaermeerzeugerZwei);
+                 if (z_hswstatus210 == 20)
+                 document.writeln();
+                 if (z_hswstatus210 == 21)
+                 document.writeln(WPEin);
+                 if (z_hswstatus210 == 22)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 23)
+                 document.writeln(WPwartet);
+                 if (z_hswstatus210 == 24)
+                 document.writeln(Verzoegerung);
+                 if (z_hswstatus210 == 25)
+                 document.writeln(Kaelteerzeugerwartet);
+                 if (z_hswstatus210 == 26)
+                 document.writeln(Kaelteerzeugerwartet);
+                 if (z_hswstatus210 == 27)
+                 document.writeln(Kaelteerzeugerwartet);
+                 if (z_hswstatus210 == 28)
+                 document.writeln(Kaelteerzeugerwartet);
+                 if (z_hswstatus210 == 29)
+                 document.writeln(WPAus);
+                 if (z_hswstatus210 == 30)
+                 document.writeln(WPEin);
+                 if (z_hswstatus210 == 31)
+                 document.writeln();
+                 if (z_hswstatus210 == 32)
+                 document.writeln();
+                 if (z_hswstatus210 == 33)
+                 document.writeln();
+                 if (z_hswstatus210 == 34)
+                 document.writeln();
+                 if (z_hswstatus210 == 35)
+                 document.writeln();</script>
+    <script>var z_hswstatus3=<%var(0,2,14)%>;
+            var z_hswstatus310=z_hswstatus3*10;
+                 if (z_hswstatus310 == 5)
+                 document.writeln(WaermeerzeugerZwei);
+                 if (z_hswstatus310 == 6)
+                 document.writeln(WaermeerzeugerZwei);
+                 if (z_hswstatus310 == 7)
+                 document.writeln(WaermeerzeugerZwei);
+                 </script>
+    <script>var z_hswstatus4=<%var(0,2,14)%>;
+            var z_hswstatus410=z_hswstatus4*10;
+                 if (z_hswstatus410 == 5)
+                 document.write(Heizen);
+                 if (z_hswstatus410 == 6)
+                 document.write(Schwimmbad);
+                 if (z_hswstatus410 == 7)
+                 document.write(Warmwasser);
+                 </script>
+       </strong>
+      </font>
+     </div>
+    </td>
+  </tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="csc-textpic-clear">
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

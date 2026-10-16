@@ -1,0 +1,24 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="../style/style.css" type="text/css">
+  <title>Ping utility</title>
+</head>
+
+<body bgcolor='#ffffff' style="margin: 0px; border: 0px; padding: 0px;">
+
+<div style="padding: 10px; padding-top: 20px; border: 0px none 0; font-size: 14px; color: #000000;">
+<form method="POST" action="j_result.html">
+Ping host:
+<input type="text" id="eshost" name="?script:rccmd('do_ping')" value="<%getdb('conf_users/settings2.conf','eshost')%>" onchange="add()">
+<input type="submit" value="Ping">
+</form>
+</div>
+
+<div style="padding-bottom: 10px; padding-top: 20px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+  <a href="javascript:window.close();">Close Window</a>
+</div>
+</body>
+</html>

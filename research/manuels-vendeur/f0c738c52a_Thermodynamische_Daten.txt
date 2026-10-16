@@ -1,0 +1,212 @@
+Pompe à chaleur air/eau installée à l'extérieur - LA 11AS
+Grandeurs d'état thermodynamiques
+Marque : Dimplex
+Type : LA 11AS
+Numéro d'article : 339950
+Conditions :
+Nombre de compresseurs en fonctionnement : 1
+Température de sortie de l'eau chaude : 35 °C
+Débit de l'eau de chauffage : 1.00 m³/h
+
+Température [°C]
+th
+
+65
+60
+55
+50
+45
+40
+
+tC
+
+35
+30
+
+tue
+tue1
+
+25
+20
+15
+10
+
+t0
+
+5
+0
+-5
+-10
+-15
+-20
+-25
+
+-20
+
+-15
+
+-10
+
+-5
+
+0
+
+5
+
+10
+
+15
+
+20
+
+Température d'entrée de l'air [°C]
+
+th - température du gas chaud, en aval du compresseur
+
+25
+
+30
+
+35
+
+40
+
+Tolérance de +/- 5 K
+
+tC - température de condensation, déduite de la pression de condensation
+
+1K
+
+tue - température de refroidissement, en amont du vase d'expansion
+
+3K
+
+tue1- température de surchauffe, an amont du compresseur
+
+2K
+
+t0 - température d'évaporation, déduite de la pression d'évaporation
+
+1K
+
+Glen Dimplex Deutschland GmbH
+Geschäftsbereich Dimplex
+Am Goldenen Feld 18
+95362 Kulmbach - Allemagne
+
+Page 1/2
+Sous réserves de modifications ou d'erreurs.
+E-mail : kundendienst.system@dimplex.de
+Adresse Internet : www.dimplex.de/fr
+
+Date : 27.11.2022
+Téléphone : +33 (0) 8 26 09 84 8
+Téléfax : +33 (0) 3 88 07 18 0
+
+Pompe à chaleur air/eau installée à l'extérieur - LA 11AS
+Grandeurs d'état thermodynamiques
+Marque : Dimplex
+Type : LA 11AS
+Numéro d'article : 339950
+Conditions :
+Nombre de compresseurs en fonctionnement : 1
+Température de sortie de l'eau chaude : 50 °C
+Débit de l'eau de chauffage : 1.00 m³/h
+
+Température [°C]
+85
+80
+th
+
+75
+70
+65
+60
+55
+50
+
+tC
+
+45
+tue
+40
+35
+30
+tue1
+
+25
+20
+15
+
+t0
+10
+5
+0
+-5
+-10
+-15
+-20
+-25
+-20
+
+-15
+
+-10
+
+-5
+
+0
+
+5
+
+10
+
+15
+
+20
+
+Température d'entrée de l'air [°C]
+
+th - température du gas chaud, en aval du compresseur
+
+25
+
+30
+
+35
+
+40
+
+Tolérance de +/- 5 K
+
+tC - température de condensation, déduite de la pression de condensation
+
+1K
+
+tue - température de refroidissement, en amont du vase d'expansion
+
+3K
+
+tue1- température de surchauffe, an amont du compresseur
+
+2K
+
+t0 - température d'évaporation, déduite de la pression d'évaporation
+
+1K
+
+Glen Dimplex Deutschland GmbH
+Geschäftsbereich Dimplex
+Am Goldenen Feld 18
+95362 Kulmbach - Allemagne
+
+Page 2/2
+Sous réserves de modifications ou d'erreurs.
+E-mail : kundendienst.system@dimplex.de
+Adresse Internet : www.dimplex.de/fr
+
+Date : 27.11.2022
+Téléphone : +33 (0) 8 26 09 84 8
+Téléfax : +33 (0) 3 88 07 18 0
+
+

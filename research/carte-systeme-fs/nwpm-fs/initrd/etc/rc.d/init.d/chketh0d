@@ -1,0 +1,31 @@
+#!/bin/sh
+
+PATH=$PATH:/usr/net-snmp-arm/bin:/usr/net-snmp-arm/sbin
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+	showMsg "Starting chketh0d..."
+	(/usr/local/sbin/chketh0.sh &) >/dev/null
+	showStatus "$?"
+	;;
+    stop)
+	showMsg "Stopping chketh0d..."
+	id=$(pidof -x chketh0.sh)
+	kill $id
+	showStatus "kill$id"
+    ;;
+    restart)
+	$0 stop
+	$0 start
+	;;
+    status)
+	echo "chketh0d:   " $(pidof -x chketh0.sh)
+	;;
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

@@ -1,0 +1,42 @@
+#!/bin/bash
+#
+# inetd        This starts and stops inetd.
+#
+# chkconfig: 345 50 50
+# description: inetd is a powerful replacement for inetd. \
+#	       inetd has access control machanisms, extensive \
+#              logging capabilities, the ability to make services \
+#              available based on time, and can place \
+#              limits on the number of servers that can be started, \
+#              among other things.
+#
+# processname: /usr/sbin/inetd
+# config: /etc/sysconfig/network
+# config: /etc/inetd.conf
+# pidfile: /var/run/inetd.pid
+
+PATH=/sbin:/bin:/usr/bin:/usr/sbin
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+start)
+    showMsg "starting inetd..."
+    inetd /etc/inetd.conf >/dev/null
+	showStatus "$?"
+    ;;
+    
+stop)
+    showMsg "stopping inetd..."
+	kill `pidof in.telnetd in.ftpd` 2>/dev/null
+	id=$(pidof inetd)
+	kill $id
+	showStatus "kill$id"
+    ;;
+restart)
+	$0 stop
+	$0 start
+	;;
+esac
+

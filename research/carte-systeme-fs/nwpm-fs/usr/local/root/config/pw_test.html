@@ -1,0 +1,46 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+</head>
+
+<body>
+
+<center>
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr>
+    <td class="imagetab"><img src="img/pw_tlefts.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="seltab">Test</td>
+    <td class="imagetab"><img src="img/pw_trights.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td style="width: 691"><td>
+  </tr>
+</table>
+
+<div id="list-menu">
+  <div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Network test</div>
+  <ul>
+    <li><a href="pw_ping.html" target="ping" onclick="window.open('pw_ping.html','Result','height=350, width=600,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=no'); return false;">Ping a remote Host</a></li>
+  </ul>
+
+  <div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Communication with pCOx</div>
+  <ul>
+    <li><a href="/config/pw_demo.cgi" target="result" onclick="window.open('/config/pw_demo.cgi','Result','height=580, width=750,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">Read/Write by pCOx</a></li>
+  </ul>
+
+  <div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Notifications</div>
+  <ul>
+  <li><a href="/config/kill.cgi?app=pcod&sig=SIGUSR2&text=Launching%20all%20the%20notifications" target="kill" onclick="window.open('/config/kill.cgi?app=pcod&sig=SIGUSR2&text=Launching%20all%20the%20notifications','kill','height=500, width=900,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">Test Notifications</a></li>
+  </ul>
+</div>
+</center>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+
+
+</body>
+</html>

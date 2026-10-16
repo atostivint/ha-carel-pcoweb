@@ -1,0 +1,143 @@
+#!/bin/bash
+
+#  Include some functions
+source /etc/profile > /dev/null
+
+. /etc/init.d/functions/highlight
+
+function getStat()
+{
+	PARAM=$1
+	IFS="="
+	while read key val; do
+		if [ "$key" = "$PARAM" ]; then
+			echo $val
+			return 1
+		fi
+	done
+	return 0
+}
+
+
+case "$1" in
+    start)
+	showMsg "Starting thttpd..."
+	. $0 check_flash
+	#  Copy scripts to rw location
+	#cp /usr/local/sbin/htpasswdd.rc /var/run
+	#chown httpadmin:httpadmin /var/run/htpasswdd.rc
+	#echo "" > /var/log/httpadmin.log
+	#chown httpadmin:httpadmin /var/log/httpadmin.log
+
+	#  Run http server
+	#(thttpd -c /config/*.cgi -d /usr/local/root -u http -l /var/log/thttpd.log) >/dev/null
+	BOOTUSERSW=$(cat /var/run/.swchecked)
+	HTTP_PORT=$(getStat "HTTP_PORT" < //usr/local/root/flash/etc/sysconfig/ifcfg)
+	if [ "$HTTP_PORT" != "" -a "$BOOTUSERSW" = "1" ]; then
+		HTTP_OPTION="-p $HTTP_PORT"
+	fi
+	(thttpd -c "/config/**.cgi|/flash/usr-cgi/**.cgi" $HTTP_OPTION -d /usr/local/root -u http -l /dev/null)
+
+	#  Run http administrator scripts daemons
+	#(su httpadmin -c "/var/run/htpasswdd.rc &") >/dev/null
+	cp /usr/local/sbin/httpservices.rc /var/run/
+	(/var/run/httpservices.rc &) >/dev/null
+	#/usr/local/sbin/httpservices.rc &
+	#echo "" > /dev/htpasswd
+	#echo "" > /dev/httpsvc
+	showStatus "ok"
+	;;
+
+    check_flash)
+	#  Test if http directory exist on flashdisk
+	if ! test -f /usr/local/root/flash/http/index.html; then
+	    mkdir -m 755 /usr/local/root/flash/http
+	    chown httpadmin:httpadmin /usr/local/root/flash/http
+	    #chmod 755 /usr/local/root/flash/http
+	    cp /usr/local/root/defindex.html /usr/local/root/flash/http/index.html
+	    chown httpadmin:httpadmin /usr/local/root/flash/http/index.html
+	    chmod 644 /usr/local/root/flash/http/index.html
+	    cp -dpR /usr/local/root/defindex_img/ /usr/local/root/flash/http/index_img
+	    chown -R httpadmin:httpadmin /usr/local/root/flash/http/index_img
+	    chmod 755 /usr/local/root/flash/http/index_img/
+	    chown -R httpadmin:httpadmin /usr/local/root/flash/http/index_img/*
+	    chmod -R 644 /usr/local/root/flash/http/index_img/*
+	    cp /usr/local/root/deftemplate.xml /usr/local/root/flash/http/template.xml
+            chown httpadmin:httpadmin /usr/local/root/flash/http/template.xml
+            chmod 644 /usr/local/root/flash/http/template.xml
+ 
+	fi
+	#  Test if admin dir exist on flashdisk
+	if ! test -d /usr/local/root/flash/http/admin; then
+	    mkdir -m 755 -p /usr/local/root/flash/http/admin
+	    cp -dpR /usr/local/root/defadmin/. /usr/local/root/flash/http/admin/
+	    #chmod 755 /usr/local/root/flash/http/admin
+	    chown -R httpadmin:httpadmin /usr/local/root/flash/http/admin
+	    chmod -R 644 /usr/local/root/flash/http/admin/*
+	fi
+	#  Test if usr-gci dir exist on flashdisk
+	if ! test -d /usr/local/root/flash/usr-cgi; then
+	    mkdir -p /usr/local/root/flash/usr-cgi
+	    chown httpadmin:httpadmin /usr/local/root/flash/usr-cgi
+	fi
+        #  Test if plugin dir exist on flashdisk
+        if ! test -d /usr/local/root/flash/http/plugins; then
+            mkdir -p /usr/local/root/flash/http/plugins
+            chown httpadmin:httpadmin /usr/local/root/flash/http/plugins
+        fi
+	#  Test if users dir exist on flashdisk
+	if ! test -d $RC_USERS; then
+	    mkdir -m 755 -p $RC_USERS
+	    chown httpadmin:httpadmin $RC_USERS
+	    #chmod 755 $RC_USERS
+	fi
+	if ! test -d $CONF_USERS; then
+	    mkdir -m 755 -p $CONF_USERS 
+	    chown httpadmin:httpadmin $CONF_USERS 
+	    #chmod 755 $CONF_USERS
+        fi
+	if ! test -d $BIN_USERS; then
+	    mkdir -m 755 -p $BIN_USERS
+	    chown httpadmin:httpadmin $BIN_USERS 
+	    #chmod 755 $BIN_USERS
+	fi
+	
+	# Create dirs for logger
+	if ! test -d /usr/local/root/flash/cache/; then
+	    mkdir -m 755 -p /usr/local/root/flash/cache/
+	    chown httpadmin:httpadmin /usr/local/root/flash/cache/
+	    #chmod 755 /usr/local/root/flash/cache/
+	fi
+
+	if ! test -d /usr/local/root/flash/http/log/; then
+	    mkdir -m 755 -p /usr/local/root/flash/http/log/
+	    chown httpadmin:httpadmin /usr/local/root/flash/http/log/
+	    #chmod 755 /usr/local/root/flash/http/log/
+	fi
+	;;
+
+    stop)
+	showMsg "Stopping thttpd..."
+	id=$(pidof thttpd)
+	kill $id
+	#id=$(pidof -x htpasswdd.rc)
+	#kill $id
+	id=$(pidof -x httpservices.rc)
+	kill $id
+	showStatus "ok"
+        ;;
+
+    restart)
+	$0 stop
+	$0 start
+	;;
+
+    status)
+	echo "thttpd:    " $(pidof thttpd)
+	;;
+
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

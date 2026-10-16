@@ -1,0 +1,27 @@
+#!/bin/bash
+
+#to enable/disable run on startup add/remove execute permissions of this file
+
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+        showMsg "Installing GDTS NWPM Websites..."
+        install_gdts_nwpm_websites.sh
+        showStatus "$?"
+        ;;
+
+    stop)
+        ;;
+
+    restart)
+        ;;
+
+    status)
+        ;;
+
+    *)
+        echo $"Usage: $0 {start|stop|restart|status}"
+        exit 1
+        ;;
+esac

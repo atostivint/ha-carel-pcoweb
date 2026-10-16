@@ -1,0 +1,14 @@
+snmpv1enabled=1
+rwcommunity=carel
+rocommunity=public
+rwnetwork=default
+ronetwork=default
+syslocation=Italy
+syscontact=<info@carel.com>
+sysname=pCOWeb
+engineid=
+seclevel=priv
+adminpass=administrator
+adminauthproto=MD5
+devpass=devicepassword
+devauthproto=MD5

@@ -1,0 +1,3953 @@
+[
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Artikelnummer",
+  "jlm": 356960,
+  "h": 356960,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Modbus TCP Port",
+  "jlm": 502,
+  "h": 502,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Slave ID",
+  "jlm": 1,
+  "h": 1,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Baudrate",
+  "jlm": 19200,
+  "h": 19200,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Adresse",
+  "jlm": 1,
+  "h": 1,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Außentemperatur (R1)",
+  "jlm": 1,
+  "h": 27,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Temperatur Ruecklauf (R2)",
+  "jlm": 2,
+  "h": 29,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Temperatur Rücklaufsoll",
+  "jlm": 53,
+  "h": 28,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Temperatur Warmwasser (R3)",
+  "jlm": 3,
+  "h": 30,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Temperatur Warmwassersoll",
+  "jlm": 58,
+  "h": 40,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Temperatur Vorlauf (R9)",
+  "jlm": 5,
+  "h": 31,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Temperatur Wärmequelleneintritt (R24)*",
+  "jlm": 6,
+  "h": 6,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Temperatur Wärmequellenaustritt (R6)",
+  "jlm": 7,
+  "h": 41,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Solltemperatur 2.Heizkreis",
+  "jlm": 54,
+  "h": 32,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Temperatur 2.Heizkreis (R5)",
+  "jlm": 9,
+  "h": 33,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Solltemperatur 3.Heizkreis",
+  "jlm": 55,
+  "h": 34,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Temperatur 3.Heizkreis (R13)",
+  "jlm": 10,
+  "h": 35,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Raumtemperatur 1 / RT-RTH Econ",
+  "jlm": 11,
+  "h": 36,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Raumtemperatur 2",
+  "jlm": 12,
+  "h": 38,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Raumfeuchte 1 / RT-RTH Econ",
+  "jlm": 13,
+  "h": 37,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Raumfeuchte 2",
+  "jlm": 14,
+  "h": 39,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Vorlauftemperatur (R11)",
+  "jlm": 19,
+  "h": 42,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Rücklauftemperatur (R4)",
+  "jlm": 20,
+  "h": 43,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Rücklauftemp. gem. Primärkreis (R24)",
+  "jlm": 21,
+  "h": 21,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Kollektorfühler (R23)",
+  "jlm": 10,
+  "h": 10,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Solarspeicher (R22)",
+  "jlm": 23,
+  "h": 23,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Außenlufttemperatur",
+  "jlm": 120,
+  "h": 120,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Zulufttemperatur",
+  "jlm": 121,
+  "h": 121,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Ablufttemperatur",
+  "jlm": 122,
+  "h": 122,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Fortlufttemperatur",
+  "jlm": 123,
+  "h": 123,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Drehzahl Zuluftventilator",
+  "jlm": 125,
+  "h": 125,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.1 Betriebsdaten",
+  "name": "Drehzahl Abluftventilator",
+  "jlm": 126,
+  "h": 126,
+  "typ": "Float 16 bit",
+  "coil": "Register",
+  "unit": "-"
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Verdichter 1",
+  "jlm": 72,
+  "h": 64,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Verdichter 2",
+  "jlm": 73,
+  "h": 65,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Primärpumpe / Ventilator (M11)",
+  "jlm": 74,
+  "h": 66,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "2.Wärmeerzeuger (E10)",
+  "jlm": 75,
+  "h": 67,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Heizungspumpe (M13)",
+  "jlm": 76,
+  "h": 68,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Warmwasserpumpe (M18)",
+  "jlm": 77,
+  "h": 69,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Flanschheizung (E9)",
+  "jlm": 78,
+  "h": 70,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Schwimmbadpumpe (M19)",
+  "jlm": 79,
+  "h": 71,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Zusatzumwälzpumpe (M16)",
+  "jlm": 71,
+  "h": 71,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Wärmemenge* Heizen 1-4",
+  "jlm": 5096,
+  "h": 5101,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Wärmemenge* Heizen 5-8",
+  "jlm": 5097,
+  "h": 5102,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Wärmemenge* Heizen 9-12",
+  "jlm": 5098,
+  "h": 5103,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Wärmemenge* Warmwasser 1-4",
+  "jlm": 5099,
+  "h": 5104,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Wärmemenge* Warmwasser 5-8",
+  "jlm": 5100,
+  "h": 5105,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Wärmemenge* Warmwasser 9-12",
+  "jlm": 5101,
+  "h": 5106,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Wärmemenge* Schwimmbad 1-4",
+  "jlm": 5102,
+  "h": 5107,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Wärmemenge* Schwimmbad 5-8",
+  "jlm": 5103,
+  "h": 5108,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.2 Historie",
+  "name": "Wärmemenge* Schwimmbad 9-12",
+  "jlm": 5104,
+  "h": 5109,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "Parallelverschiebung",
+  "jlm": 5036,
+  "h": 5002,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 38,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "Raumtemperatur",
+  "jlm": 46,
+  "h": 21,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "Festwertsolltemperatur",
+  "jlm": 5037,
+  "h": 5003,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "uint16",
+  "jlm": 18,
+  "h": 60,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "Heizkurvenendpunkt",
+  "jlm": 5038,
+  "h": 5015,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "uint16",
+  "jlm": 20,
+  "h": 70,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "Hysterese",
+  "jlm": 47,
+  "h": 22,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "Solltemp. dyn. Kühlung",
+  "jlm": 5043,
+  "h": 5024,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.1 1.Heizkreis",
+  "name": "uint16",
+  "jlm": 10,
+  "h": 35,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "Auswahl Heizkreis 2",
+  "jlm": 5082,
+  "h": 5082,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "uint16",
+  "jlm": 2,
+  "h": 2,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "Auswahl Heizkreis 3",
+  "jlm": 5082,
+  "h": 5082,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "uint16",
+  "jlm": 3,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "Heizkurvenendpunkt",
+  "jlm": 5084,
+  "h": 5084,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "uint16",
+  "jlm": 20,
+  "h": 70,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "Festwertemperatur",
+  "jlm": 5085,
+  "h": 5085,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "uint16",
+  "jlm": 20,
+  "h": 60,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "Parallelverschiebung",
+  "jlm": 5086,
+  "h": 5086,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "uint16t",
+  "jlm": 0,
+  "h": 38,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "Mischerlaufzeit",
+  "jlm": 5087,
+  "h": 5087,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "uint16",
+  "jlm": 1,
+  "h": 6,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "Mischerhysterese",
+  "jlm": 93,
+  "h": 93,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "Maximale Temperatur",
+  "jlm": 5088,
+  "h": 5088,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "uint16",
+  "jlm": 30,
+  "h": 70,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "Kühlung Raumsolltemperatur",
+  "jlm": 5089,
+  "h": 5089,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.2 2./3.Heizkreis",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 30,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "Betriebsmodus",
+  "jlm": 5015,
+  "h": 5007,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 5,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "Anzahl Partystunden",
+  "jlm": 5016,
+  "h": 5008,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 72,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "Anzahl Urlaubstage",
+  "jlm": 5017,
+  "h": 5009,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 150,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "Stufen",
+  "jlm": 5034,
+  "h": 5034,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 5,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "Zeitwert Stoßlüften",
+  "jlm": 127,
+  "h": 127,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.3.3 Modus",
+  "name": "uint16",
+  "jlm": 15,
+  "h": 90,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.4 Warmwasser",
+  "name": "Hysterese",
+  "jlm": 5045,
+  "h": 5004,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.4 Warmwasser",
+  "name": "uint16",
+  "jlm": 2,
+  "h": 15,
+  "typ": "",
+  "coil": "Register",
+  "unit": "K"
+ },
+ {
+  "seule": "5.3.4 Warmwasser",
+  "name": "Solltemperatur",
+  "jlm": 5047,
+  "h": 5022,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.4 Warmwasser",
+  "name": "Solltemp. Min.",
+  "jlm": 85,
+  "h": 85,
+  "typ": "",
+  "coil": "",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.4 Warmwasser",
+  "name": "Solltemperatur Minimal",
+  "jlm": 5145,
+  "h": 5145,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.3.4 Warmwasser",
+  "name": "uint16",
+  "jlm": 10,
+  "h": 10,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.4 Warmwasser",
+  "name": "Solltemperatur Maximal",
+  "jlm": 5048,
+  "h": 5048,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.3.4 Warmwasser",
+  "name": "Soll.",
+  "jlm": 85,
+  "h": 85,
+  "typ": "",
+  "coil": "",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.5 Schwimmbad",
+  "name": "Hysterese",
+  "jlm": 5049,
+  "h": 5049,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.3.5 Schwimmbad",
+  "name": "uint16",
+  "jlm": 1,
+  "h": 20,
+  "typ": "",
+  "coil": "Register",
+  "unit": "K"
+ },
+ {
+  "seule": "5.3.5 Schwimmbad",
+  "name": "Solltemperatur",
+  "jlm": 5051,
+  "h": 5051,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.3.5 Schwimmbad",
+  "name": "uint16",
+  "jlm": 5,
+  "h": 60,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.6 2.Wärmeerzeuger",
+  "name": "Mischer Hysterese",
+  "jlm": 48,
+  "h": 20,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.6 2.Wärmeerzeuger",
+  "name": "Grenztemperatur parallel",
+  "jlm": 5020,
+  "h": 19,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.6 2.Wärmeerzeuger",
+  "name": "uint16",
+  "jlm": 35,
+  "h": 35,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.3.6 2.Wärmeerzeuger",
+  "name": "Mischerlaufzeit",
+  "jlm": 5021,
+  "h": 37,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.3.6 2.Wärmeerzeuger",
+  "name": "uint16",
+  "jlm": 30,
+  "h": 85,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Absenkung",
+  "jlm": 5065,
+  "h": 5065,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 1,
+  "h": 1,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Anhebung",
+  "jlm": 5065,
+  "h": 5065,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 2,
+  "h": 2,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Absenkung",
+  "jlm": 5065,
+  "h": 5065,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 3,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Anhebung",
+  "jlm": 5065,
+  "h": 5065,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 4,
+  "h": 4,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Absenkung",
+  "jlm": 5065,
+  "h": 5065,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 5,
+  "h": 5,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Anhebung",
+  "jlm": 5065,
+  "h": 5065,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 6,
+  "h": 6,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Start Stunde 1",
+  "jlm": 5066,
+  "h": 5066,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Start Minute 1",
+  "jlm": 5067,
+  "h": 5067,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Ende Stunde 1",
+  "jlm": 5068,
+  "h": 5068,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Ende Minute 1",
+  "jlm": 5069,
+  "h": 5069,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Start Stunde 2",
+  "jlm": 5070,
+  "h": 5070,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Start Minute 2",
+  "jlm": 5071,
+  "h": 5071,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Ende Stunde 2",
+  "jlm": 5072,
+  "h": 5072,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Ende Minute 2",
+  "jlm": 5073,
+  "h": 5073,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Sonntag",
+  "jlm": 5074,
+  "h": 5074,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Montag",
+  "jlm": 5075,
+  "h": 5075,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Dienstag",
+  "jlm": 5076,
+  "h": 5076,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Mittwoch",
+  "jlm": 5077,
+  "h": 5077,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Donnerstag",
+  "jlm": 5078,
+  "h": 5078,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Freitag",
+  "jlm": 5079,
+  "h": 5079,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Samstag",
+  "jlm": 5080,
+  "h": 5080,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Absenk- / Anhebwert",
+  "jlm": 5081,
+  "h": 5081,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 19,
+  "typ": "",
+  "coil": "Register",
+  "unit": "K"
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Aktiv Zeit 1",
+  "jlm": 125,
+  "h": 125,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Boolean",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Coil",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Aktiv Zeit 2",
+  "jlm": 126,
+  "h": 126,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.1 Absenkung/Anhebung",
+  "name": "Boolean",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Coil",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Warmwasser Sperre",
+  "jlm": 5065,
+  "h": 5065,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 7,
+  "h": 7,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Start Stunde 1",
+  "jlm": 5066,
+  "h": 5066,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Start Minute 1",
+  "jlm": 5067,
+  "h": 5067,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Ende Stunde 1",
+  "jlm": 5068,
+  "h": 5068,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Ende Minute 1",
+  "jlm": 5069,
+  "h": 5069,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Start Stunde 2",
+  "jlm": 5070,
+  "h": 5070,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Start Minute 2",
+  "jlm": 5071,
+  "h": 5071,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Ende Stunde 2",
+  "jlm": 5072,
+  "h": 5072,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Ende Minute 2",
+  "jlm": 5073,
+  "h": 5073,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Sonntag",
+  "jlm": 5074,
+  "h": 5074,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Montag",
+  "jlm": 5075,
+  "h": 5075,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Dienstag",
+  "jlm": 5076,
+  "h": 5076,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Mittwoch",
+  "jlm": 5077,
+  "h": 5077,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Donnerstag",
+  "jlm": 5078,
+  "h": 5078,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Freitag",
+  "jlm": 5079,
+  "h": 5079,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Samstag",
+  "jlm": 5080,
+  "h": 5080,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Aktiv Zeit 1",
+  "jlm": 125,
+  "h": 125,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Boolean",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Coil",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Aktiv Zeit 2",
+  "jlm": 126,
+  "h": 126,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.2 Warmwasser Sperre",
+  "name": "Boolean",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Coil",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Thermische Desinfektion",
+  "jlm": 5065,
+  "h": 5065,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 8,
+  "h": 8,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Start Stunde",
+  "jlm": 5066,
+  "h": 5066,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Start Minute",
+  "jlm": 5067,
+  "h": 5067,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Sonntag",
+  "jlm": 5074,
+  "h": 5074,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Montag",
+  "jlm": 5075,
+  "h": 5075,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Dienstag",
+  "jlm": 5076,
+  "h": 5076,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Mittwoch",
+  "jlm": 5077,
+  "h": 5077,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Donnerstag",
+  "jlm": 5078,
+  "h": 5078,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Freitag",
+  "jlm": 5079,
+  "h": 5079,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Samstag",
+  "jlm": 5080,
+  "h": 5080,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Temperatur",
+  "jlm": 5081,
+  "h": 5081,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "uint16",
+  "jlm": 60,
+  "h": 85,
+  "typ": "",
+  "coil": "Register",
+  "unit": "°C"
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "Aktiv",
+  "jlm": 125,
+  "h": 125,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.3 Thermische Desinfektion",
+  "name": "boolean",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Coil",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Zirkulationspumpe",
+  "jlm": 5065,
+  "h": 5065,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 12,
+  "h": 12,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Start Stunde 1",
+  "jlm": 5066,
+  "h": 5066,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Start Minute 1",
+  "jlm": 5067,
+  "h": 5067,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Ende Stunde 1",
+  "jlm": 5068,
+  "h": 5068,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Ende Minute 1",
+  "jlm": 5069,
+  "h": 5069,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Start Stunde 2",
+  "jlm": 5070,
+  "h": 5070,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Start Minute 2",
+  "jlm": 5071,
+  "h": 5071,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Ende Stunde 2",
+  "jlm": 5072,
+  "h": 5072,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Ende Minute 2",
+  "jlm": 5073,
+  "h": 5073,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Sonntag",
+  "jlm": 5074,
+  "h": 5074,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Montag",
+  "jlm": 5075,
+  "h": 5075,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Dienstag",
+  "jlm": 5076,
+  "h": 5076,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Mittwoch",
+  "jlm": 5077,
+  "h": 5077,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Donnerstag",
+  "jlm": 5078,
+  "h": 5078,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Freitag",
+  "jlm": 5079,
+  "h": 5079,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Samstag",
+  "jlm": 5080,
+  "h": 5080,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 3,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Aktiv Zeit 1",
+  "jlm": 125,
+  "h": 125,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "boolean",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Coil",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "Aktiv Zeit 2",
+  "jlm": 126,
+  "h": 126,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.4.4 Warmwasser Zirkulationspumpe",
+  "name": "boolean",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "Coil",
+  "unit": ""
+ },
+ {
+  "seule": "5.5 Displayanzeigen",
+  "name": "Statusmeldungen",
+  "jlm": 103,
+  "h": 43,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5 Displayanzeigen",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 30,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.5 Displayanzeigen",
+  "name": "Wärmepumpe Sperre",
+  "jlm": 104,
+  "h": 59,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5 Displayanzeigen",
+  "name": "uint16",
+  "jlm": 1,
+  "h": 42,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.5 Displayanzeigen",
+  "name": "Störmeldungen",
+  "jlm": 105,
+  "h": 42,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5 Displayanzeigen",
+  "name": "uint16",
+  "jlm": 1,
+  "h": 31,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.5 Displayanzeigen",
+  "name": "Sensorik",
+  "jlm": 106,
+  "h": 106,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.5 Displayanzeigen",
+  "name": "uint16",
+  "jlm": 1,
+  "h": 27,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "H/J-Software",
+  "jlm": 0,
+  "h": 0,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Aus",
+  "jlm": 1,
+  "h": 1,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Wärmepumpe Ein Heizen",
+  "jlm": 2,
+  "h": 2,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Wärmepumpe Ein Heizen",
+  "jlm": 3,
+  "h": 3,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Wärmepumpe Ein Schwimmbad",
+  "jlm": 4,
+  "h": 4,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Wärmepumpe Ein Warmwasser",
+  "jlm": 5,
+  "h": 5,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Wärmepumpe Ein Heizen + 2.Wärmeerzeuger",
+  "jlm": 6,
+  "h": 6,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Wärmepumpe Ein Schwimmbad + 2.Wärmeerzeuger",
+  "jlm": 7,
+  "h": 7,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Wärmepumpe Ein Warmwasser + 2.Wärmeerzeuger",
+  "jlm": 8,
+  "h": 8,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Primärpumpenvorlauf",
+  "jlm": 9,
+  "h": 9,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Heizung Spülen",
+  "jlm": 10,
+  "h": 10,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Sperre (siehe Wert für Sperren J-Software)",
+  "jlm": 11,
+  "h": 11,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Untere Einsatzgrenze",
+  "jlm": 12,
+  "h": 12,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Niederdruckgrenze",
+  "jlm": 13,
+  "h": 13,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Niederdruckabschaltung",
+  "jlm": 14,
+  "h": 14,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Hochdrucksicherung",
+  "jlm": 15,
+  "h": 15,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Schaltspielsperre",
+  "jlm": 16,
+  "h": 16,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Mindeststandzeit",
+  "jlm": 17,
+  "h": 17,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Netzbelastung",
+  "jlm": 18,
+  "h": 18,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Durchflussüberwachung",
+  "jlm": 19,
+  "h": 19,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "2.Wärmeerzeuger",
+  "jlm": 20,
+  "h": 20,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Niederdruck Sole",
+  "jlm": 21,
+  "h": 21,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Wärmepumpe Ein Abtauen",
+  "jlm": 22,
+  "h": 22,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Obere Einsatzgrenze",
+  "jlm": 23,
+  "h": 23,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Sperre Extern",
+  "jlm": 24,
+  "h": 24,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Betriebsmodus Kühlung",
+  "jlm": 25,
+  "h": 25,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Frostschutz Kälte",
+  "jlm": 26,
+  "h": 26,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Vorlaufgrenze",
+  "jlm": 27,
+  "h": 27,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Taupunktwächter",
+  "jlm": 28,
+  "h": 28,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Taupunkt",
+  "jlm": 29,
+  "h": 29,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.1 Statusmeldungen",
+  "name": "Kühlen passiv",
+  "jlm": 30,
+  "h": 30,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "H-Software",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Außentemperatur",
+  "jlm": 2,
+  "h": 2,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Bivalent-Alternativ",
+  "jlm": 3,
+  "h": 3,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Bivalent-Regenerativ",
+  "jlm": 4,
+  "h": 4,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Rücklauf",
+  "jlm": 5,
+  "h": 5,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Warmwasser",
+  "jlm": 6,
+  "h": 6,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Systemkontrolle",
+  "jlm": 7,
+  "h": 7,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "EVU-Sperre",
+  "jlm": 8,
+  "h": 8,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Verzögerung Umschaltung Kühlen",
+  "jlm": 9,
+  "h": 9,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Hochdruck",
+  "jlm": 10,
+  "h": 10,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Niederdruck",
+  "jlm": 11,
+  "h": 11,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Durchfluss",
+  "jlm": 12,
+  "h": 12,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Sanftanlasser",
+  "jlm": 13,
+  "h": 13,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Warmwasser Nacherwärmung",
+  "jlm": 14,
+  "h": 14,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Regenerativ",
+  "jlm": 15,
+  "h": 15,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "EVU-Sperre",
+  "jlm": 16,
+  "h": 16,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Sanftanlasser",
+  "jlm": 17,
+  "h": 17,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Durchfluss",
+  "jlm": 18,
+  "h": 18,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Einsatzgrenze Wärmepumpe",
+  "jlm": 19,
+  "h": 19,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Hochdruck",
+  "jlm": 20,
+  "h": 20,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Niederdruck",
+  "jlm": 21,
+  "h": 21,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Einsatzgrenze Wärmequelle",
+  "jlm": 23,
+  "h": 23,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "System Grenze",
+  "jlm": 24,
+  "h": 24,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Last Primärkreis",
+  "jlm": 25,
+  "h": 25,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Sperre Extern",
+  "jlm": 31,
+  "h": 31,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Aufwärmen",
+  "jlm": 33,
+  "h": 33,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "EvD Initialisierung",
+  "jlm": 34,
+  "h": 34,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "2.Wärmeerzeuger freigegeben",
+  "jlm": 35,
+  "h": 35,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Störung (siehe Wert für Störmeldungen)",
+  "jlm": 36,
+  "h": 36,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Pumpenvorlauf",
+  "jlm": 37,
+  "h": 37,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Mindeststandzeit",
+  "jlm": 38,
+  "h": 38,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Netzbelastung",
+  "jlm": 39,
+  "h": 39,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Schaltspielsperre",
+  "jlm": 40,
+  "h": 40,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Einsatzgrenze Wärmequelle",
+  "jlm": 41,
+  "h": 41,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "Sperre Extern",
+  "jlm": 42,
+  "h": 42,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.2 Sperren",
+  "name": "2.Wärmeerzeuger",
+  "jlm": 43,
+  "h": 43,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "H/J-Software",
+  "jlm": 0,
+  "h": 0,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "kein Fehler",
+  "jlm": 1,
+  "h": 1,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Fehler N17.1",
+  "jlm": 2,
+  "h": 2,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Fehler N17.2",
+  "jlm": 3,
+  "h": 3,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Last Verdichter",
+  "jlm": 4,
+  "h": 4,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Codierung",
+  "jlm": 5,
+  "h": 5,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Niederdruck",
+  "jlm": 6,
+  "h": 6,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Frostschutz",
+  "jlm": 7,
+  "h": 7,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Aussenfühler Kurzschluss oder Bruch",
+  "jlm": 8,
+  "h": 8,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Rücklauffühler Kurzschluss oder Bruch",
+  "jlm": 9,
+  "h": 9,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Warmwasserfühler Kurzschluss oder Bruch",
+  "jlm": 10,
+  "h": 10,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Frostschutzfühler Kurzschluss oder Bruch",
+  "jlm": 11,
+  "h": 11,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "2.Heizkreis Fühler Kurzschluss oder Bruch",
+  "jlm": 12,
+  "h": 12,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Eingefrierschutzfühler Kurzschluss oder Bruch",
+  "jlm": 13,
+  "h": 13,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Niederdruck Sole",
+  "jlm": 14,
+  "h": 14,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Motorschutz Primär",
+  "jlm": 15,
+  "h": 15,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Durchfluss",
+  "jlm": 16,
+  "h": 16,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Warmwasser",
+  "jlm": 17,
+  "h": 17,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Hochdruck",
+  "jlm": 19,
+  "h": 19,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Heissgasthermostat",
+  "jlm": 20,
+  "h": 20,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Einsatzgrenze Kühlung",
+  "jlm": 21,
+  "h": 21,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "!Niederdruck Sole",
+  "jlm": 22,
+  "h": 22,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "!Warmwasser",
+  "jlm": 23,
+  "h": 23,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "Temperatur Differenz",
+  "jlm": 24,
+  "h": 24,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "!Codierung",
+  "jlm": 25,
+  "h": 25,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "!Niederdruck",
+  "jlm": 26,
+  "h": 26,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "!Frostschutz",
+  "jlm": 28,
+  "h": 28,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "!Hochdruck",
+  "jlm": 29,
+  "h": 29,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "!Temperatur Differenz",
+  "jlm": 30,
+  "h": 30,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.3 Störmeldungen",
+  "name": "!Heisgasthermostat",
+  "jlm": 31,
+  "h": 31,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "L/M-Software",
+  "jlm": 1,
+  "h": 1,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Außenfühler (R1)",
+  "jlm": 2,
+  "h": 2,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Rücklauffühler (R2)",
+  "jlm": 3,
+  "h": 3,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Warmwasserfühler (R3)",
+  "jlm": 4,
+  "h": 4,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Codierung (R7)",
+  "jlm": 5,
+  "h": 5,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Vorlauffühler (R9)",
+  "jlm": 6,
+  "h": 6,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "2.Heizkreisfühler (R5)",
+  "jlm": 7,
+  "h": 7,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "3.Heizkreisfühler (R13)",
+  "jlm": 8,
+  "h": 8,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Regenerativfühler (R13)",
+  "jlm": 9,
+  "h": 9,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Raumfühler 1",
+  "jlm": 10,
+  "h": 10,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Raumfühler 2",
+  "jlm": 11,
+  "h": 11,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Fühler Wärmequellenaustritt (R6)",
+  "jlm": 12,
+  "h": 12,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Fühler Wärmequelleneintritt (R24)*",
+  "jlm": 14,
+  "h": 14,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Kollektorfühler (R23)",
+  "jlm": 15,
+  "h": 15,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Niederdrucksensor (R25)",
+  "jlm": 16,
+  "h": 16,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Hochdrucksensor (R26)",
+  "jlm": 17,
+  "h": 17,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Raumfeuchte 1",
+  "jlm": 18,
+  "h": 18,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Raumfeuchte 2",
+  "jlm": 19,
+  "h": 19,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Fühler Frostschutz-Kälte",
+  "jlm": 20,
+  "h": 20,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Heißgas",
+  "jlm": 21,
+  "h": 21,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Rücklauffühler (R2.1)",
+  "jlm": 22,
+  "h": 22,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Schwimmbadfühler (R20)",
+  "jlm": 23,
+  "h": 23,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Vorlauffühler Kühlen Passiv (R11)",
+  "jlm": 24,
+  "h": 24,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Rücklauffühler Kühlen Passiv (R4)",
+  "jlm": 26,
+  "h": 26,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Fühler Solarspeicher (R22)",
+  "jlm": 28,
+  "h": 28,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "Anforderungsfühler Heizen (R2.2)",
+  "jlm": 29,
+  "h": 29,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.5.4 Sensorik",
+  "name": "RTM Econ",
+  "jlm": 30,
+  "h": 30,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.6 Eingänge",
+  "name": "Warmwassertermostat",
+  "jlm": 3,
+  "h": 57,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.6 Eingänge",
+  "name": "Schwimmbadthermostat",
+  "jlm": 4,
+  "h": 58,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.6 Eingänge",
+  "name": "EVU-Sperre",
+  "jlm": 5,
+  "h": 56,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.6 Eingänge",
+  "name": "Sperre Extern",
+  "jlm": 6,
+  "h": 63,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Verdichter 1",
+  "jlm": 41,
+  "h": 80,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Verdichter 2",
+  "jlm": 42,
+  "h": 81,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Primärpumpe (M11) / Ventilator (M2)",
+  "jlm": 43,
+  "h": 82,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "2.Wärmeerzeuger (E10)",
+  "jlm": 44,
+  "h": 83,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Heizungspumpe (M13)",
+  "jlm": 45,
+  "h": 84,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Warmwasserpumpe (M18)",
+  "jlm": 46,
+  "h": 85,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Mischer (M21) Auf",
+  "jlm": 47,
+  "h": 86,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Mischer (M21) ZU",
+  "jlm": 48,
+  "h": 87,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Zusatzumwälzpumpe (M16)",
+  "jlm": 49,
+  "h": 88,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Flanschheizung (E9)",
+  "jlm": 50,
+  "h": 89,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Heizungspumpe (M15)",
+  "jlm": 51,
+  "h": 90,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Mischer (M22) Auf",
+  "jlm": 52,
+  "h": 91,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Mischer (M22) Zu",
+  "jlm": 53,
+  "h": 92,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Schwimmbadpumpe (M19)",
+  "jlm": 56,
+  "h": 95,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Sammelstörmeldung (H5)",
+  "jlm": 57,
+  "h": 57,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Heizungspumpe (M14)",
+  "jlm": 59,
+  "h": 94,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Kühlpumpe (M17)",
+  "jlm": 60,
+  "h": 99,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Heizungspumpe (M20)",
+  "jlm": 61,
+  "h": 61,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Umschaltung Raumthermostate Heizen/Kühlen (N9)",
+  "jlm": 66,
+  "h": 96,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Primärpumpe Kühlen (M12)",
+  "jlm": 68,
+  "h": 98,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.7 Ausgänge",
+  "name": "Solarpumpe (M23)",
+  "jlm": 71,
+  "h": 71,
+  "typ": "",
+  "coil": "",
+  "unit": "-"
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Stunde",
+  "jlm": 5006,
+  "h": 5006,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 23,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "set Stunde",
+  "jlm": 102,
+  "h": 102,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Minute",
+  "jlm": 5007,
+  "h": 5007,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 59,
+  "typ": "",
+  "coil": "Register",
+  "unit": "min"
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "set Minute",
+  "jlm": 103,
+  "h": 103,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "boolean",
+  "jlm": 5008,
+  "h": 5008,
+  "typ": "",
+  "coil": "Coil",
+  "unit": "W"
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "uint16",
+  "jlm": 1,
+  "h": 12,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "set Monat",
+  "jlm": 105,
+  "h": 105,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Wochentag",
+  "jlm": 5009,
+  "h": 5009,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "uint16",
+  "jlm": 1,
+  "h": 7,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "set Wochentag",
+  "jlm": 107,
+  "h": 107,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "boolean",
+  "jlm": 5010,
+  "h": 5010,
+  "typ": "",
+  "coil": "Coil",
+  "unit": "W"
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "uint16",
+  "jlm": 1,
+  "h": 31,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "set Tag",
+  "jlm": 104,
+  "h": 104,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "boolean",
+  "jlm": 5011,
+  "h": 5011,
+  "typ": "",
+  "coil": "Coil",
+  "unit": "W"
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 99,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "set Jahr",
+  "jlm": 106,
+  "h": 106,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "DU_ZF_Wert",
+  "jlm": 5065,
+  "h": 50,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "DU_ZF_Wert",
+  "jlm": 5065,
+  "h": 60,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "DU_ZF_Wert",
+  "jlm": 5065,
+  "h": 70,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "E_Raum1_T",
+  "jlm": 11,
+  "h": 100,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "E_Raum1_Feu",
+  "jlm": 13,
+  "h": 200,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "P_Raum_Soll",
+  "jlm": 5081,
+  "h": 100,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Raum_Frei_HzK",
+  "jlm": 5164,
+  "h": 1,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Smart Grid 1",
+  "jlm": 3,
+  "h": 3,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Smart Grid 2",
+  "jlm": 4,
+  "h": 4,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Addresss",
+  "jlm": 3,
+  "h": 4,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "rot",
+  "jlm": 0,
+  "h": 1,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "gelb",
+  "jlm": 0,
+  "h": 0,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "grün",
+  "jlm": 1,
+  "h": 0,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "dunkelgrün",
+  "jlm": 1,
+  "h": 1,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "Smart Grid",
+  "jlm": 5167,
+  "h": 5167,
+  "typ": "",
+  "coil": "",
+  "unit": ""
+ },
+ {
+  "seule": "5.8 Zeitabgleich",
+  "name": "uint16",
+  "jlm": 0,
+  "h": 13,
+  "typ": "",
+  "coil": "Register",
+  "unit": ""
+ }
+]

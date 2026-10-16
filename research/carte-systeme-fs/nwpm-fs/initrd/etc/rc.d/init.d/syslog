@@ -1,0 +1,30 @@
+#!/bin/bash
+
+export PATH=/sbin:/bin:/usr/bin:/usr/sbin
+
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+start)
+	showMsg "Starting syslog..."
+    if test -f "/var/run/syslog.pid"; then
+        rm /var/run/syslog.pid
+    fi
+    syslogd >/dev/null
+    klogd >/dev/null
+	showStatus "$?"
+    ;;
+    
+stop)
+	showMsg "Stopping syslog..."
+    kill `pidof klogd`
+    kill `pidof syslogd`
+	showStatus "ok"
+    ;;
+restart)
+	$0 stop
+	$0 start
+	;;
+esac

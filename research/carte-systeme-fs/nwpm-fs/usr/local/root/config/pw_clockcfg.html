@@ -1,0 +1,1172 @@
+<!-- kate: encoding UTF-8; remove-trailing-space on; replace-trailing-space-save on; space-indent on; indent-width 4; -->
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>Log Configuration</title>
+  <script type="text/javascript">
+  	function getEnabled() {
+	  	var day="<%getdb('clockcfg','day_idx')%>";
+	  	var month="<%getdb('clockcfg','month_idx')%>";
+	  	var year="<%getdb('clockcfg','year_idx')%>";
+	  	var hour="<%getdb('clockcfg','hour_idx')%>";
+	  	var minute="<%getdb('clockcfg','minute_idx')%>";
+
+	  	document.getElementById("day"+day).selected=true;
+	  	document.getElementById("month"+month).selected=true;
+	  	document.getElementById("year"+year).selected=true;
+	  	document.getElementById("hour"+hour).selected=true;
+	  	document.getElementById("minute"+minute).selected=true;
+	}
+  </script>
+</head>
+
+<body style="font-size: 14px;" onLoad="getEnabled();">
+
+<center>
+
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr>
+    <td class="imagetab"><img src="/config/img/pw_tlefts.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="seltab">Clock</td>
+    <td class="imagetab"><img src="/config/img/pw_trights.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_logcfg.html">Logger</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td style="width: 592"><td>
+  </tr>
+</table>
+
+<div id="list-menu">
+
+<form id="network-menu" method=POST action="pw_clockcfg.html">
+
+<div style="font-size: 16px; font-weight: bold; color: #000000; text-align: center">
+!!TAKE CARE!!<br>
+The application software on board of pCOx<br>
+has to be configured to transmit clock variables<br>
+to pCOWeb using 5 integer supervisor variables,<br>
+otherwise clock synchronizer and logger won't work.<br>
+Contact EasyTools Customer Care for more informations.<br>
+</div>
+
+<div style="font-weight: bold; font-size: 16px; padding-top: 30px; padding-left: 20px; padding-bottom: 10px">Actual date: <%date%></div>
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Clock Configuration</li>
+</ul>
+
+<div style="padding-left: 30px">
+
+<table>
+	<tr style="padding-top: 10px">
+        <td style="width: 200px; font-weight: bold">Enable Clock Syncer</td>
+        <td style="width: 300px">
+        	<input type="radio" name="?script:setdb('clockcfg','clock_sync_enabled')" value="0" id='en_clock_a' <%checkdbradio('clockcfg','clock_sync_enabled','0')%>>Disabled
+        	<input type="radio" name="?script:setdb('clockcfg','clock_sync_enabled')" value="1" id='en_clock_b' <%checkdbradio('clockcfg','clock_sync_enabled','1')%>>Enabled
+        </td>
+ 	</tr>
+	<tr style="padding-top: 10px">
+        <td style="width: 200px; font-weight: bold">Syncronization type</td>
+        <td style="width: 300px">
+        	<input type="radio" name="?script:setdb('clockcfg','clock_sync_at_start')" value="0" id='en_sync_a' <%checkdbradio('clockcfg','clock_sync_at_start','0')%>>Every Minute
+        	<input type="radio" name="?script:setdb('clockcfg','clock_sync_at_start')" value="1" id='en_sync_b' <%checkdbradio('clockcfg','clock_sync_at_start','1')%>>Only at start
+        <!-- TODO: Sistemare creazione file configurazione alla partenza -->
+        </td>
+ 	</tr>
+</table>
+
+<br>
+
+<div style="font-size: 14px; padding-bottom: 10px">Choose the indexes of the integer variables which contain:</div>
+
+<table>
+	<tr>
+		<td style="width: 150px">Day</td>
+		<td>
+        	<select id='day_idx' name="?script:setdb('clockcfg','day_idx')">
+				<option value="1" id="day1">1</option>
+				<option value="2" id="day2">2</option>
+				<option value="3" id="day3">3</option>
+				<option value="4" id="day4">4</option>
+				<option value="5" id="day5">5</option>
+				<option value="6" id="day6">6</option>
+				<option value="7" id="day7">7</option>
+				<option value="8" id="day8">8</option>
+				<option value="9" id="day9">9</option>
+				<option value="10" id="day10">10</option>
+				<option value="11" id="day11">11</option>
+				<option value="12" id="day12">12</option>
+				<option value="13" id="day13">13</option>
+				<option value="14" id="day14">14</option>
+				<option value="15" id="day15">15</option>
+				<option value="16" id="day16">16</option>
+				<option value="17" id="day17">17</option>
+				<option value="18" id="day18">18</option>
+				<option value="19" id="day19">19</option>
+				<option value="20" id="day20">20</option>
+				<option value="21" id="day21">21</option>
+				<option value="22" id="day22">22</option>
+				<option value="23" id="day23">23</option>
+				<option value="24" id="day24">24</option>
+				<option value="25" id="day25">25</option>
+				<option value="26" id="day26">26</option>
+				<option value="27" id="day27">27</option>
+				<option value="28" id="day28">28</option>
+				<option value="29" id="day29">29</option>
+				<option value="30" id="day30">30</option>
+				<option value="31" id="day31">31</option>
+				<option value="32" id="day32">32</option>
+				<option value="33" id="day33">33</option>
+				<option value="34" id="day34">34</option>
+				<option value="35" id="day35">35</option>
+				<option value="36" id="day36">36</option>
+				<option value="37" id="day37">37</option>
+				<option value="38" id="day38">38</option>
+				<option value="39" id="day39">39</option>
+				<option value="40" id="day40">40</option>
+				<option value="41" id="day41">41</option>
+				<option value="42" id="day42">42</option>
+				<option value="43" id="day43">43</option>
+				<option value="44" id="day44">44</option>
+				<option value="45" id="day45">45</option>
+				<option value="46" id="day46">46</option>
+				<option value="47" id="day47">47</option>
+				<option value="48" id="day48">48</option>
+				<option value="49" id="day49">49</option>
+				<option value="50" id="day50">50</option>
+				<option value="51" id="day51">51</option>
+				<option value="52" id="day52">52</option>
+				<option value="53" id="day53">53</option>
+				<option value="54" id="day54">54</option>
+				<option value="55" id="day55">55</option>
+				<option value="56" id="day56">56</option>
+				<option value="57" id="day57">57</option>
+				<option value="58" id="day58">58</option>
+				<option value="59" id="day59">59</option>
+				<option value="60" id="day60">60</option>
+				<option value="61" id="day61">61</option>
+				<option value="62" id="day62">62</option>
+				<option value="63" id="day63">63</option>
+				<option value="64" id="day64">64</option>
+				<option value="65" id="day65">65</option>
+				<option value="66" id="day66">66</option>
+				<option value="67" id="day67">67</option>
+				<option value="68" id="day68">68</option>
+				<option value="69" id="day69">69</option>
+				<option value="70" id="day70">70</option>
+				<option value="71" id="day71">71</option>
+				<option value="72" id="day72">72</option>
+				<option value="73" id="day73">73</option>
+				<option value="74" id="day74">74</option>
+				<option value="75" id="day75">75</option>
+				<option value="76" id="day76">76</option>
+				<option value="77" id="day77">77</option>
+				<option value="78" id="day78">78</option>
+				<option value="79" id="day79">79</option>
+				<option value="80" id="day80">80</option>
+				<option value="81" id="day81">81</option>
+				<option value="82" id="day82">82</option>
+				<option value="83" id="day83">83</option>
+				<option value="84" id="day84">84</option>
+				<option value="85" id="day85">85</option>
+				<option value="86" id="day86">86</option>
+				<option value="87" id="day87">87</option>
+				<option value="88" id="day88">88</option>
+				<option value="89" id="day89">89</option>
+				<option value="90" id="day90">90</option>
+				<option value="91" id="day91">91</option>
+				<option value="92" id="day92">92</option>
+				<option value="93" id="day93">93</option>
+				<option value="94" id="day94">94</option>
+				<option value="95" id="day95">95</option>
+				<option value="96" id="day96">96</option>
+				<option value="97" id="day97">97</option>
+				<option value="98" id="day98">98</option>
+				<option value="99" id="day99">99</option>
+				<option value="100" id="day100">100</option>
+				<option value="101" id="day101">101</option>
+				<option value="102" id="day102">102</option>
+				<option value="103" id="day103">103</option>
+				<option value="104" id="day104">104</option>
+				<option value="105" id="day105">105</option>
+				<option value="106" id="day106">106</option>
+				<option value="107" id="day107">107</option>
+				<option value="108" id="day108">108</option>
+				<option value="109" id="day109">109</option>
+				<option value="110" id="day110">110</option>
+				<option value="111" id="day111">111</option>
+				<option value="112" id="day112">112</option>
+				<option value="113" id="day113">113</option>
+				<option value="114" id="day114">114</option>
+				<option value="115" id="day115">115</option>
+				<option value="116" id="day116">116</option>
+				<option value="117" id="day117">117</option>
+				<option value="118" id="day118">118</option>
+				<option value="119" id="day119">119</option>
+				<option value="120" id="day120">120</option>
+				<option value="121" id="day121">121</option>
+				<option value="122" id="day122">122</option>
+				<option value="123" id="day123">123</option>
+				<option value="124" id="day124">124</option>
+				<option value="125" id="day125">125</option>
+				<option value="126" id="day126">126</option>
+				<option value="127" id="day127">127</option>
+				<option value="128" id="day128">128</option>
+				<option value="129" id="day129">129</option>
+				<option value="130" id="day130">130</option>
+				<option value="131" id="day131">131</option>
+				<option value="132" id="day132">132</option>
+				<option value="133" id="day133">133</option>
+				<option value="134" id="day134">134</option>
+				<option value="135" id="day135">135</option>
+				<option value="136" id="day136">136</option>
+				<option value="137" id="day137">137</option>
+				<option value="138" id="day138">138</option>
+				<option value="139" id="day139">139</option>
+				<option value="140" id="day140">140</option>
+				<option value="141" id="day141">141</option>
+				<option value="142" id="day142">142</option>
+				<option value="143" id="day143">143</option>
+				<option value="144" id="day144">144</option>
+				<option value="145" id="day145">145</option>
+				<option value="146" id="day146">146</option>
+				<option value="147" id="day147">147</option>
+				<option value="148" id="day148">148</option>
+				<option value="149" id="day149">149</option>
+				<option value="150" id="day150">150</option>
+				<option value="151" id="day151">151</option>
+				<option value="152" id="day152">152</option>
+				<option value="153" id="day153">153</option>
+				<option value="154" id="day154">154</option>
+				<option value="155" id="day155">155</option>
+				<option value="156" id="day156">156</option>
+				<option value="157" id="day157">157</option>
+				<option value="158" id="day158">158</option>
+				<option value="159" id="day159">159</option>
+				<option value="160" id="day160">160</option>
+				<option value="161" id="day161">161</option>
+				<option value="162" id="day162">162</option>
+				<option value="163" id="day163">163</option>
+				<option value="164" id="day164">164</option>
+				<option value="165" id="day165">165</option>
+				<option value="166" id="day166">166</option>
+				<option value="167" id="day167">167</option>
+				<option value="168" id="day168">168</option>
+				<option value="169" id="day169">169</option>
+				<option value="170" id="day170">170</option>
+				<option value="171" id="day171">171</option>
+				<option value="172" id="day172">172</option>
+				<option value="173" id="day173">173</option>
+				<option value="174" id="day174">174</option>
+				<option value="175" id="day175">175</option>
+				<option value="176" id="day176">176</option>
+				<option value="177" id="day177">177</option>
+				<option value="178" id="day178">178</option>
+				<option value="179" id="day179">179</option>
+				<option value="180" id="day180">180</option>
+				<option value="181" id="day181">181</option>
+				<option value="182" id="day182">182</option>
+				<option value="183" id="day183">183</option>
+				<option value="184" id="day184">184</option>
+				<option value="185" id="day185">185</option>
+				<option value="186" id="day186">186</option>
+				<option value="187" id="day187">187</option>
+				<option value="188" id="day188">188</option>
+				<option value="189" id="day189">189</option>
+				<option value="190" id="day190">190</option>
+				<option value="191" id="day191">191</option>
+				<option value="192" id="day192">192</option>
+				<option value="193" id="day193">193</option>
+				<option value="194" id="day194">194</option>
+				<option value="195" id="day195">195</option>
+				<option value="196" id="day196">196</option>
+				<option value="197" id="day197">197</option>
+				<option value="198" id="day198">198</option>
+				<option value="199" id="day199">199</option>
+				<option value="200" id="day200">200</option>
+				<option value="201" id="day201">201</option>
+				<option value="202" id="day202">202</option>
+				<option value="203" id="day203">203</option>
+				<option value="204" id="day204">204</option>
+				<option value="205" id="day205">205</option>
+				<option value="206" id="day206">206</option>
+				<option value="207" id="day207">207</option>
+			</select>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 150px">Month</td>
+		<td>
+        	<select id='month_idx' name="?script:setdb('clockcfg','month_idx')">
+				<option value="1" id="month1">1</option>
+				<option value="2" id="month2">2</option>
+				<option value="3" id="month3">3</option>
+				<option value="4" id="month4">4</option>
+				<option value="5" id="month5">5</option>
+				<option value="6" id="month6">6</option>
+				<option value="7" id="month7">7</option>
+				<option value="8" id="month8">8</option>
+				<option value="9" id="month9">9</option>
+				<option value="10" id="month10">10</option>
+				<option value="11" id="month11">11</option>
+				<option value="12" id="month12">12</option>
+				<option value="13" id="month13">13</option>
+				<option value="14" id="month14">14</option>
+				<option value="15" id="month15">15</option>
+				<option value="16" id="month16">16</option>
+				<option value="17" id="month17">17</option>
+				<option value="18" id="month18">18</option>
+				<option value="19" id="month19">19</option>
+				<option value="20" id="month20">20</option>
+				<option value="21" id="month21">21</option>
+				<option value="22" id="month22">22</option>
+				<option value="23" id="month23">23</option>
+				<option value="24" id="month24">24</option>
+				<option value="25" id="month25">25</option>
+				<option value="26" id="month26">26</option>
+				<option value="27" id="month27">27</option>
+				<option value="28" id="month28">28</option>
+				<option value="29" id="month29">29</option>
+				<option value="30" id="month30">30</option>
+				<option value="31" id="month31">31</option>
+				<option value="32" id="month32">32</option>
+				<option value="33" id="month33">33</option>
+				<option value="34" id="month34">34</option>
+				<option value="35" id="month35">35</option>
+				<option value="36" id="month36">36</option>
+				<option value="37" id="month37">37</option>
+				<option value="38" id="month38">38</option>
+				<option value="39" id="month39">39</option>
+				<option value="40" id="month40">40</option>
+				<option value="41" id="month41">41</option>
+				<option value="42" id="month42">42</option>
+				<option value="43" id="month43">43</option>
+				<option value="44" id="month44">44</option>
+				<option value="45" id="month45">45</option>
+				<option value="46" id="month46">46</option>
+				<option value="47" id="month47">47</option>
+				<option value="48" id="month48">48</option>
+				<option value="49" id="month49">49</option>
+				<option value="50" id="month50">50</option>
+				<option value="51" id="month51">51</option>
+				<option value="52" id="month52">52</option>
+				<option value="53" id="month53">53</option>
+				<option value="54" id="month54">54</option>
+				<option value="55" id="month55">55</option>
+				<option value="56" id="month56">56</option>
+				<option value="57" id="month57">57</option>
+				<option value="58" id="month58">58</option>
+				<option value="59" id="month59">59</option>
+				<option value="60" id="month60">60</option>
+				<option value="61" id="month61">61</option>
+				<option value="62" id="month62">62</option>
+				<option value="63" id="month63">63</option>
+				<option value="64" id="month64">64</option>
+				<option value="65" id="month65">65</option>
+				<option value="66" id="month66">66</option>
+				<option value="67" id="month67">67</option>
+				<option value="68" id="month68">68</option>
+				<option value="69" id="month69">69</option>
+				<option value="70" id="month70">70</option>
+				<option value="71" id="month71">71</option>
+				<option value="72" id="month72">72</option>
+				<option value="73" id="month73">73</option>
+				<option value="74" id="month74">74</option>
+				<option value="75" id="month75">75</option>
+				<option value="76" id="month76">76</option>
+				<option value="77" id="month77">77</option>
+				<option value="78" id="month78">78</option>
+				<option value="79" id="month79">79</option>
+				<option value="80" id="month80">80</option>
+				<option value="81" id="month81">81</option>
+				<option value="82" id="month82">82</option>
+				<option value="83" id="month83">83</option>
+				<option value="84" id="month84">84</option>
+				<option value="85" id="month85">85</option>
+				<option value="86" id="month86">86</option>
+				<option value="87" id="month87">87</option>
+				<option value="88" id="month88">88</option>
+				<option value="89" id="month89">89</option>
+				<option value="90" id="month90">90</option>
+				<option value="91" id="month91">91</option>
+				<option value="92" id="month92">92</option>
+				<option value="93" id="month93">93</option>
+				<option value="94" id="month94">94</option>
+				<option value="95" id="month95">95</option>
+				<option value="96" id="month96">96</option>
+				<option value="97" id="month97">97</option>
+				<option value="98" id="month98">98</option>
+				<option value="99" id="month99">99</option>
+				<option value="100" id="month100">100</option>
+				<option value="101" id="month101">101</option>
+				<option value="102" id="month102">102</option>
+				<option value="103" id="month103">103</option>
+				<option value="104" id="month104">104</option>
+				<option value="105" id="month105">105</option>
+				<option value="106" id="month106">106</option>
+				<option value="107" id="month107">107</option>
+				<option value="108" id="month108">108</option>
+				<option value="109" id="month109">109</option>
+				<option value="110" id="month110">110</option>
+				<option value="111" id="month111">111</option>
+				<option value="112" id="month112">112</option>
+				<option value="113" id="month113">113</option>
+				<option value="114" id="month114">114</option>
+				<option value="115" id="month115">115</option>
+				<option value="116" id="month116">116</option>
+				<option value="117" id="month117">117</option>
+				<option value="118" id="month118">118</option>
+				<option value="119" id="month119">119</option>
+				<option value="120" id="month120">120</option>
+				<option value="121" id="month121">121</option>
+				<option value="122" id="month122">122</option>
+				<option value="123" id="month123">123</option>
+				<option value="124" id="month124">124</option>
+				<option value="125" id="month125">125</option>
+				<option value="126" id="month126">126</option>
+				<option value="127" id="month127">127</option>
+				<option value="128" id="month128">128</option>
+				<option value="129" id="month129">129</option>
+				<option value="130" id="month130">130</option>
+				<option value="131" id="month131">131</option>
+				<option value="132" id="month132">132</option>
+				<option value="133" id="month133">133</option>
+				<option value="134" id="month134">134</option>
+				<option value="135" id="month135">135</option>
+				<option value="136" id="month136">136</option>
+				<option value="137" id="month137">137</option>
+				<option value="138" id="month138">138</option>
+				<option value="139" id="month139">139</option>
+				<option value="140" id="month140">140</option>
+				<option value="141" id="month141">141</option>
+				<option value="142" id="month142">142</option>
+				<option value="143" id="month143">143</option>
+				<option value="144" id="month144">144</option>
+				<option value="145" id="month145">145</option>
+				<option value="146" id="month146">146</option>
+				<option value="147" id="month147">147</option>
+				<option value="148" id="month148">148</option>
+				<option value="149" id="month149">149</option>
+				<option value="150" id="month150">150</option>
+				<option value="151" id="month151">151</option>
+				<option value="152" id="month152">152</option>
+				<option value="153" id="month153">153</option>
+				<option value="154" id="month154">154</option>
+				<option value="155" id="month155">155</option>
+				<option value="156" id="month156">156</option>
+				<option value="157" id="month157">157</option>
+				<option value="158" id="month158">158</option>
+				<option value="159" id="month159">159</option>
+				<option value="160" id="month160">160</option>
+				<option value="161" id="month161">161</option>
+				<option value="162" id="month162">162</option>
+				<option value="163" id="month163">163</option>
+				<option value="164" id="month164">164</option>
+				<option value="165" id="month165">165</option>
+				<option value="166" id="month166">166</option>
+				<option value="167" id="month167">167</option>
+				<option value="168" id="month168">168</option>
+				<option value="169" id="month169">169</option>
+				<option value="170" id="month170">170</option>
+				<option value="171" id="month171">171</option>
+				<option value="172" id="month172">172</option>
+				<option value="173" id="month173">173</option>
+				<option value="174" id="month174">174</option>
+				<option value="175" id="month175">175</option>
+				<option value="176" id="month176">176</option>
+				<option value="177" id="month177">177</option>
+				<option value="178" id="month178">178</option>
+				<option value="179" id="month179">179</option>
+				<option value="180" id="month180">180</option>
+				<option value="181" id="month181">181</option>
+				<option value="182" id="month182">182</option>
+				<option value="183" id="month183">183</option>
+				<option value="184" id="month184">184</option>
+				<option value="185" id="month185">185</option>
+				<option value="186" id="month186">186</option>
+				<option value="187" id="month187">187</option>
+				<option value="188" id="month188">188</option>
+				<option value="189" id="month189">189</option>
+				<option value="190" id="month190">190</option>
+				<option value="191" id="month191">191</option>
+				<option value="192" id="month192">192</option>
+				<option value="193" id="month193">193</option>
+				<option value="194" id="month194">194</option>
+				<option value="195" id="month195">195</option>
+				<option value="196" id="month196">196</option>
+				<option value="197" id="month197">197</option>
+				<option value="198" id="month198">198</option>
+				<option value="199" id="month199">199</option>
+				<option value="200" id="month200">200</option>
+				<option value="201" id="month201">201</option>
+				<option value="202" id="month202">202</option>
+				<option value="203" id="month203">203</option>
+				<option value="204" id="month204">204</option>
+				<option value="205" id="month205">205</option>
+				<option value="206" id="month206">206</option>
+				<option value="207" id="month207">207</option>
+			</select>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 150px">Year</td>
+		<td>
+        	<select id='year_idx' name="?script:setdb('clockcfg','year_idx')">
+				<option value="1" id="year1">1</option>
+				<option value="2" id="year2">2</option>
+				<option value="3" id="year3">3</option>
+				<option value="4" id="year4">4</option>
+				<option value="5" id="year5">5</option>
+				<option value="6" id="year6">6</option>
+				<option value="7" id="year7">7</option>
+				<option value="8" id="year8">8</option>
+				<option value="9" id="year9">9</option>
+				<option value="10" id="year10">10</option>
+				<option value="11" id="year11">11</option>
+				<option value="12" id="year12">12</option>
+				<option value="13" id="year13">13</option>
+				<option value="14" id="year14">14</option>
+				<option value="15" id="year15">15</option>
+				<option value="16" id="year16">16</option>
+				<option value="17" id="year17">17</option>
+				<option value="18" id="year18">18</option>
+				<option value="19" id="year19">19</option>
+				<option value="20" id="year20">20</option>
+				<option value="21" id="year21">21</option>
+				<option value="22" id="year22">22</option>
+				<option value="23" id="year23">23</option>
+				<option value="24" id="year24">24</option>
+				<option value="25" id="year25">25</option>
+				<option value="26" id="year26">26</option>
+				<option value="27" id="year27">27</option>
+				<option value="28" id="year28">28</option>
+				<option value="29" id="year29">29</option>
+				<option value="30" id="year30">30</option>
+				<option value="31" id="year31">31</option>
+				<option value="32" id="year32">32</option>
+				<option value="33" id="year33">33</option>
+				<option value="34" id="year34">34</option>
+				<option value="35" id="year35">35</option>
+				<option value="36" id="year36">36</option>
+				<option value="37" id="year37">37</option>
+				<option value="38" id="year38">38</option>
+				<option value="39" id="year39">39</option>
+				<option value="40" id="year40">40</option>
+				<option value="41" id="year41">41</option>
+				<option value="42" id="year42">42</option>
+				<option value="43" id="year43">43</option>
+				<option value="44" id="year44">44</option>
+				<option value="45" id="year45">45</option>
+				<option value="46" id="year46">46</option>
+				<option value="47" id="year47">47</option>
+				<option value="48" id="year48">48</option>
+				<option value="49" id="year49">49</option>
+				<option value="50" id="year50">50</option>
+				<option value="51" id="year51">51</option>
+				<option value="52" id="year52">52</option>
+				<option value="53" id="year53">53</option>
+				<option value="54" id="year54">54</option>
+				<option value="55" id="year55">55</option>
+				<option value="56" id="year56">56</option>
+				<option value="57" id="year57">57</option>
+				<option value="58" id="year58">58</option>
+				<option value="59" id="year59">59</option>
+				<option value="60" id="year60">60</option>
+				<option value="61" id="year61">61</option>
+				<option value="62" id="year62">62</option>
+				<option value="63" id="year63">63</option>
+				<option value="64" id="year64">64</option>
+				<option value="65" id="year65">65</option>
+				<option value="66" id="year66">66</option>
+				<option value="67" id="year67">67</option>
+				<option value="68" id="year68">68</option>
+				<option value="69" id="year69">69</option>
+				<option value="70" id="year70">70</option>
+				<option value="71" id="year71">71</option>
+				<option value="72" id="year72">72</option>
+				<option value="73" id="year73">73</option>
+				<option value="74" id="year74">74</option>
+				<option value="75" id="year75">75</option>
+				<option value="76" id="year76">76</option>
+				<option value="77" id="year77">77</option>
+				<option value="78" id="year78">78</option>
+				<option value="79" id="year79">79</option>
+				<option value="80" id="year80">80</option>
+				<option value="81" id="year81">81</option>
+				<option value="82" id="year82">82</option>
+				<option value="83" id="year83">83</option>
+				<option value="84" id="year84">84</option>
+				<option value="85" id="year85">85</option>
+				<option value="86" id="year86">86</option>
+				<option value="87" id="year87">87</option>
+				<option value="88" id="year88">88</option>
+				<option value="89" id="year89">89</option>
+				<option value="90" id="year90">90</option>
+				<option value="91" id="year91">91</option>
+				<option value="92" id="year92">92</option>
+				<option value="93" id="year93">93</option>
+				<option value="94" id="year94">94</option>
+				<option value="95" id="year95">95</option>
+				<option value="96" id="year96">96</option>
+				<option value="97" id="year97">97</option>
+				<option value="98" id="year98">98</option>
+				<option value="99" id="year99">99</option>
+				<option value="100" id="year100">100</option>
+				<option value="101" id="year101">101</option>
+				<option value="102" id="year102">102</option>
+				<option value="103" id="year103">103</option>
+				<option value="104" id="year104">104</option>
+				<option value="105" id="year105">105</option>
+				<option value="106" id="year106">106</option>
+				<option value="107" id="year107">107</option>
+				<option value="108" id="year108">108</option>
+				<option value="109" id="year109">109</option>
+				<option value="110" id="year110">110</option>
+				<option value="111" id="year111">111</option>
+				<option value="112" id="year112">112</option>
+				<option value="113" id="year113">113</option>
+				<option value="114" id="year114">114</option>
+				<option value="115" id="year115">115</option>
+				<option value="116" id="year116">116</option>
+				<option value="117" id="year117">117</option>
+				<option value="118" id="year118">118</option>
+				<option value="119" id="year119">119</option>
+				<option value="120" id="year120">120</option>
+				<option value="121" id="year121">121</option>
+				<option value="122" id="year122">122</option>
+				<option value="123" id="year123">123</option>
+				<option value="124" id="year124">124</option>
+				<option value="125" id="year125">125</option>
+				<option value="126" id="year126">126</option>
+				<option value="127" id="year127">127</option>
+				<option value="128" id="year128">128</option>
+				<option value="129" id="year129">129</option>
+				<option value="130" id="year130">130</option>
+				<option value="131" id="year131">131</option>
+				<option value="132" id="year132">132</option>
+				<option value="133" id="year133">133</option>
+				<option value="134" id="year134">134</option>
+				<option value="135" id="year135">135</option>
+				<option value="136" id="year136">136</option>
+				<option value="137" id="year137">137</option>
+				<option value="138" id="year138">138</option>
+				<option value="139" id="year139">139</option>
+				<option value="140" id="year140">140</option>
+				<option value="141" id="year141">141</option>
+				<option value="142" id="year142">142</option>
+				<option value="143" id="year143">143</option>
+				<option value="144" id="year144">144</option>
+				<option value="145" id="year145">145</option>
+				<option value="146" id="year146">146</option>
+				<option value="147" id="year147">147</option>
+				<option value="148" id="year148">148</option>
+				<option value="149" id="year149">149</option>
+				<option value="150" id="year150">150</option>
+				<option value="151" id="year151">151</option>
+				<option value="152" id="year152">152</option>
+				<option value="153" id="year153">153</option>
+				<option value="154" id="year154">154</option>
+				<option value="155" id="year155">155</option>
+				<option value="156" id="year156">156</option>
+				<option value="157" id="year157">157</option>
+				<option value="158" id="year158">158</option>
+				<option value="159" id="year159">159</option>
+				<option value="160" id="year160">160</option>
+				<option value="161" id="year161">161</option>
+				<option value="162" id="year162">162</option>
+				<option value="163" id="year163">163</option>
+				<option value="164" id="year164">164</option>
+				<option value="165" id="year165">165</option>
+				<option value="166" id="year166">166</option>
+				<option value="167" id="year167">167</option>
+				<option value="168" id="year168">168</option>
+				<option value="169" id="year169">169</option>
+				<option value="170" id="year170">170</option>
+				<option value="171" id="year171">171</option>
+				<option value="172" id="year172">172</option>
+				<option value="173" id="year173">173</option>
+				<option value="174" id="year174">174</option>
+				<option value="175" id="year175">175</option>
+				<option value="176" id="year176">176</option>
+				<option value="177" id="year177">177</option>
+				<option value="178" id="year178">178</option>
+				<option value="179" id="year179">179</option>
+				<option value="180" id="year180">180</option>
+				<option value="181" id="year181">181</option>
+				<option value="182" id="year182">182</option>
+				<option value="183" id="year183">183</option>
+				<option value="184" id="year184">184</option>
+				<option value="185" id="year185">185</option>
+				<option value="186" id="year186">186</option>
+				<option value="187" id="year187">187</option>
+				<option value="188" id="year188">188</option>
+				<option value="189" id="year189">189</option>
+				<option value="190" id="year190">190</option>
+				<option value="191" id="year191">191</option>
+				<option value="192" id="year192">192</option>
+				<option value="193" id="year193">193</option>
+				<option value="194" id="year194">194</option>
+				<option value="195" id="year195">195</option>
+				<option value="196" id="year196">196</option>
+				<option value="197" id="year197">197</option>
+				<option value="198" id="year198">198</option>
+				<option value="199" id="year199">199</option>
+				<option value="200" id="year200">200</option>
+				<option value="201" id="year201">201</option>
+				<option value="202" id="year202">202</option>
+				<option value="203" id="year203">203</option>
+				<option value="204" id="year204">204</option>
+				<option value="205" id="year205">205</option>
+				<option value="206" id="year206">206</option>
+				<option value="207" id="year207">207</option>
+			</select>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 150px">Hour</td>
+		<td>
+        	<select id='hour_idx' name="?script:setdb('clockcfg','hour_idx')">
+				<option value="1" id="hour1">1</option>
+				<option value="2" id="hour2">2</option>
+				<option value="3" id="hour3">3</option>
+				<option value="4" id="hour4">4</option>
+				<option value="5" id="hour5">5</option>
+				<option value="6" id="hour6">6</option>
+				<option value="7" id="hour7">7</option>
+				<option value="8" id="hour8">8</option>
+				<option value="9" id="hour9">9</option>
+				<option value="10" id="hour10">10</option>
+				<option value="11" id="hour11">11</option>
+				<option value="12" id="hour12">12</option>
+				<option value="13" id="hour13">13</option>
+				<option value="14" id="hour14">14</option>
+				<option value="15" id="hour15">15</option>
+				<option value="16" id="hour16">16</option>
+				<option value="17" id="hour17">17</option>
+				<option value="18" id="hour18">18</option>
+				<option value="19" id="hour19">19</option>
+				<option value="20" id="hour20">20</option>
+				<option value="21" id="hour21">21</option>
+				<option value="22" id="hour22">22</option>
+				<option value="23" id="hour23">23</option>
+				<option value="24" id="hour24">24</option>
+				<option value="25" id="hour25">25</option>
+				<option value="26" id="hour26">26</option>
+				<option value="27" id="hour27">27</option>
+				<option value="28" id="hour28">28</option>
+				<option value="29" id="hour29">29</option>
+				<option value="30" id="hour30">30</option>
+				<option value="31" id="hour31">31</option>
+				<option value="32" id="hour32">32</option>
+				<option value="33" id="hour33">33</option>
+				<option value="34" id="hour34">34</option>
+				<option value="35" id="hour35">35</option>
+				<option value="36" id="hour36">36</option>
+				<option value="37" id="hour37">37</option>
+				<option value="38" id="hour38">38</option>
+				<option value="39" id="hour39">39</option>
+				<option value="40" id="hour40">40</option>
+				<option value="41" id="hour41">41</option>
+				<option value="42" id="hour42">42</option>
+				<option value="43" id="hour43">43</option>
+				<option value="44" id="hour44">44</option>
+				<option value="45" id="hour45">45</option>
+				<option value="46" id="hour46">46</option>
+				<option value="47" id="hour47">47</option>
+				<option value="48" id="hour48">48</option>
+				<option value="49" id="hour49">49</option>
+				<option value="50" id="hour50">50</option>
+				<option value="51" id="hour51">51</option>
+				<option value="52" id="hour52">52</option>
+				<option value="53" id="hour53">53</option>
+				<option value="54" id="hour54">54</option>
+				<option value="55" id="hour55">55</option>
+				<option value="56" id="hour56">56</option>
+				<option value="57" id="hour57">57</option>
+				<option value="58" id="hour58">58</option>
+				<option value="59" id="hour59">59</option>
+				<option value="60" id="hour60">60</option>
+				<option value="61" id="hour61">61</option>
+				<option value="62" id="hour62">62</option>
+				<option value="63" id="hour63">63</option>
+				<option value="64" id="hour64">64</option>
+				<option value="65" id="hour65">65</option>
+				<option value="66" id="hour66">66</option>
+				<option value="67" id="hour67">67</option>
+				<option value="68" id="hour68">68</option>
+				<option value="69" id="hour69">69</option>
+				<option value="70" id="hour70">70</option>
+				<option value="71" id="hour71">71</option>
+				<option value="72" id="hour72">72</option>
+				<option value="73" id="hour73">73</option>
+				<option value="74" id="hour74">74</option>
+				<option value="75" id="hour75">75</option>
+				<option value="76" id="hour76">76</option>
+				<option value="77" id="hour77">77</option>
+				<option value="78" id="hour78">78</option>
+				<option value="79" id="hour79">79</option>
+				<option value="80" id="hour80">80</option>
+				<option value="81" id="hour81">81</option>
+				<option value="82" id="hour82">82</option>
+				<option value="83" id="hour83">83</option>
+				<option value="84" id="hour84">84</option>
+				<option value="85" id="hour85">85</option>
+				<option value="86" id="hour86">86</option>
+				<option value="87" id="hour87">87</option>
+				<option value="88" id="hour88">88</option>
+				<option value="89" id="hour89">89</option>
+				<option value="90" id="hour90">90</option>
+				<option value="91" id="hour91">91</option>
+				<option value="92" id="hour92">92</option>
+				<option value="93" id="hour93">93</option>
+				<option value="94" id="hour94">94</option>
+				<option value="95" id="hour95">95</option>
+				<option value="96" id="hour96">96</option>
+				<option value="97" id="hour97">97</option>
+				<option value="98" id="hour98">98</option>
+				<option value="99" id="hour99">99</option>
+				<option value="100" id="hour100">100</option>
+				<option value="101" id="hour101">101</option>
+				<option value="102" id="hour102">102</option>
+				<option value="103" id="hour103">103</option>
+				<option value="104" id="hour104">104</option>
+				<option value="105" id="hour105">105</option>
+				<option value="106" id="hour106">106</option>
+				<option value="107" id="hour107">107</option>
+				<option value="108" id="hour108">108</option>
+				<option value="109" id="hour109">109</option>
+				<option value="110" id="hour110">110</option>
+				<option value="111" id="hour111">111</option>
+				<option value="112" id="hour112">112</option>
+				<option value="113" id="hour113">113</option>
+				<option value="114" id="hour114">114</option>
+				<option value="115" id="hour115">115</option>
+				<option value="116" id="hour116">116</option>
+				<option value="117" id="hour117">117</option>
+				<option value="118" id="hour118">118</option>
+				<option value="119" id="hour119">119</option>
+				<option value="120" id="hour120">120</option>
+				<option value="121" id="hour121">121</option>
+				<option value="122" id="hour122">122</option>
+				<option value="123" id="hour123">123</option>
+				<option value="124" id="hour124">124</option>
+				<option value="125" id="hour125">125</option>
+				<option value="126" id="hour126">126</option>
+				<option value="127" id="hour127">127</option>
+				<option value="128" id="hour128">128</option>
+				<option value="129" id="hour129">129</option>
+				<option value="130" id="hour130">130</option>
+				<option value="131" id="hour131">131</option>
+				<option value="132" id="hour132">132</option>
+				<option value="133" id="hour133">133</option>
+				<option value="134" id="hour134">134</option>
+				<option value="135" id="hour135">135</option>
+				<option value="136" id="hour136">136</option>
+				<option value="137" id="hour137">137</option>
+				<option value="138" id="hour138">138</option>
+				<option value="139" id="hour139">139</option>
+				<option value="140" id="hour140">140</option>
+				<option value="141" id="hour141">141</option>
+				<option value="142" id="hour142">142</option>
+				<option value="143" id="hour143">143</option>
+				<option value="144" id="hour144">144</option>
+				<option value="145" id="hour145">145</option>
+				<option value="146" id="hour146">146</option>
+				<option value="147" id="hour147">147</option>
+				<option value="148" id="hour148">148</option>
+				<option value="149" id="hour149">149</option>
+				<option value="150" id="hour150">150</option>
+				<option value="151" id="hour151">151</option>
+				<option value="152" id="hour152">152</option>
+				<option value="153" id="hour153">153</option>
+				<option value="154" id="hour154">154</option>
+				<option value="155" id="hour155">155</option>
+				<option value="156" id="hour156">156</option>
+				<option value="157" id="hour157">157</option>
+				<option value="158" id="hour158">158</option>
+				<option value="159" id="hour159">159</option>
+				<option value="160" id="hour160">160</option>
+				<option value="161" id="hour161">161</option>
+				<option value="162" id="hour162">162</option>
+				<option value="163" id="hour163">163</option>
+				<option value="164" id="hour164">164</option>
+				<option value="165" id="hour165">165</option>
+				<option value="166" id="hour166">166</option>
+				<option value="167" id="hour167">167</option>
+				<option value="168" id="hour168">168</option>
+				<option value="169" id="hour169">169</option>
+				<option value="170" id="hour170">170</option>
+				<option value="171" id="hour171">171</option>
+				<option value="172" id="hour172">172</option>
+				<option value="173" id="hour173">173</option>
+				<option value="174" id="hour174">174</option>
+				<option value="175" id="hour175">175</option>
+				<option value="176" id="hour176">176</option>
+				<option value="177" id="hour177">177</option>
+				<option value="178" id="hour178">178</option>
+				<option value="179" id="hour179">179</option>
+				<option value="180" id="hour180">180</option>
+				<option value="181" id="hour181">181</option>
+				<option value="182" id="hour182">182</option>
+				<option value="183" id="hour183">183</option>
+				<option value="184" id="hour184">184</option>
+				<option value="185" id="hour185">185</option>
+				<option value="186" id="hour186">186</option>
+				<option value="187" id="hour187">187</option>
+				<option value="188" id="hour188">188</option>
+				<option value="189" id="hour189">189</option>
+				<option value="190" id="hour190">190</option>
+				<option value="191" id="hour191">191</option>
+				<option value="192" id="hour192">192</option>
+				<option value="193" id="hour193">193</option>
+				<option value="194" id="hour194">194</option>
+				<option value="195" id="hour195">195</option>
+				<option value="196" id="hour196">196</option>
+				<option value="197" id="hour197">197</option>
+				<option value="198" id="hour198">198</option>
+				<option value="199" id="hour199">199</option>
+				<option value="200" id="hour200">200</option>
+				<option value="201" id="hour201">201</option>
+				<option value="202" id="hour202">202</option>
+				<option value="203" id="hour203">203</option>
+				<option value="204" id="hour204">204</option>
+				<option value="205" id="hour205">205</option>
+				<option value="206" id="hour206">206</option>
+				<option value="207" id="hour207">207</option>
+			</select>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 150px">Minute</td>
+        <td>
+        	<select id='minute_idx' name="?script:setdb('clockcfg','minute_idx')">
+				<option value="1" id="minute1">1</option>
+				<option value="2" id="minute2">2</option>
+				<option value="3" id="minute3">3</option>
+				<option value="4" id="minute4">4</option>
+				<option value="5" id="minute5">5</option>
+				<option value="6" id="minute6">6</option>
+				<option value="7" id="minute7">7</option>
+				<option value="8" id="minute8">8</option>
+				<option value="9" id="minute9">9</option>
+				<option value="10" id="minute10">10</option>
+				<option value="11" id="minute11">11</option>
+				<option value="12" id="minute12">12</option>
+				<option value="13" id="minute13">13</option>
+				<option value="14" id="minute14">14</option>
+				<option value="15" id="minute15">15</option>
+				<option value="16" id="minute16">16</option>
+				<option value="17" id="minute17">17</option>
+				<option value="18" id="minute18">18</option>
+				<option value="19" id="minute19">19</option>
+				<option value="20" id="minute20">20</option>
+				<option value="21" id="minute21">21</option>
+				<option value="22" id="minute22">22</option>
+				<option value="23" id="minute23">23</option>
+				<option value="24" id="minute24">24</option>
+				<option value="25" id="minute25">25</option>
+				<option value="26" id="minute26">26</option>
+				<option value="27" id="minute27">27</option>
+				<option value="28" id="minute28">28</option>
+				<option value="29" id="minute29">29</option>
+				<option value="30" id="minute30">30</option>
+				<option value="31" id="minute31">31</option>
+				<option value="32" id="minute32">32</option>
+				<option value="33" id="minute33">33</option>
+				<option value="34" id="minute34">34</option>
+				<option value="35" id="minute35">35</option>
+				<option value="36" id="minute36">36</option>
+				<option value="37" id="minute37">37</option>
+				<option value="38" id="minute38">38</option>
+				<option value="39" id="minute39">39</option>
+				<option value="40" id="minute40">40</option>
+				<option value="41" id="minute41">41</option>
+				<option value="42" id="minute42">42</option>
+				<option value="43" id="minute43">43</option>
+				<option value="44" id="minute44">44</option>
+				<option value="45" id="minute45">45</option>
+				<option value="46" id="minute46">46</option>
+				<option value="47" id="minute47">47</option>
+				<option value="48" id="minute48">48</option>
+				<option value="49" id="minute49">49</option>
+				<option value="50" id="minute50">50</option>
+				<option value="51" id="minute51">51</option>
+				<option value="52" id="minute52">52</option>
+				<option value="53" id="minute53">53</option>
+				<option value="54" id="minute54">54</option>
+				<option value="55" id="minute55">55</option>
+				<option value="56" id="minute56">56</option>
+				<option value="57" id="minute57">57</option>
+				<option value="58" id="minute58">58</option>
+				<option value="59" id="minute59">59</option>
+				<option value="60" id="minute60">60</option>
+				<option value="61" id="minute61">61</option>
+				<option value="62" id="minute62">62</option>
+				<option value="63" id="minute63">63</option>
+				<option value="64" id="minute64">64</option>
+				<option value="65" id="minute65">65</option>
+				<option value="66" id="minute66">66</option>
+				<option value="67" id="minute67">67</option>
+				<option value="68" id="minute68">68</option>
+				<option value="69" id="minute69">69</option>
+				<option value="70" id="minute70">70</option>
+				<option value="71" id="minute71">71</option>
+				<option value="72" id="minute72">72</option>
+				<option value="73" id="minute73">73</option>
+				<option value="74" id="minute74">74</option>
+				<option value="75" id="minute75">75</option>
+				<option value="76" id="minute76">76</option>
+				<option value="77" id="minute77">77</option>
+				<option value="78" id="minute78">78</option>
+				<option value="79" id="minute79">79</option>
+				<option value="80" id="minute80">80</option>
+				<option value="81" id="minute81">81</option>
+				<option value="82" id="minute82">82</option>
+				<option value="83" id="minute83">83</option>
+				<option value="84" id="minute84">84</option>
+				<option value="85" id="minute85">85</option>
+				<option value="86" id="minute86">86</option>
+				<option value="87" id="minute87">87</option>
+				<option value="88" id="minute88">88</option>
+				<option value="89" id="minute89">89</option>
+				<option value="90" id="minute90">90</option>
+				<option value="91" id="minute91">91</option>
+				<option value="92" id="minute92">92</option>
+				<option value="93" id="minute93">93</option>
+				<option value="94" id="minute94">94</option>
+				<option value="95" id="minute95">95</option>
+				<option value="96" id="minute96">96</option>
+				<option value="97" id="minute97">97</option>
+				<option value="98" id="minute98">98</option>
+				<option value="99" id="minute99">99</option>
+				<option value="100" id="minute100">100</option>
+				<option value="101" id="minute101">101</option>
+				<option value="102" id="minute102">102</option>
+				<option value="103" id="minute103">103</option>
+				<option value="104" id="minute104">104</option>
+				<option value="105" id="minute105">105</option>
+				<option value="106" id="minute106">106</option>
+				<option value="107" id="minute107">107</option>
+				<option value="108" id="minute108">108</option>
+				<option value="109" id="minute109">109</option>
+				<option value="110" id="minute110">110</option>
+				<option value="111" id="minute111">111</option>
+				<option value="112" id="minute112">112</option>
+				<option value="113" id="minute113">113</option>
+				<option value="114" id="minute114">114</option>
+				<option value="115" id="minute115">115</option>
+				<option value="116" id="minute116">116</option>
+				<option value="117" id="minute117">117</option>
+				<option value="118" id="minute118">118</option>
+				<option value="119" id="minute119">119</option>
+				<option value="120" id="minute120">120</option>
+				<option value="121" id="minute121">121</option>
+				<option value="122" id="minute122">122</option>
+				<option value="123" id="minute123">123</option>
+				<option value="124" id="minute124">124</option>
+				<option value="125" id="minute125">125</option>
+				<option value="126" id="minute126">126</option>
+				<option value="127" id="minute127">127</option>
+				<option value="128" id="minute128">128</option>
+				<option value="129" id="minute129">129</option>
+				<option value="130" id="minute130">130</option>
+				<option value="131" id="minute131">131</option>
+				<option value="132" id="minute132">132</option>
+				<option value="133" id="minute133">133</option>
+				<option value="134" id="minute134">134</option>
+				<option value="135" id="minute135">135</option>
+				<option value="136" id="minute136">136</option>
+				<option value="137" id="minute137">137</option>
+				<option value="138" id="minute138">138</option>
+				<option value="139" id="minute139">139</option>
+				<option value="140" id="minute140">140</option>
+				<option value="141" id="minute141">141</option>
+				<option value="142" id="minute142">142</option>
+				<option value="143" id="minute143">143</option>
+				<option value="144" id="minute144">144</option>
+				<option value="145" id="minute145">145</option>
+				<option value="146" id="minute146">146</option>
+				<option value="147" id="minute147">147</option>
+				<option value="148" id="minute148">148</option>
+				<option value="149" id="minute149">149</option>
+				<option value="150" id="minute150">150</option>
+				<option value="151" id="minute151">151</option>
+				<option value="152" id="minute152">152</option>
+				<option value="153" id="minute153">153</option>
+				<option value="154" id="minute154">154</option>
+				<option value="155" id="minute155">155</option>
+				<option value="156" id="minute156">156</option>
+				<option value="157" id="minute157">157</option>
+				<option value="158" id="minute158">158</option>
+				<option value="159" id="minute159">159</option>
+				<option value="160" id="minute160">160</option>
+				<option value="161" id="minute161">161</option>
+				<option value="162" id="minute162">162</option>
+				<option value="163" id="minute163">163</option>
+				<option value="164" id="minute164">164</option>
+				<option value="165" id="minute165">165</option>
+				<option value="166" id="minute166">166</option>
+				<option value="167" id="minute167">167</option>
+				<option value="168" id="minute168">168</option>
+				<option value="169" id="minute169">169</option>
+				<option value="170" id="minute170">170</option>
+				<option value="171" id="minute171">171</option>
+				<option value="172" id="minute172">172</option>
+				<option value="173" id="minute173">173</option>
+				<option value="174" id="minute174">174</option>
+				<option value="175" id="minute175">175</option>
+				<option value="176" id="minute176">176</option>
+				<option value="177" id="minute177">177</option>
+				<option value="178" id="minute178">178</option>
+				<option value="179" id="minute179">179</option>
+				<option value="180" id="minute180">180</option>
+				<option value="181" id="minute181">181</option>
+				<option value="182" id="minute182">182</option>
+				<option value="183" id="minute183">183</option>
+				<option value="184" id="minute184">184</option>
+				<option value="185" id="minute185">185</option>
+				<option value="186" id="minute186">186</option>
+				<option value="187" id="minute187">187</option>
+				<option value="188" id="minute188">188</option>
+				<option value="189" id="minute189">189</option>
+				<option value="190" id="minute190">190</option>
+				<option value="191" id="minute191">191</option>
+				<option value="192" id="minute192">192</option>
+				<option value="193" id="minute193">193</option>
+				<option value="194" id="minute194">194</option>
+				<option value="195" id="minute195">195</option>
+				<option value="196" id="minute196">196</option>
+				<option value="197" id="minute197">197</option>
+				<option value="198" id="minute198">198</option>
+				<option value="199" id="minute199">199</option>
+				<option value="200" id="minute200">200</option>
+				<option value="201" id="minute201">201</option>
+				<option value="202" id="minute202">202</option>
+				<option value="203" id="minute203">203</option>
+				<option value="204" id="minute204">204</option>
+				<option value="205" id="minute205">205</option>
+				<option value="206" id="minute206">206</option>
+				<option value="207" id="minute207">207</option>
+			</select>
+		</td>
+	</tr>
+</table>
+</div>
+
+<input style="width: 100px; margin-left: 20px; margin-top: 10px" type="submit" value="Submit">
+
+</form>
+
+</div>
+
+</center>
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+
+</body>
+</html>

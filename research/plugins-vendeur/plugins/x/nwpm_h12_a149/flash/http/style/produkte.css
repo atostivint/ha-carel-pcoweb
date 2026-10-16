@@ -1,0 +1,51 @@
+/* --- ƒuﬂerer Kasten, der Produktbild umschlieﬂt --- */
+div.zentral_unter div.inhalt div.produkt_kasten div.bild_aussen {
+	float:right; 
+	margin:0px 0px 3px 5px; 
+	padding:0px 0px 0px 0px;
+}
+
+/* --- Innerer Kasten, der Produktbild umschlieﬂt, nicht benoetigt --- */
+div.zentral_unter div.inhalt div.produkt_kasten div.bild_innen {
+	margin:0px 0px 3px 0px;
+	padding:0px 0px 0px 0px;
+}
+
+/* --- Produktbild transparent --- */
+div.zentral_unter div.inhalt div.produkt_kasten img.produkt_trans {
+	margin:0px 0px 3px 0px;
+	padding:0px 0px 0px 0px;
+}
+
+/* --- Text zu Produktbild --- */
+div.zentral_unter div.inhalt div.produkt_kasten div.bild_text {
+	font-family:Verdana, Arial, Helvetica, sans-serif; 
+	font-size:80%; 
+	font-weight:bold; 
+	text-align:right; 
+	margin:0px 0px 0px 0px; 
+	padding:0px 0px 0px 0px;
+}
+
+/* --- Produktkasten - klein -  --- */
+div.zentral_unter div.inhalt div.produkt_kasten {
+         width: 530px;
+         float:left;
+	border: 1px solid #FFFFFF;
+	padding: 10px 10px 0px 10px; margin: 1em 0px 10px 0px;
+}
+div.zentral_unter div.inhalt div.produkt_kasten h2 {
+	margin-top: 0em;
+}
+/*---
+div.zentral_unter div.inhalt div.produkt img {
+	float: left; margin: 0px 1em 1em 0px;
+}
+div.zentral_unter div.inhalt div.produkt table {
+	border-width: 0px; border-collapse: collapse; border-spacing: 0px;
+}
+div.zentral_unter div.inhalt div.produkt table th {
+	text-align: left; vertical-align: top;
+	padding: 0px 1em 0px 0px;
+}
+---*/

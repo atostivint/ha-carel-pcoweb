@@ -1,0 +1,306 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- h12 27.03.2013 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,31)%>;
+            date[1]=<%var(0,3,29)%>;
+            date[2]=<%var(0,3,32)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,27)%>;
+            time[1]=<%var(0,3,28)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id=hilfe class="oben" rel="nofollow" target="_blank" href=><script>document.write(Hilfe);</script></a>
+<a id=mail class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="h_index.html" id="startseite" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="h_clock.html" id="einstellungen" class="aktiv" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="h_operatingdata.html" id="betriebsdaten" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="h_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="h_service.html" id="service" title=><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="h_contact.html" id="AZKontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+var anz = '<%getdb('userpage','user_oem')%>';
+if (anz == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<a href="h_network.html" id="network" class="aktiv" title=><script>document.write(Network);</script></a>
+<script type="text/javascript">
+document.getElementById('network').title=Network;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+<li>
+<a href="h_network.html" id="network" title=><script>document.write(Network);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('network').title=Network;
+</script>
+<li>
+<a href="h_email.html" id="email" title=><script>document.write(Email);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('email').title=Email;
+</script>
+<li>
+<a href="#" id="stoerm" target="result" onclick="window.open('','Result','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;"><script>document.write(Stoermeldung);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('stoerm').title=Stoermeldung;
+</script>
+<li>
+<a href="h_logger.html" id="logger" title=><script>document.write(Logger);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('logger').title=Logger;
+</script>
+<li>
+<a href="h_users.html" id="users" title=><script>document.writeln(Users);document.write(Einstellungen);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('users').title=Users;
+</script>
+<li><a href="#" target="Changepassword" onclick="window.open('../../config/changepassword.cgi','Changepassword','height=500, width=600,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">Web Page Passwords</a>
+</li>
+<li><a href="#" target="ChangeUsers" onclick="window.open('pw_changeusers.html','ChangeUsers','height=350, width=700,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">FTP Password</a>
+</li>
+<p>
+<li>
+ <form method='POST' action="h_result.html" name="ParamsForm">
+ <input type="hidden" name="?script:rccmd('reboot')" value='0' style='display:none'>
+ <input id='restart' type="submit" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" title= value=>
+ </form>
+</li>
+<script type="text/javascript">
+document.getElementById('restart').value=Restart;
+document.getElementById('restart').title=Restart;
+</script>
+<p>
+<li>
+<a href="#" id="firmware" target="firmware" onclick="window.open('../../config/pw_firmware.html','Firmware','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;">Firmware</a>
+<br>
+<%fw_release%>
+</li>
+<li>
+<script>document.write(Software);</script><br>
+<script>document.write(Version);</script>
+</li>
+<li>
+Mac Address<br>
+<%macaddress%>
+</li>
+<li>
+IP address (Eth0)<br>
+<%ipaddr,eth0%>
+</li>
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1>
+<script>document.writeln(Users);document.write(Einstellungen);</script><br>
+</h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+<form id="form3" method="post" action="h_users.html" name="ParamsForm">
+  <tbody>
+    <tr class="header">
+      <td bgcolor="#dddddd" width="55%">
+      <h3>
+      <script>document.write(Beschreibung);</script></h3>
+      </td>
+      <td align="right" bgcolor="#dddddd" width="25%">
+      <h3>
+      <script>document.writeln(AktuellerWert);</script></h3>
+      </td>
+      <td bgcolor="#dddddd" width="15%"></td>
+      <td bgcolor="#dddddd" width="5%"></td>
+    </tr>
+<!-- User Einstellungen
+<tr>
+ <td><script>document.write(Kundendienst);</script></td>
+ <td align='right'>
+     <input type="radio" id='en_user_page_1a' name="?script:setdb('userpage','user_page_1')" value='1' <%checkdbradio('userpage','user_page_1','1')%>><script>document.write(Ja);</script>
+     <input type="radio" id='en_user_page_1b' name="?script:setdb('userpage','user_page_1')" value='2' <%checkdbradio('userpage','user_page_1','2')%>><script>document.write(Nein);</script>
+ </td>
+</tr>
+<tr>
+ <td><script>document.writeln(Startseite);document.write(Aendern);</script></td>
+ <td align='right'>
+     <input type="radio" id='en_user_startpage_1a' name="?script:setdb('userpage','user_startpage_1')" value='1' <%checkdbradio('userpage','user_startpage_1','1')%>><script>document.write(Ja);</script>
+     <input type="radio" id='en_user_startpage_1b' name="?script:setdb('userpage','user_startpage_1')" value='0' <%checkdbradio('userpage','user_startpage_1','0')%>><script>document.write(Nein);</script>
+ </td>
+</tr>
+-->
+<tr>
+ <td><script>document.write(Company1);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_company')" id="usercompany" value="<%getdb('userpage','user_company')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Company2);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_company2')" id="usercompany2" value="<%getdb('userpage','user_company2')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Strasse);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_street')" id="usercountry" value="<%getdb('userpage','user_street')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Land);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_country')" id="usercountry" value="<%getdb('userpage','user_country')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Stadt);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_city')" id="usercity" value="<%getdb('userpage','user_city')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Postleitzahl);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_zipcode')" id="userzipcode" value="<%getdb('userpage','user_zipcode')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Email);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_email')" id="useremail" value="<%getdb('userpage','user_email')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Url);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_url')" id="userurl" value="<%getdb('userpage','user_url')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Waermepumpe);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_heatpump')" id="userheatpump" value="<%getdb('userpage','user_heatpump')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Baujahr);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_manufacture')" id="usermanufacture" value="<%getdb('userpage','user_manufacture')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Pufferspeicher);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_buffertank')" id="userbuffertank" value="<%getdb('userpage','user_buffertank')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td><script>document.write(Warmwasserspeicher);</script>*</td>
+ <td align='right'><input class='inputline2mail' type="text" name="?script:setdb('userpage','user_hwatercylinder')" id="userhwatercylinder" value="<%getdb('userpage','user_hwatercylinder')%>" onchange="add()"></td>
+</tr>
+<tr>
+ <td>&nbsp;</td>
+</tr>
+<!-- -->
+</tbody>
+  <tr>
+    <td align="center" colspan=4><input id="abbrechen" class="submit" type="button" onclick='document.location="h_users.html"' value=>
+      &nbsp;&nbsp;<input id="speichern" class="submit" type="submit" value=>
+         <script type="text/javascript">
+         document.getElementById('abbrechen').value=Abbrechen;
+         document.getElementById('speichern').value=Speichern;
+         </script>
+    </td>
+  </tr>
+</form>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="csc-textpic-clear">
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="clear"></div>
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

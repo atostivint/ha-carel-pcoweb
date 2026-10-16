@@ -1,0 +1,112 @@
+section,nom,adr_jlm,adr_h,type,acces,min,max,unite
+Historie,Zusatzumwälzpumpe (M16),,,uint16,R,,,hour
+Historie,Wärmemenge* Heizen 1-4,,,uint16,R,,,kWh
+Historie,Wärmemenge* Heizen 5-8,,,uint16,R,,,kWh
+Historie,Wärmemenge* Heizen 9-12,,,uint16,R,,,kWh
+Historie,Wärmemenge* Warmwasser 1-4,,,uint16,R,,,kWh
+Historie,Wärmemenge* Warmwasser 5-8,,,uint16,R,,,kWh
+Historie,Wärmemenge* Warmwasser 9-12,,,uint16,R,,,kWh
+Historie,Wärmemenge* Schwimmbad 1-4,,,uint16,R,,,kWh
+Historie,Wärmemenge* Schwimmbad 5-8,,,uint16,R,,,kWh
+Historie,Wärmemenge* Schwimmbad 9-12,,,uint16,R,,,kWh
+réglages (table 7),Parallelverschiebung,5036,5002,uint16,R/W,0,38,
+réglages (table 7),Raumtemperatur,46,21,uint16,R/W,15.0,30.0,°C
+réglages (table 7),Festwertsolltemperatur,5037,5003,uint16,R/W,18,60,°C
+réglages (table 7),Heizkurvenendpunkt,5038,5015,uint16,R/W,20,70,°C
+réglages (table 7),Hysterese,47,22,uint16,R/W,0.5,5.0,K
+réglages (table 7),Solltemp. dyn. Kühlung,5043,5024,uint16,R/W,10,35,°C
+réglages (table 8),Auswahl Heizkreis 2,5082,,Register,2,2,,
+réglages (table 8),Auswahl Heizkreis 3,5082,,Register,3,3,,
+réglages (table 8),Heizkurvenendpunkt,5084,,Register,20,70,°C,
+réglages (table 8),Festwertemperatur,5085,,Register,20,60,°C,
+réglages (table 8),Parallelverschiebung,5086,,Register,0,38,,
+réglages (table 8),Mischerlaufzeit,5087,,Register,1,6,Min,
+réglages (table 8),Mischerhysterese,93,,Register,0.5,2.0,K,
+réglages (table 8),Maximale Temperatur,5088,,Register,30,70,°C,
+réglages (table 8),Kühlung Raumsolltemperatur,5089,,Register,0,30,,
+réglages (table 9),Betriebsmodus,5015,5007,uint16,R/W,0,5,
+réglages (table 9),Anzahl Partystunden,5016,5008,uint16,R/W,0,72,hour
+réglages (table 9),Anzahl Urlaubstage,5017,5009,uint16,R/W,0,150,day
+réglages (table 9),Stufen,5034,,uint16,R/W,0,5,
+réglages (table 9),Zeitwert Stoßlüften,127,,uint16,R/W,15,90,
+réglages (table 10),Hysterese,5045,5004,uint16,R/W,2,15,K
+réglages (table 10),Solltemperatur,5047,5022,uint16,R/W,Solltemp. Min.,85,°C
+réglages (table 10),Solltemperatur Minimal,5145,,uint16,R/W,10,Soll.,°C
+réglages (table 10),Solltemperatur Maximal,5048,,uint16,R/W,Soll.,85,°C
+réglages (table 11),Hysterese,5049,,uint16,R/W,1,20,K
+réglages (table 11),Solltemperatur,5051,,uint16,R/W,5,60,°C
+réglages (table 12),Mischer Hysterese,48,20,uint16,R/W,0.5,2.0,K
+réglages (table 12),Grenztemperatur parallel,5020,19,uint16,R/W,-25,35,°C
+réglages (table 12),Mischerlaufzeit,5021,37,uint16,R/W,30,85,Min
+réglages (table 13),Absenkung,5065,,Register,1,1,,
+réglages (table 13),Anhebung,5065,,Register,2,2,,
+réglages (table 13),Absenkung,5065,,Register,3,3,,
+réglages (table 13),Anhebung,5065,,Register,4,4,,
+réglages (table 13),Absenkung,5065,,Register,5,5,,
+réglages (table 13),Anhebung,5065,,Register,6,6,,
+réglages (table 13),Start Stunde 1,5066,,Register,0,23,hour,
+réglages (table 13),Start Minute 1,5067,,Register,0,59,min,
+réglages (table 13),Ende Stunde 1,5068,,Register,0,23,hour,
+réglages (table 13),Ende Minute 1,5069,,Register,0,59,min,
+réglages (table 13),Start Stunde 2,5070,,Register,0,23,hour,
+réglages (table 13),Start Minute 2,5071,,Register,0,59,min,
+réglages (table 13),Ende Stunde 2,5072,,Register,0,23,hour,
+réglages (table 13),Ende Minute 2,5073,,Register,0,59,min,
+réglages (table 13),Sonntag,5074,,Register,0,3,,
+réglages (table 13),Montag,5075,,Register,0,3,,
+réglages (table 13),Dienstag,5076,,Register,0,3,,
+réglages (table 13),Mittwoch,5077,,Register,0,3,,
+réglages (table 13),Donnerstag,5078,,Register,0,3,,
+réglages (table 13),Freitag,5079,,Register,0,3,,
+réglages (table 13),Samstag,5080,,Register,0,3,,
+réglages (table 13),Absenk- / Anhebwert,5081,,Register,0,19,K,
+réglages (table 13),Aktiv Zeit 1,125,,Coil,0,1,no,
+réglages (table 13),Aktiv Zeit 2,126,,Coil,0,1,no,
+réglages (table 14),Warmwasser Sperre,5065,,Register,7,7,,
+réglages (table 14),Start Stunde 1,5066,,Register,0,23,hour,
+réglages (table 14),Start Minute 1,5067,,Register,0,59,min,
+réglages (table 14),Ende Stunde 1,5068,,Register,0,23,hour,
+réglages (table 14),Ende Minute 1,5069,,Register,0,59,min,
+réglages (table 14),Start Stunde 2,5070,,Register,0,23,hour,
+réglages (table 14),Start Minute 2,5071,,Register,0,59,min,
+réglages (table 14),Ende Stunde 2,5072,,Register,0,23,hour,
+réglages (table 14),Ende Minute 2,5073,,Register,0,59,min,
+réglages (table 14),Sonntag,5074,,Register,0,3,,
+réglages (table 14),Montag,5075,,Register,0,3,,
+réglages (table 14),Dienstag,5076,,Register,0,3,,
+réglages (table 14),Mittwoch,5077,,Register,0,3,,
+réglages (table 14),Donnerstag,5078,,Register,0,3,,
+réglages (table 14),Freitag,5079,,Register,0,3,,
+réglages (table 14),Samstag,5080,,Register,0,3,,
+réglages (table 14),Aktiv Zeit 1,125,,Coil,0,1,no,
+réglages (table 14),Aktiv Zeit 2,126,,Coil,0,1,no,
+réglages (table 15),Thermische Desinfektion,5065,,Register,8,8,,
+réglages (table 15),Start Stunde,5066,,Register,0,23,hour,
+réglages (table 15),Start Minute,5067,,Register,0,59,min,
+réglages (table 15),Sonntag,5074,,Register,0,1,,
+réglages (table 15),Montag,5075,,Register,0,1,,
+réglages (table 15),Dienstag,5076,,Register,0,1,,
+réglages (table 15),Mittwoch,5077,,Register,0,1,,
+réglages (table 15),Donnerstag,5078,,Register,0,1,,
+réglages (table 15),Freitag,5079,,Register,0,1,,
+réglages (table 15),Samstag,5080,,Register,0,1,,
+réglages (table 15),Temperatur,5081,,Register,60,85,°C,
+réglages (table 15),Aktiv,125,,Coil,0,1,no,
+réglages (table 16),Zirkulationspumpe,5065,,Register,12,12,,
+réglages (table 16),Start Stunde 1,5066,,Register,0,23,hour,
+réglages (table 16),Start Minute 1,5067,,Register,0,59,min,
+réglages (table 16),Ende Stunde 1,5068,,Register,0,23,hour,
+réglages (table 16),Ende Minute 1,5069,,Register,0,59,min,
+réglages (table 16),Start Stunde 2,5070,,Register,0,23,hour,
+réglages (table 16),Start Minute 2,5071,,Register,0,59,min,
+réglages (table 16),Ende Stunde 2,5072,,Register,0,23,hour,
+réglages (table 16),Ende Minute 2,5073,,Register,0,59,min,
+réglages (table 16),Sonntag,5074,,Register,0,3,,
+réglages (table 16),Montag,5075,,Register,0,3,,
+réglages (table 16),Dienstag,5076,,Register,0,3,,
+réglages (table 16),Mittwoch,5077,,Register,0,3,,
+réglages (table 16),Donnerstag,5078,,Register,0,3,,
+réglages (table 16),Freitag,5079,,Register,0,3,,
+réglages (table 16),Samstag,5080,,Register,0,3,,
+réglages (table 16),Aktiv Zeit 1,125,,Coil,0,1,no,
+réglages (table 16),Aktiv Zeit 2,126,,Coil,0,1,no,

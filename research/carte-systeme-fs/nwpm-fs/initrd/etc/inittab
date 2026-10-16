@@ -1,0 +1,34 @@
+#
+# inittab       This file describes how the INIT process should set up
+#               the system in a certain run-level.
+#
+# Author:       Miquel van Smoorenburg, <miquels@drinkel.nl.mugnet.org>
+#               Modified for Carel pCOWeb by Gabriele Brugnoni
+#				gabrielebrugnoni@dveprojects.com
+#
+
+# Default runlevel. The runlevels used by pCOWeb are:
+#   0 - halt (Do NOT set initdefault to this)
+#   1 - unused
+#   2 - Normal runlevel, execute all pCO Applications
+#   3 - EMERGENCY runlevel, console, default web
+#   4 - Serial console
+#   5 - unused
+#   6 - reboot (Do NOT set initdefault to this)
+# 
+id:2:initdefault:
+
+# System initialization.
+si::sysinit:/etc/rc.d/rc.sysinit
+
+# Power failure
+pf:0:once:/sbin/shutdown -r now
+
+l0:0:wait:/etc/rc.d/rc 0
+l2:2:wait:/etc/rc.d/rc 2
+l3:3:wait:/etc/rc.d/rc 3
+l4:4:wait:/etc/rc.d/rc 4
+l6:6:wait:/etc/rc.d/rc 6
+
+# Run gettys in EMERGENCY runlevels
+3:0346:respawn:/bin/agetty ttyAM0 115200 vt100

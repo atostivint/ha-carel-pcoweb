@@ -1,0 +1,139 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="/config/style.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+</head>
+
+<body>
+
+<center>
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_administrator.html">General</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_network.html">Network</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_tlefts.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="seltab">pCO Com</td>
+    <td class="imagetab"><img src="/config/img/pw_trights.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_snmp.html">SNMP</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_bacnet.html">BACNet</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="scanplugins.cgi">Plugins</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_users.html">Users</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_firmware.html">Firmware</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+  </tr>
+</table>
+
+<div id="list-menu">
+
+<div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Serial communication</div>
+
+<div style="padding: 20px">This value controls the communication between pCOWeb and pCOx.<br>
+Modify carefully.</div>
+
+<div style="padding: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">
+Please note that you have to reboot pCOWeb device after change the following settings
+</div>
+<form id="network-menu" style="padding-left: 10px;" method="post" action="pw_pcocom.html">
+  <table style="margin: 10px" cellpadding="3">
+    <tr>
+      <td style="width: 100px; font-size: 14px;">Protocol:</td>
+      <td>
+        <select name="?script:setdb('commcfg','proto')">
+          <option value="1" <%checkdbsel('commcfg','proto','1')%>>Carel</option>
+          <option value="30" <%checkdbsel('commcfg','proto','30')%>>Modbus Ext</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 100px; font-size: 14px;">Baud Rate:</td>
+      <td>
+        <select name="?script:setdb('commcfg','speed')">
+          <option value="300" <%checkdbsel('commcfg','speed','300')%>>300</option>
+          <option value="600" <%checkdbsel('commcfg','speed','600')%>>600</option>
+          <option value="1200" <%checkdbsel('commcfg','speed','1200')%>>1200</option>
+          <option value="2400" <%checkdbsel('commcfg','speed','2400')%>>2400</option>
+          <option value="4800" <%checkdbsel('commcfg','speed','4800')%>>4800</option>
+          <option value="9600" <%checkdbsel('commcfg','speed','9600')%>>9600</option>
+          <option value="19200" <%checkdbsel('commcfg','speed','19200')%>>19200</option>
+          <option value="38400" <%checkdbsel('commcfg','speed','38400')%>>38400</option>
+          <option value="57600" <%checkdbsel('commcfg','speed','57600')%>>57600</option>
+          <option value="115200" <%checkdbsel('commcfg','speed','115200')%>>115200</option>
+        </select>
+      </td>
+      <td>bps</td>
+    </tr>
+		<tr>
+			<td style="width: 100px; font-size: 14px;">Modbus Slave Address</td>
+			<td><input style="width: 40px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('commcfg','modbus_slave')" value="<%getdb('commcfg','modbus_slave')%>"></td>
+		</tr>
+		<tr>
+			<td style="width: 100px; font-size: 14px;">Max Digital</td>
+			<td><input style="width: 40px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('commcfg','max_d')" value="<%getdb('commcfg','max_d')%>"></td>
+		</tr>
+		<tr>
+			<td style="width: 100px; font-size: 14px;">Max Integer</td>
+			<td><input style="width: 40px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('commcfg','max_i')" value="<%getdb('commcfg','max_i')%>"></td>
+		</tr>
+		<tr>
+			<td style="width: 100px; font-size: 14px;">Max Analog</td>
+			<td><input style="width: 40px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('commcfg','max_a')" value="<%getdb('commcfg','max_a')%>"></td>
+		</tr>
+    <!--<tr>
+      <td style="font-size: 14px;">Parity: </td>
+      <td>
+        <select name="?script:setdb('commcfg','parity')">
+          <option value="n" <%checkdbsel('commcfg','parity','n')%>>None</option>
+          <option value="e" <%checkdbsel('commcfg','parity','e')%>>Even</option>
+          <option value="o" <%checkdbsel('commcfg','parity','o')%>>Odd</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td style="font-size: 14px;">Data: </td>
+      <td>
+        <select name="?script:setdb('commcfg','data')">
+          <option value="5" <%checkdbsel('commcfg','data','5')%>>5</option>
+          <option value="6" <%checkdbsel('commcfg','data','6')%>>6</option>
+          <option value="7" <%checkdbsel('commcfg','data','7')%>>7</option>
+          <option value="8" <%checkdbsel('commcfg','data','8')%>>8</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td style="font-size: 14px;">Stop: </td>
+      <td>
+        <select name="?script:setdb('commcfg','stop')">
+          <option value="1" <%checkdbsel('commcfg','stop','1')%>>1</option>
+          <option value="2" <%checkdbsel('commcfg','stop','2')%>>2</option>
+        </select>
+      </td>
+    </tr>-->
+  </table>
+
+<input style="width: 100px; margin-left: 20px; margin-top: 10px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="submit" value="Submit">
+</form>
+</div>
+</center>
+
+<div id="back-bottom">
+(C) Copyright 2003 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:info@carel.com">info@carel.com</a><br>
+Linux porting and software implemented by DVE Progettazione Elettronica, Varese (Italy). <a href="mailto:info@dveprojects.com">info@dveprojects.com</a><br>
+</div>
+</body>
+</html>

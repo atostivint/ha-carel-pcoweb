@@ -1,0 +1,456 @@
+A { 
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  color : #FF0000;
+}
+
+a:link, a:active, a:visited a:hover {
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  color : #FF0000;
+}
+
+body {
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  color: #999999;
+  font-size: 12px;
+  font-style: normal;
+}
+
+pre {
+  /*font-family: Verdana, Arial, Helvetica, sans-serif;*/
+  font-family: courier, serif;
+  color: #999999;
+  font-size: 12px;
+  font-style: normal;
+}
+
+input {
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+TABLE.var1 { 
+  table-layout: fixed;
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  border: none;
+  border-width: thin;
+  border-color: white;
+  color: #000000;
+  width: 750px;
+  font-size: 12px;
+  font-style: normal;
+  vertical-align: middle;
+  empty-cells: show;
+  padding: 0px;
+}
+TABLE.var3 { 
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  /*border: 2px solid white;*/
+  color: #000000;
+  width: 100%;
+  text-align: right;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: bold;
+}
+
+TABLE.var4 { 
+  table-layout: fixed;
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  /*border: solid;*/
+  border: none;
+  border-width: thin;
+  border-color: white;
+  color: #000000;
+  /*width: 900px;*/
+  text-align: center;
+  font-size: 12px;
+  font-style: normal;
+  vertical-align: middle;
+}
+
+.Row1 { 
+  background-color: #FFFFFF;
+}
+
+.Row2 {
+  background-color: #f1f1f1;
+}
+
+.Row3 {
+  background-color: #c0c0c0;
+  height: 60px;
+}
+
+.Row4 {
+  background-color: #f1f1f1;
+  height: 60px;
+}
+
+TR.Head1 {
+  background-color: #999999;
+  font-weight: bold;
+  color: #FFFFFF;
+  border: 0px solid white;
+}
+
+TR.Head2 {
+  border: 2px solid white;
+  /*height: 30px;*/
+}
+
+TD.Head1 {
+  font-weight: bold;
+  width: 100px;
+  font-size: 12px;
+  font-style: normal;
+  text-align: center;
+  border: 0px solid white;
+  padding: 3px;
+}
+
+TD.Head2 {
+  font-weight: bold;
+  font-size: 12px;
+  font-style: normal;
+  text-align: center;
+  border: 0px solid white;
+  padding: 3px;
+}
+
+TD.Col1 {
+  font-weight: bold;
+  width: 60px;
+  text-align: center;
+  border: 0px solid white;
+  padding: 0px;
+}
+
+TD.Col2 {
+  width: 50px;
+  text-align: center;
+  border: 0px solid white;
+  padding: 0px;
+}
+
+/* end old style.css */
+
+/* start old pw_s.css */
+
+a.gtablink:LINK  {  color: #808080; text-decoration: none}
+a.gtablink:VISITED  {  color: #808080; text-decoration: none}
+a.gtablink:HOVER {  color: #FF0000; text-decoration: none; }
+
+.gen {
+  table-layout: fixed;
+  width: 792px;
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  background-position: center;
+  border: none;
+  padding: 0px;
+}
+
+.gen1 {
+  table-layout: fixed;
+  width: 520px;
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  background-position: center;
+  border: none;
+  border-spacing: 0px;
+  border-collapse: collapse;
+  padding: 0px;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.graytab {
+  width: 75px;
+  height: 20px;
+  font-weight: bold;
+  color: #808080;
+  background-color: #f8f8f8;
+  text-align: center;
+  background-image: url('/config/img/pw_tgtabbk.jpg');
+  border: none;
+  border-spacing: 0px;
+  border-collapse: collapse;
+  padding: 0px;
+}
+
+.graytabm {
+  width: 80px;
+  height: 20px;
+  font-weight: bold;
+  color: #808080;
+  background-color: #f8f8f8;
+  text-align: center;
+  background-image: url('/config/img/pw_tgtabbk.jpg');
+  border: none;
+  border-spacing: 0px;
+  border-collapse: collapse;
+  padding: 0px;
+}
+
+.seltab {
+  width: 75px;
+  height: 20px;
+  font-weight: bold;
+  color: #000000;
+  background-color: #cccccc;
+  text-align: center;
+  border: none;
+  padding: 0px;
+}
+
+.seltabm {
+  width: 80px;
+  height: 20px;
+  font-weight: bold;
+  color: #000000;
+  background-color: #cccccc;
+  text-align: center;
+  border: none;
+  padding: 0px;
+}
+
+.imagetab {
+  width: 12px;
+  height: 20px;
+}
+
+.imagetabl {
+  width: 12px;
+  height: 20px;
+  background-image: url('/config/img/pw_trightg.jpg');
+  background-repeat: no-repeat;
+  padding: 0px;
+}
+
+.imagetabr {
+  width: 12px;
+  height: 20px;
+  background-image: url('/config/img/pw_tleftg.jpg');
+  background-repeat: no-repeat;
+  padding: 0px;
+}
+
+.imagetabls /* .imagetabr selected*/ {
+  width: 12px;
+  height: 20px;
+  background-image: url('/config/img/pw_tlefts.jpg');
+  background-repeat: no-repeat;
+  padding: 0px;
+}
+
+.imagetabrs /* .imagetabl selected*/ {
+  width: 12px;
+  height: 20px;
+  background-image: url('/config/img/pw_trights.jpg');
+  background-repeat: no-repeat;
+  padding: 0px;
+}
+
+
+.gtableft {
+  font-weight: bold;
+  color: #808080;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.bgitem {
+  line-height: 22px;
+  background-color: #e8e8e8;
+  text-align: center;
+}
+
+.mainstyle {
+  color: #000000;
+  background-color: #ffffff;
+  background-image: url(/http/pw_back.jpg);
+}
+
+.sysname {width: 380px;}
+.fineline {line-height: 4px; background-color: #cccccc;}
+
+td.list_input {
+  width: 250px;
+  padding-left: 30px;
+}
+
+td.list_host {
+  width: 80px;
+  padding-left: 30px;
+}
+
+td.list_trap_dx {
+  width: 70px;
+  padding-left: 30px;
+}
+
+ul.events {
+	padding: 0px;
+	margin: 0px;
+	height: 60px;
+	font-weight: normal;
+}
+
+.general_event {
+	list-style-type: none;
+	display: block;
+	background-color: #ffb3b3;
+	color: red;
+	font-weight: bold;
+}
+
+.Trap_event {
+	list-style-type: none;
+	display: block;
+	font-weight: normal;
+	/*background-color: #feff96;*/
+}
+
+.Email_event {
+	list-style-type: none;
+	display: block;
+	font-weight: normal;
+	/*background-color: #cdffb7;*/
+}
+
+.FtpPush_event {
+	list-style-type: none;
+	display: block;
+	font-weight: normal;
+	/*background-color: #b5ffff;*/
+}
+
+#list-menu {
+  width: 790px;  /* gen width +2px border */
+  text-align: left;
+  font-size: 14px;
+  padding: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border: 1px solid #cccccc;
+  margin: 0px;
+}
+
+#list-menu ul {
+  list-style-type: circle;
+}
+
+#list-menu li {
+  list-style-type: circle;
+  list-style-image: url('/config/img/pw_square.gif');
+  width: 400px;
+  padding: 0px;
+  border: 0px;
+  margin: 0px;
+}
+
+#list-menu a {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 5px;
+  display: block;
+  background-color: #FFFFFF;
+  text-decoration: none;
+}
+
+#list-menu a:link, #list-menu a:active, #list-menu a:visited {
+  color: #999999;
+  font-weight: bold;
+}
+
+#list-menu a:hover {
+  background-color: #f1f1f1;
+  color: #ff0000;
+}
+
+#back-bottom {
+  font-size: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: left;
+  margin: 0px;
+  border: none;
+}
+
+#back-bottom ul {
+  list-style-type: none;
+}
+
+#back-bottom li {
+  list-style-type: none;
+}
+
+#back-bottom a:link, #back-bottom a:active, #back-bottom a:visited {
+  color: #ff0000;
+  font-weight: bold;
+  font-style: normal;
+  text-align: left;
+  margin: 0px;
+  border: none;
+}
+
+#network-menu {
+  text-align: left;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  display: inline;
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+#network-menu ul {
+  list-style-type: none;
+  font-size: 14px;
+  margin: 10px;
+  padding: 0px;
+}
+
+#network-menu li {
+  display: inline;
+  padding-left: 10px;
+  margin: 0px;
+  border: none;
+}
+
+#network-menu select {
+  font-family: Verdana, Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+#net-bordo {
+  border: 1px solid #cccccc;
+  padding: 0px;
+  margin: 10px;
+  width: 200px;
+}
+
+#trapmap {
+  text-align: left;
+  font-size: 14px;
+  padding: 20px;
+  border: none;
+}
+
+#trapmap a {
+  /*padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 5px;*/
+  display: block;
+  text-decoration: none;
+}
+
+#trapmap a:link, #trapmap a:active, #trapmap a:visited {
+  color: #000000;
+  /*font-weight: bold;*/
+}
+
+#trapmap a:hover {
+  color: #ff0000;
+}

@@ -1,0 +1,47 @@
+# /etc/init.d/functions/highlight
+#
+# Common script highlight functions
+#
+# (C) Copyright 2004 - DVE Progettazione Elettronica, Varese (Italy)
+# All rights reserved
+#
+
+export escGreen=`echo -e "\033[1m\033[32m"`
+export escRed=`echo -e "\033[1m\033[31m"`
+export escYell=`echo -e "\033[1m\033[33m"`
+export escNorm=`echo -e "\033[m"`
+export msgOk=`echo -e "[\033[1m\033[32mOK\033[m]"`
+export msgDone=`echo -e "[\033[1m\033[32mDone\033[m]"`
+export msgYes=`echo -e "[\033[1m\033[32mYes\033[m]"`
+export msgNo=`echo -e "[\033[1m\033[32mNo\033[m]"`
+export msgError=`echo -e "[\033[31mError\033[m]"`
+export msgFail=`echo -e "[\033[31mFailed\033[m]"`
+export msgBad=`echo -e "[\033[31mBad\033[m]"`
+
+#
+#  Echo script message
+#
+function showMsg(){
+	printf "%-70s" "$1"
+}
+
+#
+#  Show status message
+#
+function showStatus(){
+	case "$1" in
+	0)	echo "$msgOk";;
+	1)	echo "$msgFail";;
+	ok)	echo "$msgOk";;
+	error)	echo "$msgError";;
+	bad)	echo "$msgBad";;
+	yes)	echo "$msgYes";;
+	no)	echo "$msgNo";;
+	done)	echo "$msgDone";;
+	failed)	echo $msgFail;;
+	kill*)	test "$1" = "kill" && echo '[Not runn]' || echo $msgOk;;
+
+	*)	echo "$1";;
+
+	esac
+}

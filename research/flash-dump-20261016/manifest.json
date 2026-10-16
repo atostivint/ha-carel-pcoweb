@@ -1,0 +1,26 @@
+[
+  {
+    "file": "mtd0_PCO-mapped-Flash.img",
+    "bytes": 8388608,
+    "sha256": "47e4b32fb7ec3e9708e81e7ac323f38efab929bbeed63d22cf27a931aae56f18",
+    "cksum": "1980364667"
+  },
+  {
+    "file": "mtd1_Block0-system.img",
+    "bytes": 3276800,
+    "sha256": "632165527069b17a49decedbc538480cfd99884a9b2344229a475361dc645a93",
+    "cksum": "1346427409"
+  },
+  {
+    "file": "mtd2_Backup.img",
+    "bytes": 131072,
+    "sha256": "25d77993bf956504ef3670b1decca22754d27fe84728f84ca79befb89d5422c3",
+    "cksum": "636479188"
+  },
+  {
+    "file": "mtd3_Disk-JFFS2.img",
+    "bytes": 4980736,
+    "sha256": "6fe07d985d683ce0c67eae22f678df4171720ee27e25c8859a7d7d582103af30",
+    "cksum": "3487610663"
+  }
+]

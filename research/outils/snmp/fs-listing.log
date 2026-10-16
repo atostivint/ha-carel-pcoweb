@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/root/workspace/Alexandre/Perso/chauffage-dimplex/tools/fetch-pcoweb-fs.py", line 85, in <module>
+    walk('/', mode, roots)
+    ~~~~^^^^^^^^^^^^^^^^^^
+  File "/root/workspace/Alexandre/Perso/chauffage-dimplex/tools/fetch-pcoweb-fs.py", line 63, in walk
+    walk(full, mode, roots)
+    ~~~~^^^^^^^^^^^^^^^^^^^
+  File "/root/workspace/Alexandre/Perso/chauffage-dimplex/tools/fetch-pcoweb-fs.py", line 63, in walk
+    walk(full, mode, roots)
+    ~~~~^^^^^^^^^^^^^^^^^^^
+  File "/root/workspace/Alexandre/Perso/chauffage-dimplex/tools/fetch-pcoweb-fs.py", line 60, in walk
+    typ, size = facts.get('type', ''), int(facts.get('size', 0) or 0)
+                                       ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '204,'

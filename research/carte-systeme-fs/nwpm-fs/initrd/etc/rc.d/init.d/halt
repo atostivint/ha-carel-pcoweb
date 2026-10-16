@@ -1,0 +1,30 @@
+#!/bin/bash
+#
+
+
+# See how we were called.
+case "$0" in
+  *halt)
+	message="The system is halted"
+	command="halt"
+	;;
+  *reboot)
+	message="Please stand by while rebooting the system..."
+	command="reboot"
+	;;
+  *)
+	echo "$0: call me as \"rc.halt\" or \"rc.reboot\" please!"
+	exit 1
+	;;
+esac
+
+
+
+# Unmount file systems, killing processes if we have to.
+umount /usr/local/root/flash 2>/dev/null
+umount /usr/local 2>/dev/null
+umount /usr/flashdisk 2>/dev/null
+umount /var/backup 2>/dev/null
+umount -a
+
+eval $command -i -d -p

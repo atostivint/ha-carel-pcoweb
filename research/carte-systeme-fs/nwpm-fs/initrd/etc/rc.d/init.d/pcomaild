@@ -1,0 +1,30 @@
+#!/bin/bash
+
+PATH=$PATH:/usr/net-snmp-arm/bin:/usr/net-snmp-arm/sbin
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+	showMsg "Starting pcomaild..."
+	pcomaild > /dev/null
+	showStatus "$?"
+	;;
+    stop)
+	showMsg "Stopping pcomaild..."
+	id=$(pidof pcomaild)
+	kill $id
+	showStatus "kill$id"
+        ;;
+    restart)
+	$0 stop
+	$0 start
+	;;
+    status)
+	echo "pcod:    " $(pidof pcomaild)
+	;;
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

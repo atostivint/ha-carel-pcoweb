@@ -1,0 +1,559 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>Log Configuration</title>
+
+  <script type="text/javascript">
+  	function getEnabled() {
+	  	var enabled1="<%getdb('logcfg','variable_1_index')%>";
+	  	if ( enabled1 == "") {
+		    enabled1="1";
+		    document.getElementById("en1a").checked=true;
+		}
+
+	  	var enabled2="<%getdb('logcfg','variable_2_index')%>";
+	  	if ( enabled2 == "") {
+		    enabled2="1";
+                    document.getElementById("en2a").checked=true;
+                }
+
+	  	var enabled3="<%getdb('logcfg','variable_3_index')%>";
+	  	if ( enabled3 == "") {
+		    enabled3="1"
+                    document.getElementById("en3a").checked=true;
+		};
+
+	  	var enabled4="<%getdb('logcfg','variable_4_index')%>";
+	  	if ( enabled4 == "") {
+		    enabled4="1"
+                    document.getElementById("en4a").checked=true;
+		};
+
+	  	var enabled5="<%getdb('logcfg','variable_5_index')%>";
+	  	if ( enabled5 == "") {
+		    enabled5="1"
+                    document.getElementById("en5a").checked=true;
+		};
+
+	  	var enabled6="<%getdb('logcfg','variable_6_index')%>";
+	  	if ( enabled6 == "") {
+		    enabled6="1"
+                    document.getElementById("en6a").checked=true;
+		};
+
+	  	var enabled7="<%getdb('logcfg','variable_7_index')%>";
+	  	if ( enabled7 == "") {
+		    enabled7="1"
+                    document.getElementById("en7a").checked=true;
+		};
+
+	  	var enabled8="<%getdb('logcfg','variable_8_index')%>";
+	  	if ( enabled8 == "") {
+		    enabled8="1"
+                    document.getElementById("en8a").checked=true;
+		};
+
+	  	var enabled9="<%getdb('logcfg','variable_9_index')%>";
+	  	if ( enabled9 == "") {
+		    enabled9="1"
+                    document.getElementById("en9a").checked=true;
+		};
+
+	  	var enabled10="<%getdb('logcfg','variable_10_index')%>";
+	  	if ( enabled10 == "") {
+		    enabled10="1"
+                    document.getElementById("en10a").checked=true;
+		};
+
+	  	document.getElementById("var1en"+enabled1).selected=true;
+	  	Check_EnVar('1');
+
+	  	document.getElementById("var2en"+enabled2).selected=true;
+	  	Check_EnVar('2');
+
+	  	document.getElementById("var3en"+enabled3).selected=true;
+	  	Check_EnVar('3');
+
+	  	document.getElementById("var4en"+enabled4).selected=true;
+	  	Check_EnVar('4');
+
+	  	document.getElementById("var5en"+enabled5).selected=true;
+	  	Check_EnVar('5');
+
+	  	document.getElementById("var6en"+enabled6).selected=true;
+	  	Check_EnVar('6');
+
+	  	document.getElementById("var7en"+enabled7).selected=true;
+	  	Check_EnVar('7');
+
+	  	document.getElementById("var8en"+enabled8).selected=true;
+	  	Check_EnVar('8');
+
+	  	document.getElementById("var9en"+enabled9).selected=true;
+	  	Check_EnVar('9');
+
+	  	document.getElementById("var10en"+enabled10).selected=true;
+	  	Check_EnVar('10');
+
+	}
+	
+	function Check_EnVar(var_idx) {
+		if (document.getElementById("en"+var_idx+"a").checked==true) {
+			document.getElementById("type_var_"+var_idx).disabled=true;
+			document.getElementById("index_var_"+var_idx).disabled=true;
+			document.getElementById("text_var_"+var_idx).disabled=true;
+		} else {
+			document.getElementById("type_var_"+var_idx).disabled=false;
+			document.getElementById("index_var_"+var_idx).disabled=false;
+			document.getElementById("text_var_"+var_idx).disabled=false;
+		}
+		
+	}
+	
+	function update() {				
+			alert('Please wait while pCOWeb is creating csv files.\n\nThis step will keep one minute\n\n');
+	}
+	
+	function gencode(nvar,min,max) {
+	    for ( var row=min; row<=max; row++) {
+		document.write("<option value="+row+" id='var"+nvar+"en"+row+"'>"+row+"<\/option>");
+	    }
+	}
+
+ </script>
+</head>
+
+<body onLoad="getEnabled();">
+
+<center>
+
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr>
+    <td class="imagetab"><img src="img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_clockcfg.html">Clock</a></td>
+    <td class="imagetab"><img src="img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="img/pw_tlefts.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="seltab">Logger</td>
+    <td class="imagetab"><img src="img/pw_trights.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td style="width: 592"><td>
+  </tr>
+</table>
+
+
+
+
+<!--
+<div style="font-size: 16px; font-weight: bold; color: #000000; text-align: center">
+!!TAKE CARE!!<br>
+Logger is updated every midnight<br>
+has to be configured to transmit clock variables<br>
+to pCOWeb using 5 integer supervisor variables,<br>
+otherwise clock synchronizer and logger will do not work.<br>
+Contact EasyTools Customer Care for more informations.<br>
+</div>
+-->
+
+<div id="list-menu">
+
+<div id="network-menu">
+
+<ul style="list-style-type: none; list-style-image: none">
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Download logged data and graphs</li>
+</ul>
+
+</div>
+
+<ul>
+  <li><a href="updatecsv.cgi" target="checklog" onclick="window.open('updatecsv.cgi','Checklog','height=300, width=600,toolbar=yes,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">Update csv files and graph</a></li>
+	<!--<li><a href="ftp://httpadmin@<%ipaddr,eth0%>/log" target="checklog" onclick="window.open('ftp://httpadmin@<%ipaddr,eth0%>/log','Checklog','height=300, width=600,toolbar=yes,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">Download all the csv and graphs via ftp</a></li>-->
+  <li><a href="loglist.cgi" target="checklog" onclick="window.open('loglist.cgi','Checklog','height=300, width=600,toolbar=yes,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">Download all the csv and graphs via web pages</a></li>	<!--<li><a href="#" target="checklog" onclick="update();">Download all the csv files</a></li>-->
+  <li><a href="latest_csv.cgi" target="checklog" onclick="window.open('latest_csv.cgi','Checklog','height=300, width=500,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=no'); return false;">Download only the latest csv files</a></li>
+  <li><a href="pw_lastgraph.html" target="checklog" onclick="window.open('pw_lastgraph.html','Checklog','height=650, width=700,toolbar=yes,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">View last graph</a></li>
+</ul>
+
+<div id="network-menu">
+
+<ul style="list-style-type: none; list-style-image: none">
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Logger status</li>
+</ul>
+</div>
+
+<ul>
+  <li><a href="#" target="checklog" onclick="window.open('checklog.cgi','Checklog','height=300, width=600,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">Check logger status and free space available</a></li>
+</ul>
+
+<div id="network-menu">
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Logger Configuration</li>
+</ul>
+</div>
+
+<ul>
+  <li><a href="pw_logemail.html" target="logbyemail" onclick="window.open('pw_logemail.html','Checklog','height=300, width=800,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">Log by E-Mail Configuration</a></li>
+</ul>
+
+<form id="network-menu" method=POST enctype="application/x-www-form-urlencoded " action="pw_logcfg.html" onSubmit="window.open('kill.cgi?app=logger&amp;sig=SIGUSR2&amp;text=Updating logger configuration...','PrepareUpload','height=400, width=500,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); document.network-menu.submit();">
+
+<div style="padding-left: 30px">
+<table>
+  <tbody style="font-size: 14px;">
+  <tr>
+    <td style="width: 170px">Enable logger</td>
+    <td>
+      <input type="radio" name="?script:setdb('logcfg','logger_enabled')" value="0" id='logger_enabled_a' <%checkdbradio('logcfg','logger_enabled','0')%>>Disabled (*)
+      <input type="radio" name="?script:setdb('logcfg','logger_enabled')" value="1" id='logger_enabled_b' <%checkdbradio('logcfg','logger_enabled','1')%>>Enabled
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2 style="padding-left: 20px; font-size: 12px;">(*)To stop the logger you must restart pCOWeb</td>
+  </tr>
+  <tr>
+    <td style="width: 170px">Time Sample</td>
+    <td>
+      <select id='time_sample' name="?script:setdb('logcfg','time_scheduler')">
+        <option value="0" <%checkdbsel('logcfg','time_scheduler','0')%>>30 seconds</option>
+        <option value="1" <%checkdbsel('logcfg','time_scheduler','1')%>>1 minute</option>
+        <option value="2" <%checkdbsel('logcfg','time_scheduler','2')%>>5 minutes</option>
+        <option value="3" <%checkdbsel('logcfg','time_scheduler','3')%>>15 minutes</option>
+        <option value="4" <%checkdbsel('logcfg','time_scheduler','4')%>>30 minutes</option>
+        <option value="5" <%checkdbsel('logcfg','time_scheduler','5')%>>1 hour</option>
+        <option value="6" <%checkdbsel('logcfg','time_scheduler','6')%>>2 hours</option>
+        <option value="7" <%checkdbsel('logcfg','time_scheduler','7')%>>4 hours</option>
+        <option value="8" <%checkdbsel('logcfg','time_scheduler','8')%>>6 hours</option>
+        <option value="9" <%checkdbsel('logcfg','time_scheduler','9')%>>8 hours</option>
+        <option value="10" <%checkdbsel('logcfg','time_scheduler','10')%>>12 hours</option>
+        <option value="11" <%checkdbsel('logcfg','time_scheduler','11')%>>24 hours</option>
+      </select>
+    </td>
+  </tr>
+  <tr>
+    <td style="width: 170px">Compression (.gz)</td>
+    <td>
+      <input type="radio" name="?script:setdb('logcfg','gzip_enabled')" value="0" id='en_gzip_a' <%checkdbradio('logcfg','gzip_enabled','0')%>>Disabled
+      <input type="radio" name="?script:setdb('logcfg','gzip_enabled')" value="1" id='en_gzip_b' <%checkdbradio('logcfg','gzip_enabled','1')%>>Enabled			
+    </td>
+  </tr>
+  </tbody>
+</table>
+
+<br>
+
+<div style="font-size: 14px; padding-bottom: 10px">Choose index and type and put a simple description for the logged variables.</div>
+
+<table>
+  <tbody style="font-size: 14px;">
+  <tr>
+    <td>Variable</td>
+    <td>Enabled/Disabled</td>
+    <td>Type</td>
+    <td>Index</td>
+    <td>Short Description</td>
+  </tr>
+  <tr style="padding-top: 10px">
+    <td style="font-weight: bold; width: 120px">Variable 1</td>
+    <td style="width: 180px">
+      <input type="radio" name="?script:setdb('logcfg','variable_1_enabled')" value="0" id='en1a' onclick="Check_EnVar('1')" <%checkdbradio('logcfg','variable_1_enabled','0')%>>Disabled
+      <input type="radio" name="?script:setdb('logcfg','variable_1_enabled')" value="1" id='en1b' onclick="Check_EnVar('1')" <%checkdbradio('logcfg','variable_1_enabled','1')%>>Enabled
+    </td>
+    <td>
+      <select id='type_var_1' name="?script:setdb('logcfg','variable_1_type')">
+        <option value="0" <%checkdbsel('logcfg','variable_1_type','0')%>>Digital</option>
+        <option value="1" <%checkdbsel('logcfg','variable_1_type','1')%>>Analog</option>
+        <option value="2" <%checkdbsel('logcfg','variable_1_type','2')%>>Integer</option>
+      </select>
+    </td>
+    <td>
+      <select id='index_var_1' name="?script:setdb('logcfg','variable_1_index')">
+        <script type="text/javascript">
+  	  gencode(1,1,207);
+	</script>
+      </select>
+    </td>
+    <td>
+      <input style="width: 200px" type="text" id='text_var_1' name="?script:setdb('logcfg','variable_1_description')" value="<%getdb('logcfg','variable_1_description')%>">
+    </td>
+  </tr>
+  <tr style="padding-top: 10px">
+    <td style="font-weight: bold; width: 120px">Variable 2</td>
+    <td style="width: 180px">
+      <input type="radio" name="?script:setdb('logcfg','variable_2_enabled')" value="0" id='en2a' onclick="Check_EnVar('2')" <%checkdbradio('logcfg','variable_2_enabled','0')%>>Disabled
+      <input type="radio" name="?script:setdb('logcfg','variable_2_enabled')" value="1" id='en2b' onclick="Check_EnVar('2')" <%checkdbradio('logcfg','variable_2_enabled','1')%>>Enabled
+    </td>
+    <td>
+      <select id='type_var_2' name="?script:setdb('logcfg','variable_2_type')">
+        <option value="0" <%checkdbsel('logcfg','variable_2_type','0')%>>Digital</option>
+	<option value="1" <%checkdbsel('logcfg','variable_2_type','1')%>>Analog</option>
+	<option value="2" <%checkdbsel('logcfg','variable_2_type','2')%>>Integer</option>
+      </select>
+    </td>
+    <td>
+      <select id='index_var_2' name="?script:setdb('logcfg','variable_2_index')">
+        <script type="text/javascript">
+   	  gencode(2,1,207);
+	</script>
+      </select>
+    </td>
+    <td>
+      <input style="width: 200px" type="text" id='text_var_2' name="?script:setdb('logcfg','variable_2_description')" value="<%getdb('logcfg','variable_2_description')%>">
+    </td>
+  </tr>
+  <tr style="padding-top: 10px">
+    <td style="font-weight: bold; width: 120px">Variable 3</td>
+    <td style="width: 180px">
+      <input type="radio" name="?script:setdb('logcfg','variable_3_enabled')" value="0" id='en3a' onclick="Check_EnVar('3')" <%checkdbradio('logcfg','variable_3_enabled','0')%>>Disabled
+      <input type="radio" name="?script:setdb('logcfg','variable_3_enabled')" value="1" id='en3b' onclick="Check_EnVar('3')" <%checkdbradio('logcfg','variable_3_enabled','1')%>>Enabled
+    </td>
+    <td>
+      <select id='type_var_3' name="?script:setdb('logcfg','variable_3_type')">
+        <option value="0" <%checkdbsel('logcfg','variable_3_type','0')%>>Digital</option>
+        <option value="1" <%checkdbsel('logcfg','variable_3_type','1')%>>Analog</option>
+        <option value="2" <%checkdbsel('logcfg','variable_3_type','2')%>>Integer</option>
+      </select>
+    </td>
+    <td>
+      <select id='index_var_3' name="?script:setdb('logcfg','variable_3_index')">
+        <script type="text/javascript">
+          gencode(3,1,207);
+	</script>
+      </select>
+    </td>
+    <td>
+     <input style="width: 200px" type="text" id='text_var_3' name="?script:setdb('logcfg','variable_3_description')" value="<%getdb('logcfg','variable_3_description')%>">
+    </td>
+	</tr>
+	<tr style="padding-top: 10px">
+		<td style="font-weight: bold; width: 120px">Variable 4</td>
+        <td style="width: 180px">
+        	<input type="radio" name="?script:setdb('logcfg','variable_4_enabled')" value="0" id='en4a' onclick="Check_EnVar('4')" <%checkdbradio('logcfg','variable_4_enabled','0')%>>Disabled
+			<input type="radio" name="?script:setdb('logcfg','variable_4_enabled')" value="1" id='en4b' onclick="Check_EnVar('4')" <%checkdbradio('logcfg','variable_4_enabled','1')%>>Enabled
+        </td>
+		<td>
+        	<select id='type_var_4' name="?script:setdb('logcfg','variable_4_type')">
+				<option value="0" <%checkdbsel('logcfg','variable_4_type','0')%>>Digital</option>
+				<option value="1" <%checkdbsel('logcfg','variable_4_type','1')%>>Analog</option>
+				<option value="2" <%checkdbsel('logcfg','variable_4_type','2')%>>Integer</option>
+			</select>
+		</td>
+		<td>
+        	<select id='index_var_4' name="?script:setdb('logcfg','variable_4_index')">
+		    <script type="text/javascript">
+			gencode(4,1,207);
+		    </script>
+			</select>
+		</td>
+		<td>
+			<input style="width: 200px" type="text" id='text_var_4' name="?script:setdb('logcfg','variable_4_description')" value="<%getdb('logcfg','variable_4_description')%>">
+		</td>
+	</tr>
+	<tr style="padding-top: 10px">
+		<td style="font-weight: bold; width: 120px">Variable 5</td>
+        <td style="width: 180px">
+        	<input type="radio" name="?script:setdb('logcfg','variable_5_enabled')" value="0" id='en5a' onclick="Check_EnVar('5')" <%checkdbradio('logcfg','variable_5_enabled','0')%>>Disabled
+			<input type="radio" name="?script:setdb('logcfg','variable_5_enabled')" value="1" id='en5b' onclick="Check_EnVar('5')" <%checkdbradio('logcfg','variable_5_enabled','1')%>>Enabled
+        </td>
+		<td>
+        	<select id='type_var_5' name="?script:setdb('logcfg','variable_5_type')">
+				<option value="0" <%checkdbsel('logcfg','variable_5_type','0')%>>Digital</option>
+				<option value="1" <%checkdbsel('logcfg','variable_5_type','1')%>>Analog</option>
+				<option value="2" <%checkdbsel('logcfg','variable_5_type','2')%>>Integer</option>
+			</select>
+		</td>
+		<td>
+        	<select id='index_var_5' name="?script:setdb('logcfg','variable_5_index')">
+		    <script type="text/javascript">
+			gencode(5,1,207);
+		    </script>
+			</select>
+		</td>
+		<td>
+			<input style="width: 200px" type="text" id='text_var_5' name="?script:setdb('logcfg','variable_5_description')" value="<%getdb('logcfg','variable_5_description')%>">
+		</td>
+	</tr>
+	<tr style="padding-top: 10px">
+		<td style="font-weight: bold; width: 120px">Variable 6</td>
+        <td style="width: 180px">
+        	<input type="radio" name="?script:setdb('logcfg','variable_6_enabled')" value="0" id='en6a' onclick="Check_EnVar('6')" <%checkdbradio('logcfg','variable_6_enabled','0')%>>Disabled
+			<input type="radio" name="?script:setdb('logcfg','variable_6_enabled')" value="1" id='en6b' onclick="Check_EnVar('6')" <%checkdbradio('logcfg','variable_6_enabled','1')%>>Enabled
+        </td>
+		<td>
+        	<select id='type_var_6' name="?script:setdb('logcfg','variable_6_type')">
+				<option value="0" <%checkdbsel('logcfg','variable_6_type','0')%>>Digital</option>
+				<option value="1" <%checkdbsel('logcfg','variable_6_type','1')%>>Analog</option>
+				<option value="2" <%checkdbsel('logcfg','variable_6_type','2')%>>Integer</option>
+			</select>
+		</td>
+		<td>
+        	<select id='index_var_6' name="?script:setdb('logcfg','variable_6_index')">
+		    <script type="text/javascript">
+			gencode(6,1,207);
+		    </script>
+			</select>
+		</td>
+		<td>
+			<input style="width: 200px" type="text" id='text_var_6' name="?script:setdb('logcfg','variable_6_description')" value="<%getdb('logcfg','variable_6_description')%>">
+		</td>
+	</tr>
+	<tr style="padding-top: 10px">
+		<td style="font-weight: bold; width: 120px">Variable 7</td>
+        <td style="width: 180px">
+          <input type="radio" name="?script:setdb('logcfg','variable_7_enabled')" value="0" id='en7a' onclick="Check_EnVar('7')" <%checkdbradio('logcfg','variable_7_enabled','0')%>>Disabled
+          <input type="radio" name="?script:setdb('logcfg','variable_7_enabled')" value="1" id='en7b' onclick="Check_EnVar('7')" <%checkdbradio('logcfg','variable_7_enabled','1')%>>Enabled
+        </td>
+		<td>
+        	<select id='type_var_7' name="?script:setdb('logcfg','variable_7_type')">
+				<option value="0" <%checkdbsel('logcfg','variable_7_type','0')%>>Digital</option>
+				<option value="1" <%checkdbsel('logcfg','variable_7_type','1')%>>Analog</option>
+				<option value="2" <%checkdbsel('logcfg','variable_7_type','2')%>>Integer</option>
+			</select>
+		</td>
+		<td>
+        	<select id='index_var_7' name="?script:setdb('logcfg','variable_7_index')">
+		    <script type="text/javascript">
+			gencode(7,1,207);
+		    </script>
+			</select>
+		</td>
+		<td>
+			<input style="width: 200px" type="text" id='text_var_7' name="?script:setdb('logcfg','variable_7_description')" value="<%getdb('logcfg','variable_7_description')%>">
+		</td>
+	</tr>
+	<tr style="padding-top: 10px">
+		<td style="font-weight: bold; width: 120px">Variable 8</td>
+        <td style="width: 180px">
+        	<input type="radio" name="?script:setdb('logcfg','variable_8_enabled')" value="0" id='en8a' onclick="Check_EnVar('8')" <%checkdbradio('logcfg','variable_8_enabled','0')%>>Disabled
+			<input type="radio" name="?script:setdb('logcfg','variable_8_enabled')" value="1" id='en8b' onclick="Check_EnVar('8')" <%checkdbradio('logcfg','variable_8_enabled','1')%>>Enabled
+        </td>
+		<td>
+        	<select id='type_var_8' name="?script:setdb('logcfg','variable_8_type')">
+				<option value="0" <%checkdbsel('logcfg','variable_8_type','0')%>>Digital</option>
+				<option value="1" <%checkdbsel('logcfg','variable_8_type','1')%>>Analog</option>
+				<option value="2" <%checkdbsel('logcfg','variable_8_type','2')%>>Integer</option>
+			</select>
+		</td>
+		<td>
+        	<select id='index_var_8' name="?script:setdb('logcfg','variable_8_index')">
+		    <script type="text/javascript">
+			gencode(8,1,207);
+		    </script>
+			</select>
+		</td>
+		<td>
+			<input style="width: 200px" type="text" id='text_var_8' name="?script:setdb('logcfg','variable_8_description')" value="<%getdb('logcfg','variable_8_description')%>">
+		</td>
+	</tr>
+	<tr style="padding-top: 10px">
+		<td style="font-weight: bold; width: 120px">Variable 9</td>
+        <td style="width: 180px">
+        	<input type="radio" name="?script:setdb('logcfg','variable_9_enabled')" value="0" id='en9a' onclick="Check_EnVar('9')" <%checkdbradio('logcfg','variable_9_enabled','0')%>>Disabled
+			<input type="radio" name="?script:setdb('logcfg','variable_9_enabled')" value="1" id='en9b' onclick="Check_EnVar('9')" <%checkdbradio('logcfg','variable_9_enabled','1')%>>Enabled
+        </td>
+		<td>
+        	<select id='type_var_9' name="?script:setdb('logcfg','variable_9_type')">
+				<option value="0" <%checkdbsel('logcfg','variable_9_type','0')%>>Digital</option>
+				<option value="1" <%checkdbsel('logcfg','variable_9_type','1')%>>Analog</option>
+				<option value="2" <%checkdbsel('logcfg','variable_9_type','2')%>>Integer</option>
+			</select>
+		</td>
+		<td>
+        	<select id='index_var_9' name="?script:setdb('logcfg','variable_9_index')">
+		    <script type="text/javascript">
+			gencode(9,1,207);
+		    </script>
+			</select>
+		</td>
+		<td>
+			<input style="width: 200px" type="text" id='text_var_9' name="?script:setdb('logcfg','variable_9_description')" value="<%getdb('logcfg','variable_9_description')%>">
+		</td>
+	</tr>
+	<tr style="padding-top: 10px">
+		<td style="font-weight: bold; width: 120px">Variable 10</td>
+        <td style="width: 180px">
+        	<input type="radio" name="?script:setdb('logcfg','variable_10_enabled')" value="0" id='en10a' onclick="Check_EnVar('10')" <%checkdbradio('logcfg','variable_10_enabled','0')%>>Disabled
+			<input type="radio" name="?script:setdb('logcfg','variable_10_enabled')" value="1" id='en10b' onclick="Check_EnVar('10')" <%checkdbradio('logcfg','variable_10_enabled','1')%>>Enabled
+        </td>
+		<td>
+        	<select id='type_var_10' name="?script:setdb('logcfg','variable_10_type')">
+				<option value="0" <%checkdbsel('logcfg','variable_10_type','0')%>>Digital</option>
+				<option value="1" <%checkdbsel('logcfg','variable_10_type','1')%>>Analog</option>
+				<option value="2" <%checkdbsel('logcfg','variable_10_type','2')%>>Integer</option>
+			</select>
+		</td>
+		<td>
+        	<select id='index_var_10' name="?script:setdb('logcfg','variable_10_index')">
+		    <script type="text/javascript">
+			gencode(10,1,207);
+		    </script>
+			</select>
+		</td>
+		<td>
+			<input style="width: 200px" type="text" id='text_var_10' name="?script:setdb('logcfg','variable_10_description')" value="<%getdb('logcfg','variable_10_description')%>">
+		</td>
+	</tr>
+	</tbody>
+</table>
+</div>
+
+<br>
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; font-weight: bold; margin: 0px; color: #000000">Graph</li>
+</ul>
+
+
+<div style="padding-left: 30px">
+<table>
+	<tbody style="font-size: 14px;">
+	<tr>
+        <td style="width: 170px">Enable Variable Graph</td>
+        <td>
+         <select id='en_graph' name="?script:setdb('logcfg','graph_1_variable')">
+		<option value="0" <%checkdbsel('logcfg','graph_1_variable','0')%>>Disabled</option>
+		<option value="1" <%checkdbsel('logcfg','graph_1_variable','1')%>>Variable 1</option>
+		<option value="2" <%checkdbsel('logcfg','graph_1_variable','2')%>>Variable 2</option>
+		<option value="3" <%checkdbsel('logcfg','graph_1_variable','3')%>>Variable 3</option>
+		<option value="4" <%checkdbsel('logcfg','graph_1_variable','4')%>>Variable 4</option>
+		<option value="5" <%checkdbsel('logcfg','graph_1_variable','5')%>>Variable 5</option>
+		<option value="6" <%checkdbsel('logcfg','graph_1_variable','6')%>>Variable 6</option>
+		<option value="7" <%checkdbsel('logcfg','graph_1_variable','7')%>>Variable 7</option>
+		<option value="8" <%checkdbsel('logcfg','graph_1_variable','8')%>>Variable 8</option>
+		<option value="9" <%checkdbsel('logcfg','graph_1_variable','9')%>>Variable 9</option>
+		<option value="10" <%checkdbsel('logcfg','graph_1_variable','10')%>>Variable 10</option>
+	</select>
+	</td>
+
+	</tr>
+	<tr>
+        <td style="width: 170px">High Limit</td>
+        <td>
+		<input type="text" name="?script:setdb('logcfg','graph_1_highlimit')" value="<%getdb('logcfg','graph_1_highlimit')%>"> (if empty, 32767 integer or 3276.7 analog)
+        </td>
+	</tr>
+	<tr>
+        <td style="width: 170px">Low Limit</td>
+        <td>
+		<input type="text" name="?script:setdb('logcfg','graph_1_lowlimit')" value="<%getdb('logcfg','graph_1_lowlimit')%>"> (if empty, -32768 integer or -3276.8 analog)
+        </td>
+	</tr>
+	</tbody>
+</table>
+
+
+</div>
+<input style="width: 100px; margin-left: 20px; margin-top: 10px" type="submit" value="Submit">
+
+</form>
+
+<br>
+
+</center>
+</div>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+
+</body>
+</html>

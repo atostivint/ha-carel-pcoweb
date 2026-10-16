@@ -1,0 +1,48 @@
+# /etc/profile
+
+# System wide environment and startup programs
+# Functions and aliases go in /etc/bashrc
+
+echo "Executing profile"
+
+RC_USERS=/usr/local/root/flash/etc/rc_users
+BIN_USERS=/usr/local/root/flash/bin_users
+CONF_USERS=/usr/local/root/flash/etc/sysconfig/conf_users
+
+echo $PATH
+PATH=$PATH:/usr/local/bin
+test $UID = 0 && PATH=/sbin:/usr/sbin:/usr/local/sbin:/usr/net-snmp-arm/sbin:$PATH
+PATH=$PATH:/usr/net-snmp-arm/bin:$BIN_USERS
+PS1="[\u@\h\t \W]\\$ "
+
+
+ulimit -c 0
+if [ `id -gn` = `id -un` -a `id -u` -gt 14 ]; then
+	umask 002
+else
+	umask 022
+fi
+
+USER=`id -un`
+LOGNAME=$USER
+MAIL="/var/spool/mail/$USER"
+
+HOSTNAME=`/bin/hostname`
+HISTSIZE=1000
+HISTFILESIZE=1000
+LS_BLOCK_SIZE=1024
+
+INPUTRC=/etc/inputrc
+export PATH PS1 HOSTNAME HISTSIZE HISTFILESIZE USER LOGNAME MAIL INPUTRC LS_BLOCK_SIZE
+
+for i in /etc/profile.d/*.sh ; do
+	if [ -x $i ]; then
+		. $i
+	fi
+done
+
+if [ -x /etc/bash.bashrc ]; then
+    . /etc/bash.bashrc
+fi
+
+unset i

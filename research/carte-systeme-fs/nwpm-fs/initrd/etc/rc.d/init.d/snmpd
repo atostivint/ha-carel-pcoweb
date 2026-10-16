@@ -1,0 +1,34 @@
+#!/bin/bash
+
+PATH=$PATH:/usr/net-snmp-arm/bin:/usr/net-snmp-arm/sbin
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+if [ ! -f /tmp/.enable_snmp ]; then exit 1; fi
+
+case "$1" in
+    start)
+	showMsg "Starting snmpd..."
+	#snmpd -C -c /var/config/snmpd.conf
+	snmpd 
+	showStatus "$?"
+	;;
+    stop)
+	showMsg "Stopping snmpd..."
+	id=$(pidof snmpd)
+	kill $id
+	showStatus "kill$id"
+        ;;
+    restart)
+	$0 stop
+	$0 start
+	;;
+    status)
+	echo "snmpd:    " $(pidof snmpd)
+	;;
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

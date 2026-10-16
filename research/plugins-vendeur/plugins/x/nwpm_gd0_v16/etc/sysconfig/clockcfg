@@ -1,0 +1,7 @@
+clock_sync_enabled=1
+clock_sync_at_start=0
+day_idx=9
+month_idx=7
+year_idx=10
+hour_idx=5
+minute_idx=6

@@ -1,0 +1,606 @@
+#!/bin/bash
+# /etc/init.d/usercfg
+#
+# Configure all configurations file from flash DB
+#
+# (C) Copyright 2003 - DVE Progettazione Elettronica, Varese (Italy)
+# All rights reserved
+#
+
+if [ "$2" = "DEBUG" ]; then
+	set -x
+fi
+
+SNMPV3ENABLED="NO" # or YES
+
+#  Include some functions
+. /etc/init.d/functions/functions
+. /etc/init.d/functions/highlight
+
+SYSCONFDIR=/usr/local/root/flash/etc/sysconfig
+
+#
+# Test to see if /var/backup has a valid image
+#`RETURN 1 if has restored back file.
+################################################
+function tryToRestore()
+{
+	dest="$1"
+	fn="${dest##*/}"
+	src="/var/backup/$fn"
+	if test -f "$src"; then
+		if [ "`cat "$src" | cksum`" = "`cat "$src".chk`" ]; then
+			echo -n "[$escYell""Recover""$escNorm]"
+			cp -dp "$src" "$dest" || echo -n "$msgError"
+			return 1
+		fi
+	fi
+	return 0
+}
+
+
+declare -i i
+
+case "$1" in
+    start)
+		##########################################################################
+		# Check SWITCH pressing - use defaults or user config
+		##########################################################################
+		if ! test -f /var/run/.swchecked; then
+			BOOTUSERSW=$(getSWStat < /proc/hwio)
+			if [ "$BOOTUSERSW" = "0" ]; then
+				colors="red off red off red off"
+				for c in $colors; do echo "led=$c" > /proc/hwio; sleep 1; done
+
+				echo "led=green" > /proc/hwio
+				if [ "$(getSWStat < /proc/hwio)" = "1" ]; then
+					sleep 1
+					colors="off red off red off red off green"
+					for c in $colors; do echo "led=$c" > /proc/hwio; sleep 0.2; done
+				else
+					BOOTUSERSW="1"
+				fi
+			fi
+			echo $BOOTUSERSW > /var/run/.swchecked
+		else
+			read BOOTUSERSW < /var/run/.swchecked
+			echo "BOOTUSERSW=$BOOTUSERSW"
+		fi
+		showMsg "SW1 pressed on boot...."
+		test "$BOOTUSERSW" = "1" || showStatus "yes"
+		test "$BOOTUSERSW" = "0" || showStatus "no"
+
+		test -d /var/config || mkdir -p /var/config
+
+		#  Check databases
+		. $0 misc_cfg
+		. $0 pcoload_cfg
+		. $0 chooseapp
+		. $0 check_db
+		. $0 fix_rights
+		. $0 upd_snmp
+		. $0 check_backup
+
+		##########################################################################
+		#  Set default network configuration in /etc/sysconfig dir
+		##########################################################################
+		# ... TODO
+		echo "127.0.0.1      $(hostname)" > "/etc/hosts"
+		echo "search local" > "/etc/resolv.conf"
+
+		##########################################################################
+		#  IF THE SW1 KEY IS NOT PRESSED, LOAD USER CONFIGURATIONS FROM FLASHDISK
+		##########################################################################
+		if [ "$BOOTUSERSW" = "1" ]; then
+			if test ! -f /root/this-is-nfs; then
+				. $0 upd_network
+			fi
+			. $0 setpasswd
+		else
+			defip=$(getparam "DEFIP" < "/proc/factdefcfg")
+			defmask=$(getparam "DEFNETM" < "/proc/factdefcfg")
+			cfgdest="/etc/sysconfig/network"
+			echo "ifconfig lo 127.0.0.1 up" > $cfgdest
+			echo "ifconfig eth0 $defip netmask $defmask up" >> $cfgdest
+			. $0 setdefpasswd
+		    echo "Configured default network and system parameters."
+		fi
+
+		;;
+
+	misc_cfg)
+		##########################################################################
+		#  On boot "Miscellaneous" config
+		##########################################################################
+		
+		# needed by pcoledd to write pid
+		chown root:carel /var/run
+		chmod 775 /var/run
+		# needed by upload to write image 
+		chmod 777 /tmp
+		;;
+
+	check_db)
+		##########################################################################
+		#  Check user database files, if don't exists, build defaults
+		##########################################################################
+		showMsg "Testing user database path:"
+		if ! test -d $SYSCONFDIR; then
+		    echo "[$escYell""MakeDir""$escNorm]"
+		    mkdir -p $SYSCONFDIR
+		else
+		    echo "$msgOk"
+		fi
+		# Modify only configuration directory, non /usr/local/root/flash/etc/rc_user/
+		chown -R 0:http $SYSCONFDIR
+		chmod -R 775 $SYSCONFDIR
+		
+		showMsg "Testing for incomplete updates on user tables: "
+		for bkfile in $SYSCONFDIR/*.bak; do
+			if test -f "$bkfile"; then
+				dstfile="${bkfile%.*}"
+				echo -n "${dstfile##*/}"
+				rm -f "$dstfile"
+				mv "$bkfile" "$dstfile" && echo -n "[$escYell""Restored""$escNorm] " || echo -n "$msgError "
+			fi
+		done
+		echo "$msgDone"
+		
+		showMsg "Testing user databases:"
+		mount /var/backup -o ro || echo -n "[$msgRed""bkErr""$msgNorm]"
+		dbfile="$SYSCONFDIR/userspwd"
+		if test ! -f "$dbfile" && tryToRestore "$dbfile"; then
+		    echo "[Make it] "
+		    cat "/proc/factdefcfg" | grep -E "PROOT|PHTTP|PGUEST|PCAREL" > $dbfile
+		else
+			echo "$msgOk"
+		fi
+
+		showMsg "Testing network configuration:"
+		#echo -n "ifcfg "
+		dbfile="$SYSCONFDIR/ifcfg"
+		if ! test -f "$dbfile"; then
+			echo "[Make it] "
+			echo "ip00=DHCP" > $dbfile
+			echo "HTTP_PORT=80" >> $dbfile
+		else
+			echo "$msgOk"
+		fi
+
+		showMsg "Testing snmp configuration:"
+		dbfile="$SYSCONFDIR/snmp"
+		if test ! -f "$dbfile" && tryToRestore "$dbfile"; then
+			echo "[Make it] "
+			echo "snmpv1enabled=1" >> $dbfile
+			echo "rwcommunity=carel" >> $dbfile
+			echo "rocommunity=public" >> $dbfile
+			echo "rwnetwork=default" >> $dbfile
+			echo "ronetwork=default" >> $dbfile
+			echo "syslocation=Italy" >> $dbfile
+			echo "syscontact=<info@carel.com>" >> $dbfile
+			echo "sysname=pCOWeb" >> $dbfile
+			
+			#empty engineid
+			echo "engineid=" >> $dbfile
+			echo "seclevel=priv" >> $dbfile
+			echo "adminpass=administrator" >> $dbfile
+			echo "adminauthproto=MD5" >> $dbfile
+			echo "devpass=devicepassword" >> $dbfile
+			echo "devauthproto=MD5" >> $dbfile
+		else
+			echo "$msgOk"
+		fi
+
+		showMsg "Testing serial configuration:"
+		dbfile="$SYSCONFDIR/commcfg"
+		if test ! -f $dbfile && tryToRestore "$dbfile"; then
+			echo "[Make it] "
+			echo "parity=n" >> $dbfile
+			echo "speed=19200" >> $dbfile
+			echo "data=8" >> $dbfile
+			echo "stop=1" >> $dbfile
+		else
+			echo "$msgOk"
+		fi
+
+		showMsg "Testing snmp trap configuration:"
+		dbfile="$SYSCONFDIR/snmptrap"
+		if test ! -f $dbfile && tryToRestore "$dbfile"; then
+			echo "[Make it] "
+			touch $dbfile
+		else
+			echo "$msgOk"
+                fi
+		
+		#These files are generated by bacnet binary
+		showMsg "Testing BACnet configuration:"
+		dbfile="$SYSCONFDIR/cbgcfg"
+		if test ! -f $dbfile ; then
+			echo "[Make it] "
+			tryToRestore "$dbfile"
+		else
+			echo "$msgOk"
+		fi
+
+                #Bacnet database, i don't recreate it, i only change the files permissions
+# 		dbfile="$SYSCONFDIR/cbg.dat"
+#                 if test ! -f $dbfile ; then
+#                         tryToRestore "$dbfile"
+#                 fi
+#  
+#                 dbfile="$SYSCONFDIR/cbgnc.dat"
+#                 if test ! -f $dbfile ; then
+#                         tryToRestore "$dbfile"
+#                 fi
+
+                # Event notifications
+                dbfile="$SYSCONFDIR/notifycfg"
+		showMsg "Testing notify configuration:"
+                if test ! -f $dbfile && tryToRestore "$dbfile"; then
+                        echo "[Make it] "
+			echo "handler_type_1=trap" > $dbfile
+			echo "handler_type_2=email" >> $dbfile
+			echo "handler_type_3=ftppush" >> $dbfile
+			echo "notify_alarm_str=alarm fired" >> $dbfile
+			echo "notify_alarm_reenter_str=alarm reentered" >> $dbfile
+			echo "enable_log_sending=NO" >> $dbfile
+                else
+                        echo "$msgOk"
+                fi
+
+                # FTP PUSH configuration
+		showMsg "Testing ftp push configuration:"
+                dbfile="$SYSCONFDIR/ftppush.conf"
+                if test ! -f $dbfile && tryToRestore "$dbfile"; then
+                        echo "[Make it] "
+                        echo "server_enable_1=0" >> $dbfile
+                        echo "server_enable_2=0" >> $dbfile
+                        echo "server_enable_3=0" >> $dbfile
+                        echo "server_enable_4=0" >> $dbfile
+                        echo "server_enable_5=0" >> $dbfile
+                else
+                        echo "$msgOk"
+                fi
+
+                dbfile="$SYSCONFDIR/ssmtp.conf"
+		showMsg "Testing email configuration:"
+                if test ! -f $dbfile && tryToRestore "$dbfile"; then
+                        echo "[Make it] "
+			echo "email_offset_utc=+0000" > $dbfile
+			#touch $dbfile
+		else
+		    echo "$msgOk"
+		fi
+
+                # Event notifications
+                dbfile="$SYSCONFDIR/logcfg"
+		showMsg "Testing logger configuration:"
+                if test ! -f $dbfile && tryToRestore "$dbfile"; then
+                        echo "[Make it] "
+			echo "logger_enabled=0" > $dbfile
+			echo "time_scheduler=0" >> $dbfile
+			echo "gzip_enabled=0" >> $dbfile
+			echo "variable_1_enabled=0" >> $dbfile
+			echo "variable_2_enabled=0" >> $dbfile
+			echo "variable_3_enabled=0" >> $dbfile
+			echo "variable_4_enabled=0" >> $dbfile
+			echo "variable_5_enabled=0" >> $dbfile
+			echo "variable_6_enabled=0" >> $dbfile
+			echo "variable_7_enabled=0" >> $dbfile
+			echo "variable_8_enabled=0" >> $dbfile
+			echo "variable_9_enabled=0" >> $dbfile
+			echo "variable_10_enabled=0" >> $dbfile
+			echo "graph_1_variable=0" >> $dbfile
+			echo "enable_log_sending=0" >> $dbfile
+                else
+                        echo "$msgOk"
+                fi
+
+                dbfile="$SYSCONFDIR/clockcfg"
+		showMsg "Testing clock configuration:"
+                if test ! -f $dbfile && tryToRestore "$dbfile"; then
+                        echo "[Make it] "
+			echo "clock_sync_enabled=0" > $dbfile
+			echo "clock_sync_at_start=0" >> $dbfile
+		else
+		    echo "$msgOk"
+		fi
+
+ 		#echo -n "Testing security configuration:"
+		#dbfile="/usr/local/root/flash/etc/sysconfig/security"
+		#if test ! -f "$dbfile"; then
+		#	echo "[Make it] "
+		#	echo "firewallenabled=1" > $dbfile
+		#else
+		#	echo "$msgOk"
+		#fi
+		#chmod 640 $dbfile
+		#chown -R 0:http $dbfile
+
+		#Backup procedure finished
+		umount /var/backup
+		showMsg "Testing of the configuration"
+		echo "$msgDone"
+		;;
+		
+	fix_rights)
+		# Fix all the rights in one shot
+		showMsg "Fixing configuration files rights..."
+		chmod -R 660 $SYSCONFDIR/
+		chown -R 0:http $SYSCONFDIR/
+		find $SYSCONFDIR/ -type d | xargs --no-run-if-empty chmod +x #Otherwise you can't enter the directories
+		echo "$msgDone"
+		;;
+		
+	check_backup)
+		echo -n "Verifying table backup: "
+		mount /var/backup -o ro || (echo "[Mount error]"; exit 1)
+		bkfiles="userspwd ifcfg commcfg snmptrap snmp cbgcfg notifycfg ftppush.conf clockcfg logcfg ssmtp.conf"
+		n=0
+		tobebk=""
+		IFS=" "  #Otherwise the bash get confused expanding variables
+		for chkbk in $bkfiles; do
+			echo -n "$chkbk"
+			if test -f "/var/backup/$chkbk"; then
+				if [ "`cat "/var/backup/$chkbk" 2>/dev/null | cksum`" = "`cat "/var/backup/$chkbk.chk" 2>/dev/null`" ]; then
+					ck1=`cat "/var/backup/$chkbk" | cksum`
+					if test -f "$SYSCONFDIR/$chkbk"; then
+						ck2=`cat "$SYSCONFDIR/$chkbk" | cksum`
+					else
+						ck2="Wrong"
+					fi
+					if [ "$ck1" != "$ck2" ]; then
+						n=$[n+1]
+						echo -n "[$escRed""chg""$escNorm]"
+						tobebk="$tobebk $chkbk"
+					else
+						echo -n "$msgOk"
+					fi
+				else
+					echo -n "[$escRed""BadCrc""$escNorm]"
+					tobebk="$tobebk $chkbk"
+					n=$[n+1]
+				fi
+			else
+				n=$[n+1]
+				echo -n "[$escRed""new""$escNorm]"
+				tobebk="$tobebk $chkbk"
+			fi
+			echo -n " "
+		done
+		echo ""
+		umount /var/backup || (echo "[umount error]"; exit 1)
+		if [ "$n" != "0" ]; then
+			echo -n "Making table backup: "
+			mount /var/backup -o rw || (echo "[Mount error]"; exit 1)
+			for chkbk in $tobebk; do
+				n=0
+				if test -f "/var/backup/$chkbk"; then
+					ck1=`cat "/var/backup/$chkbk" | cksum`
+					ck2=`cat "$SYSCONFDIR/$chkbk" | cksum`
+					cat "/var/backup/$chkbk" | cksum > "/var/backup/$chkbk.chk" || echo -n "[ChkErr]"
+					test "$ck1" = "$ck2" || n=1
+				else
+					n=1
+				fi
+				if [ "$n" != "0" ]; then
+					echo -n "$chkbk"
+					cp -dp "$SYSCONFDIR/$chkbk" "/var/backup/$chkbk"
+					if [ $? -eq 0 ]; then
+						cat "/var/backup/$chkbk" | cksum > "/var/backup/$chkbk.chk" || echo -n "[ChkErr]"
+					else
+						echo -n "$msgError"
+					fi
+					echo -n " "
+				fi
+			done
+			umount /var/backup || (echo "[umount error]"; exit 1)
+			echo ""
+		fi
+		;;
+
+	upd_snmp)
+		##########################################################################
+		#  SNMPD.CONF configuration file setup
+		##########################################################################
+		
+		showMsg "Configuring SNMP server"
+		dbfile="$SYSCONFDIR/snmp"
+		cfgdest="/var/net-snmp/snmpd.conf"
+		flashcfgdir="$SYSCONFDIR"
+		flashcfg="$flashcfgdir/snmpd.conf"
+		snmpsaved="$flashcfgdir/snmpd.saved"		
+		
+		rm -Rf /var/net-snmp
+		ln -s "$flashcfgdir" /var/net-snmp
+
+		cfgdest=$flashcfg
+		
+		# restore saved snmpd.conf file (if exist)
+		if [ -f "$snmpsaved" ]; then
+			echo restoring $snmpsaved
+			mv -f $snmpsaved $cfgdest
+		fi
+		
+		SNMP_V1ENABLED==$(getparam "snmpv1enabled" < $dbfile)
+		SNMP_RWCOMMUNITY=$(getparam "rwcommunity" < $dbfile)
+		SNMP_RWNETWORK=$(getparam "rwnetwork" < $dbfile)
+		SNMP_ROCOMMUNITY=$(getparam "rocommunity" < $dbfile)
+		SNMP_RONETWORK=$(getparam "ronetwork" < $dbfile)
+		SNMP_SYSCONTACT=$(getparam "syscontact" < $dbfile)
+		SNMP_SYSNAME=$(getparam "sysname" < $dbfile)
+		SNMP_SYSLOCATION=$(getparam "syslocation" < $dbfile)
+
+		SNMPV3_ENGINEID=$(getparam "engineid" < $dbfile)
+		SNMPV3_SECLEV=$(getparam "seclevel" < $dbfile)
+		SNMPV3_ADMIN_AUTHPROT=$(getparam "adminauthproto" < $dbfile)
+		SNMPV3_ADMIN_PASS=$(getparam "adminpass" < $dbfile)
+		SNMPV3_DEV_AUTHPROT=$(getparam "devauthproto" < $dbfile)
+		SNMPV3_DEV_PASS=$(getparam "devpass" < $dbfile)
+
+		# Enable SNMPv1/2 even if it is disabled into the conf file
+		SNMP_V1ENABLED="=1"
+
+		if [ "$SNMPV3ENABLED" = "YES" ];then
+		# generate v3 usm only if needed		
+			if [ ! -f $cfgdest ]; then
+				showMsg "Generating SNMPv3 USM..."			
+				genconfig < /usr/net-snmp-arm/share/snmp/snmpd.confv3-only.in > $cfgdest
+				showStatus "done"
+				if [ -n "$SNMPV3_ENGINEID" ]; then
+					#add engineID only if not empty
+					echo "engineID $SNMPV3_ENGINEID" >> $cfgdest
+				fi
+			fi
+		fi
+		
+		cfgdest="/var/config/snmpd.conf"
+		touch $cfgdest
+
+		genconfig < /usr/net-snmp-arm/share/snmp/snmpd.conf.in > $cfgdest
+
+		if [ "$BOOTUSERSW" = "0" ] || [ "$SNMP_V1ENABLED" = "=1" ]; then
+			#add v1/v2 support
+			genconfig < /usr/net-snmp-arm/share/snmp/snmpd.confv1.in >> $cfgdest
+		fi
+
+		showStatus "done"
+
+                #chown 0:http /usr/local/root/flash/etc/sysconfig/snmpd.conf
+                #chmod 660 /usr/local/root/flash/etc/sysconfig/snmpd.conf
+
+		userfile="$SYSCONFDIR/snmpd.conf"
+		if [ -f $userfile ]; then
+			showMsg "Adding user snmpd.conf..."
+			cat $userfile >> $cfgdest
+			showStatus "done"
+		fi
+		
+		# System traps
+		dbval=$(getparam "trapcommunity" < $dbfile)
+		test "$dbval" != "" && echo "trapcommunity $dbval" >> $cfgdest
+		dbval=$(getparam "authtrapenable" < $dbfile)
+		test "$dbval" != "" && echo "authtrapenable $dbval" >> $cfgdest
+		i=0
+		while [ $i -lt 4 ]; do
+		    dbval=$(getparam "trapsink_$i" < $dbfile)
+    		    test "$dbval" != "" && echo "trap2sink $dbval" >> $cfgdest
+		    i=$i+1
+		done
+		;;
+
+	upd_network)
+		##########################################################################
+		#  Network configuration
+		##########################################################################
+		showMsg "Updating network configuration..."
+		dbfile="$SYSCONFDIR/ifcfg"
+		cfgdest="/etc/sysconfig/network"
+		ipaddr=$(getparam "ip00" < $dbfile)
+		echo "ifconfig lo 127.0.0.1 up" > $cfgdest
+		# eth0
+		if [ "$ipaddr" = "dhcp" -o "$ipaddr" = "DHCP" -o "$ipaddr" = "" ]; then
+			echo "/usr/sbin/dhcpcd eth0 > /dev/null 2>&1" >> $cfgdest
+		else
+			ipmask=$(getparam "mask00" < $dbfile)
+			test "$ipmask" != "" && ipmask="netmask $ipmask"
+			test "$ipaddr" != "" && echo "ifconfig eth0 $ipaddr $ipmask up" >> $cfgdest
+		fi
+		# eth0:1
+		ipaddr=$(getparam "ip01" < $dbfile)
+		if [ "$ipaddr" != "" ]; then
+		    ipmask=$(getparam "mask01" < $dbfile)
+		    test "$ipmask" != "" && ipmask="netmask $ipmask"
+		    test "$ipaddr" != "" && echo "ifconfig eth0:1 $ipaddr $ipmask up" >> $cfgdest
+		
+		    # eth0:2
+		    ipaddr=$(getparam "ip02" < $dbfile)
+		    ipmask=$(getparam "mask02" < $dbfile)
+		    test "$ipmask" != "" && ipmask="netmask $ipmask"
+		    test "$ipaddr" != "" && echo "ifconfig eth0:2 $ipaddr $ipmask up" >> $cfgdest
+
+		    # eth0:3
+		    ipaddr=$(getparam "ip03" < $dbfile)
+		    ipmask=$(getparam "mask03" < $dbfile)
+		    test "$ipmask" != "" && ipmask="netmask $ipmask"
+		    test "$ipaddr" != "" && echo "ifconfig eth0:3 $ipaddr $ipmask up" >> $cfgdest
+		fi
+		
+		##########################################################################
+		# Gateway configuration
+		##########################################################################
+		ipaddr=$(getparam "gateway" < $dbfile)
+		test "$ipaddr" != "" && echo "route add default gw $ipaddr" >> $cfgdest
+
+		##########################################################################
+		# DNS Servers
+		##########################################################################
+		cfgdest="/etc/resolv.conf"
+		echo -n > $cfgdest
+		ipaddr=$(getparam "dns1" < $dbfile)
+		test "$ipaddr" != "" && echo "nameserver $ipaddr" >> $cfgdest
+		ipaddr=$(getparam "dns2" < $dbfile)
+		test "$ipaddr" != "" && echo "nameserver $ipaddr" >> $cfgdest
+		echo "search local" >> $cfgdest
+
+		showStatus "done"
+		;;
+
+
+	setpasswd)
+		dbfile="$SYSCONFDIR/userspwd"
+		test -f $dbfile || dbfile="/proc/factdefcfg"
+		. $0 dopasswd
+		;;
+
+	setdefpasswd)
+		dbfile="/proc/factdefcfg"
+		. $0 dopasswd
+		;;
+
+	dopasswd)
+		showMsg "reading password from $dbfile..."
+		pawd=$(getparam "PROOT" < $dbfile) && passwd -q -o -x "root" "$pawd" || echo "root error"
+		pawd=$(getparam "PHTTP" < $dbfile) && passwd -q -o "httpadmin" "$pawd" || echo "httpadmin error"
+		pawd=$(getparam "PCAREL" < $dbfile) && passwd -q -o "carel" "$pawd" || echo "carel error"
+		pawd=$(getparam "PGUEST" < $dbfile) && passwd -q -o "guest" "$pawd" || echo "guest error"
+		#echo "sshd:x:74:74:Privilege-separated SSH:/var/empty/sshd:/sbin/nologin" >> /etc/passwd
+
+		test -d /var/empty || mkdir /var/empty
+
+		showStatus "done"
+		
+		;;
+		
+	chooseapp)
+		showMsg "Reading application configuration..."
+		cd /tmp
+		touch .enable_snmp .enable_bacnet .enable_logger .enable_ftppush .enable_telnet .enable_ftp .enable_plugins
+		showStatus "done"
+		
+		;;
+	
+	pcoload_cfg)
+                showMsg "Creating pCOload configuration files and directories"
+		if [ ! -f $SYSCONFDIR/pcoload.conf ]; then
+		    echo "[Make it] "
+		    echo "SERIAL=/dev/ttyAM0" >> $SYSCONFDIR/pcoload.conf
+		    echo "PPATH=/usr/local/root/flash/http/pCO_Application" >> $SYSCONFDIR/pcoload.conf
+                else
+		    echo "$msgOk"
+		fi
+
+		# -d = True if file exists and is a directory
+		test -d /initrd/tmp/pCO_Application || mkdir -m 777 /initrd/tmp/pCO_Application
+
+		if [ ! -h /usr/local/root/flash/http/pCO_Application ]; then # -h = True if file exists and is a symbolic link
+		    ln -fs /initrd/tmp/pCO_Application/ /usr/local/root/flash/http/pCO_Application
+		fi
+		#chmod 777 /initrd/tmp/pCO_Application
+		;;
+
+	*)
+		echo "Use: $0 (start|stop|setpasswd|setdefpasswd|check_backup)"
+		;;
+esac
+

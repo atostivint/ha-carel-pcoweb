@@ -1,0 +1,264 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="/config/style.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+
+  <script type="text/javascript">
+
+    function getHosts() {
+
+        var host1="<%getdb('snmp','trapsink_0')%>";
+        var host2="<%getdb('snmp','trapsink_1')%>";
+        var host3="<%getdb('snmp','trapsink_2')%>";
+        var host4="<%getdb('snmp','trapsink_3')%>";
+        var host5="<%getdb('snmp','trapsink_4')%>";
+
+        if (host1 == "") {host1="0"};
+        document.getElementById("host1"+host1).selected=true;
+
+        if (host2 == "") {host2="0"};
+        document.getElementById("host2"+host2).selected=true;
+
+        if (host3 == "") {host3="0"};
+        document.getElementById("host3"+host3).selected=true;
+
+        if (host4 == "") {host4="0"};
+        document.getElementById("host4"+host4).selected=true;
+
+        if (host5 == "") {host5="0"};
+        document.getElementById("host5"+host5).selected=true;
+
+}
+
+  </script>
+
+
+</head>
+
+<body onLoad=getHosts();>
+
+<center>
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr> 
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_administrator.html">General</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_network.html">Network</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_pcocom.html">pCO Com</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_tlefts.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="seltab">SNMP</td>
+    <td class="imagetab"><img src="/config/img/pw_trights.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_bacnet.html">BACNet</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="scanplugins.cgi">Plugins</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_users.html">Users</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="right"></td>
+    <td class="graytab"><a class=gtablink href="pw_firmware.html">Firmware</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="left"></td>
+  </tr>
+</table>
+
+<div id="list-menu">
+<form id="network-menu" method="POST" action="pw_snmp.html">
+
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">SNMP System Configuration</li>
+</ul>
+
+<table style="width: 100%">
+  <tbody style="font-size: 14px;">
+  <tr>
+    <td class="list_input">Read/Write Community</td>
+    <td><input type="text" name="?script:setdb('snmp','rwcommunity')" value="<%getdb('snmp','rwcommunity')%>"></td>
+  </tr>
+  <tr>
+    <td class="list_input">Read only Community</td>
+    <td><input type="text" name="?script:setdb('snmp','rocommunity')" value="<%getdb('snmp','rocommunity')%>"></td>
+  </tr>
+  <tr>
+    <td class="list_input">Read/Write Network</td>
+    <td><input type="text" name="?script:setdb('snmp','rwnetwork')" value="<%getdb('snmp','rwnetwork')%>"></td>
+  </tr>
+  <tr>
+    <td class="list_input">Read only Network</td>
+    <td><input type="text" name="?script:setdb('snmp','ronetwork')" value="<%getdb('snmp','ronetwork')%>"></td>
+  </tr>
+  <tr>
+    <td class="list_input">System contact</td>
+    <td><input type="text" name="?script:setdb('snmp','syscontact')" value="<%getdb('snmp','syscontact')%>"></td>
+  </tr>
+  <tr>
+    <td class="list_input">System name</td>
+    <td><input type="text" name="?script:setdb('snmp','sysname')" value="<%getdb('snmp','sysname')%>"></td>
+  </tr>
+  <tr>
+    <td class="list_input">System location</td>
+    <td><input type="text" name="?script:setdb('snmp','syslocation')" value="<%getdb('snmp','syslocation')%>"></td>
+  </tr>
+</table>
+
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">SNMP Default traps configuration</li>
+</ul>
+
+<table style="width: 100%">
+  <tbody style="font-size: 14px;">
+  <tr>
+    <td class="list_input">Default trap community</td>
+    <td colspan="5"><input type="text" name="?script:setdb('snmp','trapcommunity')" value="<%getdb('snmp','trapcommunity')%>"></td>
+  </tr>
+  <!--<tr>
+    <td class="list_input">Send authfail trap</td>
+    <td><select name="?script:setdb('snmp','authtrapenable')"> <option value="2" <%checkdbsel('snmp','authtrapenable','2')%>>No <option value="1" <%checkdbsel('snmp','authtrapenable','1')%>>Yes </select></td>
+  </tr>-->
+  <tr align="left">
+        <td class="list_input">Recipients Enabled (*)</td>
+        <td>
+	<table>
+	<tr>
+	<!--<td>1:</td>-->
+        <td>
+            <select name="?script:setdb('snmp','trapsink_0')">
+		<option value="0" id="host10">- -</option>
+                <option value="1" id="host11">1</option>
+                <option value="2" id="host12">2</option>
+                <option value="3" id="host13">3</option>
+                <option value="4" id="host14">4</option>
+                <option value="5" id="host15">5</option>
+	</select>
+	</td>
+        <!--<td>2:</td>-->
+        <td>
+            <select name="?script:setdb('snmp','trapsink_1')">
+		<option value="0" id="host20">- -</option>
+                <option value="1" id="host21">1</option>
+                <option value="2" id="host22">2</option>
+                <option value="3" id="host23">3</option>
+                <option value="4" id="host24">4</option>
+                <option value="5" id="host25">5</option>
+	</select>
+	</td>
+        <!--<td>3:</td>-->
+        <td>
+            <select name="?script:setdb('snmp','trapsink_2')">
+		<option value="0" id="host30">- -</option>
+                <option value="1" id="host31">1</option>
+                <option value="2" id="host32">2</option>
+                <option value="3" id="host33">3</option>
+                <option value="4" id="host34">4</option>
+                <option value="5" id="host35">5</option>
+	</select>
+	</td>
+        <!--<td>4:</td>-->
+        <td>
+            <select name="?script:setdb('snmp','trapsink_3')">
+		<option value="0" id="host40">- -</option>
+                <option value="1" id="host41">1</option>
+                <option value="2" id="host42">2</option>
+                <option value="3" id="host43">3</option>
+                <option value="4" id="host44">4</option>
+                <option value="5" id="host45">5</option>
+	</select>
+	</td>
+        <!--<td>5:</td>-->
+        <td>
+            <select name="?script:setdb('snmp','trapsink_4')">
+		<option value="0" id="host50">- -</option>
+                <option value="1" id="host51">1</option>
+                <option value="2" id="host52">2</option>
+                <option value="3" id="host53">3</option>
+                <option value="4" id="host54">4</option>
+                <option value="5" id="host55">5</option>
+	</select>
+	</td>
+    </tr>
+    </table></td>
+    </tr>
+</table>
+
+<ul>
+  <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">System traps</li>
+</ul>
+
+<table style="font-size: 14px; text-align: center; table-layout: fixed; width: 100%">
+  <tbody>
+  <tr>
+    <td style="font-weight: bold; width: 200px">Trap</td>
+    <td style="font-weight: bold;">Enabled</td>
+    <td style="font-weight: bold;">Trap OID</td>
+    <td style="font-weight: bold;">Acknowledge</td>
+    <td style="font-weight: bold;">Ack interval</td>
+  </tr>
+  <tr>
+    <td>pCO protocol failure</td>
+    <td>
+      <select name="?script:setdb('snmptrap','pcoprotfail_enab')">
+        <option value="0" <%checkdbsel('snmptrap','pcoprotfail_enab','0')%>>NO</option>
+        <option value="1" <%checkdbsel('snmptrap','pcoprotfail_enab','1')%>>YES</option>
+      </select>
+    </td>
+    <td><input type="text" name="?script:setdb('snmptrap','pcoprotfail_oid')" value="<%getdb('snmptrap','pcoprotfail_oid')%>"></td>
+    <td>
+      <select name="?script:setdb('snmptrap','pcoprotfail_ack')">
+        <option value="0" <%checkdbsel('snmptrap','pcoprotfail_ack','0'%>>NO</option>
+        <option value="1" <%checkdbsel('snmptrap','pcoprotfail_ack','1'%>>1</option>
+        <option value="2" <%checkdbsel('snmptrap','pcoprotfail_ack','2'%>>2</option>
+        <option value="5" <%checkdbsel('snmptrap','pcoprotfail_ack','5'%>>5</option>
+        <option value="10" <%checkdbsel('snmptrap','pcoprotfail_ack','10'%>>10</option>
+        <option value="20" <%checkdbsel('snmptrap','pcoprotfail_ack','20'%>>20</option>
+        <option value="30" <%checkdbsel('snmptrap','pcoprotfail_ack','30'%>>30</option>
+        <option value="50" <%checkdbsel('snmptrap','pcoprotfail_ack','50'%>>50</option>
+        <option value="70" <%checkdbsel('snmptrap','pcoprotfail_ack','70'%>>70</option>
+        <option value="100" <%checkdbsel('snmptrap','pcoprotfail_ack','100'%>>100</option>
+        <option value="200" <%checkdbsel('snmptrap','pcoprotfail_ack','200'%>>200</option>
+        <option value="500" <%checkdbsel('snmptrap','pcoprotfail_ack','500'%>>500</option>
+        <option value="1000" <%checkdbsel('snmptrap','pcoprotfail_ack','1000'%>>1000</option>
+        <option value="2000" <%checkdbsel('snmptrap','pcoprotfail_ack','2000'%>>2000</option>
+        <option value="5000" <%checkdbsel('snmptrap','pcoprotfail_ack','5000'%>>5000</option>
+        <option value="10000" <%checkdbsel('snmptrap','pcoprotfail_ack','10000'%>>10000</option>
+        <option value="20000" <%checkdbsel('snmptrap','pcoprotfail_ack','20000'%>>20000</option>
+      </select>
+    </td>
+    <td>
+      <select name="?script:setdb('snmptrap','pcoprotfail_time')">
+        <option value="1" <%checkdbsel('snmptrap','pcoprotfail_time','1')%>>1 sec</option>
+        <option value="2" <%checkdbsel('snmptrap','pcoprotfail_time','2')%>>2 sec</option>
+        <option value="5" <%checkdbsel('snmptrap','pcoprotfail_time','5')%>>5 sec</option>
+        <option value="10" <%checkdbsel('snmptrap','pcoprotfail_time','10')%>>10 sec</option>
+        <option value="20" <%checkdbsel('snmptrap','pcoprotfail_time','20')%>>20 sec</option>
+        <option value="30" <%checkdbsel('snmptrap','pcoprotfail_time','30')%>>30 sec</option>
+        <option value="60" <%checkdbsel('snmptrap','pcoprotfail_time','60')%>>1 min</option>
+        <option value="120" <%checkdbsel('snmptrap','pcoprotfail_time','120')%>>2 min</option>
+        <option value="180" <%checkdbsel('snmptrap','pcoprotfail_time','180')%>>3 min</option>
+        <option value="300" <%checkdbsel('snmptrap','pcoprotfail_time','300')%>>5 min</option>
+        <option value="600" <%checkdbsel('snmptrap','pcoprotfail_time','600')%>>10 min</option>
+        <option value="1800" <%checkdbsel('snmptrap','pcoprotfail_time','1800')%>>30 min</option>
+      </select>
+    </td>
+  </tr>
+</table>
+  <input style="width: 100px; margin-left: 20px; margin-top: 10px" type="submit" value="Submit">
+</form>
+
+<div style="font-size: 10px; padding-left: 20px; padding-top:10px">(*) Look at the <a href=hostcfg.html style="color: red; display: inline; padding: 0px; margin: 0px; background-color: white;" onclick="window.open('hostcfg.html','Map','height=500, width=800,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">recipients configuration</a> into events configuration section for more informations.</div>
+</div>
+
+</center>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+</body>
+</html>

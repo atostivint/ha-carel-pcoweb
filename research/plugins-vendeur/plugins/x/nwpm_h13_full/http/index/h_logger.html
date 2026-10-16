@@ -1,0 +1,1310 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- h12 27.06.2013 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/logger.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,31)%>;
+            date[1]=<%var(0,3,29)%>;
+            date[2]=<%var(0,3,32)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,27)%>;
+            time[1]=<%var(0,3,28)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id=hilfe class="oben" rel="nofollow" target="_blank" href=><script>document.write(Hilfe);</script></a>
+<a id=mail class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="h_index.html" id="startseite" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="h_clock.html" id="einstellungen" class="aktiv" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="h_operatingdata.html" id="betriebsdaten" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="h_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="h_service.html" id="service" title=><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="h_contact.html" id="AZKontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+var anz = '<%getdb('userpage','user_oem')%>';
+if (anz == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<a href="h_network.html" id="network" class="aktiv" title=><script>document.write(Network);</script></a>
+<script type="text/javascript">
+document.getElementById('network').title=Network;
+</script>
+</div><!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+<li>
+<a href="h_network.html" id="network" title=><script>document.write(Network);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('network').title=Network;
+</script>
+<li>
+<a href="h_email.html" id="email" title=><script>document.write(Email);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('email').title=Email;
+</script>
+<li id='anz_pco2'>
+<a href="#" id="stoerm" target="result" onclick="window.open('/usr-cgi/notifycfg.cgi?type=1&var=8','Result','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;"><script>document.write(Stoermeldung);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('stoerm').title=Stoermeldung;
+ var Val = <%var(0,1,174)%>;
+    if (Val == 0)
+    document.getElementById('anz_pco2').value = "<%CurrUnit.anz_pco2%>";
+    else
+    document.getElementById('anz_pco2').style.display = 'none';
+</script>
+<li id='anz_pco3'>
+<a href="#" id="stoerm" target="result" onclick="window.open('/usr-cgi/notifycfg.cgi?type=1&var=8','Result','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;"><script>document.write(Stoermeldung);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('stoerm').title=Stoermeldung;
+ var Val = <%var(0,1,174)%>;
+    if (Val == 1)
+    document.getElementById('anz_pco3').value = "<%CurrUnit.anz_pco3%>";
+    else
+    document.getElementById('anz_pco3').style.display = 'none';
+</script>
+<li class="aktiv">
+<a href="h_logger.html" id="logger" title=><script>document.write(Logger);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('logger').title=Logger;
+</script>
+<ul>
+<li>
+<a href="#" onclick="window.open('/usr-cgi/checklog.cgi','Checklog','height=300, width=700,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;" id="status" title=><script>document.write(Status);</script></a>
+</li>
+</ul>
+<script type="text/javascript">
+ document.getElementById('status').title=LoggerStatus;
+</script>
+<ul>
+<li>
+<a href="#" onclick="window.open('/usr-cgi/loglist.cgi','Checklog','height=300, width=700,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;" id="downloadfile" title=><script>document.write(DownloadFile);</script></a>
+</li>
+</ul>
+<script type="text/javascript">
+ document.getElementById('downloadfile').title=DownloadFile;
+</script>
+<ul>
+<li>
+<a href="#" onclick="window.open('/usr-cgi/updatecsv.cgi','Checklog','height=300, width=700,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;" id="updatefile" title=><script>document.write(UpdateFile);</script></a>
+</li>
+</ul>
+<script type="text/javascript">
+ document.getElementById('updatefile').title=UpdateFile;
+</script>
+<li>
+<a href="h_users.html" id="users" title=><script>document.writeln(Users);document.write(Einstellungen);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('users').title=Users;
+</script>
+<li>
+<a href="#" target="Changepassword" onclick="window.open('../../config/changepassword.cgi','Changepassword','height=500, width=600,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">Web Page Passwords</a>
+</li>
+<li>
+<a href="#" target="ChangeUsers" onclick="window.open('pw_changeusers.html','ChangeUsers','height=350, width=700,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">FTP Password</a>
+</li>
+<p>
+<li>
+ <form method='POST' action="h_result.html" name="ParamsForm">
+ <input type="hidden" name="?script:rccmd('reboot')" value='0' style='display:none'>
+ <input id='restart' type="submit" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" title= value=>
+ </form>
+</li>
+<script type="text/javascript">
+document.getElementById('restart').value=Restart;
+document.getElementById('restart').title=Restart;
+</script>
+<p>
+<li>
+<a href="#" id="firmware" target="firmware" onclick="window.open('../../config/pw_firmware.html','Firmware','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;">Firmware</a>
+<br>
+<%fw_release%>
+</li>
+<li>
+<script>document.write(Software);</script><br>
+<script>document.write(Version);</script>
+</li>
+<li>
+Mac Address<br>
+<%macaddress%>
+</li>
+<li>
+IP address (Eth0)<br>
+<%ipaddr,eth0%>
+</li>
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1><script>document.writeln(Logger);document.write(Konfiguration);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+<form method=post action="h_dataload_logger.html" name="ParamsForm">
+  <tbody>
+    <tr class="header">
+      <td bgcolor="#dddddd" width="50%">
+      <h3>
+      <script>document.write(Beschreibung);</script></h3>
+      </td>
+      <td align="right" bgcolor="#dddddd" width="30%">
+      <h3>
+      <script>document.writeln(AktuelleEinstellungen);</script></h3>
+      </td>
+      <td bgcolor="#dddddd" width="15%"></td>
+      <td bgcolor="#dddddd" width="5%"></td>
+    </tr>
+<!-- -->
+<tr style="display:none;">
+ <td>Enable Clock Syncer</td>
+ <td align='right'>
+<input type="radio" name="?script:setdb('clockcfg','clock_sync_enabled')" value="1" id='en_clock_b' <%checkdbradio('clockcfg','clock_sync_enabled','1')%>><script>document.write(Enabled);</script>
+ <script type="text/javascript">
+document.getElementById('en_clock_b').checked = true;
+</script>
+ </td>
+</tr>
+<tr style="display:none;">
+ <td>Syncronization</td>
+ <td align='right'>
+<input type="radio" name="?script:setdb('clockcfg','clock_sync_at_start')" value="0" id='en_sync_a' <%checkdbradio('clockcfg','clock_sync_at_start','0')%>><script>document.write(Enabled);</script>
+ <script type="text/javascript">
+document.getElementById('en_sync_a').checked = true;
+</script>
+ </td>
+ <td><script>document.write(Datum);</script></td>
+ <td align='right'>
+<script>var dayh=new Array(3);
+            dayh[0]=<%var(0,3,31)%>;
+            for (i=0;i<3;i++) {if (dayh[i]<10) dayh[i]="0"+dayh[i]}
+            var dayh1=dayh[0];</script>
+ <select class="inputline2" id='day_idx' name="?script:setdb('clockcfg','day_idx')">
+ <option value="31" id="day31"><script>document.write(dayh1);</script></option>
+ </select>.
+<script>var monthh=new Array(3);
+            monthh[1]=<%var(0,3,29)%>;
+            for (i=0;i<3;i++) {if (monthh[i]<10) monthh[i]="0"+monthh[i]}
+            var monthh1=monthh[1];</script>
+ <select class="inputline2" id='month_idx' name="?script:setdb('clockcfg','month_idx')">
+ <option value="29" id="month29"><script>document.write(monthh1);</script></option>
+ </select>.
+<script>var dateh=new Array(3);
+            dateh[2]=<%var(0,3,32)%>;
+            dateh[3]=("20");
+            for (i=0;i<3;i++) {if (dateh[i]<10) dateh[i]="0"+dateh[i]}
+            var yearh1=dateh[3]+dateh[2];
+</script>
+  <select class="inputline2" id='year_idx' name="?script:setdb('clockcfg','year_idx')">
+  <option value="32" id="year32"><script>document.write(yearh1);</script></option>
+  </select>
+ </td>
+</tr>
+<tr>
+ <td><script>document.write(Uhrzeit);</script></td>
+ <td align='right'>
+ <script>var hourh=new Array(2);
+            hourh[1]=<%var(0,3,27)%>;
+            for (i=0;i<2;i++) {if (hourh[i]<10) hourh[i]="0"+hourh[i]}
+            var hourh1=hourh[1];</script>
+  <select class="inputline2" id='hour_idx' name="?script:setdb('clockcfg','hour_idx')">
+  <option value="27" id="hour27"><script>document.write(hourh1);</script></option>
+  </select>:
+ <script>var timemh=new Array(2);
+            timemh[1]=<%var(0,3,28)%>;
+            for (i=0;i<2;i++) {if (timemh[i]<10) timemh[i]="0"+timemh[i]}
+            var timemh1=timemh[1];</script>
+  <select class="inputline2" id='minute_idx' name="?script:setdb('clockcfg','minute_idx')">
+  <option value="28" id="minute28"><script>document.write(timemh1);</script></option>
+  </select>
+ </td>
+</tr>
+<!-- -->
+<tr>
+ <td><script>document.writeln(Compression);</script>(.gz)</td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','gzip_enabled')" value="1" id='en_gzip_b' <%checkdbradio('logcfg','gzip_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','gzip_enabled')" value="0" id='en_gzip_a' <%checkdbradio('logcfg','gzip_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+</tr>
+<tr>
+ <td><script>document.writeln(RecordingInterval);</script></td>
+ <td align='right'>
+  <select class='inputline2' id='time_sample' name="?script:setdb('logcfg','time_scheduler')">
+  <option value="0" <%checkdbsel('logcfg','time_scheduler','0')%>>30&nbsp;<script>document.write(Sekunden);</script></option>
+  <option value="1" <%checkdbsel('logcfg','time_scheduler','1')%>>1&nbsp;<script>document.write(Minute);</script></option>
+  </select>
+ </td>
+</tr>
+<tr>
+ <td>&nbsp;</td>
+</tr>
+<tr>
+ <td><H3><script>document.write(Grundwerte);</script></H3></td>
+ <td align='right'>
+ </td>
+</tr>
+<!-- 1 Aussentemperatur -->
+<tr>
+ <td>
+ <input class='inputline2mail' type="text" id='text_var_1' name="?script:setdb('logcfg','variable_1_name')" value="<%getdb('logcfg','variable_1_name')%>">
+ <select class='inputline2' id='index_var_1' name="?script:setdb('logcfg','variable_1_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(1,27,27);
+ document.getElementById('text_var_1').title=Aussentemperatur;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_1' name="?script:setdb('logcfg','variable_1_type')" style="display:none;">
+ <option value="1" <%checkdbsel('logcfg','variable_1_type','1')%>>Analog</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_1_enabled')" value="1" id='en1b' onclick="Check_EnVar('1')" <%checkdbradio('logcfg','variable_1_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_1_enabled')" value="0" id='en1a' onclick="Check_EnVar('1')" <%checkdbradio('logcfg','variable_1_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+  <td align='right'">
+ <script>document.write(Aussentemperatur);</script>
+<script type="text/javascript">
+document.getElementById('en1b').checked = true;
+var enabled1="<%getdb('logcfg','variable_1_index')%>";
+    if ( enabled1 == "") {
+    enabled1="1";
+    document.getElementById("en1a").checked=true;
+    }
+    document.getElementById("var1en"+enabled1).selected=true;
+    Check_EnVar('1');
+</script>
+</tr>
+<!-- 2 Vorlauftemperatur -->
+<tr>
+ <td>
+ <input class='inputline2mail' type="text" id='text_var_2' name="?script:setdb('logcfg','variable_2_name')" value="<%getdb('logcfg','variable_2_name')%>">
+ <select class='inputline2' id='index_var_2' name="?script:setdb('logcfg','variable_2_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(2,31,31);
+ document.getElementById('text_var_2').title=Vorlauftemperatur;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_2' name="?script:setdb('logcfg','variable_2_type')" style="display:none;">
+ <option value="1" <%checkdbsel('logcfg','variable_2_type','1')%>>Analog</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+      <input type="radio" name="?script:setdb('logcfg','variable_2_enabled')" value="1" id='en2b' onclick="Check_EnVar('2')" <%checkdbradio('logcfg','variable_2_enabled','1')%>><script>document.write(Enabled);</script>
+      <input type="radio" name="?script:setdb('logcfg','variable_2_enabled')" value="0" id='en2a' onclick="Check_EnVar('2')" <%checkdbradio('logcfg','variable_2_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+  <td align='right'>
+  <script>document.write(Vorlauftemperatur);</script>
+  </td>
+<script type="text/javascript">
+document.getElementById('en2b').checked = true;
+var enabled2="<%getdb('logcfg','variable_2_index')%>";
+    if ( enabled2 == "") {
+    enabled2="1";
+    document.getElementById("en2a").checked=true;
+    }
+    document.getElementById("var2en"+enabled2).selected=true;
+    Check_EnVar('2');
+</script>
+</tr>
+<!-- 3 Rücklauftemperatur -->
+<tr>
+ <td>
+ <input class='inputline2mail' type="text" id='text_var_3' name="?script:setdb('logcfg','variable_3_name')" value="<%getdb('logcfg','variable_3_name')%>">
+ <select class='inputline2' id='index_var_3' name="?script:setdb('logcfg','variable_3_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(3,29,29);
+ document.getElementById('text_var_3').title=Ruecklauftemperatur;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_3' name="?script:setdb('logcfg','variable_3_type')" style="display:none;">
+ <option value="1" <%checkdbsel('logcfg','variable_3_type','1')%>>Analog</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_3_enabled')" value="1" id='en3b' onclick="Check_EnVar('3')" <%checkdbradio('logcfg','variable_3_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_3_enabled')" value="0" id='en3a' onclick="Check_EnVar('3')" <%checkdbradio('logcfg','variable_3_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.write(Ruecklauftemperatur);</script>
+ </td>
+<script type="text/javascript">
+document.getElementById('en3b').checked = true;
+var enabled3="<%getdb('logcfg','variable_3_index')%>";
+    if ( enabled3 == "") {
+    enabled3="1";
+    document.getElementById("en3a").checked=true;
+    }
+    document.getElementById("var3en"+enabled3).selected=true;
+    Check_EnVar('3');
+</script>
+</tr>
+<!-- 4 Rücklaufsolltemperatur -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_4' name="?script:setdb('logcfg','variable_4_name')" value="<%getdb('logcfg','variable_4_name')%>">
+ <select class='inputline2' id='index_var_4' name="?script:setdb('logcfg','variable_4_index')"  style="display:none;">
+ <script type="text/javascript">
+ gencode(4,28,28);
+ document.getElementById('text_var_4').title=Ruecklaufsolltemperatur;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_4' name="?script:setdb('logcfg','variable_4_type')" style="display:none;">
+ <option value="1" <%checkdbsel('logcfg','variable_4_type','1')%>>Analog</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_4_enabled')" value="1" id='en4b' onclick="Check_EnVar('4')" <%checkdbradio('logcfg','variable_4_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_4_enabled')" value="0" id='en4a' onclick="Check_EnVar('4')" <%checkdbradio('logcfg','variable_4_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.write(Ruecklaufsolltemperatur);</script>
+ </td>
+<script type="text/javascript">
+document.getElementById('en4b').checked = true;
+var enabled4="<%getdb('logcfg','variable_4_index')%>";
+    if ( enabled4 == "") {
+    enabled4="1";
+    document.getElementById("en4a").checked=true;
+    }
+    document.getElementById("var4en"+enabled4).selected=true;
+    Check_EnVar('4');
+</script>
+</tr>
+<!-- 5 Warmwassertemperatur -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_5' name="?script:setdb('logcfg','variable_5_name')" value="<%getdb('logcfg','variable_5_name')%>">
+ <select class='inputline2' id='index_var_5' name="?script:setdb('logcfg','variable_5_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(5,30,30);
+ document.getElementById('text_var_5').title=Warmwasser;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_5' name="?script:setdb('logcfg','variable_5_type')" style="display:none;">
+ <option value="1" <%checkdbsel('logcfg','variable_5_type','1')%>>Analog</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_5_enabled')" value="1" id='en5b' onclick="Check_EnVar('5')" <%checkdbradio('logcfg','variable_5_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_5_enabled')" value="0" id='en5a' onclick="Check_EnVar('5')" <%checkdbradio('logcfg','variable_5_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.writeln(Warmwasser);document.write(Temperatur);</script>
+ </td>
+<script type="text/javascript">
+document.getElementById('en5b').checked = true;
+var enabled5="<%getdb('logcfg','variable_5_index')%>";
+    if ( enabled5 == "") {
+    enabled5="1";
+    document.getElementById("en5a").checked=true;
+    }
+    document.getElementById("var5en"+enabled5).selected=true;
+    Check_EnVar('5');
+</script>
+</tr>
+<!-- 6 Warmwassersolltemperatur -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_6' name="?script:setdb('logcfg','variable_6_name')" value="<%getdb('logcfg','variable_6_name')%>">
+ <select class='inputline2' id='index_var_6' name="?script:setdb('logcfg','variable_6_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(6,40,40);
+ document.getElementById('text_var_6').title=Warmwassersolltemperatur;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_6' name="?script:setdb('logcfg','variable_6_type')" style="display:none;">
+ <option value="1" <%checkdbsel('logcfg','variable_6_type','1')%>>Analog</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_6_enabled')" value="1" id='en6b' onclick="Check_EnVar('6')" <%checkdbradio('logcfg','variable_6_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_6_enabled')" value="0" id='en6a' onclick="Check_EnVar('6')" <%checkdbradio('logcfg','variable_6_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.writeln(Warmwasser);document.write(Solltemperatur);</script>
+ </td>
+<script type="text/javascript">
+document.getElementById('en6b').checked = true;
+var enabled6="<%getdb('logcfg','variable_6_index')%>";
+    if ( enabled6 == "") {
+    enabled6="1";
+    document.getElementById("en6a").checked=true;
+    }
+    document.getElementById("var6en"+enabled6).selected=true;
+    Check_EnVar('6');
+</script>
+</tr>
+<!-- 7 Verdichter 1 -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_7' name="?script:setdb('logcfg','variable_7_name')" value="<%getdb('logcfg','variable_7_name')%>">
+ <select class='inputline2' id='index_var_7' name="?script:setdb('logcfg','variable_7_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(7,80,80);
+ document.getElementById('text_var_7').title=Verdichter;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_7' name="?script:setdb('logcfg','variable_7_type')" style="display:none;">
+ <option value="0" <%checkdbsel('logcfg','variable_7_type','0')%>>Digital</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_7_enabled')" value="1" id='en7b' onclick="Check_EnVar('7')" <%checkdbradio('logcfg','variable_7_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_7_enabled')" value="0" id='en7a' onclick="Check_EnVar('7')" <%checkdbradio('logcfg','variable_7_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.write(Verdichter)</script>1
+ </td>
+<script type="text/javascript">
+document.getElementById('en7b').checked = true;
+var enabled7="<%getdb('logcfg','variable_7_index')%>";
+    if ( enabled7 == "") {
+    enabled7="1";
+    document.getElementById("en7a").checked=true;
+    }
+    document.getElementById("var7en"+enabled7).selected=true;
+    Check_EnVar('7');
+</script>
+</tr>
+<!-- 8 Verdichter 2 -->
+<tr id='en_dig_out2'>
+ <td><input class='inputline2mail' type="text" id='text_var_8' name="?script:setdb('logcfg','variable_8_name')" value="<%getdb('logcfg','variable_8_name')%>">
+ <select class='inputline2' id='index_var_8' name="?script:setdb('logcfg','variable_8_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(8,81,81);
+ document.getElementById('text_var_8').title=Verdichter;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_8' name="?script:setdb('logcfg','variable_8_type')" style="display:none;">
+ <option value="0" <%checkdbsel('logcfg','variable_8_type','0')%>>Digital</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_8_enabled')" value="1" id='en8b' onclick="Check_EnVar('8')" <%checkdbradio('logcfg','variable_8_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_8_enabled')" value="0" id='en8a' onclick="Check_EnVar('8')" <%checkdbradio('logcfg','variable_8_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.write(Verdichter)</script>2
+ </td>
+<script type="text/javascript">
+var enabled8="<%getdb('logcfg','variable_8_index')%>";
+    if ( enabled8 == "") {
+    enabled8="1";
+    document.getElementById("en8a").checked=true;
+    }
+    document.getElementById("var8en"+enabled8).selected=true;
+    Check_EnVar('8');
+  var Val = <%var(0,1,100)%>;
+  if (Val == 1)
+  document.getElementById('en_dig_out2').value = "<%CurrUnit.en_dig_out2%>";
+  else
+  document.getElementById('en_dig_out2').style.display = 'none';
+</script>
+</tr>
+<!-- 9 Primär -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_9' name="?script:setdb('logcfg','variable_9_name')" value="<%getdb('logcfg','variable_9_name')%>">
+ <select class='inputline2' id='index_var_9' name="?script:setdb('logcfg','variable_9_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(9,82,82);
+ var Val = <%var(0,2,53)%>*10;
+ if ((Val == 1)|(Val == 2)|(Val == 5)|(Val == 7))
+ document.getElementById('text_var_9').title=Ventilator;
+ else
+ document.getElementById('text_var_9').title=Primaerpumpe;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_9' name="?script:setdb('logcfg','variable_9_type')" style="display:none;">
+ <option value="0" <%checkdbsel('logcfg','variable_9_type','0')%>>Digital</option>
+ </select>
+ </td>
+ <td align='right'  style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_9_enabled')" value="1" id='en9b' onclick="Check_EnVar('9')" <%checkdbradio('logcfg','variable_9_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_9_enabled')" value="0" id='en9a' onclick="Check_EnVar('9')" <%checkdbradio('logcfg','variable_9_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>
+ var Val = <%var(0,2,53)%>*10;
+ if ((Val == 1)|(Val == 2)|(Val == 5)|(Val == 7))
+ document.write(Ventilator);
+ else
+ document.write(Primaerpumpe);</script>
+ </td>
+<script type="text/javascript">
+var enabled9="<%getdb('logcfg','variable_9_index')%>";
+    if ( enabled9 == "") {
+    enabled9="1";
+    document.getElementById("en9a").checked=true;
+    }
+    document.getElementById("var9en"+enabled9).selected=true;
+    Check_EnVar('9');
+</script>
+</tr>
+<!-- 10 2.Wärmeerzeuger -->
+<tr id='en_dig_out4'>
+ <td><input class='inputline2mail' type="text" id='text_var_10' name="?script:setdb('logcfg','variable_10_name')" value="<%getdb('logcfg','variable_10_name')%>">
+ <select class='inputline2' id='index_var_10' name="?script:setdb('logcfg','variable_10_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(10,83,83);
+ document.getElementById('text_var_10').title=WaermeerzeugerZwei;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_10' name="?script:setdb('logcfg','variable_10_type')" style="display:none;">
+ <option value="0" <%checkdbsel('logcfg','variable_10_type','0')%>>Digital</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_10_enabled')" value="1" id='en10b' onclick="Check_EnVar('10')" <%checkdbradio('logcfg','variable_10_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_10_enabled')" value="0" id='en10a' onclick="Check_EnVar('10')" <%checkdbradio('logcfg','variable_10_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.write(WaermeerzeugerZwei);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled10="<%getdb('logcfg','variable_10_index')%>";
+ if ( enabled10 == "") {
+ enabled10="1";
+ document.getElementById("en10a").checked=true;
+ }
+ document.getElementById("var10en"+enabled10).selected=true;
+ Check_EnVar('10');
+  var Val = <%var(0,3,5)%>;
+  if ((Val == 1)|(Val == 2)|(Val == 3))
+  document.getElementById('en_dig_out4').value = "<%CurrUnit.en_dig_out4%>";
+  else
+  document.getElementById('en_dig_out4').style.display = 'none';
+ </script>
+</tr>
+<!-- 11 Heizungspumpe -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_11' name="?script:setdb('logcfg','variable_11_name')" value="<%getdb('logcfg','variable_11_name')%>">
+ <select class='inputline2' id='index_var_11' name="?script:setdb('logcfg','variable_11_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(11,84,84);
+ document.getElementById('text_var_11').title=Heizungspumpe;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_11' name="?script:setdb('logcfg','variable_11_type')" style="display:none;">
+ <option value="0" <%checkdbsel('logcfg','variable_11_type','0')%>>Digital</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_11_enabled')" value="1" id='en11b' onclick="Check_EnVar('11')" <%checkdbradio('logcfg','variable_11_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_11_enabled')" value="0" id='en11a' onclick="Check_EnVar('11')" <%checkdbradio('logcfg','variable_11_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.write(Heizungspumpe);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled11="<%getdb('logcfg','variable_11_index')%>";
+ if ( enabled11 == "") {
+ enabled11="1";
+ document.getElementById("en11a").checked=true;
+ }
+ document.getElementById("var11en"+enabled11).selected=true;
+ Check_EnVar('11');
+</script>
+</tr>
+<!-- 12 Warmwasserpumpe -->
+<tr id=en_dig_out6>
+ <td><input class='inputline2mail' type="text" id='text_var_12' name="?script:setdb('logcfg','variable_12_name')" value="<%getdb('logcfg','variable_12_name')%>">
+ <select class='inputline2' id='index_var_12' name="?script:setdb('logcfg','variable_12_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(12,85,85);
+ document.getElementById('text_var_12').title=Warmwasserpumpe;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_12' name="?script:setdb('logcfg','variable_12_type')" style="display:none;">
+ <option value="0" <%checkdbsel('logcfg','variable_12_type','0')%>>Digital</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_12_enabled')" value="1" id='en12b' onclick="Check_EnVar('12')" <%checkdbradio('logcfg','variable_12_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_12_enabled')" value="0" id='en12a' onclick="Check_EnVar('12')" <%checkdbradio('logcfg','variable_12_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.write(Warmwasserpumpe);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled12="<%getdb('logcfg','variable_12_index')%>";
+ if ( enabled12 == "") {
+ enabled12="1";
+ document.getElementById("en12a").checked=true;
+ }
+ document.getElementById("var12en"+enabled12).selected=true;
+ Check_EnVar('12');
+  var Val = <%var(0,1,42)%>;
+  if (Val == 1)
+  document.getElementById('en_dig_out6').value = "<%CurrUnit.en_dig_out6%>";
+  else
+  document.getElementById('en_dig_out6').style.display = 'none';
+</script>
+</tr>
+<!-- 13 Zusatzpumpe  -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_13' name="?script:setdb('logcfg','variable_13_name')" value="<%getdb('logcfg','variable_13_name')%>">
+ <select class='inputline2' id='index_var_13' name="?script:setdb('logcfg','variable_13_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(13,88,88);
+ document.getElementById('text_var_13').title=Zusatzpumpe;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_13' name="?script:setdb('logcfg','variable_13_type')" style="display:none;">
+ <option value="0" <%checkdbsel('logcfg','variable_13_type','0')%>>Digital</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_13_enabled')" value="1" id='en13b' onclick="Check_EnVar('13')" <%checkdbradio('logcfg','variable_13_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_13_enabled')" value="0" id='en13a' onclick="Check_EnVar('13')" <%checkdbradio('logcfg','variable_13_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.write(Zusatzpumpe);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled13="<%getdb('logcfg','variable_13_index')%>";
+ if ( enabled13 == "") {
+ enabled13="1";
+ document.getElementById("en13a").checked=true;
+ }
+ document.getElementById("var13en"+enabled13).selected=true;
+ Check_EnVar('13');
+</script>
+</tr>
+<!-- 14 Flanschheizung -->
+<tr id=en_dig_out10>
+ <td><input class='inputline2mail' type="text" id='text_var_14' name="?script:setdb('logcfg','variable_14_name')" value="<%getdb('logcfg','variable_14_name')%>">
+ <select class='inputline2' id='index_var_14' name="?script:setdb('logcfg','variable_14_index')" style="display:none;">
+ <script type="text/javascript">
+ gencode(14,89,89);
+ document.getElementById('text_var_14').title=Flanschheizung;
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_14' name="?script:setdb('logcfg','variable_14_type')" style="display:none;">
+ <option value="0" <%checkdbsel('logcfg','variable_14_type','0')%>>Digital</option>
+ </select>
+ </td>
+ <td align='right' style="display:none;">
+ <input type="radio" name="?script:setdb('logcfg','variable_14_enabled')" value="1" id='en14b' onclick="Check_EnVar('14')" <%checkdbradio('logcfg','variable_14_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_14_enabled')" value="0" id='en14a' onclick="Check_EnVar('14')" <%checkdbradio('logcfg','variable_14_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <td align='right'>
+ <script>document.write(Flanschheizung);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled14="<%getdb('logcfg','variable_14_index')%>";
+ if ( enabled14 == "") {
+ enabled14="1";
+ document.getElementById("en14a").checked=true;
+ }
+ document.getElementById("var14en"+enabled14).selected=true;
+ Check_EnVar('14');
+  var Val = <%var(0,1,89)%>;
+  if (Val == 1)
+  document.getElementById('en_dig_out10').value = "<%CurrUnit.en_dig_out10%>";
+  else
+  document.getElementById('en_dig_out10').style.display = 'none';
+ </script>
+</tr>
+<tr>
+ <td>&nbsp;</td>
+</tr>
+<tr>
+ <td><H3><script>document.write(Zusatzwerte);</script></H3></td>
+ <td align='right'>
+ </td>
+</tr>
+<!-- 15 -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_15' name="?script:setdb('logcfg','variable_15_name')" value="<%getdb('logcfg','variable_15_name')%>">
+ <select class='inputline2' id='index_var_15' name="?script:setdb('logcfg','variable_15_index')">
+ <script type="text/javascript">
+ gencode(15,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_15' name="?script:setdb('logcfg','variable_15_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_15_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_15_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_15_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_15_enabled')" value="1" id='en15b' onclick="Check_EnVar('15')" <%checkdbradio('logcfg','variable_15_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_15_enabled')" value="0" id='en15a' onclick="Check_EnVar('15')" <%checkdbradio('logcfg','variable_15_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled15="<%getdb('logcfg','variable_15_index')%>";
+ if ( enabled15 == "") {
+ enabled15="1";
+ document.getElementById("en15a").checked=true;
+ }
+ document.getElementById("var15en"+enabled15).selected=true;
+ Check_EnVar('15');
+</script>
+</tr>
+<!-- 16 -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_16' name="?script:setdb('logcfg','variable_16_name')" value="<%getdb('logcfg','variable_16_name')%>">
+ <select class='inputline2' id='index_var_16' name="?script:setdb('logcfg','variable_16_index')">
+ <script type="text/javascript">
+ gencode(16,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_16' name="?script:setdb('logcfg','variable_16_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_16_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_16_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_16_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_16_enabled')" value="1" id='en16b' onclick="Check_EnVar('16')" <%checkdbradio('logcfg','variable_16_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_16_enabled')" value="0" id='en16a' onclick="Check_EnVar('16')" <%checkdbradio('logcfg','variable_16_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled16="<%getdb('logcfg','variable_16_index')%>";
+ if ( enabled16 == "") {
+ enabled16="1";
+ document.getElementById("en16a").checked=true;
+ }
+ document.getElementById("var16en"+enabled16).selected=true;
+ Check_EnVar('16');
+</script>
+</tr>
+<!-- 17 -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_17' name="?script:setdb('logcfg','variable_17_name')" value="<%getdb('logcfg','variable_17_name')%>">
+ <select class='inputline2' id='index_var_17' name="?script:setdb('logcfg','variable_17_index')">
+ <script type="text/javascript">
+ gencode(17,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_17' name="?script:setdb('logcfg','variable_17_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_17_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_17_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_17_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_17_enabled')" value="1" id='en17b' onclick="Check_EnVar('17')" <%checkdbradio('logcfg','variable_17_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_17_enabled')" value="0" id='en17a' onclick="Check_EnVar('17')" <%checkdbradio('logcfg','variable_17_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled17="<%getdb('logcfg','variable_17_index')%>";
+ if ( enabled17 == "") {
+ enabled17="1";
+ document.getElementById("en17a").checked=true;
+ }
+ document.getElementById("var17en"+enabled17).selected=true;
+ Check_EnVar('17');
+</script>
+</tr>
+<!-- 18 -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_18' name="?script:setdb('logcfg','variable_18_name')" value="<%getdb('logcfg','variable_18_name')%>">
+ <select class='inputline2' id='index_var_18' name="?script:setdb('logcfg','variable_18_index')">
+ <script type="text/javascript">
+ gencode(18,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_18' name="?script:setdb('logcfg','variable_18_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_18_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_18_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_18_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_18_enabled')" value="1" id='en18b' onclick="Check_EnVar('18')" <%checkdbradio('logcfg','variable_18_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_18_enabled')" value="0" id='en18a' onclick="Check_EnVar('18')" <%checkdbradio('logcfg','variable_18_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled18="<%getdb('logcfg','variable_18_index')%>";
+ if ( enabled18 == "") {
+ enabled18="1";
+ document.getElementById("en18a").checked=true;
+ }
+ document.getElementById("var18en"+enabled18).selected=true;
+ Check_EnVar('18');
+</script>
+</tr>
+<!-- 19 -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_19' name="?script:setdb('logcfg','variable_19_name')" value="<%getdb('logcfg','variable_19_name')%>">
+ <select class='inputline2' id='index_var_19' name="?script:setdb('logcfg','variable_19_index')">
+ <script type="text/javascript">
+ gencode(19,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_19' name="?script:setdb('logcfg','variable_19_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_19_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_19_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_19_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_19_enabled')" value="1" id='en19b' onclick="Check_EnVar('19')" <%checkdbradio('logcfg','variable_19_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_19_enabled')" value="0" id='en19a' onclick="Check_EnVar('19')" <%checkdbradio('logcfg','variable_19_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled19="<%getdb('logcfg','variable_19_index')%>";
+ if ( enabled19 == "") {
+ enabled19="1";
+ document.getElementById("en19a").checked=true;
+ }
+ document.getElementById("var19en"+enabled19).selected=true;
+ Check_EnVar('19');
+</script>
+</tr>
+<!-- 20 -->
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_20' name="?script:setdb('logcfg','variable_20_name')" value="<%getdb('logcfg','variable_20_name')%>">
+ <select class='inputline2' id='index_var_20' name="?script:setdb('logcfg','variable_20_index')">
+ <script type="text/javascript">
+ gencode(20,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_20' name="?script:setdb('logcfg','variable_20_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_20_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_20_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_20_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_20_enabled')" value="1" id='en20b' onclick="Check_EnVar('20')" <%checkdbradio('logcfg','variable_20_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_20_enabled')" value="0" id='en20a' onclick="Check_EnVar('20')" <%checkdbradio('logcfg','variable_20_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled20="<%getdb('logcfg','variable_20_index')%>";
+ if ( enabled20 == "") {
+ enabled20="1";
+ document.getElementById("en20a").checked=true;
+ }
+ document.getElementById("var20en"+enabled20).selected=true;
+ Check_EnVar('20');
+</script>
+</tr>
+
+<!-- 21
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_21' name="?script:setdb('logcfg','variable_21_description')" value="<%getdb('logcfg','variable_21_description')%>">
+ <select class='inputline2' id='index_var_21' name="?script:setdb('logcfg','variable_21_index')">
+ <script type="text/javascript">
+ gencode(21,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_21' name="?script:setdb('logcfg','variable_21_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_21_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_21_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_21_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_21_enabled')" value="1" id='en21b' onclick="Check_EnVar('21')" <%checkdbradio('logcfg','variable_21_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_21_enabled')" value="0" id='en21a' onclick="Check_EnVar('21')" <%checkdbradio('logcfg','variable_21_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled21="<%getdb('logcfg','variable_21_index')%>";
+ if ( enabled21 == "") {
+ enabled21="1";
+ document.getElementById("en21a").checked=true;
+ }
+ document.getElementById("var21en"+enabled21).selected=true;
+ Check_EnVar('21');
+</script>
+</tr>
+-->
+
+<!-- 22
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_22' name="?script:setdb('logcfg','variable_22_description')" value="<%getdb('logcfg','variable_22_description')%>">
+ <select class='inputline2' id='index_var_22' name="?script:setdb('logcfg','variable_22_index')">
+ <script type="text/javascript">
+ gencode(22,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_22' name="?script:setdb('logcfg','variable_22_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_22_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_22_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_22_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_22_enabled')" value="1" id='en22b' onclick="Check_EnVar('22')" <%checkdbradio('logcfg','variable_22_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_22_enabled')" value="0" id='en22a' onclick="Check_EnVar('22')" <%checkdbradio('logcfg','variable_22_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled22="<%getdb('logcfg','variable_22_index')%>";
+ if ( enabled22 == "") {
+ enabled22="1";
+ document.getElementById("en22a").checked=true;
+ }
+ document.getElementById("var22en"+enabled22).selected=true;
+ Check_EnVar('22');
+</script>
+</tr>
+ -->
+
+<!-- 23
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_23' name="?script:setdb('logcfg','variable_23_description')" value="<%getdb('logcfg','variable_23_description')%>">
+ <select class='inputline2' id='index_var_23' name="?script:setdb('logcfg','variable_23_index')">
+ <script type="text/javascript">
+ gencode(23,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_23' name="?script:setdb('logcfg','variable_23_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_23_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_23_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_23_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_23_enabled')" value="1" id='en23b' onclick="Check_EnVar('23')" <%checkdbradio('logcfg','variable_23_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_23_enabled')" value="0" id='en23a' onclick="Check_EnVar('23')" <%checkdbradio('logcfg','variable_23_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled23="<%getdb('logcfg','variable_23_index')%>";
+ if ( enabled23 == "") {
+ enabled23="1";
+ document.getElementById("en23a").checked=true;
+ }
+ document.getElementById("var23en"+enabled23).selected=true;
+ Check_EnVar('23');
+</script>
+</tr>
+-->
+
+<!-- 24
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_24' name="?script:setdb('logcfg','variable_24_description')" value="<%getdb('logcfg','variable_24_description')%>">
+ <select class='inputline2' id='index_var_24' name="?script:setdb('logcfg','variable_24_index')">
+ <script type="text/javascript">
+ gencode(24,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_24' name="?script:setdb('logcfg','variable_24_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_24_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_24_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_24_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_24_enabled')" value="1" id='en24b' onclick="Check_EnVar('24')" <%checkdbradio('logcfg','variable_24_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_24_enabled')" value="0" id='en24a' onclick="Check_EnVar('24')" <%checkdbradio('logcfg','variable_24_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled24="<%getdb('logcfg','variable_24_index')%>";
+ if ( enabled24 == "") {
+ enabled24="1";
+ document.getElementById("en24a").checked=true;
+ }
+ document.getElementById("var24en"+enabled24).selected=true;
+ Check_EnVar('24');
+</script>
+</tr>
+-->
+
+<!-- 25
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_25' name="?script:setdb('logcfg','variable_25_description')" value="<%getdb('logcfg','variable_25_description')%>">
+ <select class='inputline2' id='index_var_25' name="?script:setdb('logcfg','variable_25_index')">
+ <script type="text/javascript">
+ gencode(25,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_25' name="?script:setdb('logcfg','variable_25_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_25_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_25_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_25_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_25_enabled')" value="1" id='en25b' onclick="Check_EnVar('25')" <%checkdbradio('logcfg','variable_25_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_25_enabled')" value="0" id='en25a' onclick="Check_EnVar('25')" <%checkdbradio('logcfg','variable_25_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled25="<%getdb('logcfg','variable_25_index')%>";
+ if ( enabled25 == "") {
+ enabled25="1";
+ document.getElementById("en25a").checked=true;
+ }
+ document.getElementById("var25en"+enabled25).selected=true;
+ Check_EnVar('25');
+</script>
+</tr>
+-->
+
+<!-- 26
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_26' name="?script:setdb('logcfg','variable_26_description')" value="<%getdb('logcfg','variable_26_description')%>">
+ <select class='inputline2' id='index_var_26' name="?script:setdb('logcfg','variable_26_index')">
+ <script type="text/javascript">
+ gencode(26,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_26' name="?script:setdb('logcfg','variable_26_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_26_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_26_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_26_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_26_enabled')" value="1" id='en26b' onclick="Check_EnVar('26')" <%checkdbradio('logcfg','variable_26_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_26_enabled')" value="0" id='en26a' onclick="Check_EnVar('26')" <%checkdbradio('logcfg','variable_26_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled26="<%getdb('logcfg','variable_26_index')%>";
+ if ( enabled26 == "") {
+ enabled26="1";
+ document.getElementById("en26a").checked=true;
+ }
+ document.getElementById("var26en"+enabled26).selected=true;
+ Check_EnVar('26');
+</script>
+</tr>
+-->
+
+<!-- 27
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_27' name="?script:setdb('logcfg','variable_27_description')" value="<%getdb('logcfg','variable_27_description')%>">
+ <select class='inputline2' id='index_var_27' name="?script:setdb('logcfg','variable_27_index')">
+ <script type="text/javascript">
+ gencode(27,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_27' name="?script:setdb('logcfg','variable_27_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_27_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_27_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_27_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_27_enabled')" value="1" id='en27b' onclick="Check_EnVar('27')" <%checkdbradio('logcfg','variable_27_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_27_enabled')" value="0" id='en27a' onclick="Check_EnVar('27')" <%checkdbradio('logcfg','variable_27_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled27="<%getdb('logcfg','variable_27_index')%>";
+ if ( enabled27 == "") {
+ enabled27="1";
+ document.getElementById("en27a").checked=true;
+ }
+ document.getElementById("var27en"+enabled27).selected=true;
+ Check_EnVar('27');
+</script>
+</tr>
+-->
+
+<!-- 28
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_28' name="?script:setdb('logcfg','variable_28_description')" value="<%getdb('logcfg','variable_28_description')%>">
+ <select class='inputline2' id='index_var_28' name="?script:setdb('logcfg','variable_28_index')">
+ <script type="text/javascript">
+ gencode(28,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_28' name="?script:setdb('logcfg','variable_28_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_28_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_28_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_28_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_28_enabled')" value="1" id='en28b' onclick="Check_EnVar('28')" <%checkdbradio('logcfg','variable_28_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_28_enabled')" value="0" id='en28a' onclick="Check_EnVar('28')" <%checkdbradio('logcfg','variable_28_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled28="<%getdb('logcfg','variable_28_index')%>";
+ if ( enabled28 == "") {
+ enabled28="1";
+ document.getElementById("en28a").checked=true;
+ }
+ document.getElementById("var28en"+enabled28).selected=true;
+ Check_EnVar('28');
+</script>
+</tr>
+-->
+
+<!-- 29
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_29' name="?script:setdb('logcfg','variable_29_description')" value="<%getdb('logcfg','variable_29_description')%>">
+ <select class='inputline2' id='index_var_29' name="?script:setdb('logcfg','variable_29_index')">
+ <script type="text/javascript">
+ gencode(29,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_29' name="?script:setdb('logcfg','variable_29_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_29_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_29_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_29_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_29_enabled')" value="1" id='en29b' onclick="Check_EnVar('29')" <%checkdbradio('logcfg','variable_29_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_29_enabled')" value="0" id='en29a' onclick="Check_EnVar('29')" <%checkdbradio('logcfg','variable_29_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled29="<%getdb('logcfg','variable_29_index')%>";
+ if ( enabled29 == "") {
+ enabled29="1";
+ document.getElementById("en29a").checked=true;
+ }
+ document.getElementById("var29en"+enabled29).selected=true;
+ Check_EnVar('29');
+</script>
+</tr>
+-->
+
+<!-- 30
+<tr>
+ <td><input class='inputline2mail' type="text" id='text_var_30' name="?script:setdb('logcfg','variable_30_description')" value="<%getdb('logcfg','variable_30_description')%>">
+ <select class='inputline2' id='index_var_30' name="?script:setdb('logcfg','variable_30_index')">
+ <script type="text/javascript">
+ gencode(30,1,207);
+ </script>
+ </select>
+ <select class='inputline2' id='type_var_30' name="?script:setdb('logcfg','variable_30_type')">
+ <option value="0" <%checkdbsel('logcfg','variable_30_type','0')%>>Digital</option>
+ <option value="1" <%checkdbsel('logcfg','variable_30_type','1')%>>Analog</option>
+ <option value="2" <%checkdbsel('logcfg','variable_30_type','2')%>>Integer</option>
+ </select>
+ </td>
+ <td align='right'>
+ <input type="radio" name="?script:setdb('logcfg','variable_30_enabled')" value="1" id='en30b' onclick="Check_EnVar('30')" <%checkdbradio('logcfg','variable_30_enabled','1')%>><script>document.write(Enabled);</script>
+ <input type="radio" name="?script:setdb('logcfg','variable_30_enabled')" value="0" id='en30a' onclick="Check_EnVar('30')" <%checkdbradio('logcfg','variable_30_enabled','0')%>><script>document.write(Disabled);</script>
+ </td>
+ <script type="text/javascript">
+ var enabled30="<%getdb('logcfg','variable_30_index')%>";
+ if ( enabled30 == "") {
+ enabled30="1";
+ document.getElementById("en30a").checked=true;
+ }
+ document.getElementById("var30en"+enabled30).selected=true;
+ Check_EnVar('30');
+</script>
+</tr>
+ -->
+
+<tr>
+ <td>&nbsp;</td>
+</tr>
+<tr>
+ <td colspan=4>*<script>document.write(LoggerZusatztext);</script></td>
+</tr>
+<!-- versteckte Felder -->
+<tr>
+ <td>&nbsp;</td>
+</tr>
+</tbody>
+  <tr>
+    <td align="center" colspan=4><input id="abbrechen" class="submit" type="button" onClick="location.href='j_logger.html'" value=>
+      &nbsp;&nbsp;<input type='submit' id="uebertragen" class="submit" onClick="location.href='h_dataload_logger.html'" value=>
+                  <input type='submit' size='10' id='uebertragen' name='' style='display:none' value=>
+         <script type="text/javascript">
+         document.getElementById('abbrechen').value=Abbrechen;
+         document.getElementById('uebertragen').value=Uebertragen;
+         </script>
+    </td>
+  </tr>
+</form>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

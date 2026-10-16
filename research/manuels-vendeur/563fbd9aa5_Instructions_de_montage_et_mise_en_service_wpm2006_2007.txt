@@ -1,0 +1,7408 @@
+für den Installateur
+
+English
+
+Installation and
+start-up Instructions
+for technicians
+
+Instructions de montage
+et de mise en service
+pour l‘installateur
+
+WPM 2007 - Norm NTC-2 / NTC-10 (Fühler / sensor / sonde)
+
+WPM 2006 - Norm NTC-2 / Norm NTC-2 (Fühler / sensor / sonde)
+
+WärmepumpenManager
+
+Heat pump
+manager
+
+Gestionnaire de
+pompe à chaleur
+
+für Nieder-, Mittel- und
+Hochtemperatur–Wärmepumpen zum Heizen und
+Kühlen
+
+for low, medium and high
+temperature heat pumps
+for heating and cooling
+
+pour pompes à chaleur
+à température basse,
+moyenne ou haute
+pour le chauffage et
+le rafraîchissement
+
+Bestell-Nr. / Order no. / No de commande : 452114.66.47
+
+Deutsch
+
+Montage- und
+Inbetriebnahmeanweisung
+
+FD 8705
+
+Français
+
+WPM 2006 plus
+WPM 2006 R
+WPM 2007 plus
+WPM 2007 R
+
+DE
+
+GB
+
+Einstellung der Sprache
+
+SE
+
+MENUE-Taste für einige Sekunden gedrückt halten
+
+Håll MENY-tangenten intryckt några sekunder
+
+Auswahl des Menüpunktes 1 Einstellungen mit den Pfeiltasten
+(⇑ und ⇓) und bestätigen durch Drücken der ENTER-Taste (↵)
+
+Välj menyposten 1 Einstellungen med piltangenterna (⇑ och ⇓)
+och bekräfta genom att trycka på ENTER-tangenten (↵)
+
+Auswahl des Untermenüpunktes Sprache mit den Pfeiltasten
+(⇑ und ⇓) und bestätigen durch Drücken der ENTER-Taste (↵)
+bis Cursor zum Einstellwert springt
+
+Välj undermenyposten Sprache med piltangenterna (⇑ och ⇓)
+och bekräfta genom att trycka på ENTER-tangenten (↵)
+till dess att markören flyttar sig till ”Inställningsvärde”
+
+Gewünschte Sprache mit Pfeiltasten (⇑ und ⇓) einstellen
+
+Ställ in önskat språk med piltangenterna (⇑ och ⇓)
+
+Gewählte Sprache mit ENTER-Taste (↵) bestätigen oder durch
+die ESC-Taste verwerfen
+
+Bekräfta det valda språket med ENTER-tangenten (↵) eller välj
+bort det med hjälp av ESC-tangenten
+
+How to set the desired language
+
+CZ
+
+MENI -Tipko držimo nekaj sekund pritisnjeno.
+
+Select the 1 Einstellungen menu item with the arrow buttons
+(⇑ and ⇓) and confirm by pressing the ENTER button (↵)
+
+Izbiro tipk za meni 1 Einstellungen s pomočjo tipk (⇑ in ⇓) in
+potrjujemo s pomočjo tipke ENTER- (↵).
+
+Select the Sprache submenu item with the arrow buttons
+(⇑ and ⇓) and confirm by pressing the ENTER button (↵)
+
+Pojem izbiramo s pomočjo tipk označenih s puščico (⇑ in ⇓)
+in potrjujemo s pomočjo tipke ENTER- (↵), dokler se puščica ne
+postavi na izbrano mesto.
+Želeni jezik uravnavamo s tipkama (⇑ in ⇓).
+
+Confirm the selected language with the ENTER button (↵)
+or revoke with the ESC button
+
+Réglage de la langue
+
+Izbrani jezik s tipko ENTER- (↵) potrdimo ali s tipko ESC
+odklonimo.
+PL
+
+Tenir appuyée la touche MENU pendant quelques secondes
+
+Wybór punktu menu 1 Einstellungen przy pomocy klawiszy
+strzałek (⇑ i ⇓) i potwierdzenie wciśnięciem klawisza
+ENTER (↵)
+
+Sélectionner l’option Sprache avec les touches pourvues de
+flèches (⇑ et ⇓) puis confirmer avec la touche ENTREE (↵)
+Régler la langue souhaitée avec les touches pourvues
+de flèches (⇑ et ⇓)
+
+Wybór punktu podmenu Sprache przy pomocy klawiszy strzałek
+(⇑ i ⇓) i potwierdzenie wciśnięciem klawisza ENTER (↵) aż
+kursor przeskoczy na wartość ustawianą
+
+Confirmer la langue avec la touche ENTREE (↵) ou rejeter la
+sélection avec la touche ECHAP
+
+Ustawić pożądany język klawiszami strzałek (⇑ i ⇓)
+Potwierdzić pożądany język klawiszem ENTER (↵) lub porzucić
+wciśnięciem klawisza ESC
+
+Nastavení jazyka
+Stiskněte na několik sekund klávesu MENU.
+
+RC
+
+NL
+
+语言设置
+按住菜单键几秒钟
+
+Zvolte bod menu 1 Einstellungen pomocí kláves se šipkami
+(⇑ a ⇓) a potvrďte jej stisknutím klávesy ENTER (↵).
+
+IT
+
+Ustawienia j zyka
+Przycisk MENU wcisnąć i przytrzymać na kilka sekund
+
+Sélectionner l’option 1 Einstellungen avec les touches pourvues
+de flèches (⇑ et ⇓) puis confirmer avec la touche ENTREE (↵)
+
+SI
+
+Nastavitev jezika
+
+Hold MENUE button depressed for several seconds
+
+Set the desired language with the arrow buttons (⇑ and ⇓)
+
+FR
+
+Inställning av språk
+
+菜单点项的选择 "1 Einstellungen" 调上下箭头键
+(⇑ 和 ⇓)，然后按确认键(↵)确认
+
+Zvolte bod podmenu Sprache pomocí kláves se šipkami (⇑ a ⇓)
+a potvrďte jej stisknutím klávesy ENTER (↵), dokud nepřeskočí
+kurzor na nastavení hodnoty.
+
+次级菜单点项的选择 "Sprache" 调上下箭头键(⇑ 和 ⇓)，
+然后按确认键(↵)直到光标跳到调整值
+
+Nastavte potřebné jazyky pomocí kláves se šipkami (⇑ a ⇓).
+
+调上下箭头键(⇑ 和 ⇓)来设置所需语言
+
+Potvrďte zvolené jazyky klávesou ENTER (↵) nebo je zrušte
+klávesou ESC.
+
+用确认键(↵)来确认所选语言，或者通过ESC-键拒绝对这个
+语言的选择。
+
+Impostare la lingua
+
+PT
+
+Definição do idioma
+
+Tenere premuto per qualche secondo il pulsante MENUE
+
+Manter a tecla MENUE premida durante alguns segundos
+
+Selezionare la voce di menu 1 Einstellungen con i pulsanti a
+freccia (⇑ e ⇓), confermare premendo il pulsante INVIO (↵)
+
+Selecção do ponto do menu 1 Einstellungen através das teclas
+de setas (⇑ e ⇓) e confirmar premindo a tecla ENTER (↵)
+
+Selezionare la voce sottomenu Sprache con i pulsanti a freccia
+(⇑ e ⇓), confermare premendo pulsante INVIO (↵) finché il
+cursore si troverà sul valore dell’impostazione
+
+Selecção do ponto do submenu Sprache das teclas de
+setas (⇑ e ⇓) e confirmar premindo a tecla ENTER (↵)
+até o cursor saltar para o valor de definição
+
+Settare la lingua desiderata con i pulsanti a freccia (⇑ e ⇓)
+
+Definir o idioma pretendido através das teclas de setas (⇑ e ⇓)
+
+Con il pulsante INVIO (↵) confermare la lingua selezionata
+oppure annullare con il pulsante ESC.
+
+Confirmar o idioma seleccionado através da tecla ENTER (↵)
+ou cancelar através da tecla ESC
+
+De taal instellen
+
+ES
+
+Seleccionar el idioma
+
+De MENU-toets enkele seconden ingedrukt houden
+
+Mantener pulsada la tecla MENUE durante algunos segundos
+
+Het menupunt 1 Einstellungen met de pijltjestoetsen (⇑ en ⇓)
+selecteren en bevestigen door middel van de ENTER-toets (↵)
+
+Seleccionar la opción 1 Einstellungen con las teclas de flecha
+(⇑ y ⇓) y confirmar pulsando la tecla ENTER (↵)
+
+Het submenupunt Sprache met de pijltjestoetsen (⇑ en ⇓)
+selecteren en bevestigen door middel van de ENTER-toets (↵)
+tot de cursor naar de instellingswaarde springt
+
+Seleccionar la subopción Sprache con las teclas de flecha
+(⇑ y ⇓) y confirmar pulsando la tecla ENTER (↵) hasta que el
+cursor salte al valor de ajuste
+
+De gewenste taal met de pijltjestoetsen (⇑ en ⇓) instellen
+
+Configurar el idioma deseado con las teclas de flecha (⇑ y ⇓)
+
+De geselecteerde taal met de ENTER-toets (↵) bevestigen of
+door de ESC-toets afwijzen
+
+Confirmar el idioma elegido con la tecla ENTER (↵) o desechar
+la selección de idioma pulsando la tecla ESC
+
+Table des matières
+
+Table des matières
+1 Remarques importantes................................................................................................................................. F-3
+2 Fourniture du gestionnaire de pompe à chaleur ......................................................................................... F-3
+3 Montage ........................................................................................................................................................... F-3
+3.2 Sonde de température (régulateur chauffage N1) .........................................................................................................................F-4
+3.2.1 Régulateur de chauffage avec écran intégré (WPM 2006)....................................................................................................F-4
+3.2.2 Régulateur de chauffage avec commande amovible (WPM 2007) .......................................................................................F-4
+3.2.3 Montage de la sonde de température extérieure...................................................................................................................F-5
+3.2.4 Montage de la sonde d’applique............................................................................................................................................F-5
+
+4 Raccordements électriques de la pompe à chaleur .................................................................................... F-5
+5 Pré-configuration de l’installation de chauffage par pompe à chaleur ..................................................... F-8
+5.1 Menu ..............................................................................................................................................................................................F-8
+5.2 Codage...........................................................................................................................................................................................F-9
+
+6 Configuration de l’installation de chauffage par pompe à chaleur.......................................................... F-10
+6.1 Réglages ......................................................................................................................................................................................F-10
+6.2 Sorties ..........................................................................................................................................................................................F-18
+6.3 Entrées.........................................................................................................................................................................................F-19
+6.4 Fonctions spéciales......................................................................................................................................................................F-20
+6.5 Raccordement modem / PC.........................................................................................................................................................F-22
+
+7 Mode utilisant l’énergie de façon optimale ................................................................................................ F-23
+7.1 Réglage de la courbe de chauffe asservie à la température extérieure.......................................................................................F-23
+7.1.1 Exemples de réglage ...........................................................................................................................................................F-24
+7.1.2 Optimisation de la courbe de chauffe ..................................................................................................................................F-25
+7.2 Régulation via la température ambiante ......................................................................................................................................F-25
+7.3 Régulation à valeur fixe / Réglage d’une courbe caractéristique de chauffe horizontale.............................................................F-25
+
+8 Production ECS............................................................................................................................................. F-26
+8.1 Réchauffement de base via la pompe à chaleur..........................................................................................................................F-26
+8.1.1 Températures d’eau chaude sanitaire accessibles..............................................................................................................F-26
+8.1.2 Températures d’eau chaude dépendantes de la source de chaleur....................................................................................F-26
+8.2 Réchauffement ultérieur avec résistance électrique chauffante / 2e générateur de chaleur .......................................................F-26
+8.3 Désinfection thermique ................................................................................................................................................................F-27
+
+9 Description du programme .......................................................................................................................... F-27
+9.1 Défauts.........................................................................................................................................................................................F-27
+9.2 Température limite (point de bivalence).......................................................................................................................................F-27
+9.3 Blocage fournisseur d’électricité / Blocage du fonctionnement des pompes à chaleur ...............................................................F-28
+9.4 Commande du 2e générateur de chaleur ....................................................................................................................................F-28
+9.4.1 Commande des résistances immergées .............................................................................................................................F-28
+9.4.2 Chaudière à régulation constante (régulation par mélangeur) ............................................................................................F-28
+9.4.3 Chaudière à régulation glissante (régulation brûleur)..........................................................................................................F-28
+9.4.4 Programme spécial pour vieilles chaudières et accumulateurs centralisés.........................................................................F-28
+9.4.5 Bivalent régénératif..............................................................................................................................................................F-29
+9.5 Régulation de puissance..............................................................................................................................................................F-29
+9.5.1 Pompes à chaleur avec un compresseur ............................................................................................................................F-29
+9.5.2 Pompes à chaleur avec deux compresseurs.......................................................................................................................F-30
+9.5.3 Pompes à chaleur air/eau haute température .....................................................................................................................F-30
+9.6 Hystérésis ....................................................................................................................................................................................F-30
+9.7 Commande des circulateurs ........................................................................................................................................................F-31
+9.7.1 Circulateur de chauffage / Protection antigel.......................................................................................................................F-31
+9.7.2 Circulateur d’eau chaude sanitaire ......................................................................................................................................F-31
+9.7.3 Circulateur d’eau de piscine ................................................................................................................................................F-31
+9.7.4 Circulateur supplémentaire..................................................................................................................................................F-31
+
+F-1
+
+Français
+
+3.1 Fixation du gestionnaire de pompe à chaleur chauffage en version murale..................................................................................F-3
+
+9.7.5
+
+Pompe primaire pour source de chaleur ............................................................................................................................. F-32
+
+10 Mise en service de pompes à chaleur air/eau ............................................................................................ F-32
+11 Programme de chauffage (séchage de la chape)....................................................................................... F-32
+11.1 Mise en pratique des directives pour une installation de chauffage par pompe à chaleur .......................................................... F-32
+11.2 Fonctions de chauffage selon DIN EN 1264-4 ............................................................................................................................ F-33
+11.3 Chauffage séchage de la chape .................................................................................................................................................. F-33
+11.3.1 Généralités .......................................................................................................................................................................... F-33
+11.3.2 Programme standard chauffage séchage de la chape........................................................................................................ F-33
+11.3.3 Chauffage chape Program. individuel ................................................................................................................................. F-34
+
+Français
+
+12 Instructions de montage supplémentaires pour le gestionnaire de PAC chauffage / rafraîchissement .. F34
+12.1 Régulateur de chauffage et de rafraîchissement......................................................................................................................... F-34
+12.1.1 Exploitation en réseau du régulateur chauffage et rafraîchissement et de la commande à distance ................................. F-34
+12.1.2 Sonde de température (régulateur rafraîchissement) ......................................................................................................... F-35
+12.2 Génération de froid via un rafraîchissement actif ........................................................................................................................ F-35
+12.2.1 Pompes à chaleur sans échangeur thermique supplémentaire .......................................................................................... F-35
+12.2.2 Pompes à chaleur avec échangeur thermique supplémentaire pour utilisation de la chaleur résiduelle ............................ F-35
+12.3 Génération de froid via un rafraîchissement passif ..................................................................................................................... F-36
+12.4 Description du programme rafraîchissement............................................................................................................................... F-36
+12.4.1 Mode opératoire rafraîchissement....................................................................................................................................... F-36
+12.4.2 Activation des fonctions de rafraîchissement ...................................................................................................................... F-36
+12.4.3 Désactivation des circulateurs en mode rafraîchissement .................................................................................................. F-36
+12.4.4 Rafraîchissement passif et dynamique ............................................................................................................................... F-37
+12.5 Régulation de la température ambiante....................................................................................................................................... F-37
+
+13 Accessoires spéciaux................................................................................................................................... F-38
+13.1 Commande à distance................................................................................................................................................................. F-38
+13.2 Système télédiagnostic (FDS) ..................................................................................................................................................... F-38
+13.3 Sonde d'ambiance climatique...................................................................................................................................................... F-38
+
+Anhang / Appendix / Annexes .............................................................................................................................A-I
+
+F-2
+
+Remarques importantes
+
+3.1
+
+1 Remarques importantes
+
+ Le régulateur de pompe à chaleur est à utiliser uniquement
+dans des pièces sèches ou règnent des températures
+comprises entre 0 °C et 35 °C. La formation de
+condensation doit être absolument évitée.
+ Toutes les conduites de raccordement des sondes peuvent
+être rallongées jusqu’à une longueur maximale de 30 m
+avec une section de conducteur de 0,75 mm. Ne pas poser
+de conduites de sondes près de conduites conduisant
+l’électricité.
+
+ Pour garantir la fonction de protection antigel de la pompe à
+chaleur, le gestionnaire de pompe à chaleur ne doit pas être
+hors tension et la pompe à chaleur doit toujours être
+traversée par un fluide.
+ Les contacts des relais de sortie sont déparasités. C’est
+pourquoi, une tension, bien inférieure à la tension secteur,
+est mesurée en fonction de la résistance interne d’un
+appareil de mesure même pour des contacts non
+connectés.
+ Une faible pression est appliquée aux bornes J1 à J7 et J11
+ainsi qu’aux connecteurs X2, X3 et X8. Le régulateur de
+pompe à chaleur sera détruit si la tension réseau est
+appliquée à ces bornes par erreur de câblage.
+
+2 Fourniture du gestionnaire de pompe à chaleur
+Le gestionnaire de pompe à chaleur est livré en trois versions.
+ Intégré à l’intérieur de la jaquette de la pompe à chaleur
+
+Les articles suivants sont livrés avec le gestionnaire de pompe à
+chaleur à fixation murale :
+
+ Gestionnaire de pompe à chaleur à fixation murale
+pour une installation de chauffage à pompe à chaleur
+
+ Gestionnaire de pompe à chaleur avec jaquette
+
+ Gestionnaire de pompe à chaleur à fixation murale
+pour une installation de pompe à chaleur pour le chauffage
+et le rafraîchissement (Chap. 12 à la page 34).
+
+ Sonde pour la température extérieure
+
+ 3 chevilles (6 mm) avec vis pour la fixation murale
+ Manuel de service et d’utilisation pour l’utilisateur
+ Instructions de montage et de mise en service pour
+l’installateur
+
+3 Montage
+3.1
+
+Fixation du gestionnaire de pompe à chaleur chauffage en version
+murale
+
+Le régulateur est fixé au mur à l’aide des 3 vis et des chevilles
+(6 mm) fournies. Pour ne pas salir ni endommager le régulateur,
+procéder comme suit :
+ fixer la cheville de l’œillet de fixation supérieur à hauteur de
+commande
+ visser la vis dans la cheville de telle manière que le
+régulateur puisse encore être accroché
+ accrocher le régulateur par l’œillet supérieur de fixation
+ marquer les positions des œillets de fixation latéraux
+ décrocher le régulateur
+ enfoncer les chevilles dans les œillets de fixation latéraux
+ raccrocher le régulateur par l’œillet supérieur et visser
+fermement
+
+Fig. 3.1:
+
+Dimensions du gestionnaire de pompe à chaleur de chauffage en
+version murale
+
+F-3
+
+Français
+
+ Lors de la mise en service, il faut respecter les dispositions
+de sécurité nationales ou européennes spécifiques,
+notamment la norme DIN VDE 0100, et les conditions
+techniques de raccordement des sociétés distributrices
+d'électricité et des exploitants de réseaux d'alimentation !
+
+3.2
+
+3.2
+
+Sonde de température (régulateur chauffage N1)
+
+Selon le type de pompe à chaleur, les sondes de température
+suivantes sont déjà intégrées ou doivent être montées
+ultérieurement :
+
+ sonde de température de départ source de chaleur sur les
+pompes à chaleur eau glycolée/eau et eau/eau.
+
+ sonde de température extérieure (R1)
+(voir Chap. 3.2.3 à la page 5)
+
+ sonde de température de l’accumulateur de chaleur
+régénératif (R13)
+
+ sondes de température des circuits de chauffage 1, 2 et 3
+(R2, R5 et R13) (voir Chap. 3.2.4 à la page 5)
+
+Le régulateur de chauffage N1 existe en deux variantes :
+
+ sonde de température eau chaude (R3)
+
+ régulateur de chauffage avec écran intégré (WPM 2006)
+(voir Chap. 3.2.1 à la page 4
+
+ sonde de température départ (R9), sonde antigel sur les
+pompes à chaleur air/eau
+
+Français
+
+ régulateur de chauffage avec commande
+(WPM 2007) (voir Chap. 3.2.2 à la page 4)
+
+amovible
+
+Température en °C
+-20
+
+-15
+
+-10
+
+-5
+
+0
+
+5
+
+10
+
+15
+
+20
+
+25
+
+30
+
+35
+
+40
+
+45
+
+50
+
+55
+
+60
+
+Sonde normalisée CTN-2 kΩ
+
+14,6 11,4
+
+8,9
+
+7,1
+
+5,6
+
+4,5
+
+3,7
+
+2,9
+
+2,4
+
+2,0
+
+1,7
+
+1,4
+
+1,1
+
+1,0
+
+0,8
+
+0,7
+
+0,6
+
+Sonde CTN-10 kΩ
+
+67,7 53,4 42,3 33,9 27,3 22,1 18,0 14,9 12,1 10,0
+
+8,4
+
+7,0
+
+5,9
+
+5,0
+
+4,2
+
+3,6
+
+3,1
+
+Régulateur de chauffage avec écran intégré (WPM 2006)
+
+Chacune des sondes de température raccordées au régulateur
+de chauffage avec écran intégré doit correspondre à la courbe
+caractéristique de la sonde de la Fig. 3.3 à la page 4.
+
+
+
+
+
+9DOHXUGHUpVLVWDQFHHQ>N2KP@
+
+3.2.1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Fig. 3.2:
+
+Régulateur de chauffage avec écran intégré
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7HPSpUDWXUHH[WpULHXUHHQ>&@
+
+Fig. 3.3:
+
+Régulateur de chauffage avec commande amovible (WPM 2007)
+
+Les sondes de température à raccorder au régulateur de
+chauffage avec commande amovible doivent correspondre à la
+courbe caractéristique de la sonde de la Fig. 3.5 à la page 4.
+Seule exception : la sonde de température extérieure livrée avec
+la pompe à chaleur (voir Chap. 3.2.3 à la page 5).
+
+
+
+
+
+9DOHXUGHUpVLVWDQFHHQ>N2KP@
+
+3.2.2
+
+Caractéristique de la sonde CTN-2 normalisée selon DIN 44574 à
+raccorder au régulateur de chauffage avec écran intégré
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7HPSpUDWXUHH[WpULHXUHHQ>&@
+
+Fig. 3.5:
+Fig. 3.4:
+
+F-4
+
+Commande amovible
+
+Caractéristique de la sonde CTN-10 à raccorder au régulateur de
+chauffage avec commande amovible
+
+
+
+Raccordements électriques de la pompe à chaleur
+
+3.2.3
+
+4
+
+Montage de la sonde de température extérieure
+
+
+
+La sonde de température doit être placée telle sorte qu’elle
+puisse détecter la plupart des influences atmosphériques sans
+que les valeurs mesurées soient faussées.
+
+Montage
+ sur le mur extérieur d’une pièce d’habitation chauffée, de
+préférence sur la face nord ou nord-ouest,
+ ne doit pas être installée en « situation protégée » (par ex.
+dans la niche d’un mur ou sous le balcon),
+
+
+Fig. 3.6:
+
+
+
+Dimensions d’une sonde extérieure dans son boîtier isolant
+
+Français
+
+ pas à proximité de fenêtres, portes, ouvertures d'aération,
+éclairage extérieur ou pompes à chaleur,
+ pas sous l’influence directe des rayons du soleil, quelle que
+soit la saison.
+
+3.2.4
+
+Montage de la sonde d’applique
+
+Le montage de la sonde d’applique n’est nécessaire que lorsque
+celle-ci est fournie avec la pompe à chaleur, mais non montée.
+
+
+
+
+
+La sonde d’applique peut être montée sur les tuyauteries ou
+insérée dans le doigt de gant du collecteur compact.
+ Nettoyer les tuyaux de chauffage des restes de peinture,
+éliminer la rouille et les taches d’oxydation
+ Enduire les surfaces nettoyées de pâte thermoconductrice
+(couche fine)
+ La sonde doit être fixée avec un collier pour flexibles (serrer
+à fond, des sondes mal fixées engendrent des défauts) et
+isolée
+
+5
+
+
+
+
+Fig. 3.8:
+
+Dimensions sonde d’applique CTN-2 norme sous boîtier métallique
+
+
+
+
+&ROOLHU
+
+,VRODWLRQWKHUPLTXH
+
+
+
+6RQGHG DSSOLTXH
+Fig. 3.9:
+
+Dimensions sonde d’applique CTN-10 sous boîtier plastique
+
+Collecteur compact
+Fig. 3.7:
+
+Montage d’une sonde sur une tuyauterie
+
+Si un collecteur compact est utilisé avec le gestionnaire de
+pompe à chaleur mural, la sonde de température de retour doit
+être insérée dans le doigt de gant. L’espace entre la sonde et le
+doigt de gant doit être comblé avec de la pâte
+thermoconductrice.
+Vous
+trouverez
+des
+informations
+supplémentaires dans les instructions de montage du collecteur
+compact.
+
+4 Raccordements électriques de la pompe à chaleur
+1)
+
+2)
+
+La ligne d’alimentation à 3 ou 4 fils de la partie puissance de
+la pompe à chaleur est amenée du compteur de la pompe à
+chaleur ( via le contacteur de blocage du fournisseur
+d’électricité EJP (si existant) à la pompe à chaleur (1L/N/
+PE~230 V, 50 Hz ou 3L/PE~400 V, 50 Hz).
+Protection, selon les spécifications de courant absorbé
+indiquées sur la plaque signalétique, au moyen d’un
+disjoncteur phase omnipolaire de caractéristique C et
+par déclenchement commun de toutes les lignes. Section
+de câble selon DIN VDE 0100.
+La ligne d’alimentation à 3 fils pour le gestionnaire de
+pompe à chaleur (régulateur de chauffage N1) est amenée
+à la pompe à chaleur (appareil à régulation intégrée) ou vers
+l’emplacement de montage ultérieur du gestionnaire de
+pompe à chaleur (WPM).
+La ligne d’alimentation (L/N/PE~230 V, 50 Hz) du
+
+gestionnaire de PAC doit être sous tension permanente. Elle
+est, de ce fait, à saisir avant le contacteur de blocage du
+fournisseur d’électricité (EJP) ou à relier au courant
+domestique. Certaines fonctions de protection essentielles
+seraient sinon hors service lors des durées de blocage.
+3)
+
+Le contacteur de blocage du fournisseur d’électricité
+(EJP) (K22) avec 3 contacts principaux (1/3/5 // 2/4/6) et un
+contact auxiliaire (contact NO 13/14) doit être dimensionné
+en fonction de la puissance de la pompe à chaleur et fourni
+par le client.
+Le contact normalement ouvert du blocage du fournisseur
+d’électricité (EJP) (13/14) est bouclé entre le bornier X2 et la
+borne de connecteur J5/ID3. PRUDENCE ! Faible tension !
+
+F-5
+
+4
+
+4)
+
+Le contacteur (K20) de la résistance immergée (E10) doit
+être dimensionné, sur les installations mono-énergétiques
+(2e générateur de chaleur) en fonction de la puissance de la
+résistance et fourni par le client. La commande (230 V AC)
+s’effectue à partir du gestionnaire de pompe à chaleur via
+les bornes de connexion X1/N et J13/NO 4.
+
+5)
+
+1
+
+6)
+
+.
+7
+
+; ;
+
+Les contacteurs décrits aux points 3, 4 et 5 sont montés
+dans la distribution électrique. Les câbles de puissance des
+radiateurs doivent être dimensionnés et protégés selon la
+norme DIN VDE 0100.
+
+7)
+
+Le circulateur de chauffage (M13) est branché aux bornes
+X1/N et J13/NO 5.
+
+Fig. 4.1:
+
+8)
+
+Le circulateur d’eau chaude sanitaire (M18) est branché
+aux bornes X1/N et J13/NO 6.
+
+F2
+
+9)
+
+La pompe de puits ou d’eau glycolée est branchée aux
+bornes X1/N et J12/NO 3.
+Dans le cas des pompes à chaleur air/eau, ne brancher en
+aucun cas un circulateur de chauffage sur cette sortie !
+
+10) La sonde de retour (R2) est intégrée aux pompes à chaleur
+eau/eau et eau glycolée/eau ou fournie à la livraison.
+Pour des pompes à chaleur air/eau pour installation
+intérieure, la sonde de retour est intégrée et amenée au
+gestionnaire de pompe à chaleur via le câble de commande.
+Ces deux âmes sont fixées aux bornes X3 (prise de terre) et
+J2/B2.
+Sur les pompes à chaleur air/eau à installation extérieure, la
+sonde de retour doit être placée dans le circuit de retour
+commun de chauffage et de l’ECS (par ex. doigt de gant
+dans le collecteur compact).
+Le raccordement au gestionnaire de PAC s’effectue
+également aux bornes : X3 (prise de terre) et J2/B2.
+
+Fusible de puissance J14-J18 4 A action retardée
+Relais de couplage 230 V/24 V
+
+N1
+
+Régulateur de chauffage
+
+T1
+
+Transformateur
+
+X1
+
+Bornier 230 V AC
+
+X2
+
+Bornier 24 V AC
+
+X3
+
+Bornier GND(0 V) V DC
+
+X8
+
+Connecteur faible tension
+
+X11 Connecteur commande
+
+Légende Fig. 4.2 à la page 7
+A1
+
+A2
+A3
+
+A4
+
+REMARQUE
+
+B2*
+B3*
+B4*
+
+Pont de blocage du fournisseur d'électricité EJP (J5/ID3EVS avec X2) à insérer si aucun contacteur de coupure du
+fournisseur d’électricité n’est prévu (contact ouvert =
+blocage du fournisseur d’électricité EJP)
+Pont de blocage ECS (J5/ID4-SPR avec X2) à retirer
+si l’entrée est utilisée (entrée ouverte = PAC bloquée)
+Pont (défaut M11). A la place de A3, un contact NF libre de
+potentiel peut être utilisé (par ex. disjoncteur de protection
+moteur)
+Pont (défaut M1). A la place de A4, un contact NF libre de
+potentiel peut être utilisé (par ex. disjoncteur de protection
+moteur)
+Pressostat basse pression eau glycolée
+Thermostat eau chaude
+Thermostat eau de piscine
+
+E3** Pressostat fin de dégivrage
+E9 Résistance électrique immergée eau chaude
+E10* 2e générateur de chaleur (chaudière ou résistance élect.
+chauffante commutable par régulateur)
+F2
+
+Fusible de puissance pour bornes enfichables J12 et J13
+5x20 / 4,0 A action retardée
+F3
+Fusible de puissance pour bornes enfichables de J15 à
+J18 5x20 / 4,0 A action retardée
+F4** Pressostat haute pression
+F5** Pressostat basse pression
+F6** Thermostat protection antigel
+H5*
+
+F-6
+
+Fusible de puissance J12-J13 4 A action retardée
+
+K9
+
+12) La sonde d’eau chaude sanitaire (R3) est montée dans le
+préparateur d'eau chaude sanitaire et reliée aux bornes X3
+(Ground) et J2/B3.
+
+Dans le cas d’une pompe à chaleur à courant triphasé, un contacteur de
+puissance peut être commandé via le signal de sortie 230 V du
+gestionnaire de pompe à chaleur.
+Les câbles de sonde peuvent être rallongés jusqu’à une longueur de 30 m
+avec des câbles de 2 x 0,75 mm.
+
+;
+
+Gestionnaire de pompe à chaleur chauffage, version chauffage
+
+F3
+
+11) La sonde extérieure (R1) est reliée aux bornes X3 (prise de
+terre) et J2/B1.
+
+13) La liaison entre pompe à chaleur (connecteur rond) et
+gestionnaire de PAC s’effectue via des câbles de
+commande codés. Dans le cas d’une pompe à chaleur
+placée à l’extérieur, ces câbles doivent faire l’objet d’une
+commande séparée. L’âme simple W1-N°8 doit toujours
+être reliée à la borne J4-Y1.
+
+;
+
+;
+)
+)
+
+Français
+
+Le contacteur (K21) de la résistance électrique
+chauffante (E9) dans le préparateur d'eau chaude sanitaire
+doit être dimensionné en fonction de la puissance de
+l’élément chauffant et fourni par le client. La commande
+(230 V AC) s’effectue à partir du gestionnaire de pompe à
+chaleur via les bornes de connexion X1/N et J16/NO 10.
+
+Voyant télédétection de pannes
+
+Raccordements électriques de la pompe à chaleur
+
+J2
+J3
+J4
+
+J5
+J6
+J7
+J8
+J9
+J10
+J11
+
+Connexion de l’alimentation en courant de l’unité de
+régulation (24 V AC / 50 Hz)
+Connexion des sondes eau chaude, de retour et sonde
+extérieure
+Entrée pour codage PAC et sonde antigel
+via connecteur câble de commande X8
+Sortie 0-10 V DC pour la commande du convertisseur de
+fréquence, télédétection de pannes, circulateur d’eau de
+piscine
+Connexion des thermostats eau chaude et piscine et des
+fonctions de blocage du fournisseur d’électricité EJP
+Connexion de la sonde du 2e circuit de chauffage et
+de la sonde de fin de dégivrage
+Connexion du signal d’alarme "BP eau glycolée"
+Entrée/sortie 230 V AC pour commande de la PAC
+Connecteur du câble de commande X11
+Prise libre
+Prise de raccordement de la télécommande (6 pôles)
+Connexion libre
+
+J12 à
+J18 Sorties 230 V AC pour la commande des composants
+du système (pompe, vanne mélangeuse, résistance
+électrique chauffante, électrovannes, chaudière)
+K9
+
+Relais de couplage 230 V/ 24 V pour fin de dégivrage ou
+protection antigel
+K11* Relais électronique de télédétection des pannes
+K12* Relais électronique du circulateur d’eau de piscine
+K20* Contacteur du 2e générateur de chaleur
+K21* Contacteur de la résistance élect. chauffante ECS
+K22* Contacteur de blocage du fournisseur d’électricité (EJP)
+K23* Relais auxiliaire pour ECS
+K28* Commutation externe mode opératoire rafraîchissement
+M1** Compresseur 1
+M2** Ventilateur - seulement pompes à chaleur air/eau
+M3** Compresseur 2 - seulement pour installations avec 2
+compresseurs
+M11* Pompe primaire source de chaleur (pompe de puits ou
+d’eau glycolée)
+M13* Circulateur de chauffage
+
+Fig. 4.2:
+
+M15* Circulateur de chauffage 2/3ème circuit de chauffage
+M16* Circulateur supplémentaire
+M18* Circulateur d’eau chaude sanitaire
+M19* Circulateur d’eau de piscine
+M21* Vanne mélangeuse circuit principal ou 3ème circuit de
+chauffage
+M22* Vanne mélangeuse 2e circuit de chauffage
+N1 Unité de régulation
+N6* Régulateur de rafraîchissement
+N10* Commande à distance (déjà occupé pour WPM 2007 R
+par l’élément de commande N14)
+N11* Module à relais
+R1
+R2
+R3*
+R5*
+R9
+R12
+R13
+
+Sonde extérieure
+Sonde de retour
+Sonde d’eau chaude sanitaire
+Sonde 2e circuit de chauffage
+Sonde antigel
+Sonde fin de dégivrage
+Sonde 3ème circuit de chauffage / sonde mode régénératif
+
+T1
+
+Transformateur de sécurité 230 / 24 V AC / 28 VA
+
+W1 Câble de commande 15 pôles
+W1-# Numéro des fils de la ligne W1
+W1-#8 doit toujours être raccordé !
+X1
+X2
+X3
+X4
+X8
+X11
+
+Distributeur bornier, branchement secteur, N et PE
+Borne du distributeur 24 V AC
+Borne du distributeur Ground
+Borne connecteur
+Connecteur câble de commande (faible tension)
+Connecteur câble de commande 230 V AC
+
+Abréviations :
+MA Mélangeur « ouvert »
+MZ Mélangeur « fermé »
+*)
+**)
+
+Pièces à fournir par le client
+Pièces fournies avec la pompe à chaleur
+
+–––– câblé en usine
+- - - - à raccorder par le client si besoin
+
+Schéma électrique du gestionnaire de pompe à chaleur mural
+
+F-7
+
+Français
+
+J1
+
+4
+
+5
+
+5 Pré-configuration de l’installation de chauffage par pompe à
+chaleur
+La pré-configuration permet de communiquer au régulateur les
+composants connectés à l’installation de chauffage par pompe à
+chaleur. La pré-configuration doit s’effectuer avant les réglages
+spécifiques à l’installation pour afficher ou masquer les points du
+menu (menus dynamiques).
+Dans les tableaux suivants, à côté de l’architecture de menu et
+des significations, sont spécifiées dans la colonne de droite les
+
+Français
+
+5.1
+
+plages de réglage correspondantes, les valeurs en gras
+caractérisant le réglage à la sortie d’usine.
+Le réglage usine dans le menu "Preconfiguration" correspond au
+schéma d’intégration d’une pompe à chaleur à fonctionnement
+mono-énergétique avec 1 compresseur (en gén. pompe à
+chaleur air/eau) et un circuit de chauffage sans réchauffement de
+l’eau chaude par la pompe à chaleur.
+
+Menu
+
+On entre dans le menu Preconfiguration en
+ appuyant simultanément (env. 5 secondes) sur les touches
+(ECHAP) et (MENU).
+ On quitte la pré-configuration en appuyant sur la touche
+(ECHAP).
+
+Abréviations
+PAC
+PAC AE
+PAC EGE
+PAC EE
+
+Pompe à chaleur
+Pompe à chaleur air/eau
+Pompe à chaleur eau glycolée/eau
+Pompe à chaleur eau/eau
+
+Les préréglages suivants sont à effectuer :
+Pré-configuration de chacun des composants
+d’installation pour permettre une configuration
+dynamique du menu
+
+Plage de réglage
+
+Monovalent (pompe à chaleur en tant
+monovalent
+qu'unique générateur de chaleur), monomono-énergétique
+énergétique (pompe à chaleur plus résistance
+bivalent parallèle
+élect. chauffante), bivalent parallèle (pompe à
+bivalent alternatif
+chaleur plus chaudière), bivalent alternatif
+(pompe à chaleur ou chaudière), bivalent
+bivalent régénératif
+régénératif (pompe à chaleur ou source de
+chaleur régénérative)
+La pompe à chaleur possède-t-elle un
+échangeur thermique supplémentaire avec
+raccordements supplémentaires pour la
+production d’eau chaude ?
+Y a-t-il dans l’installation un circuit de chauffage
+sans mélange ?
+
+Affichage
+Bivalent régénératif,
+uniquement pour PAC
+non réversibles
+
+Oui
+
+PAC réversible
+
+Non
+
+PAC AE
+
+Oui
+
+permanent
+
+Non
+
+Y a-t-il dans l’installation un 2e circuit de
+chauffage avec commande de mélangeur ?
+
+Non
+
+permanent
+
+Y a-t-il dans l’installation un 3ème circuit de
+chauffage avec commande de mélangeur ?
+
+Non
+
+2. Circuit chauffage
+
+Oui
+
+PAC non réversible
+
+Oui
+
+Installation non
+bivalente
+La fonction de rafraîchissement actif de la
+pompe à chaleur réversible est-elle utilisée ?
+
+Oui
+
+PAC réversible
+
+Non
+
+Un régulateur de rafraîchissement passif est-il
+relié au régulateur de chauffage ?
+
+Non
+
+PAC EE ou EGE
+
+Oui
+
+PAC non réversible
+
+Pour le rafraîchissement passif, est-il utilisé un
+réseau à deux ou à quatre fils ?
+
+Réseau à 2 fils
+
+PAC EE ou EGE
+
+Réseau à 4 fils
+
+PAC non réversible
+
+Un réchauffement d’eau chaude a-t-il lieu via la
+pompe à chaleur ?
+
+Non
+
+Fonc. Rafrai.passif
+
+F-8
+
+Oui
+
+permanent
+
+Pré-configuration de l’installation de chauffage par pompe à chaleur
+
+Plage de réglage
+
+Affichage
+
+Sonde
+
+Eau chaud.Sanitaire
+
+Une sonde ou un thermostat est-il utilisé pour la
+régulation du réchauffement d’eau chaude ?
+
+5.2
+
+Thermostat
+
+Une résistance électr. chauffante est-elle
+montée dans le préparateur d’eau chaude
+sanitaire pour le réchauffement complémentaire
+et la désinfection thermique ?
+
+Non
+
+Eau chaud.Sanitaire
+
+Oui
+
+Sonde
+
+Un réchauffement d’eau de piscine a-t-il lieu via
+la pompe à chaleur ?
+
+Non
+
+permanent
+
+Un pressostat est-il installé pour la surveillance
+de la pression d’eau glycolée ?
+
+Non
+Oui
+
+PAC EGE avec
+régulateur intégré
+
+La demande des pressostats d’eau glycolée
+doit-elle être affichée ou la pompe à chaleur et
+la pompe primaire mises hors service ?
+
+Affichage
+
+PAC EE ou EGE
+
+Coupure
+
+BP eau glycolee
+
+Oui
+
+Codage
+
+Après rétablissement de la tension de réseau, le régulateur
+détecte automatiquement le type de pompe à chaleur relié. Dans
+ce but, chaque type de pompe à chaleur possède une résistance
+particulière de codage (voir tableau ci-dessous).
+
+ATTENTION !
+Une pompe à chaleur air/eau avec dégivrage par inversement du circuit
+hydraulique n’est détectée qu'en absence de sonde à l’entrée B7.
+(Protection antigel pour PAC EE ou EGE)
+
+Résistance de codage
+Type de PAC
+
+Régulateur avec
+écran intégré
+
+Régulateur avec
+commande amovible
+
+PAC air/eau avec dégivrage par inversement du circuit hydraulique
+
+∞
+
+∞
+
+PAC EE ou EGE (affichage via le régulateur mural de la PAC)
+
+0Ω
+
+0Ω
+
+PAC EGE (affichage via le régulateur intégré de la PAC)
+
+8,2 kΩ
+
+40,2 kΩ
+
+PAC EE (affichage via le régulateur intégré de la PAC)
+
+10,0 kΩ
+
+49,9 kΩ
+
+PAC air/eau haute température
+
+13,0 kΩ
+
+63,0 kΩ
+
+PAC air/eau réversible
+
+5,6 kΩ
+
+28,7 kΩ
+
+PAC eau glycolée/eau réversible
+
+3,8 kΩ
+
+19,6 kΩ
+
+PAC air/eau avec dégivrage par gaz chaud
+
+2,8 kΩ
+
+14,7 kΩ
+
+REMARQUE
+Avant de régler le gestionnaire de pompe à chaleur, vérifiez dans le menu
+"Caract. exploitation" le codage du type de pompe à chaleur. Le codage
+est défini à restauration de la tension. Si le message "Codage, Défaut
+PAC" apparaît à l’écran, il faut appuyer sur la touche (ESC).
+
+F-9
+
+Français
+
+Pré-configuration de chacun des composants
+d’installation pour permettre une configuration
+dynamique du menu
+
+5.2
+
+6
+
+6 Configuration de l’installation de chauffage par pompe à
+chaleur
+Au niveau configuration, parallèlement au menu de réglage
+étendu, les menus "Sorties", "Entrees", "Fonctions speciales" et
+"Modem" sont réglables. On bascule au niveau étendu de menus
+
+6.1
+
+réservé aux professionnels en appuyant simultanément (5
+secondes env.) sur les touches (MENU) et (ENTREE ↵)
+Choix de l’option désirée avec les touches fléchées et
+confirmation avec la touche ENTREE (↵).
+
+Réglages
+
+Français
+
+Le menu complet "Reglages" contient selon la configuration des
+installations les demandes suivantes :
+Paramètres spécifiques à l’installation
+
+Plage de réglage
+
+Affichage
+
+Menu pour le réglage de l’heure. Le passage
+automatique de l’heure d’hiver à l’heure d’été
+peut être choisi ici.
+
+Affichage
+international 24h
+
+permanent
+
+Niveau de réglage des modes de
+fonctionnement
+Choix du mode de fonctionnement
+Une modification directe est également
+possible via la touche Fonctionnement.
+
+permanent
+Refroidir
+
+permanent
+
+Eté
+Auto
+Fête
+Vacances
+2.GC
+
+Durée en heures du mode fête
+Après écoulement de la durée déterminée, le
+système revient automatiquement au mode
+automatique
+Durée en jours du mode vacances
+Après écoulement de la durée déterminée, le
+système revient automatiquement au mode
+automatique
+
+0
+72
+0
+
+F-10
+
+permanent
+
+... 15 ...
+150
+
+Niveaux de réglage pour la pompe à chaleur
+
+permanent
+
+Ce réglage dépend du type de PAC, pour le
+nombre correspondant, se référer soit à la
+notice de montage et de fonctionnement soit à
+la plaque signalétique de la pompe à chaleur.
+
+2
+
+Ce réglage dépend du type de PAC, pour la
+limite de température correspondante se
+référer à la notice de montage et de
+fonctionnement de la pompe à chaleur.
+
+-15°C
+
+1
+
+-25°C
+
+Ce réglage dépend du type de PAC, si
+nécessaire, se référer pour le sens de
+commutation correspondant à la notice de
+montage et de fonctionnement de la pompe à
+chaleur.
+
+Contact ouverture
+
+Ce réglage dépend du type de PAC, si
+nécessaire, se référer pour le sens de
+commutation correspondant à la notice de
+montage et de fonctionnement de la pompe à
+chaleur.
+
+Contact ouverture
+
+Réglages du 2e générateur de chaleur pour
+assister le mode chauffage de la pompe à
+chaleur en cas d'installations bivalentes et
+mono-énergétiques
+
+permanent
+
+... 4 ...
+
+PAC non réversible
+
+PAC air
+
+permanent
+
+Contact fermeture
+
+permanent
+
+Contact fermeture
+
+Bivalent ou monoénergétique
+
+Configuration de l’installation de chauffage par pompe à chaleur
+
+Le 2e générateur de chaleur n’est nécessaire
+qu’à partir d’une certaine limite de température
+en fonction du dimensionnement de
+l’installation de pompe à chaleur. La mise en
+marche du 2e générateur de chaleur n’a lieu
+qu'à partir de températures inférieures à la
+température limite réglée.
+Un 2e générateur de chaleur à régulation en
+température glissante possède une régulation
+propre asservie à la température extérieure. Si
+besoin est, il est traversé par le débit complet.
+
+Plage de réglage
+
+Affichage
+
+-20°C
+
+Bivalent ou monoénergétique
+
+... -5°C ...
++20°C
+
+Glissant
+
+Bivalent
+
+Constant
+
+Français
+
+Paramètres spécifiques à l’installation
+
+6.1
+
+Un 2e générateur de chaleur à régulation
+constante est réglée sur une température
+constante, la régulation par mélangeur est
+active.
+La durée de fonctionnement entre les positions
+finales OUVERT et FERME varie selon le
+mélangeur utilisé. Il faut régler la durée de
+fonctionnement du mélangeur de manière à
+optimiser la régulation de la température.
+
+1 min
+
+Bivalent
+
+... 4 min ...
+6 min
+
+L’hystérésis du mélangeur représente la zone
+neutre pour le fonctionnement du 2e
+générateur de chaleur. Un signal de fermeture
+du mélangeur est émis si la température de
+consigne plus l’hystérésis est atteinte. Un
+signal d’ouverture du mélangeur est émis si la
+tempéature de consigne moins l’hystérésis est
+atteinte.
+
+0,5K
+
+Ce réglage indique le comportement du 2e
+générateur de chaleur pendant un blocage du
+fournisseur d’électricité (EVU) (coupure de la
+tension de charge).
+
+Distrib.(EVU) 1
+
+Bivalent
+
+...
+2K
+
+Bivalent
+
+Distrib.(EVU) 2
+Distrib.(EVU) 3
+
+Distrib.(EVU) 1 : Le 2e générateur de chaleur
+est activé pendant le blocage du fournisseur
+d’électricité (EVU) uniquement au niveau de
+bivalence B3. Pour des installations monoénergétiques, la résistance immergée est
+toujours bloquée.
+Distrib.(EVU) 2 : Le 2e générateur de chaleur
+est activé pendant le blocage du fournisseur
+d’électricité (EVU).
+Distrib.(EVU) 3 : Le 2e générateur de chaleur
+est activé pendant le blocage du fournisseur
+d’électricité (EVU) si, en plus, la température
+passe en dessous de la température limite EVU
+3.
+Température limite pour le déblocage du 2e
+générateur de chaleur en réglage EVU3.
+
+-10°C
+
+Bivalent
+
+... 0°C ...
+
+Distrib.(EVU) 3
+
++10°C
+Le programme spécial doit être utilisé pour
+d'anciennes chaudières ou des installations
+bivalentes avec accumulateurs centraux pour
+éviter la corrosion causée par la condensation.
+Si le 2e générateur de chaleur est libéré, celuici reste en service au minimum 30 heures.
+
+Non
+
+Différence de température entre le ballon
+(régénératif) et la température départ, qui doit
+être dépassée afin que la PAC puisse être
+bloquée en cas de demande de chauffage.
+
+2°C
+
+Bivalent
+
+Oui
+
+Bivalent régénératif
+
+...
+10°C
+
+F-11
+
+6.1
+
+Paramètres spécifiques à l’installation
+
+Température du réservoir tampon en parallèle
+(régénératif) qui devra être dépassée afin que
+la PAC puisse être bloquée en cas de demande
+de chauffage eau de piscine.
+
+Plage de réglage
+
+Affichage
+
+10°C
+
+Bivalent régénératif
+
+... 35°C ...
+
+Piscine
+
+50°C
+
+Réglages du 1er circuit de chauffage
+Les possibilités suivantes peuvent être réglées
+pour la régulation du chauffage du 1er circuit de
+chauffage :
+
+Français
+
+* Régulation de la température de retour en
+fonction de la température extérieure et de la
+courbe de chauffe utilisée
+
+1. Circuit chauffage 1
+Temp. exterieure 1. Circuit chauffage 1
+Valeur fixe
+Temp. ambiance
+
+non bivalent
+régénératif
+pas le 3e circuit de
+chauff.
+
+* Régulation de la température de retour par
+valeur fixe (courbe caractéristique de chauffe
+horizontale)
+
+ou
+Rafr. silencieux
+
+* Régulation de la température de retour en
+fonction de la température ambiante d’une
+pièce de référence
+Le point final de la courbe de chauffe est à
+régler conformément au dimensionnement de
+l’installation de chauffage. Il faut pour cela
+indiquer la température de retour maximale,
+obtenue à partir de la température de départ
+maximale calculée moins la différence de
+température dans le système de chauffage
+(étalement).
+Réglage de la température de retour de
+consigne souhaitée pour une régulation à
+valeur fixe choisie
+
+Température
+ambiante :
+
+20°C
+
+1. Circuit chauffage 1
+
+... 30°C ...
+70°C
+
+Régulation asservie
+à la température
+extérieure
+
+15°C
+
+1. Circuit chauffage 1
+
+... 40°C ...
+
+Valeur fixe 1er circuit
+de chauffage
+
+60°C
+
+Réglage de la température ambiante de
+15,0°C / 001
+1. Circuit chauffage 1
+consigne souhaitée et de la fraction I pour la
+... 20,0°C .../ ...60 ... Régulation ambiante
+régulation de la température ambiante choisie
+1er circuit de
+30,0°C / 999
+chauffage
+Réglage de la température de retour minimale
+pour la régulation de la température ambiante
+choisie
+Différentes températures maximales sont
+autorisées pour les systèmes de chauffage par
+radiateurs ou par surfaces. La limite supérieure
+de la température de retour de consigne peut
+être réglée entre 25 °C et 70 °C.
+L’hystérésis de la température de retour de
+consigne représente la zone neutre pour le
+fonctionnement de la pompe à chaleur. Si la
+température « température retour consigne
+plus hystérésis » est atteinte, la pompe à
+chaleur s’arrête. Si la température «
+température retour consigne moins hystérésis
+» est atteinte, la pompe à chaleur se met en
+route.
+
+15°C
+
+1. Circuit chauffage 1
+
+... 20°C ...
+30°C
+
+Régulation ambiante
+1er circuit de
+chauffage
+
+25°C
+
+1. Circuit chauffage 1
+
+... 50°C ...
+70°C
+0,5K
+5K
+
+Réglages de l'abaissement de la courbe
+caractéristique de chauffe 1er circuit de
+chauffage
+
+F-12
+
+1. Circuit chauffage 1
+
+... 2K ...
+
+1. Circuit chauffage 1
+
+Réglages des temps pendant lesquels un
+abaissement doit avoir lieu pour le 1er circuit de
+chauffage.
+
+00:00
+
+Réglage de la valeur de température pour
+laquelle la courbe caractéristique de chauffe
+1er circuit de chauffage doit être abaissée.
+
+0K
+
+1. Circuit chauffage 1
+
+...
+23:59
+...
+19K
+
+1. Circuit chauffage 1
+
+Configuration de l’installation de chauffage par pompe à chaleur
+
+Pour chaque jour de la semaine, il est possible
+de choisir séparément si Temps 1, Temps 2,
+Pas de temps ou les deux temps doivent être
+activés pour l'abaissement. Des abaissements
+dépassant une journée sont activés ou
+désactivés lors du changement de jour.
+
+Plage de réglage
+
+Affichage
+
+N
+
+1. Circuit chauffage 1
+
+P1
+P2
+O
+
+Réglages de l’augmentation de la courbe
+caractéristique de chauffe 1er circuit de
+chauffage
+
+1. Circuit chauffage 1
+
+Réglages des temps pendant lesquels une
+augmentation doit avoir lieu pour le 1er circuit
+de chauffage.
+
+00:00
+
+Réglage de la valeur de température pour
+laquelle la courbe caractéristique de chauffe
+1er circuit de chauffage doit être augmentée.
+
+0K
+
+Pour chaque jour de la semaine, il est possible
+de choisir séparément si Temps 1, Temps 2,
+Pas de temps ou les deux temps doivent être
+activés pour l’augmentation. Des
+augmentations dépassant une journée sont
+activées ou désactivées lors du changement de
+jour.
+
+1. Circuit chauffage 1
+
+...
+23:59
+1. Circuit chauffage 1
+
+...
+19K
+N
+
+1. Circuit chauffage 1
+
+T1
+T2
+J
+
+Les menus pour le 2e/3e circuit de chauffage
+sont guidés de manière identique
+
+2. Circuit chauffage 2
+
+Le réglage de la régulation du chauffage du 2e/ Temp. exterieure 2. Circuit chauffage 2
+3e circuit de chauffage offre les possibilités
+Valeur fixe
+suivantes :
+* Régulation de la température de retour en
+fonction de la température extérieure et de la
+courbe de chauffe utilisée
+* Régulation de la température de retour à
+valeur fixe (courbe caractéristique de chauffe
+horizontale)
+La sonde pour le 2e/3e circuit de chauffage estelle installée dans le départ ou le retour ? En
+cas de réglage Retour, la valeur de consigne
+calculée pour le 2e circuit de chauffage est
+également utilisée pour la demande de
+chauffage pompe à chaleur. Si la sonde est
+montée dans le circuit Départ, la valeur de
+consigne est uniquement utilisée pour la
+commande de la vanne mélangeuse.
+Le point final de la courbe de chauffe est à
+régler conformément au dimensionnement de
+l’installation de chauffage. Il faut pour cela
+indiquer la température maximale de départ ou
+de retour en fonction de l'emplacement de la
+sonde.
+
+Retour
+
+2. Circuit chauffage 2
+
+Depart
+
+20°C
+
+2. Circuit chauffage 2
+
+... 30°C ...
+70°C
+
+Régulation asservie
+à la température
+extérieure
+
+Déplacement parallèle de la courbe de
+chauffage réglée pour le 2e circuit de
+chauffage. Un seul appui sur les touches
+fléchées décale la courbe de chauffe de 1°C
+vers le haut (plus chaud) ou vers le bas (plus
+froid).
+
+Barres
+
+2. Circuit chauffage 2
+
+Réglage de la température de retour de
+consigne souhaitée pour une régulation à
+valeur fixe choisie
+
+15°C
+
+2. Circuit chauffage 2
+
+... 40°C ...
+
+Valeur fixe 2e circuit
+de chauffage
+
+60°C
+
+F-13
+
+Français
+
+Paramètres spécifiques à l’installation
+
+6.1
+
+6.1
+
+Paramètres spécifiques à l’installation
+
+Différentes températures maximales sont
+autorisées pour les systèmes de chauffage par
+radiateurs ou par surfaces. La limite supérieure
+de la température de consigne peut être réglée
+entre 25 °C et 70 °C.
+L’hystérésis de la température retour de
+consigne représente la zone neutre pour le
+fonctionnement de la pompe à chaleur.
+
+Français
+
+La durée de fonctionnement entre les positions
+finales OUVERT et FERME varie selon le
+mélangeur utilisé. Il faut régler la durée de
+fonctionnement du mélangeur de manière à
+optimiser la régulation de la température.
+
+Plage de réglage
+
+Affichage
+
+25°C
+
+2. Circuit chauffage 2
+
+... 50°C ...
+70°C
+0,5K
+...
+2K
+1 min
+... 4 min ...
+
+2. Circuit chauffage 2
+
+Réglages des temps pendant lesquels un
+abaissement doit avoir lieu pour le 2e/3e circuit
+de chauffage.
+
+00:00
+
+Réglage de la valeur de température pour
+laquelle la courbe caractéristique de chauffe
+2e/3e circuit de chauffage doit être abaissée.
+
+0K
+
+23:59
+...
+N
+T2
+J
+2. Circuit chauffage 2
+
+Réglage de la valeur de température pour
+laquelle la courbe caractéristique de chauffe
+2e/3e circuit de chauffage doit être augmentée.
+
+0K
+
+1 ou 2 sondes d’ambiance climatique sont-elles
+raccordées pour la régulation du
+rafraîchissement passif ?
+
+F-14
+
+2. Circuit chauffage 2
+
+...
+23:59
+2. Circuit chauffage 2
+
+...
+19K
+N
+
+2. Circuit chauffage 2
+
+P1
+P2
+O
+
+Réglages du mode rafraîchissement
+
+Un rafraîchissement silencieux (passif) est-il
+disponible dans l’installation ?
+
+2. Circuit chauffage 2
+
+T1
+
+00:00
+
+Réglage de la température de retour de
+consigne souhaitée si le rafraîchissement
+dynamique est choisi
+
+2. Circuit chauffage 2
+
+19K
+
+Réglages des temps pendant lesquels une
+augmentation doit avoir lieu pour le 2e/3e
+circuit de chauffage.
+
+Un rafraîchissement dynamique (température
+de retour de consigne fixe) est-il disponible
+dans l’installation ?
+
+2. Circuit chauffage 2
+
+...
+
+Réglages pour l’augmentation de la courbe
+caractéristique de chauffe 2e/3e circuit de
+chauffage
+
+Pour chaque jour de la semaine, il est possible
+de choisir séparément si Temps 1, Temps 2,
+Pas de temps ou les deux temps doivent être
+activés pour l’augmentation. Des
+augmentations dépassant une journée de la
+semaine sont activées ou désactivées lors du
+changement de jour.
+
+2. Melangeur Circuit
+2/3
+
+6 min
+
+Réglages pour l'abaissement de la courbe
+caractéristique de chauffe 2e/3e circuit de
+chauffage
+
+Pour chaque jour de la semaine, il est possible
+de choisir séparément si Temps 1, Temps 2,
+Pas de temps ou les deux temps doivent être
+activés pour l'abaissement. Des abaissements
+dépassant une journée sont activés ou
+désactivés lors du changement de jour.
+
+2. Circuit chauffage 2
+
+Mode rafraichissem.
+Non
+
+Mode rafraichissem.
+
+Oui
+10°C
+
+Mode rafraichissem.
+
+... 15°C ...
+
+Rafr. dynamique
+
+30°C
+Oui
+
+Mode rafraichissem.
+
+Non
+1
+
+Mode rafraichissem.
+
+2
+
+Rafr. silencieux
+
+Configuration de l’installation de chauffage par pompe à chaleur
+
+Réglage de la température ambiante de
+consigne en rafraîchissement passif.
+
+Plage de réglage
+
+Affichage
+
+15,0°C
+
+Mode rafraichissem.
+
+... 20,0°C ...
+
+Rafr. silencieux
+
+La valeur réelle est mesurée par la sonde
+d’ambiance climatique 1.
+
+30,0°C
+
+Augmentation, en rafraîchissement passif, de
+la température de retour minimale calculée à
+partir des valeurs mesurées par la sonde
+d’ambiance climatique. Une valeur élevée
+réduit le risque de formation de condensation.
+
+1,5 K
+
+Mode rafraichissem.
+
+... 2,0K ...
+
+Rafr. silencieux
+
+5,0K
+
+Réglage définissant si un 2e réfrigérant doit
+être utilisé dans l’installation.
+
+Non
+
+Réglage de la température extérieure audessous de laquelle le rafraîchissement est
+interrompu pour les PAC à eau glycolée rév. ou
+pour le rafraîchissement passif.
+
+-20°C
+
+Mode rafraichissem.
+
+... 3°C ...
+
+PAC eau glycolée
+
+35°C
+
+Réglage de la production d’eau chaude
+Réglage de la température extérieure en
+dessous de laquelle la production d’eau
+chaude sanitaire a lieu avec 2 compresseurs
+pour une PAC à double compresseur.
+L’hystérésis de la température de consigne
+d’eau chaude représente la zone neutre pour
+laquelle, en cas de dépassement de la limite
+inférieure, un demande d’eau chaude se
+produit.
+
+Mode rafraichissem.
+
+Oui
+
+Eau chaud.Sanitaire
+-30°C
+
+Eau chaud.Sanitaire
+
+... -25°C ...
+
+2 compresseurs
+
+35°C
+
+PAC non réversible
+
+(10°C HT)
+2K
+
+Eau chaud.Sanitaire
+
+...
+
+Sonde
+
+15K
+
+Un fonctionnement parallèle du chauffage et de
+l’eau chaude pour lequel des températures
+d’eau chaude élevées peuvent être atteintes,
+est-il souhaité pour la PAC avec échangeur
+thermique supplémentaire ?
+
+Non
+
+Echang. Chal.suppl.
+
+Oui
+
+Eau chaud.Sanitaire
+
+Réglage de la température souhaitée pour
+l’eau chaude à atteindre en fonctionnement
+parallèle chauffage - eau chaude.
+
+10°C
+
+Sonde
+Chauf.paral.ECS
+
+... 45°C ...
+
+Echang. Chal.suppl.
+
+80°C
+
+Eau chaud.Sanitaire
+
+Non
+
+Eau chaud.Sanitaire
+
+Sonde
+En raison du découplage hydraulique des
+circuits de rafraîchissement et d’eau chaude,
+un fonctionnement parallèle de l’eau chaude et
+du rafraîchissement est-il possible ?
+Réglage de la température souhaitée pour
+l’eau chaude
+
+Oui
+
+Sonde
+Fonc. Rafrai.passif
+
+30°C
+
+Eau chaud.Sanitaire
+
+... 45°C ...
+
+Sonde
+
+85°C
+Réglage des programmes temporels pour le
+blocage de l’eau chaude
+Réglage des temps pendant lesquels la
+production d’eau chaude est bloquée.
+
+Eau chaud.Sanitaire
+00:00
+
+Eau chaud.Sanitaire
+
+...
+23:59
+
+Pour chaque jour de la semaine, il est possible
+de choisir séparément si Prog 1, Prog 2, Pas de
+progs ou les deux Progs doivent être activés
+pour l'abaissement. Des abaissements
+dépassant une journée sont activés ou
+désactivés lors du changement de jour.
+Une désinfection thermique (anti-légionnelles)
+implique un réchauffement unique de l’eau
+chaude jusqu’à la température désirée. L’état
+de fonctionnement est arrêté de façon
+autonome après avoir atteint la température ou
+au plus tard après 4 heures.
+
+N
+
+3. Circuit chauffage 3
+
+P1
+P2
+O
+Eau chaud.Sanitaire
+Sonde
+Bivalent ou
+thermoplongeur
+
+F-15
+
+Français
+
+Paramètres spécifiques à l’installation
+
+6.1
+
+6.1
+
+Paramètres spécifiques à l’installation
+
+Réglage de l’heure de démarrage de la
+désinfection thermique
+
+Réglage de la température souhaitée pour
+l’eau chaude à atteindre pour la désinfection
+thermique.
+
+Français
+
+Pour chaque jour de la semaine, il est possible
+de choisir séparément si une désinfection
+thermique à une heure précise de démarrage
+doit avoir lieu.
+Avec le réglage Reset Oui, les températures
+d’eau chaude maximales détectées sont
+remises à la valeur 65°C en mode PAC. La
+valeur de réglage est remise automatiquement
+sur Non.
+
+Plage de réglage
+
+Affichage
+
+00:00
+
+Eau chaud.Sanitaire
+
+...
+
+Sonde
+
+23:59
+
+Bivalent ou
+thermoplongeur
+
+60°C
+
+Eau chaud.Sanitaire
+
+... 65°C ...
+
+Sonde
+
+85°C
+
+Bivalent ou
+thermoplongeur
+
+N
+
+Eau chaud.Sanitaire
+
+O
+
+Non
+
+Eau chaud.Sanitaire
+
+Oui
+
+Sonde
+
+Réglage pour la production d’eau de piscine
+Réglage pour déterminer si la production d’eau
+de piscine doit avoir lieu avec 1 ou 2
+compresseurs.
+
+Piscine
+1 compresseur
+2 compresseurs
+
+Piscine
+2 compresseurs
+PAC non réversible
+
+Réglage du programme temporel pour le
+blocage de la production d’eau de piscine
+
+Piscine
+
+Réglage des durées pendant lesquelles un
+blocage de la production d’eau de piscine doit
+avoir lieu
+
+00:00
+
+Pour chaque jour de la semaine, il est possible
+de choisir séparément si Prog 1, Prog 2, Pas de
+prog ou les deux Prog doivent être activés pour
+un blocage de la piscine. Des blocages au-delà
+d'une journée de la semaine sont activés ou
+désactivés au changement de jour.
+
+N
+
+Piscine
+
+...
+23:59
+Piscine
+
+P1
+P2
+O
+
+La sortie circulateur supplémentaire est
+configurable pour permettre un fonctionnement
+parallèle du circulateur supplémentaire avec le
+compresseur de la pompe à chaleur. Une
+configuration selon chauffage, production
+d’eau chaude et production d’eau de piscine
+est possible. Les fonctions de protection antigel
+sont assurées.
+
+F-16
+
+Sonde
+Bivalent ou
+thermoplongeur
+
+permanent
+
+La pompe supplémentaire doit-elle fonctionner
+pendant le mode chauffage ?
+
+Non
+
+La pompe supplémentaire doit-elle fonctionner
+en mode rafraîchissement ?
+
+Non
+
+1. Circuit chauffage 1
+
+Oui
+Oui
+
+Rafraîchissement
+actif ou passif
+
+Configuration de l’installation de chauffage par pompe à chaleur
+
+6.1
+
+Plage de réglage
+
+Affichage
+
+La pompe supplémentaire doit-elle fonctionner
+pendant la production d'eau chaude ?
+
+Non
+
+Eau chaud.Sanitaire
+
+La pompe supplémentaire doit-elle fonctionner
+pendant la production d'eau de piscine ?
+
+Non
+
+Une mise en route et un arrêt du circulateur de
+chauffage, justifié en fonction des besoins, estil souhaité ? Le circulateur de chauffage est
+exploité en fonctionnement continu si
+l’optimisation (NON) est désactivée.
+
+Oui
+
+Oui
+Non
+
+Réglage de la date, de l’année, du jour, du mois
+et du jour de la semaine
+Les menus peuvent être présentés dans les
+langues mémorisées.
+
+Piscine
+
+Oui
+1. Circuit de
+chauffage
+
+permanent
+
+DEUTSCH
+
+Français
+
+Paramètres spécifiques à l’installation
+
+permanent
+
+ENGLISH
+FRANCAIS
+ITALIANO
+NEDERLAND
+PORTUGUES
+POLSKY
+SVENSKA
+SLOVENSKO
+ESPANOL
+CESKY
+
+F-17
+
+6.2
+
+6.2
+
+Sorties
+
+Le menu « Sorties » représente selon la configuration des
+installations l’affichage de l’état « Arrêt ou Marche » pour les
+sorties suivantes :
+Affichage
+
+permanent
+2 compresseurs
+Mode rafraichissem.
+PAC air/eau
+
+Français
+
+permanent
+Bivalent ou mono-énergétique
+Bivalent
+Bivalent
+Circuit chauffage 3
+Circuit chauffage 3
+permanent
+Mode rafraichissem.
+Circuit chauffage 2
+Circuit chauffage 2 ou
+mode rafraîchissement pour un
+rafraîchissement purement
+passif (silencieux) avec PAC
+réversible
+Circuit chauffage 2 ou
+mode rafraîchissement pour un
+rafraîchissement purement
+passif (silencieux) avec PAC
+réversible
+permanent
+Fonc. Rafrai.passif
+Mode rafraichissem.
+Fonc. Rafrai.passif
+Fonc. Rafrai.passif
+Eau chaud.Sanitaire
+Eau chaud.Sanitaire
+Sonde
+Thermoplongeur
+Piscine
+
+F-18
+
+Configuration de l’installation de chauffage par pompe à chaleur
+
+6.3
+
+6.3
+
+Entrées
+
+Le menu « Entrées » représente selon la configuration des
+installations l’affichage de l’état « Contact ouvert ou fermé » pour
+les entrées numériques suivantes :
+Affichage de l’état de toutes les entrées numériques
+
+Contact ouvert signifie erreur (réglage contact ouvert pressostat
+basse pression)
+
+permanent
+
+1
+
+Contact ouvert signifie erreur (réglage contact ouvert pressostat
+
+permanent
+
+Contact fermé signifie fin de dégivrage
+
+PAC à air sans
+dégivrage par gaz
+chaud
+
+Contact ouvert signifie erreur (flux insuffisant)
+
+PAC eau
+
+Contact ouvert signifie erreur.
+
+PAC air
+
+Contact ouvert signifie erreur.
+
+PAC EE ou EGE
+
+Contact ouvert signifie erreur.
+
+permanent
+
+Contact ouvert signifie erreur.
+
+permanent
+
+Contact ouvert signifie blocage du fournisseur d’électricité.
+
+permanent
+
+Contact ouvert signifie blocage.
+
+permanent
+
+Contact fermé signifie erreur.
+
+Eau glycolée BP
+
+Contact ouvert signifie erreur.
+
+Mode
+rafraichissem.
+
+Contact fermé signifie demande d'eau chaude.
+
+Eau
+chaud.Sanitaire
+
+Rafr. silencieux
+
+Thermostat
+Contact fermé signifie demande d'eau de piscine.
+
+Piscine
+
+1. valable pour toutes les pompes à chaleur avec date de fabrication après FD8404. Toutes les autres pompes à chaleur sont à régler selon le tableau suivant :
+
+Type de pompes
+à chaleur
+
+Pressostat
+haute pression
+
+Pressostat
+basse pression
+
+LI / LA
+
+NO
+
+NO
+
+SI / WI
+
+NO
+
+Contact NF
+
+Haute température
+
+NO
+
+Contact NF
+
+Tab. 6.1: Sens de commutation des pressostats pour pompes à chaleur avec
+date de fabrication avant FD8404
+
+F-19
+
+Français
+
+haute pression)1
+
+6.4
+
+6.4
+
+Fonctions spéciales
+
+Le menu « Fonctions spéciales » contient selon la configuration
+des installations les possiblités suivantes de modification des
+états actuels de fonctionnement :
+
+ATTENTION !
+L’activation des fonctions spéciales ne peut être réalisée que par un
+spécialiste pour procéder à une mise en service ou à analyse de
+l’installation de pompes à chaleur.
+
+Activation des fonctions spéciales
+
+Affichage
+
+Français
+
+En activant la fonction "Changement de
+compresseur", il est possible, pour des pompes à
+chaleur à double compresseur, de commuter les
+compresseurs en fonctionnement.
+
+Non
+
+En activant la fonction "Demarrage rapide", la
+pompe à chaleur peut démarrer après écoulement
+des durées relatives à la sécurité. Un verrouillage
+des cycles de manœuvre est ignoré.
+
+Non
+
+En activant la fonction "Désactiver limite inférieure
+d’utilisation", la pompe à chaleur peut démarrer
+après écoulement des durées relatives à la
+sécurité. Les durées relatives d’optimisation
+énergétique du fonctionnement de la pompe à
+chaleur sont ignorées.
+
+Non
+Oui
+
+PAC eau
+glycolée/eau
+
+En activant cette fonction, le dégivrage pour des
+pompes à chaleur air/eau est supprimé pendant
+une heure et le 2e générateur de chaleur activé. Un
+dégivrage en cours est arrêté.
+
+Non
+
+PAC air
+
+permanent
+
+Oui
+
+Oui
+
+Test de fonction des pompes et des vannes
+mélangeuses
+
+permanent
+
+En activant cette fonction, les pompes côté
+primaire fonctionnent en permanence pendant 24
+heures. La pompe à chaleur reste bloquée pendant
+ce temps.
+
+Non
+
+En activant cette fonction, les pompes côté
+secondaire fonctionnent en permanence pour une
+durée de 24 heures. La pompe à chaleur reste
+bloquée pendant ce temps.
+
+Non
+
+En activant cette fonction, la pompe d’eau chaude
+fonctionne en permanence pour une durée de 24
+heures. La pompe à chaleur reste bloquée pendant
+ce temps.
+
+Non
+
+En activant cette fonction, les vannes mélangeuses
+du système sont d’abord positionnées dans le sens
+Ouvert pour la durée réglée de fonctionnement du
+mélangeur puis dans le sens Fermé.
+
+Non
+
+permanent
+
+Oui
+
+permanent
+
+Oui
+
+permanent
+
+Oui
+
+permanent
+
+Oui
+
+Programme automatisé pour le réchauffement
+ciblé de la chape à des fins de séchage.
+Réglage de la température de retour maximale à
+atteindre lors du chauffage.
+
+2 compresseurs
+
+Oui
+
+permanent
+25°C
+
+permanent
+
+... 40°C ...
+50°C
+
+En sélectionnant cette fonction, une demande
+éventuelle d’eau chaude ou d’eau de piscine est
+admise pendant le chauffage.
+
+Non
+
+Activation du programme pour chauffage de
+fonction.
+
+Non
+
+Activation du programme standard pour le
+chauffage séchage de chape.
+
+Non
+
+Réglage de la durée des différentes étapes de la
+phase de chauffage.
+
+Oui
+permanent
+
+Oui
+permanent
+
+Oui
+1
+... 24...
+120
+
+F-20
+
+permanent
+
+permanent
+
+Configuration de l’installation de chauffage par pompe à chaleur
+
+6.4
+
+Activation des fonctions spéciales
+
+Réglage de la durée de maintien.
+
+Affichage
+
+1
+
+permanent
+
+... 96...
+480
+Réglage de la durée pour des différentes étapes de
+la phase de baisse.
+
+1
+
+permanent
+
+... 24...
+120
+
+Réglage de la différence de température entre
+deux étapes de la phase de chauffage.
+
+1K
+
+permanent
+
+... 5K ...
+1K
+
+Français
+
+10K
+Réglage de la différence de température entre
+deux étapes d’une baisse de température.
+
+permanent
+
+... 5K ...
+10K
+
+Activation du programme individuel pour le
+chauffage séchage de chape.
+
+Non
+
+En activant cette fonction, l’écart de température
+entre départ et retour est mesuré au début du
+dégivrage et un message de défaut est émis pour
+une valeur > 12 K.
+
+Non
+
+En activant cette fonction, un coupure de 2 heures
+est activée si une réduction attendue de la
+température départ ne se produit pas.
+
+Non
+
+permanent
+
+Oui
+PAC air
+
+Oui
+
+PAC air
+
+Oui
+
+Fonctions service après-vente
+
+permanent
+
+Affichage de la durée jusqu’au prochain dégivrage
+
+permanent
+
+Réglage de la température nécessaire de fin de
+dégivrage par gaz chaud
+
+2°C
+... 6°C ...
+10°C
+
+Réglage du type de sonde extérieure mise en
+œuvre
+Tous les segments de l’écran sont activés pendant
+10 s env. après activation de cette fonction.
+
+CTN-2
+CTN-10
+Non
+
+PAC air
+Degivrage Gaz
+chaud
+Régulateur sans
+écran intégré
+permanent
+
+Oui
+
+Affichage de toutes les températures mesurées
+dans le système de chauffage de forme compacte.
+
+permanent
+
+Affichage des états de toutes les sorties
+numériques du système de chauffage de forme
+compacte.
+
+permanent
+
+Affichage des états de toutes les entrées
+numériques du système de chauffage de forme
+compacte.
+
+permanent
+
+Affichage de toutes les valeurs analogiques
+mesurées du système de rafraîchissement de
+forme compacte.
+
+Mode
+rafraichissem.
+
+Affichage des entrées et des sorties TOR du
+système de rafraîchissement de forme compacte.
+
+Mode
+rafraichissem.
+
+Affichage de toutes les valeurs max. de la PAC de
+forme compacte pour la production d’eau chaude.
+
+Eau
+chaud.Sanitaire
+
+Réglage du temps de poursuite de la pompe de
+chauffage et du circulateur supplémentaire.
+
+0s
+
+permanent
+
+... 5s...
+420s
+
+Affichage des niveaux de puissance K en mode
+rafraîchissement (1-2-3 possibles) en fonction de la
+configuration de l’installation. Une commutation
+vers le niveau de puissance désiré est possible
+manuellement.
+
+Mode
+rafraichissem.
+
+F-21
+
+6.5
+
+6.5
+
+Raccordement modem / PC
+
+La configuration nécessaire au modem est à réaliser dans le
+menu « Modem ». Pour les prescriptions de montage, se référer
+à la notice de montage du système de télédiagnostic utilisé.
+
+Toutes les modifications des réglages de sortie d'usine doivent
+être contrôlées avec soin, une connexion existante pouvant ainsi
+être interrompue.
+
+Adaptation de l’interface pour le télédiagnostic
+
+Choix du débit en bauds avec lequel les données
+seront échangées via l’interface sérielle. Les deux
+côtés de la communication doivent absolument
+présenter le même débit en bauds.
+
+Plage de réglage Affichage
+19200
+
+permanent
+
+9600
+4800
+2400
+
+Français
+
+1200
+Une adresse peut être attribuée à chaque
+raccordement. Cette valeur doit rester sur 001 en
+marche normale.
+Le type de télédiagnostic utilisé (local ou modem)
+est indiqué avec le réglage Protocole.
+
+0
+
+permanent
+
+...001...
+199
+Local
+
+permanent
+
+A distance
+GSM
+
+La fonction de télédiagnostic peut être verrouillée à
+l’aide d’un mot de passe.
+
+0
+
+permanent
+
+... 1234...
+9999
+
+Cette fonction n’est pas encore implémentée.
+Le type de communication téléphonique avec
+lequel le télédiagnostic s’effectue via le modem est
+indiqué ici.
+
+permanent
+Son
+Impuls
+
+Le nombre de sonneries après lesquelles le
+régulateur répond pour un télédiagnostic est
+indiqué ici.
+
+... 1...
+
+Cette fonction n’est pas disponible pour le moment.
+
+Non
+
+0
+
+permanent
+
+9
+Oui
+
+F-22
+
+permanent
+
+permanent
+
+Mode utilisant l’énergie de façon optimale
+
+7.1
+
+7 Mode utilisant l’énergie de façon optimale
+
+La courbe de chauffe doit être ajustée à la température de retour
+maximale calculée pour le système de chauffage. Via les
+touches Plus chaud (⇑) et Plus froid (⇓), il est possible de décaler
+la courbe de chauffe parallèlement vers le haut ou vers le bas en
+fonction des besoins du client pour obtenir les températures
+ambiantes réellement désirées.
+
+1)
+
+Longues durées de fonctionnement avec réchauffement en
+fonction des besoins du volume complet de brassage de
+chauffage.
+
+2)
+
+Saisie des grandeurs perturbatrices du système de
+chauffage (gain solaire p. ex.)
+
+REMARQUE
+Réduction de l’étalement de température impliquant, pour une
+température de retour constante, des températures de départ plus basses
+et par conséquent un fonctionnement optimisé.
+
+REMARQUE
+
+Régulation via la température de retour
+La régulation d’une installation de chauffage par pompe à
+chaleur via la température de retour offre les avantages suivants
+:
+
+7.1
+
+Réglage de la courbe de chauffe asservie à la température extérieure
+
+La courbe de chauffe doit être adaptée, séparément pour le 1er,
+2e et 3e circuit de chauffage, conformément aux conditions
+locales et de construction telle que la température ambiante
+souhaitée soit garantie même pour des températures extérieures
+variables. La température de retour de consigne est abaissée si
+la température extérieure augmente assurant ainsi un mode
+utilisant l’énergie de façon optimale pour une installation de
+chauffage.
+Le choix s’effectue dans le menu Reglages – Circuit chauffage
+1/2/3 – Regulation par – Temp. exterieure. La courbe de
+chauffage désirée peut être réglée sous l’option suivante
+Courbe chauffage – Point final.
+1)
+
+La courbe de chauffe devrait être aussi haute que nécessaire et aussi
+basse que possible !
+
+2)
+
+Toutes les courbes caractéristiques de chauffe se croisent à
+une température extérieure de +20 °C et une température
+de retour de +20 °C, c-à-d. que plus aucune puissance
+calorifique n’est nécessaire en ce point. Via l’affichage à
+barres (touches Plus chaud ⇑ et Plus froid ⇓), il est possible
+de décaler ce point de fonctionnement entre 5°C et 30°C
+suivant l’axe oblique marqué. De ce fait, toute la courbe de
+chauffe se décale d'une valeur constante de 1 K par unité de
+barres parallèlement vers le haut ou vers le bas. L’utilisateur
+peut réaliser ce réglage en fonction de ses souhaits
+individuels de température.
+
+3)
+
+Chaque courbe de chauffage est limitée vers le haut par la
+valeur indiquée dans "Reglages – Circuit chauffage 1/2/3 –
+Courbe chauff. max.". Vers le bas, chaque courbe de
+chauffe est limitée par la valeur 15°C (PAC à air) ou 18°C
+(PAC à eau ou à eau glycolée).
+
+La température de retour maximale nécessaire à une
+température extérieure de –20°C est indiquée dans le menu
+"Reglages- Courbe chauffage - Point final". Le but est
+d’obtenir une température ambiante moyenne et constante
+même pour des températures extérieures variables.
+
+
+&RXUEHGHFKDXIIHGpFDOpH
+
+ SDUDOOqOHPHQW SOXVFKDXG 
+DYHFFRXUEHGHFKDXIIH
+
+ PD[LPXP&
+&RXUEHGHFKDXIIH
+
+ UDGLDWHXUVSDUH[
+
+
+
+3OXVFKDXG
+
+ &RXUEHGHFKDXIIH
+
+
+
+SODQFKHUSDUH[
+
+
+
+
+
+&RXUEHGHFKDXIIHGpFDOpH
+
+
+
+
+
+
+
+
+3OXVIURLG
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7HPSpUDWXUH
+GHFRQVLJQHUHWRXU
+HQ&
+
+ SDUDOOqOHPHQW SOXVIURLG
+
+
+
+7HPSpUDWXUHH[WpULHXUHHQ&
+Fig. 7.1:
+
+Possibilités de réglages de la courbe de chauffe
+
+F-23
+
+Français
+
+Si le mode chauffage est asservi à la température extérieure, le
+régulateur de chauffage calcule une température de retour de
+consigne à partir de la courbe caractéristique de chauffe utilisée
+et de la température extérieure actuelle.
+
+7.1
+
+7.1.1
+
+Exemples de réglage
+Chauffage par le sol
+35 °C / 28°C
+
+Radiateurs
+55 °C / 45°C
+
+Température de l’air extérieur normalisée °C
+
+-12
+
+-14
+
+-16
+
+-12
+
+-14
+
+-16
+
+Température de départ requise
+(pour température normalisée de
+dimensionnement)
+
+35°C
+
+35°C
+
+35°C
+
+55°C
+
+55°C
+
+55°C
+
+7°C
+
+7°C
+
+7°C
+
+10°C
+
+10°C
+
+10°C
+
+Température de retour requise
+(pour température normalisée de
+dimensionnement)
+
+28°C
+
+28°C
+
+28°C
+
+45°C
+
+45°C
+
+45°C
+
+Courbe chauffe à régler
+pour point final
+
+30°C
+
+29°C
+
+29°C
+
+48°C
+
+47°C
+
+46°C
+
+Exemple 1
+Un système de distribution de chaleur (chauffage au sol p. ex.)
+est dimensionné par rapport à une température de départ
+maximale pour une température extérieure normalisée
+déterminée. Celle-ci dépend du lieu d’emplacement de la pompe
+à chaleur et varie en Allemagne entre -12 et -18°C.
+La température de retour maximale à entrer dans le régulateur
+de chauffage doit être indiquée pour une température extérieure
+de –20°C. La température de retour maximale pour une
+température extérieure normalisée doit alors être spécifiée dans
+Fig. 7.2 à la page 24. La valeur de réglage peut être lue pour –
+20°C à l’aide de la famille de courbes.
+
+Exemple 2
+
+REMARQUE
+Etape 1 :
+Adaptation de la courbe de chauffe aux conditions locales et de
+construction en modifiant la pente (point final de la courbe de chauffe)
+Etape 2 :
+Réglage du niveau de température désiré par décalage parallèle de la
+courbe de chauffe vers le haut ou vers le bas (affichage à barres)
+
+&RXUEHVGHFKDXIIH
+
+
+
+
+
+([
+
+ 3RLQWILQDOGHODFRXUEH
+
+([
+5HWRXUDYHF
+WHPSH[W
+QRUP&
+
+ GHFKDXIIH&
+
+
+
+
+
+
+
+
+7HPSpUDWXUHGH
+FRQVLJQHUHWRXU
+HQ&
+
+Français
+
+Ecart de température départ/retour
+
+ ([
+
+([
+5HWRXUDYHF
+WHPSH[W
+QRUP&
+
+3RLQWILQDOGHODFRXUEH
+
+ GHFKDXIIH&
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7HPSpUDWXUHGXPXUH[WpULHXUHQ&
+Fig. 7.2:
+
+F-24
+
+
+
+
+
+
+
+
+
+
+
+([
+7HPSpUDWXUHQRUPDOLVpH
+GHGLPHQVLRQQHPHQW&
+
+Courbes de chauffe pour déterminer la température de retour de consigne max.
+
+
+
+
+
+
+
+
+
+
+([
+7HPSpUDWXUHQRUPDOLVpH
+GHGLPHQVLRQQHPHQW&
+
+Mode utilisant l’énergie de façon optimale
+
+7.1.2
+
+7.3
+
+Optimisation de la courbe de chauffe
+
+Il existe deux possibilités de réglage pour optimiser la courbe de
+chauffe :
+
+ Elévation ou abaissement de toute la courbe de chauffage à
+l'aide des touches Plus chaud (⇑) et Plus froid (⇓)
+
+ Modification de la pente par un "point final de la courbe de
+chauffe" plus élevé ou plus bas.
+
+trop froid
+
+trop chaud
+
+7.2
+
+Température extérieure
+inférieure à -7 °C
+
+de -7 à +7 °C
+
+Augmenter la valeur "Courbe chauf. Plus chaud (⇑) / Plus froid (⇓) d’un
+Point final" de 2 à 3 °C
+échelon de 1 °C à 2 °C plus élevé
+
+Plus chaud (⇑) / Plus froid (⇓) d’un
+échelon de 1 °C à 2 °C plus élevé et
+baisser la valeur "Courbe chauffe
+Point final" de 2 à 3 °C
+
+Baisser la valeur "Courbe chauf.
+Point final" de 2 à 3 °C
+
+Plus chaud (⇑) / Plus froid (⇓) d’un
+échelon de 1 °C à 2 °C plus bas et
+augmenter la valeur "Courbe chauffe
+Point final" de 2 à 3 °C
+
+Plus chaud (⇑) / Plus froid (⇓) d’un
+échelon de 1 °C à 2 °C plus bas
+
+Régulation via la température ambiante
+
+Le calcul de la température de retour de consigne peut
+s'effectuer à l’aide de la température ambiante d’une pièce de
+référence, en particulier pour des maisons passives surisolées
+ayant un type de construction ouvert ou le chauffage de grandes
+pièces individuelles.
+Le choix s’effectue dans le menu "Reglages – Circuit
+chauffage 1 – Regulation par – Temp. ambiante".
+
+Comportement de régulation
+Plus la divergence entre la température ambiante de consigne et
+la température ambiante est grande, plus l’adaptation de la
+température de retour de consigne s'effectue rapidement.
+Si besoin, il est possible de modifier le temps de réaction via la
+valeur d’intervalles réglable (valeur I). Plus la valeur d’intervalles
+est grande, plus l’adaptation de la température ambiante de
+consigne est rapide.
+
+REMARQUE
+La température ambiante de consigne entrée ne peut pas être modifiée en
+actionnant les touches Plus chaud (⇑) et Plus froid (⇓).
+
+7.3
+
+supérieure à +7 °C
+
+Conditions :
+ Pour les installations avec un rafraîchissement passif, la
+sonde d'ambiance climatique est utilisée pour la saisie de la
+température ambiante, pour toutes les autres une sonde
+d’ambiance supplémentaire (R13) doit être raccordée à
+l’entrée analogique N1-B8.
+ Désactivation d’une éventuelle régulation de
+individuelle existante pour la pièce de référence.
+
+pièce
+
+ Entrée d’une température de retour de consigne minimale
+pour éviter un rafraîchissement du bâtiment lors d'apport de
+chaleur interne dans la pièce de référence.
+ Entrée d’une température de retour de consigne maximale
+pour éviter un suréchauffement du bâtiment si les fenêtres
+sont ouvertes.
+ Température ambiante de consigne homogène avec
+renoncement aux augmentations et aux abaissements dans
+une large mesure.
+
+REMARQUE
+Un dépassement de la température ambiante peut se produire au début
+en cas d’activation de la régulation de température ambiante ou de la
+modification de la température ambiante de consigne.
+
+Régulation à valeur fixe / Réglage d’une courbe caractéristique de
+chauffe horizontale
+
+Une courbe caractéristique asservie à la température extérieure
+peut être choisie dans des cas particuliers (charge d’un tampon
+à une température constante p. ex.). Le choix s’effectue dans le
+menu "Reglages – Circuit chauffage 1/2/3 – Regulation par –
+Valeur fixe". La température de retour de consigne désirée peut
+être réglée sous l’option suivante "Reg val.fixe – Temp. consig.
+ret.".
+
+REMARQUE
+La valeur fixe entrée ne peut pas être modifiée en actionnant les touches
+Plus chaud (⇑) et Plus froid (⇓).
+
+F-25
+
+Français
+
+Si
+
+8
+
+8 Production ECS
+Pour la production d’eau chaude, il faut utiliser des préparateurs
+d’eau chaude sanitaire proposant des surfaces d’échangeur
+suffisamment grandes, capables de transmettre de façon
+permanente la puissance calorifique maximale de la pompe à
+chaleur.
+La régulation s’effectue via une sonde installée dans le
+préparateur d’eau chaude sanitaire raccordée au gestionnaire de
+pompe à chaleur.
+
+Français
+
+Les températures accessibles en régime pompe à chaleur pur
+sont inférieures à la température de départ maximale de la
+pompe à chaleur.
+
+8.1
+
+Le gestionnaire de pompe à chaleur peut également commander
+une résistance électrique chauffante pour obtenir des
+températures plus élevées de l’eau chaude.
+Une alternative serait de procéder au réglage à l’aide d’un
+thermostat. Dans ce cas, un réchauffement complémentaire
+ciblé via une résistance électrique chauffante n’est pas possible.
+
+REMARQUE
+Cette forme de réglage supplémentaire pour les pompes à chaleur
+possédant un échangeur thermique supplémentaire dans le gaz de
+chauffage est décrite au chapitre Chap. 12 à la page 34.
+
+Réchauffement de base via la pompe à chaleur
+
+Une demande d’eau chaude est reconnue, si la
+
+température d’eau chaude > température de consigne
+
+température actuelle de l’eau chaude <
+(est plus petite que)
+la température de consigne – hystérésis eau chaude
+sanitaire.
+
+REMARQUE
+Le réchauffement d’eau chaude peut être interrompu par une procédure
+de dégivrage ou un programme de prévention de surpression.
+
+Une demande d’eau chaude est arrêtée, si
+
+Menu
+
+Sous-menu
+
+Valeur de réglage
+
+Pré-configuration
+
+Prepar. ECS
+
+Oui
+
+Pré-configuration
+
+Thermoplongeur
+
+Non
+
+Tab. 8.1: Réglage du réchauffement de base eau chaude sanitaire (les réglages de l’utilisateur s’effectuent selon le manuel d’utilisation)
+
+8.1.1
+
+Températures d’eau chaude sanitaire accessibles
+
+La température maximale que l’eau peut atteindre à l’aide de la
+pompe à chaleur dépend des facteurs suivants :
+
+ de la surface de l’échangeur thermique installé dans le
+préparateur d’eau chaude et
+
+ puissance calorifique (chaleur produite) de la pompe à
+chaleur
+
+ débit en fonction de la perte de charge et de la capacité de
+refoulement du circulateur.
+
+8.1.2
+
+Températures d’eau chaude dépendantes de la source de chaleur
+
+Le gestionnaire de pompe à chaleur détermine automatiquement
+la température d’eau chaude maximale possible, désignée
+comme maximumPAC (WP).
+
+Pour chaque plage de température est attribuée une certaine
+température maximumPAC, par défaut chaque maximum PAC
+est préfixé à 65°C.
+
+Le maximum PAC - en plus des facteurs d’influence désignés
+dans Chap. 8.1.1 à la page 26 - dépend également de la
+température actuelle de la source de chaleur utilisée air, eau ou
+eau glycolée. Pour pouvoir toujours obtenir la température d’eau
+chaude maximale possible, le domaine autorisé de température
+de la source de chaleur est divisé en plages de température.
+
+Si le pressostat haute pression communique avec la pompe à
+chaleur pendant une production d´eau chaude, la température
+actuelle de la source de chaleur est saisie et le maximum PAC
+correspondant déterminé de la façon suivante :
+on retire de la température d’eau chaude actuelle mesurée 1K et
+on enregistre le résultat en tant que maximum PAC.
+
+8.2
+
+Réchauffement ultérieur avec résistance électrique chauffante / 2e
+générateur de chaleur
+
+Le réchauffement ultérieur signifie que la pompe à chaleur
+assure la production d’eau chaude jusqu’à ce que la température
+maximum PAC soit atteinte. Un autre générateur de chaleur
+assure ensuite la production d’eau chaude jusqu’à ce que la
+température de consigne souhaitée soit atteinte. Le
+réchauffement ultérieur n’est seulement activé que si la
+température de consigne souhaitée est plus élevée que la
+température maximumPAC actuelle.
+Le réchauffement supplémentaire démarre si la
+ la température de l’eau chaude est supérieure à celle que
+peut produire la pompe à chaleur.
+
+F-26
+
+Si la température de l’eau chaude descend en dessous de la
+température de consigne – hystérésis eau chaude sanitaire
+pendant un réchauffement complémentaire, celui-ci est arrêté et
+un réchauffement de base via la pompe à chaleur est mis en
+marche.
+Le choix d’un générateur de chaleur pour la production d’eau
+chaude dépend du mode de fonctionnement de l’installation de
+pompes à chaleur, de ses configurations et des états actuels de
+celle-ci.
+
+Description du programme
+
+9.2
+
+Menu
+
+Sous-menu
+
+Pré-configuration
+
+Prepar. ECS
+
+Valeur de réglage
+Oui
+
+Pré-configuration
+
+Thermoplongeur
+
+Oui
+
+Tab. 8.2: Déblocage du réchauffement ultérieur d’eau chaude via une résistance électrique chauffante (les réglages de l’utilisateur s’effectuent selon le manuel
+d’utilisation)
+
+Désinfection thermique
+
+Une heure de démarrage est indiquée pour la désinfection
+thermique. Après le démarrage de la désinfection thermique, le
+système essaie tout de suite d’atteindre la température réglée.
+Le choix du générateur de chaleur utilisé à cet effet dépend du
+mode de fonctionnement de l’installation de pompes à chaleur,
+de ses configurations et des états actuels de celle-ci. La
+désinfection thermique est arrêtée quand la température choisie
+est atteinte.
+
+Pour pouvoir débloquer le menu de réglage Mode anti-legionel,
+un système de chauffage bivalent et/ou une résistance électrique
+chauffante doit(vent) être configuré(s) avec "Oui" dans la préconfiguration.
+
+REMARQUE
+La désinfection thermique est interrompue si, au bout de 4 heures, la
+température de consigne n’est toujours pas atteinte. L’heure précise de
+démarrage peut être activée ou désactivée séparément pour chaque jour
+de la semaine.
+
+9 Description du programme
+9.1
+
+Défauts
+
+La pompe à chaleur est bloquée lors de défauts. Pour des
+installations bivalentes, le deuxième générateur de chaleur
+assure le chauffage et la production d’eau chaude. Pour des
+installations mono-énergétiques, la production d’eau chaude est
+arrêtée. La résistance immergée maintient la température de
+retour minimale autorisée.
+Le gestionnaire de pompe à chaleur affiche en texte clair les
+défauts existants et, de plus, la touche (ECHAP) clignote en
+rouge. La pompe à chaleur est bloquée. Après élimination du
+
+9.2
+
+défaut, la pompe à chaleur peut reprendre son service en
+appuyant sur la touche (ECHAP). (Une interruption de la tension
+de commande acquitte également un défaut existant.)
+
+REMARQUE
+Pour des installations mono-énergétiques, le chauffage peut être assuré
+par une résistance immergée et la production d’eau chaude par une
+résistance électrique chauffante par commutation dans le mode de
+service 2e generat. chal.
+
+Température limite (point de bivalence)
+
+La température extérieure, pour laquelle la pompe à chaleur peut
+juste couvrir le besoin en chaleur, est appelée température limite
+ou encore point de bivalence. Ce point est caractérisé par le
+passage d’un mode pompe à chaleur pur à un mode bivalent
+combiné avec une résistance immergée ou une chaudière.
+Le point de bivalence théorique peut diverger de la valeur
+optimale. En particulier pendant les périodes transitoires (nuits
+froides, jours chauds), la consommation d’énergie peut être
+diminuée, conformément aux souhaits et habitudes de
+l’utilisateur, en réduisant le point de bivalence. C’est pourquoi il
+est possible de régler sur le gestionnaire de pompe à chaleur
+une température limite pour le déblocage du 2egénérateur de
+chaleur dans le menu "Reglages – 2e generat. chal. – Valeur
+limite".
+
+Normalement la température limite est utilisée uniquement pour
+des installations mono-énergétiques avec pompes à chaleur air/
+eau ou pour des installations bivalentes combinées avec des
+chaudières.
+Pour un mode mono-énergétique, une température limite de –5
+°C est préconisée. La température limite est déterminée à partir
+du besoin de chaleur du bâtiment, en fonction de la température
+extérieure, et de la courbe de puissance calorifique de la pompe
+à chaleur.
+Si dans la pré-configuration "Caract. Exploit. - Bivalent
+alternat." a été choisi, la pompe à chaleur est verrouillée pour
+des températures extérieures inférieures à la température limite
+réglée.
+
+F-27
+
+Français
+
+8.3
+
+9.3
+
+9.3
+
+Blocage fournisseur d’électricité / Blocage du fonctionnement des
+pompes à chaleur
+
+Français
+
+Une mise hors circuit temporaire de la pompe à chaleur venant
+des sociétés distributrices d’électricité peut se produire pour des
+raisons de tarifs de courant préférentiels. La tension à la borne
+ID3 est coupée pendant un blocage des fournisseurs
+d’électricité.
+
+Distrib.(EVU) 2 : la pompe à chaleur est bloquée, le deuxième
+générateur de chaleur est libéré lors d’une demande de chaleur.
+
+Pour des installations sans blocage du fournisseur d’électricité,
+le pont fourni doit être inséré à l’emplacement de borne
+correspondant.
+
+Pour des installations monovalentes et mono-énergétiques, le 2e
+générateur de chaleur est en général bloqué pendant un blocage
+du fournisseur d’électricité. Le réglage du blocage du fournisseur
+d’électricité n’est plus affiché.
+
+Le réglage du blocage du fournisseur d’électricité s’effectue dans
+le menu "Reglages 2e generat. chal. – Blocage distrib.".
+Pour des installations bivalentes, il est possible de réagir
+différemment à un blocage du fournisseur d’électricité :
+Distrib.(EVU) 1 : la pompe à chaleur est bloquée, le deuxième
+générateur de chaleur est libéré uniquement au niveau de
+puissance 3 (voir Chap. 9.5 à la page 29).
+
+Distrib.(EVU) 3 :la pompe à chaleur est bloquée, le deuxième
+générateur de chaleur est libéré en dessous de la température
+limite réglable Distrib.(EVU) 3.
+
+REMARQUE
+Il faut utiliser une entrée de coupure externe (contact ID4) lors d’un
+blocage externe du fonctionnement des pompes à chaleur qui ne se
+réinitialise pas automatiquement après maximum 2 heures. Lors du sousdépassement de la température de retour minimale autorisée, la pompe à
+chaleur est libérée même si un signal de verrouillage est présent.
+
+9.4
+
+Commande du 2e générateur de chaleur
+
+9.4.1
+
+Commande des résistances immergées
+
+Des chauffages d’appoint électriques sont utilisés dans les
+installations mono-énergétiques. Ces derniers sont mis en ou
+hors service en fonction des besoins en chaleur si dans le menu
+
+9.4.2
+
+Chaudière à régulation constante (régulation par mélangeur)
+
+Dans ce type de chaudière, si le gestionnaire de la pompe à
+chaleur le valide, l’eau est toujours chauffée à une température
+fixe (par ex. 70°C). La température choisie doit être réglée à un
+niveau tel que la production d’eau chaude puisse également être
+effectuée, si besoin, par la chaudière. La régulation de la vanne
+mélangeuse est prise en charge par le gestionnaire de la pompe
+à chaleur qui commande la chaudière en cas de besoin et ajoute
+
+9.4.3
+
+Dans le cas d’un fonctionnement pur de la pompe à chaleur,
+l’eau du chauffage est guidée à côté de la chaudière pour éviter
+des pertes dues à la dissipation de la chaleur de la chaudière.
+
+Lorsqu’une régulation brûleur assujettie aux conditions
+atmosphériques est déjà disponible, son alimentation en tension
+doit être interrompue en cas de fonctionnement de la seule
+pompe à chaleur. A cette fin, la commande de la chaudière doit
+être raccordée à la sortie 2e genérateur de chaleur du
+gestionnaire de la pompe à chaleur. Le mode d’exploitation du
+2e générateur de chaleur doit être codé sur Glissant. La courbe
+caractéristique de la régulation brûleur doit être adaptée en
+conséquence en fonction du gestionnaire de pompe à chaleur.
+
+Programme spécial pour vieilles chaudières et accumulateurs centralisés
+
+Si le deuxième générateur de chaleur a reçu une demande et si
+le programme spécial est activé dans le menu "Réglages - 2e
+generat. chal.", le 2egénérateur de chaleur reste en service au
+minimum 30 heures. Si le besoin en chaleur diminue pendant
+cette période, le deuxième générateur de chaleur se met alors en
+Mode attente (le 2ème générateur de chaleur est sous tension
+mais la vanne mélangeuse est fermée). Il est mis complètement
+hors service seulement quand le deuxième générateur de
+chaleur ne reçoit plus aucune demande 30 heures durant.
+Cette fonction peut être utilisée pour des installations bivalentes
+comme suit :
+
+F-28
+
+autant d’eau provenant de la chaudière que nécessaire pour
+obtenir la température de consigne de retour ou d’eau chaude
+sanitaire requise. La chaudière est commandée via la sortie du
+2e générateur de chaleur du gestionnaire de la pompe à chaleur.
+Le mode de fonctionnement du 2ème générateur de chaleur doit
+être paramétré sur Constant.
+
+Chaudière à régulation glissante (régulation brûleur)
+
+Contrairement à une chaudière à régulation constante, une
+chaudière à régulation glissante fournit directement la
+température d’eau de chauffage correspondant à la température
+extérieure. La vanne d’inversion 3 voies n’a pas de fonction
+régulatrice mais est uniquement chargée de faire passer le flux
+d’eau de chauffage, en fonction du mode de fonctionnement, le
+long du circuit chaudière ou à travers la chaudière.
+
+9.4.4
+
+de configuration le mode de fonctionnement "Mono-énergétique"
+a été choisi et si la température limite réglée a été dépassée (voir
+Chap. 9.2 à la page 27).
+
+1)
+
+Pour des chaudières au fuel ou à gaz afin d’éviter des
+dégâts de corrosion dus à des sous-dépassements
+fréquents du point de condensation.
+
+2)
+
+Pour des installations avec accumulateurs centralisés afin
+que l’accumulation soit assurée pour le jour suivant
+indépendamment du besoin en chaleur momentané.
+
+Description du programme
+
+Bivalent régénératif
+
+Lors du raccordement d’une source de chaleur régénérative
+(soleil, bois p. ex.), celui-ci doit avoir priorité devant le
+fonctionnement de la pompe à chaleur (voir Fig. 2.4 à la page V).
+La pré-configuration "bivalent régénératif" est codée. Le système
+se comporte comme une installation mono-énergétique tant que
+l’accumulateur régénératif est encore froid.
+La sonde de l’accumulateur régénératif est reliée à l’entrée
+analogique N1-B8. Les sorties du mélangeur bivalent sont
+activées.
+
+REMARQUE
+Une sonde de départ (N1-B5) doit être montée ultérieurement dans les
+pompes à chaleur n’en possédant pas.
+
+Fonction de base :
+La température dans l’accumulateur régénératif est saisie et
+comparée avec la température de départ de la demande
+correspondante (eau chaude, chauffage ou eau de piscine). Si la
+température se trouve au dessus des conditions décrites cidesous, la pompe à chaleur est bloquée, l’accumulateur
+régénératif utilisé comme 2e générateur de chaleur et le
+mélangeur bivalent commandé en conséquence.
+
+Verrouillage via une demande de chauffage :
+Si la température dans l’accumulateur est supérieure de 2 à 10K
+à la température de départ actuelle, la pompe à chaleur est
+bloquée pour une demande de chauffage existante. Le
+déblocage a de nouveau lieu lorsque la différence entre
+accumulateur régénératif et départ redevient inférieure à la
+moitié de la température fixée.
+
+REMARQUE
+Pour des intégrations solaires, la température supérieure réglable doit
+être fixée à la valeur maximale pour empêcher une synchronisation de la
+pompe à chaleur.
+
+Verrouillage via une demande d’eau chaude :
+Si la température dans l’accumulateur est supérieure de 5K à la
+température d’eau chaude actuelle, la pompe à chaleur est
+bloquée pour une demande de chauffage existante. Le
+déblocage a de nouveau lieu lorsque la différence entre réservoir
+tampon en parallèle et eau chaude redevient inférieure à 3K.
+
+Verrouillage via une demande d’eau de piscine :
+Si la température dans l’accumulateur est supérieure à 35°C
+(valeur réglable entre 10 et 50°C dans le menu Reglages - 2e
+Gen.Chal. temp.), la pompe à chaleur est bloquée pour une
+demande d’eau de piscine existante. Le déblocage a de
+nouveau lieu si la température dans le réservoir tampon en
+parallèle redevient inférieure de 5K à la température de
+commutation.
+La pompe à chaleur est bloquée si un des trois verrouilages
+décrits précédemment se déclenche, affichage à l’écran : PAC
+en attente, verrouillage BR (biv. rég.). La commande de la sortie
+2e générateur de chaleur n’est pas possible.
+
+Commande du mélangeur :
+Le mélangeur est en permanence FERME si aucun verrouillage
+n’est présent en mode bivalent régénératif.
+Si un verrouillage bivalent régénératif est présent à cause de
+l’eau chaude sanitaire ou de piscine, le mélangeur est en
+permanence OUVERT.
+Si un verrouillage bivalent régénératif est présent à cause du
+chauffage, la régulation du mélangeur est activée.
+
+9.5
+
+Régulation de puissance
+
+Le gestionnaire de pompe à chaleur détermine au maximum 3
+niveaux de puissances P1, P2 et P3 qu’il commute en fonction
+des besoins en chaleur. Pour des besoins en chaleur croissants,
+il commute le niveau de puissance supérieur, pour des besoins
+décroissants le niveau inférieur.
+P1 : la pompe à chaleur fonctionne avec un compresseur
+P2 : la pompe à chaleur fonctionne avec deux compresseurs
+
+9.5.1
+
+P3 : la pompe à chaleur fonctionne et le 2egénérateur de
+chaleur est actif
+(non valable pour des installations monovalentes)
+ Après la mise en service ou une panne de secteur, le
+gestionnaire de pompe à chaleur redémarre toujours au
+niveau de puissance L1.
+ Les niveaux de puissance ne sont pas redéfinis pendant un
+dégivrage, une demande d’eau chaude ou pendant un
+blocage du fournisseur d’électricité.
+
+Pompes à chaleur avec un compresseur
+
+Critères de commutation :
+ de P1 à P3, si le régulateur de chauffage demande pendant
+plus de 60 min "plus de chaleur" et, parallèlement, si la
+température extérieure se trouve également pendant plus
+de 60 min en dessous de la température limite du 2e
+générateur de chaleur.
+
+ de L3 à L1, si le régulateur de chauffage demande pendant
+plus de 15 min "moins de chaleur" ou si la température limite
+est dépassée.
+
+F-29
+
+Français
+
+9.4.5
+
+9.5
+
+9.6
+
+9.5.2
+
+Pompes à chaleur avec deux compresseurs
+
+Critères de commutation :
+ de L1 à L2, si le régulateur de chauffage demande pendant
+plus de 25 min "plus de chaleur",
+ de L2 à L3, si le régulateur de chauffage demande pendant
+plus de 60 min "plus de chaleur" et, parallèlement, si la
+température extérieure se trouve également pendant plus
+de 60 min en dessous de la température limite,
+
+Français
+
+ de L3 à L2 ou L1, si le régulateur de chauffage demande
+pendant plus de 15 min "moins de chaleur" ou si la
+température limite est dépassée.
+ de L2 à L1, si le régulateur de chauffage demande pendant
+plus de 15 min "moins de chaleur".
+
+Au niveau de puissance L1, un des compresseurs de la pompe à
+chaleur est mis en ou hors service conformément aux signaux "
+plus" ou "moins" du régulateur de chauffage. Au niveau de
+puissance L2, un compresseur de la pompe à chaleur fonctionne
+en permanence pour couvrir la charge de base. Le deuxième
+compresseur est mis en ou hors service conformément aux
+signaux "plus" ou "moins" du régulateur de chauffage. Au niveau
+de puissance L3, les deux compresseurs fonctionnent en
+permanence pour couvrir la charge de base accrue, le deuxième
+générateur de chaleur est régulé. Un seul compresseur
+fonctionne pendant une phase de dégivrage.
+
+Pompe à chaleur avec
+un compresseur
+
+Niveau de puissance
+
+Pompe à chaleur avec
+deux compresseurs
+
+Niveau P1
+
+un seul compresseur synchrone
+
+un seul compresseur synchrone
+
+Niveau P2
+
+-
+
+1 compresseur charge de base, 1 compresseur
+synchrone
+
+Niveau P3
+
+1 compresseur et deuxième générateur de
+chaleur, si nécessaire
+
+les deux compresseurs et le deuxième
+générateur de chaleur
+
+Dégivrage
+
+compresseur fonctionne
+
+un compresseur fonctionne
+
+Chauffage de l’eau chaude sanitaire compresseur fonctionne
+(ECS)
+
+en fonction de la température extérieure
+fonctionnent un ou deux compresseurs
+
+Réchauffement d’eau de piscine
+
+en fonction du réglage fonctionnent un ou deux
+compresseurs
+
+9.5.3
+
+compresseur fonctionne
+
+Pompes à chaleur air/eau haute température
+
+En général, 1 seul compresseur fonctionne pour des
+températures extérieures de plus de 10°C. Si la température
+extérieure passe en dessous de 10°C et si la température de
+départ est supérieure à 50 °C, les deux compresseurs sont
+libérés :
+
+Par rapport au niveau de puissance, la pompe à chaleur haute
+température se comporte dans cette plage de températures
+comme une pompe à chaleur à compresseur unique,
+indépendamment de la sélection dans le menu configuration, cà-d. que le niveau de puissance 2 n’existe pas.
+
+Le premier compresseur est d’abord libéré et tout de suite après
+le deuxième. Si la demande disparaît ou si un verrouillage est
+actif, les deux compresseurs sont mis hors service en même
+temps.
+
+Le 2e générateur de chaleur est libéré si les conditions indiquées
+dans Chap. 9.5.1 à la page 29 sont remplies pour la commutation
+dans le niveau de puissance 3.
+
+9.6
+
+Hystérésis
+
+Dans le menu "Reglages", il est possible de définir l’hystérésis
+pour différentes demandes. L’hystérésis représente la "zone
+neutre" de la température de consigne correspondante. Une
+demande est reconnue si la température actuelle est inférieure à
+la température de consigne moins la valeur d’hystérésis. Celle-ci
+se maintient jusqu’à ce que la température actuelle ait dépassé
+la limite supérieure de la zone neutre. Il en résulte une hystérésis
+de régulation de la valeur de consigne.
+
+Hystérésis de la température de retour de consigne
+Une hystérésis peut être réglée autour de la température de
+retour de consigne pour une demande de chauffage.
+
+F-30
+
+Si l’hystérésis est grande, la pompe à chaleur fonctionne plus
+longtemps bien que les variations de température soient fortes
+dans le circuit retour. Pour une hystérésis réduite, les temps de
+fonctionnement du compresseur diminuent et les variations de
+température sont moindres.
+
+REMARQUE
+Les chauffages par surfaces ayant des courbes caractéristiques à peu
+près rectilignes devraient avoir une hystérésis d’env. 1 K car une valeur
+trop élevée empêche la mise en marche de la pompe à chaleur.
+
+Description du programme
+
+Commande des circulateurs
+
+La direction dans laquelle doit circuler la chaleur générée par la
+pompe est définie par la commande du circulateur de chauffage,
+d’eau chaude sanitaire ou de piscine. Le traitement séparé de
+différentes demandes permet d’exploiter tout le temps la pompe
+à chaleur à une température de départ la plus petite possible afin
+d’assurer un mode utilisant l’énergie de façon optimale. Des
+circulateurs de rafraîchissement supplémentaires peuvent être
+
+9.7.1
+
+L’optimisation des pompes de chauffage est définie sur "Non" :
+le circulateur de chauffage fonctionne, excepté pour le
+réchauffement d’eau chaude sanitaire et de piscine et le mode
+de service "Eté".
+L’optimisation des pompes de chauffage est définie sur Oui : le
+circulateur de chauffage fonctionne encore pendant 30 minutes
+après un démarrage du réseau et après la mise hors service de
+la pompe à chaleur.
+Si le circulateur de chauffage a été arrêté plus de 40 minutes ou
+si la température de retour est passée en dessous de la valeur
+de consigne, le circulateur est mis en marche pendant 7 minutes
+S’il y a commutation du mode chauffage vers la production d’eau
+chaude sanitaire ou de piscine, le circulateur de chauffage
+fonctionne encore pendant au moins 1 minute.
+La pompe de chauffage fonctionne de façon permanente pour
+des températures extérieures inférieures à 3°C, pour des
+températures de retour inférieures à 15°C et pour des
+températures saisies par la sonde antigel (circuit départ) des
+pompes à chaleur air/eau inférieures à 6 °C.
+
+Indépendamment du réglage, le circulateur de chauffage
+fonctionne toujours en mode chauffage, lors d’un dégivrage et s’il
+y a risque de gel. Le 2e/3e circulateur de chauffage a la même
+fonction pour des installation possédant plusieurs circuits de
+chauffage.
+
+ATTENTION !
+Pour pouvoir garantir la fonction de protection antigel de la pompe à
+chaleur, le gestionnaire de pompe à chaleur ne doit pas être hors tension
+et la pompe à chaleur toujours être traversée par un fluide.
+
+REMARQUE
+En mode de service Eté, la pompe de chauffage fonctionne toutes les 150
+heures pendant 1 minute (pour éviter que la pompe de chauffage coince
+au début d’une période de chauffage).
+
+Pour des pompes à chaleur munies d’un échangeur thermique
+supplémentaire et Reglages – Chauf.paral.ECSsur Oui, la
+pompe eau chaude sanitaire fonctionne pendant le mode
+chauffage en parallèle avec la pompe de chauffage jusqu’à ce
+que la température maximale réglée soit atteinte.
+
+Circulateur d’eau de piscine
+
+Le circulateur d’eau de piscine fonctionne pendant un
+réchauffement de l’eau de piscine. Un réchauffement de l’eau de
+piscine en cours peut être interrompu à tout moment par une
+demande d’eau chaude sanitaire, par une procédure de
+dégivrage ou par une élévation de la courbe caractéristique de
+chauffage (après une diminution nocturne p. ex.), mais ne peut
+pas être interrompu par un signal "plus" du régulateur de
+chauffage. Si la demande perdure après un réchauffement de
+l’eau de piscine durant plus de 60 minutes, le circulateur de la
+piscine est mis hors service pendant 7 minutes et le circulateur
+
+9.7.4
+
+pour pouvoir ramener la température du circuit de chauffage
+saisie par la sonde de retour à son niveau normal (période de
+vidange).
+
+Circulateur d’eau chaude sanitaire
+
+Le circulateur d’eau chaude sanitaire fonctionne pendant un
+réchauffement de l’eau (pompe d’alimentation d’eau non
+potable). Si une demande d’eau chaude apparaît pendant le
+mode chauffage, le circulateur de chauffage est désactivé et le
+circulateur d’eau chaude est activé pendant que la pompe à
+chaleur fonctionne.
+
+9.7.3
+
+REMARQUE
+Des modules de pompes munis de clapets anti-retour assurent les bons
+sens d’écoulement.
+
+Circulateur de chauffage / Protection antigel
+
+Deux modes de service, réglables dans le menu "Reglages",
+sont possibles pour le circulateur de chauffage.
+
+9.7.2
+
+commandés pour des pompes à chaleur pour le chauffage et le
+rafraîchissement (Chap. 12 à la page 34).
+
+de chauffage mis en service pour pouvoir ramener la
+température du circuit de chauffage saisie par la sonde de retour
+à son niveau normal. Si le régulateur de chauffage génère un
+signal "plus" pendant ces 7 minutes, la demande de chauffage
+est alors traitée de façon prioritaire.
+
+REMARQUE
+En mode de service Eté, la production d’eau de piscine n’est pas
+interrompue après 60 minutes par une période de vidange.
+
+Circulateur supplémentaire
+
+La sortie circulateur supplémentaire est configurable pour
+permettre un fonctionnement parallèle du circulateur
+supplémentaire avec le compresseur de la pompe à chaleur.
+Une configuration selon chauffage, production d’eau chaude
+sanitaire et production d’eau de piscine est possible. Il fonctionne
+en outre si la température de retour passe en dessous de 15 °C
+
+ou si, pour des pompes à chaleur air/eau, la sonde antigel (circuit
+départ) enregistre des températures inférieures à 6°C.
+En mode de service Eté, le circulateur supplémentaire
+fonctionne toutes les 150 heures pendant 1 minute.
+
+F-31
+
+Français
+
+9.7
+
+9.7
+
+10
+
+9.7.5
+
+Pompe primaire pour source de chaleur
+
+La pompe primaire fournit l’énergie de la source de chaleur à la
+pompe à chaleur.
+Type de pompe à chaleur
+
+Pompe primaire
+
+Pompe à chaleur air/eau
+
+Ventilateur
+
+Pour des pompes à chaleur air/eau, le ventilateur est arrêté
+pendant le dégivrage.
+
+Pompe à chaleur eau glycolée/ Circulateur d’eau glycolée
+eau
+Pompe à chaleur eau/eau
+
+Le circulateur d’eau glycolée ou de puits ne fonctionne
+seulement que lorsque la pompe à chaleur est en service. Il se
+met en marche 1 minute avant le compresseur et s’arrête 1
+minute après lui.
+
+Pompe de puits
+
+Français
+
+10 Mise en service de pompes à chaleur air/eau
+Lors d’une restauration de tension, les pompes à chaleur air/eau
+démarrent à des températures extérieures inférieures à 14°C ou
+10°C avec dégivrage. Pour cela, la température de retour doit
+être d’au moins 18°C pour éviter que le dégivrage soit
+interrompu par un sous-dépassement de la température
+minimale autorisée saisie par la sonde antigel (circuit départ).
+En activant la fonction Mise en service, une durée de
+fonctionnement d’une heure du 2egénérateur de chaleur est
+lancée, un dégivrage au départ ou en cours est interrompu.
+
+La pompe de chauffage fonctionne en permanence pendant la
+mise en service et une demande d’eau chaude sanitaire ou d’eau
+de piscine est ignorée.
+
+REMARQUE
+Pour des températures d’eau de chauffage basses, il faut d’abord
+réchauffer le réservoir tampon avant d’ouvrir l’un après l’autre les
+différents circuits de chauffage.
+
+11 Programme de chauffage (séchage de la chape)
+Le séchage de la chape s’effectue selon les normes et directives
+en vigueur qui ont été en outre adaptées aux exigences des
+installations de chauffage par pompe à chaleur (voir Chap. 11.1
+à la page 32).
+
+ Le programme sélectionné est arrêté uniquement en cas de
+défaut ou d’une coupure de tension. Après restauration de
+la tension ou acquittement du défaut, le programme
+continue à l’étape où il s’était arrêté.
+
+L’activation d’un programme individuel a lieu dans le menu
+"Fonctions speciales - Prog mise temp init").
+
+ Le régulateur documente dans l’HISTORIQUE les données
+des derniers programmes de chauffage initial exécutés
+intégralement.
+
+Pendant le chauffage initial :
+ Les pompes du 1er et 2e circuit de chauffage fonctionnent
+en permanence.
+ Des diminutions programmées ou des augmentations sont
+ignorées, seule une hystérésis fixe de ± 0,5 K s’applique
+(indépendamment de la Configuration dans le Menu).
+ Température limite du 2e GDC fixée à +35
+(indépendamment de la Configuration dans le Menu).
+
+°C
+
+ La température de consigne calculée s’applique à tous les
+circuits de chauffage.
+ Le mélangeur du 2e/3e circuit de chauffage est en
+permanence Ouvert.
+
+REMARQUE
+S’il n’y a pas d’exigences particulières du fabricant, il est recommandé
+d’utiliser le programme standard de chauffage de séchage de chape
+(température de retour max. 35 - 40°C).
+
+REMARQUE
+Si pendant 3 minutes après avoir lancé le programme de chauffage initial
+aucune touche n’a été appuyée, l’affichage à l’écran change toutes les
+minutes.
+L’étape actuelle de chauffage initial, la température de consigne, le
+nombre d’heures écoulées et celles encore nécessaires sont affichés à la
+dernière ligne de l’écran.
+
+11.1 Mise en pratique des directives pour une installation de chauffage par
+pompe à chaleur
+La directive prend comme point de départ des journées entières
+pour lesquelles une température déterminée doit être atteinte ou
+maintenue.
+Si le taux d’humidité de la chape est élevé, les températures
+déterminées ne sont parfois pas atteintes pendant la période
+prescrite. Un maintien du niveau de température pendant une
+durée déterminée est absolument nécessaire pour un séchage
+satisfaisant.
+C’est pourquoi les journées prescrites par la norme sont
+décomposées en étapes de programme, une étape représente
+alors la combinaison du nombre de jours ou d’heures et de la
+température correspondante.
+
+F-32
+
+REMARQUE
+En fonction du rapport entre puissance calorifique de la pompe à chaleur
+et surface habitée réchauffée, les durées minimales de chauffe
+préconisée peuvent être largement dépassées car le nombre minimal
+d’heures n’est seulement additionné que lorsque la température de
+consigne est atteinte.
+Les normes et directives correspondantes déterminent la
+température de départ du système de chauffage. La température
+de retour est déterminante pour la régulation de la pompe à
+chaleur.
+
+Programme de chauffage (séchage de la chape)
+
+11.3
+
+REMARQUE
+La température de retour max. doit être indiquée dans le programme de
+chauffage. Elle est égale à la température de départ max. moins l’écart de
+température (7K p. ex.).
+
+11.2 Fonctions de chauffage selon DIN EN 1264-4
+D’éventuels vices cachés au niveau de la chape et du chauffage
+au sol peuvent alors être mis en évidence.
+Etape 1:
+
+Maintenir pendant 72 heures (3 jours) une
+température de retour constante de 20 °C.
+
+Etape 2:
+
+Maintenir pendant 96 heures (4 jours)
+température de retour maximale (réglable).
+
+Etape 3:
+
+La pompe à chaleur reste arrêtée jusqu’à ce que la
+température de retour redescende en dessous de
+20 °C.
+
+la
+
+La durée de l’étape 3 est limitée à 72 heures maximum car il est
+possible que la température de retour ne redescende pas en
+dessous de 20 °C à des températures extérieures élevées.
+
+ATTENTION !
+Les fonctions de chauffage doivent être effectuées pour contrôler le bon
+fonctionnement de la construction du chauffage par le sol. Cette fonction
+doit être lancée au minimum 21 jours après la fin des travaux pour une
+chape en ciment et au minimum 7 jours pour une chape à base de sulfate
+de calcium.
+Après la pose de la chape, le temps de repos correspondant de
+celle-ci et le chauffage de fonction, la détermination du taux
+d’humidité de la chape est très importante avant d’appliquer le
+revêtement du sol.
+
+11.3 Chauffage séchage de la chape
+11.3.1 Généralités
+Ce programme sert à réduire l’humidité contenue dans la chape
+afin de pouvoir appliquer le revêtement de sol.
+
+déterminés. Cette suite peut être choisie dans le menu
+"Chauffage chape - Programme standard".
+
+Une mesure du taux d’humidité est absolument nécessaire, un
+autre séchage doit avoir éventuellement lieu.
+
+En accord avec le couvreur de chape, le programme standard
+est en général utilisé. Il est parfois judicieux, pour des exigences
+spéciales de chauffage, d’adapter de façon individuelle le
+déroulement habituel du programme standard. Pour cela il faut
+aller dans le menu "Chauffage chape - Program. individuel".
+
+La directive concernant le séchage de la chape prévoit un
+nombre fixe d’étapes à des températures et des intervalles
+
+11.3.2 Programme standard chauffage séchage de la chape
+Ce programme comporte 8 étapes et convient en général pour
+tous les systèmes de chauffage au sol. Avant de l’activer, la
+température de retour maximale autorisée, 32°C p.ex., doit être
+spécifiée.
+Etape 1-4 :
+
+Procédures de réchauffement
+
+Etape 5 :
+
+Maintien
+
+Etape 6-8 :
+
+Procédures de baisse de la température
+
+Les étapes 1 à 4 sont des procédures de réchauffement d’une
+durée respective de 24 heures. La température de retour de
+consigne augmente pour chaque étape de 20 °C à la
+température de retour de consigne maximale.
+
+Cette étape est terminée quand la somme de ces durées a
+atteint la valeur 264 heures.
+Les étapes 6 à 8 sont des procédures de baisse de la
+température d’une durée respective de 24 heures. La
+température de retour de consigne diminue pour chaque étape
+de la température de retour de consigne maximale à 20 °C.
+Deux conditions doivent être remplies pour terminer une étape
+de programme. La température de consigne respective doit être
+dépassée et les 24 heures doivent être écoulées. Si la
+température a été dépassée avant la fin des 24 heures, la pompe
+à chaleur maintient la température de consigne au niveau désiré
+pendant le temps restant. La durée pendant laquelle cette
+température a été réellement atteinte n’est pas enregistrée.
+
+Deux conditions doivent être remplies pour terminer une étape
+de programme. La température de consigne respective doit être
+atteinte ou dépassée et les 24 heures doivent être écoulées. Si
+la température a été atteinte avant la fin des 24 heures, la pompe
+à chaleur maintient la température de consigne au niveau désiré
+pendant le temps restant. La durée pendant laquelle cette
+température a été réellement atteinte n’est pas enregistrée.
+
+La durée des procédures de baisse de température est limitée à
+72 heures maximum car il est possible que la température de
+retour exigée ne redescende pas en dessous de 20 °C pour des
+températures extérieures élevées.
+
+A l’étape 5, la température de retour maximale doit être
+maintenue pendant une durée de 264 heures.
+
+Etape 1-4 :
+
+20 / 24 / 28 / 32°C
+
+Etape 5 :
+
+Maintien
+
+Une totalisation de la durée pendant laquelle la température de
+retour maximale a été réellement atteinte est effectuée. Limite
+vers le haut libre, limite du bas valeur de consigne - hystérésis.
+
+Etape 6-8 :
+
+28 / 24 / 20 °C
+
+Exemple :
+Température de retour max. : 32°C
+
+F-33
+
+Français
+
+Ce programme sert de test de fonction pour les chauffages au
+sol et est lancé après le temps de repos prescrit pour la chape.
+
+12
+
+11.3.3 Chauffage chape Program. individuel
+Ce programme autorise les réglages suivants :
+ Augm. diff. temp. :
+Avec chaque étape du programme, la température de
+consigne est augmentée de la différence choisie, en partant
+de la température de départ 20°C jusqu’à la température
+maximale fixée.
+Le nombre d’étapes s’obtient à partir des facteurs suivants.
+
+Français
+
+ Duree augm.temp. :
+Le nombre d’heures pendant lesquelles la température de
+consigne correspondante doit être atteinte et maintenue
+peut être indiqué ici (fonction décrite précédemment).
+
+ Duree maint. temp. :
+Le nombre d’heures pendant lesquelles la température de
+consigne maximale doit être maintenue peut être indiqué ici.
+ Abais. diff. temp. :
+Avec chaque étape du programme, la température de
+consigne est diminuée de la différence choisie, en partant
+de la température maximale fixée jusqu’à la température de
+départ 20°C.
+Le nombre d’étapes s’obtient à partir des facteurs suivants.
+ Duree baisse chauf. :
+Le nombre d’heures pendant lesquelles la température de
+consigne correspondante doit être atteinte et devrait être
+maintenue peut être indiqué ici.
+
+12 Instructions de montage supplémentaires pour le gestionnaire
+de PAC chauffage / rafraîchissement
+12.1 Régulateur de chauffage et de rafraîchissement
+2 types de rafraîchissement sont possibles pour la
+génération de la puissance frigorifique :
+ Rafraîchissement actif par pompe à chaleur réversible
+ Rafraîchissement passif via un échangeur thermique
+Un régulateur de froid doit être disponible en plus du régulateur
+de la pompe à chaleur de chauffage pour l'exécution des
+fonctions de rafraîchissement.
+ Les pompes à chaleur réversibles sont livrées, pour le
+rafraîchissement actif, équipées d’un gestionnaire de
+pompe à chaleur chauffage / rafraîchissement.
+ Lors
+du
+rafraîchissement
+passif,
+le
+régulateur
+rafraîchissement doit être raccordé au gestionnaire de
+pompe à chaleur chauffage.
+
+Fig. 12.1: Dimensions du gestionnaire de pompe à chaleur mural
+chauffage / rafraîchissement
+
+12.1.1 Exploitation en réseau du régulateur chauffage et rafraîchissement et de la
+commande à distance
+Les deux régulateurs (chauffage et rafraîchissement) sont reliés
+au connecteur J11 à l’aide d’un conducteur à 3 fils et sont
+exploités en réseau. Une adresse de réseau est attribuée à
+chacun des régulateurs. Les adresses de réseau des régulateurs
+de chauffage et de rafraîchissement sont prédéfinies.
+ Régulateur chauffage
+
+Adresse de réseau 01
+
+ Régulateur rafraîchissement
+
+Adresse de réseau 02
+
+Les adresses des régulateurs sont réglées en usine. Exception :
+régulateur chauffage pour station de refroidissement passif, voir
+instructions de montage "station de refroidissement passif".
+La condition de base pour une exploitation en réseau sans
+problèmes est la compatibilité des logiciels des régulateurs de
+chauffage et de refroidissement.
+ Logiciel de chauffage
+
+WPM_H_ X Y Z
+
+ Logiciel de refroidissement
+
+WPM_K_ X Y Z
+
+Le logiciel est compatible si les chiffres X et Y sont identiques, p.
+ex.
+ WPM_ K_H41 compatible avec WPM_H_H45
+ WPM_ K_H41 non compatible avec WPM_H_H31
+Dans le menu "Caract. exploitation - Reseau", il est possible
+de contrôler si le régulateur de rafraîchissement a été reconnu.
+Sous "Reseau chauf/rafr." est indiqué si la liaison avec le
+réseau est activée.
+Les interrupteurs DIP d’une commande à distance raccordée
+doivent être réglés comme suit :
+Commande à distance
+Pas de réseau
+Réseau
+1 23456
+Fig. 12.2: Réglage de l’interrupteur DIP
+
+F-34
+
+Instructions de montage supplémentaires pour le gestionnaire de PAC chauffage / rafraîchissement
+
+12.2
+
+12.1.2 Sonde de température (régulateur rafraîchissement)
+Toutes les sondes de température raccordées aux régulateurs
+de rafraîchissement supplémentaires sont conformes aux
+courbes caractéristiques de sonde présentées.
+
+ Sonde circuit retour rafraîchissement passif
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+7HPSpUDWXUHHQ >&@
+
+Fig. 12.3: Sonde NTC régulateur rafraîchissement
+
+12.2 Génération de froid via un rafraîchissement actif
+12.2.1 Pompes à chaleur sans échangeur thermique supplémentaire
+La génération de froid s’effectue de façon active en inversant le
+sens de fonctionnement de la pompe à chaleur. La commutation
+du circuit de rafraîchissement du mode chauffage au mode
+rafraîchissement s’effectue via une vanne d'inversion 4 voies.
+
+REMARQUE
+Lors de la commutation du mode chauffage vers le mode
+rafraîchissement, la pompe à chaleur est bloquée pendant 10 minutes
+afin que les différentes pressions dans le circuit de rafraîchissement
+puissent se compenser.
+
+Les demandes sont traitées comme suit :
+ Eau chaude prioritaire
+ Rafraîchissement prioritaire
+ Piscine
+Pendant une production d’eau chaude sanitaire ou d’eau de
+piscine, la pompe à chaleur fonctionne comme en mode
+chauffage.
+
+12.2.2 Pompes à chaleur avec échangeur thermique supplémentaire pour utilisation de la
+chaleur résiduelle
+La chaleur résiduelle se formant pendant le rafraîchissement
+peut être utilisée pour la production d’eau chaude sanitaire ou
+d’eau de piscine via un échangeur thermique supplémentaire
+dans le gaz de chauffage. A condition que dans l’option
+échangeur thermique soit coché OUI.
+Les demandes sont traitées comme suit :
+ Rafraîchissement prioritaire
+ Eau chaude prioritaire
+ Production d’eau
+Avec l’option "Reglages – Eau chaud.Sanitaire" est réglée la
+température maximale "Rafr. paral. ECS". Le circulateur d’eau
+
+chaude fonctionne pendant le rafraîchissement aussi longtemps
+que la température de l’eau chaude sanitaire se trouve en
+dessous de cette limite. Si la température maximale réglée est
+atteinte, le circulateur d’eau chaude est arrêté et la pompe de
+piscine mise en marche (indépendamment de l’entrée
+thermostat piscine).
+S’il n’y a pas de besoin de rafraîchissement, les demandes d’eau
+chaude sanitaire ou d’eau de piscine peuvent être traitées. En
+outre, ces fonctions sont arrêtées après une durée continue de
+fonctionnement maximale de 60 minutes pour pouvoir traiter de
+façon prioritaire une éventuelle demande de rafraîchissement en
+attente.
+
+F-35
+
+Français
+
+ Sonde circuit départ rafraîchissement passif
+
+
+
+9DOHXUGHUpVLVWDQFHHQ >N2KP@
+
+ Sonde de température ambiante de la sonde d’ambiance
+climatique
+
+
+
+12.3
+
+12.3 Génération de froid via un rafraîchissement passif
+L’eau de la nappe phréatique et la terre sont en été, à des
+profondeurs élevées, bien plus froides que la température
+environnante. Un échangeur à plaques installé dans le circuit
+d’eau glycolée ou d’eau de la nappe phréatique transmet la
+puissance frigorifique au circuit de rafraîchissement/ de
+chauffage. Le compresseur de la pompe à chaleur n’est pas
+activé et est disponible pour la production d’eau chaude.
+
+Français
+
+Le fonctionnement parallèle de la production d’eau chaude et du
+rafraîchissement peut être activé sous l’option "Reglages - Eau
+chaud.Sanitaire - Rafr. paral. ECS".
+
+REMARQUE
+Des exigences spéciales au niveau du raccordement hydraulique doivent
+être garanties en fonctionnement parallèle de la production d’eau chaude
+et du refroidissement (voir Documents d’étude).
+
+Rafraîchissement passif avec sondes
+géothermiques
+(Retirer le pont A6/ID7)
+Pour le rafraîchissement, une pompe primaire rafraîchissement
+supplémentaire (M12) peut être raccordée à la sortie NO6. La
+sortie circulateur primaire M11 n’est active qu’en mode
+chauffage.
+
+Refroidissement passif avec eau de la nappe
+phréatique
+Pont A6/ID7 inséré
+Une demande de rafraîchissement commande la pompe
+primaire M11, c-à-d. que la même pompe primaire est utilisée en
+mode chauffage et rafraîchissement (pompe de puits pour des
+pompes à chaleur eau/eau p. ex.)
+
+12.4 Description du programme rafraîchissement
+12.4.1 Mode opératoire rafraîchissement
+Les fonctions pour le rafraîchissement sont activées
+manuellement en tant que 6e mode de fonctionnement, il
+n’existe pas de commutation automatique entre mode chauffage
+et mode rafraîchissement. Une commutation externe via l’entrée
+ID12 est possible.
+
+Arrêt de la génération de froid
+
+Le mode opératoire "Refroidir" ne se laisse activer que lorsque
+la fonction de rafraîchissement (active ou passive) est libérée
+dans la préconfiguration.
+
+ Déclenchement du contrôleur de point de rosée aux endroits
+sensibles du système de rafraîchissement
+
+Les restrictions suivantes sont prévues pour des raisons de
+sécurité :
+ La température de départ passe en dessous de la valeur 7
+°C
+
+ Atteinte du point de rosée lors d’un rafraîchissement
+purement passif
+
+12.4.2 Activation des fonctions de rafraîchissement
+En activant le mode rafraîchissement, les fonctions de régulation
+spéciales sont effectuées. Ces fonctions de régulation sont
+traitées par le régulateur de rafraîchissement séparément du
+reste des fonctions de régulation.
+
+ La température extérieure se situe en dessous de 15 °C
+pour les pompes à chaleur air/eau réversibles
+
+Les causes suivantes peuvent inhiber l’activation de la fonction
+de rafraîchissement :
+
+ Lors des réglages, il a été oublié de mentionner par "Oui" si
+le rafraîchissement est passif ou dynamique
+
+ La température extérieure se situe en dessous de 3°C
+(risque de gel)
+
+Dans ces cas là, le mode de fonctionnement rafraîchissement
+reste actif mais la régulation se comporte comme en mode été.
+
+ Le régulateur de rafraîchissement n’est pas disponible ou la
+liaison est perturbée
+
+12.4.3 Désactivation des circulateurs en mode rafraîchissement
+Pour une installation de chauffage par pompes à chaleur avec
+deux circuits de chauffage, le circulateur de chauffage du 1e
+ou du 2e circuit de chauffage peut être désactivée en mode
+refroidissement.
+
+que par un circulateur de rafraîchissement supplémentaire
+(M17).
+
+Le circulateur de chauffage du 1e circuit de chauffage (M14)
+n’est pas activé en mode rafraîchissement si un rafraîchissement
+purement à eau refroidie est configuré.
+
+Lors de l’utilisation d’une pompe de rafraîchissement
+supplémentaire (un réseau à quatre fils p. ex.), le circulateur de
+chauffage doit être désactivé en mode rafraîchissement. Cela
+s’obtient en montant un pont de câble A5 entre les bornes X2 et
+ID8 sur le régulateur de rafraîchissement passif N6.
+
+Le circulateur de chauffage du 2e circuit de chauffage (M15)
+n’est pas activé en mode rafraîchissement si un rafraîchissement
+purement dynamique est configuré.
+
+Rafraîchissement passif
+L’alimentation du système de rafraîchissement peut avoir lieu
+aussi bien par les circulateurs de chauffage (M13) déjà existants
+
+F-36
+
+Le circulateur de chauffage présent est également utilisé en
+mode rafraîchissement sous forme comprimée.
+
+REMARQUE
+Le circulateur de rafraîchissement (M17) fonctionne de façon permanente
+sous le mode de fonctionnement Refroidir.
+
+Instructions de montage supplémentaires pour le gestionnaire de PAC chauffage / rafraîchissement
+
+12.5
+
+Différentes configurations de l’installation peuvent être réalisées
+en fonction du schéma d’intégration :
+ Rafraîchissement
+purement
+dynamique
+(ventiloconvecteurs p. ex.)
+La régulation est une régulation à valeur fixe. Sous l’option
+Réglages est définie la température de consigne de retour
+désirée.
+ Rafraîchissement purement passif (rafraîchissement par
+le sol, par les surfaces murales ou par le plafond p. ex.)
+La régulation s’effectue selon la température ambiante. La
+température de la pièce, dans laquelle la sonde d'ambiance
+climatique 1 est raccordée conformément au schéma
+électrique, est prépondérante. Sous l’option Réglages est
+définie la température ambiante désirée.
+
+ Combinaison de rafraîchissement dynamique et passif
+La régulation s’effectue séparément dans deux circuits de
+régulation.
+La régulation du circuit dynamique est une régulation à
+valeur fixe (comme décrit dans le rafraîchissement
+dynamique).
+La régulation du rafraîchissement passif s’effectue selon la
+température
+ambiante
+(comme
+décrit
+dans
+le
+rafraîchissement passif) via la commande du mélangeur du
+2e circuit de chauffage (circuit de chauffage/
+rafraîchissement passif).
+Le choix s’effectue sous l’option "Reglages – Refroidir".
+
+12.5 Régulation de la température ambiante
+Des installations de technique de chauffage sont équipées
+généralement de dispositifs automatiques pour la régulation de
+la température ambiant de chaque pièce.
+
+En mode rafraîchissement, les thermostats d’ambiance doivent
+être soit désactivés soit remplacés par des thermostats
+appropriés au chauffage et au rafraîchissement.
+
+En mode chauffage, les thermostats d’ambiance détectent la
+température actuelle et ouvrent le dispositif de réglage (le
+servomoteur p. ex.) à dépassement de la limite de la température
+de consigne réglée.
+
+En mode rafraîchissement, le thermostat d’ambiance se
+comporte alors de façon inverse, c-à-d. qu’il ouvre le dispositif de
+réglage lors du dépassement de la température de consigne.
+
+F-37
+
+Français
+
+12.4.4 Rafraîchissement passif et dynamique
+
+13
+
+13 Accessoires spéciaux
+13.1 Commande à distance
+Une commande à distance est disponible comme accessoire
+spécial pour améliorer le confort. La commande et le guidage par
+menus sont identiques à ceux du gestionnaire de pompe à
+chaleur, des fonctions complémentaires peuvent être utilisées à
+l’aide de touches supplémentaires (description detaillée voir
+instructions pour commande à distance). Le raccordement
+
+s’effectue via un câble de téléphone à 6 fils (accessoires
+spéciaux) avec fiche Western.
+
+REMARQUE
+Ceci peut être utilisé directement comme télécommande dans le cas de
+régulateurs de chauffage à commande amovible (voir Chap. 3.2.2 à la
+page 4).
+
+Français
+
+13.2 Système télédiagnostic (FDS)
+Le Far Diagnostic System (FDS) a été développé pour permettre
+un accès au gestionnaire de pompe à chaleur via le PC. Le
+logiciel permet, en combinaison avec un PC relié à Internet et le
+kit de matériel logistique requis, de lire les réglages des
+utilisateurs et de les modifier si besoin. Le logiciel est programmé
+de telle sorte qu’un échange de données permanent ait lieu entre
+le PC et la PAC. Des modifications sont possibles aussi bien
+dans le programme que directement à la PAC.
+Le logiciel démarre via le navigateur Internet existant sur le PC et
+il a été optimisé pour les systèmes d’exploitaton Windows 2000,
+XP.
+
+Deux versions sont disponibles :
+ Télédiagnostic sur site (avec un ordinateur portable p. ex.)
+Local Diagnostic System (LDS). Liaison directe par câble
+d’un PC via le kit de matériel logistique LDS au gestionnaire
+de pompe à chaleur.
+ Télédiagnostic via une liaison modem : Remote Diagnose
+System (RDS). Le RDS est un instrument utile pour
+contrôler le fonctionnement d’une installation éloignée et
+apporter des modifications aux réglages de l’utilisateur.
+
+13.3 Sonde d'ambiance climatique
+Lors du rafraîchissement via un système de chauffage/
+rafraîchissement par surfaces, la régulation a lieu en fonction de
+la température ambiante mesurée par la sonde d'ambiance
+climatique et du taux d’humidité.
+La température ambiante désirée est réglée sur le gestionnaire
+de pompe à chaleur. La température d’eau de rafraîchissement
+minimale possible est calculée à partir de la température
+ambiante et du taux d’humidité mesurés dans la pièce de
+référence. Le comportement de la régulation du rafraîchissement
+est influencé par la température ambiante actuelle saisie et par la
+température de consigne de départ choisie.
+
+Fig. 13.1: Sonde d’ambiance climatique
+
+F-38
+
+Anhang / Appendix / Annexes
+
+Anhang / Appendix / Annexes
+1 Technische Geräteinformationen /
+Technical Device Information /
+Informations techniques sur les appareils...................................................................................................A-II
+2 Hydraulische Einbindung / Hydraulic Integration / Intégration hydraulique............................................A-III
+2.1 Einbindungsschema Heizen und Warmwasserbereitung /
+Integration Diagram for Heating and Domestic Hot Water Preparation /
+Chauffage et production d’eau chaude ........................................................................................................................................ A-III
+2.2 Wärmepumpenanlage Heizen/Kühlen mit Zusatzwärmetauscher /
+Heat Pump System Heating/Cooling with Additional Heat Exchanger /
+Installation de pompe à chaleur chauffage/rafraîchissement avec échangeur thermique supplémentaire.................................. A-VI
+
+3 Stromlaufpläne / Circuit Diagrams / Schémas électriques ...................................................................... A-VII
+3.2 Wärmepumpenmanager Heizen und Kühlen /
+Heat Pump Manager for Heating and Cooling /
+Gestionnaire de pompe à chaleur chauffage/rafraîchissement.................................................................................................. A-VIII
+3.3 Legende zu Stromlaufplänen / Legend For Circuit Diagrams / Légende des schémas électriques.............................................. A-X
+3.4 Klemmenbelegung Wärmepumpenmanager /
+Heat pump manager terminal assignation /
+Affectation broches Gestionnaire de pompe à chaleur ............................................................................................................... A-XII
+
+A-I
+
+Anhang · Appendix · Annexes
+
+3.1 Wärmepumpenmanager Heizen / Heat Pump Manager for Heating / Gestionnaire de pompe à chaleur chauffage ................. A-VII
+
+1
+
+1 Technische Geräteinformationen /
+Technical Device Information /
+Informations techniques sur les appareils
+
+Anhang · Appendix · Annexes
+
+Netzspannung
+
+Supply voltage
+
+Tension secteur
+
+230 V AC 50 Hz
+
+Spannungsbereich
+
+Voltage range
+
+Plage de tension
+
+195 bis/to/à 253 V AC
+
+Leistungsaufnahme
+
+Power consumption
+
+Puissance absorbée
+
+etwa/approx./env. 50 VA
+
+Schutzart nach EN 60529
+
+Degree of protection according to
+EN 60529
+
+Degré de protection selon EN 60529
+
+IP 20
+
+Schaltvermögen der Ausgänge
+
+Switching capacity of outputs
+
+Pouvoir de coupure des sorties
+
+max. 2 A (2 A) cos (ϕ) = 0,6 bei/
+at/à 230 V
+
+Betriebstemperatur
+
+Operating temperature
+
+Température de fonctionnement
+
+0 °C bis/to/à +35 °C
+
+Lagerungstemperatur
+
+Storage temperature
+
+Température d’entreposage
+
+-15 °C bis/to/à +60 °C
+
+Gewicht
+
+Weight
+
+Poids
+
+4100 g
+
+Wirkungsweise
+
+Function
+
+Mode de fonctionnement
+
+Type 1.C
+
+Verschmutzungsgrad
+
+Degree of soiling
+
+Degré de saleté
+
+2
+
+Wärme-/Feuerbeständigkeit
+
+Heat/fire resistance
+
+Résistance à la chaleur et au feu
+
+Kategorie D / Category D /
+Catégorie D
+
+Temperatur für Kugeldruckprüfung
+
+Temperature for ball pressure test
+
+Température pour l'essai de dureté à 125 °C
+la bille
+
+A-II
+
+Hydraulische Einbindung / Hydraulic Integration / Intégration hydraulique
+
+2.1
+
+2 Hydraulische Einbindung / Hydraulic Integration / Intégration
+hydraulique
+Die Anforderungen an die hydraulische
+Einbindung
+einer
+WärmepumpenHeiungsanlage
+sind
+den
+Projektierungsunterlagen
+zu
+entnehmen.
+
+Pour les exigences en matière
+d’intégration hydraulique, se référer à la
+documentation d’études.
+
+Einbindungsschema Heizen und Warmwasserbereitung /
+Integration Diagram for Heating and Domestic Hot Water Preparation /
+Chauffage et production d’eau chaude
+7&
+
+7
+
+1
+%
+5
+
+7&
+
+11
+0
+
+11
+0
+
+
+
+111
+0$0=0
+
+1%
+5
+
+0
+
+11
+1%
+5
+
+(
+
+7
+
+.:
+
+11
+0
+
+11
+0
+
+
+
+(9
+1
+
+
+11
+0
+1%
+5
+
+
+
+Sole/Wasser-WP
+Wärmepumpenmanager
+Pufferspeicher
+Warmwasserspeicher
+Wärmequelle Erdreich
+Primärpumpe
+Heizungsumwälzumpe
+Heizungspumpe
+Warmwasserpumpe
+Außentemperaturfühler
+Rücklauffühler
+Warmwasserfühler
+Elektroverteilung
+
+1.2
+2
+3
+4
+13
+M11
+M13
+M15
+M18
+R1
+
+Brine-to-water HP
+Heat pump manager
+Buffer tank
+Hot water cylinder
+Heat source ground
+Primary pump
+Heat circulating pump
+Heating pump
+Hot water pump
+External temperature
+sensor
+Return flow sensor
+Hot water sensor
+Electrical distribution
+system
+
+
+
+7
+
+Abb. / Fig. / Fig. 2.1:
+
+1.2
+2
+3
+4
+13
+M11
+M13
+M15
+M18
+R1
+R2
+R3
+EV
+
+R2
+R3
+EV
+
+Monovalenter Wärmepumpenbetrieb mit 2.Heizkreisen und Warmwasserbereitung /
+Monovalent heat pump operation with 2 heating circuits and domestic hot water preparation /
+Mode monovalent de la pompe à chaleur avec 2 circuits de chauffage et production d’eau chaude
+
+1.2
+2
+3
+4
+13
+M11
+M13
+M15
+M18
+R1
+R2
+R3
+EV
+
+PAC eau glycolée/eau
+Gestionnaire de pompe à
+chaleur
+Ballon tampon
+Préparateur d’eau chaude
+sanitaire
+Source de chaleur terre
+Pompe primaire
+Circulateur de chauffage
+Pompe de chauffage
+Pompe d’eau chaude
+sanitaire
+Sonde de température
+extérieure
+Sonde de retour
+Sonde d’eau chaude
+sanitaire
+Distribution électrique
+
+A-III
+
+Anhang · Appendix · Annexes
+
+2.1
+
+The requirements for the hydraulic
+integration of a heat pump heating
+system can be found in the project
+planning documentation.
+
+2.1
+
+7&
+
+7
+
+1%
+5
+
+7&
+
+11
+0
+
+11
+0
+
+(9
+
+111
+0$0=0
+
+1
+
+
+
+0
+
+;;
+
+1%
+5
+
+7
+
+::
+
+
+1%
+5
+
+11
+0
+
+7
+
+11
+(9
+
+
+
+Anhang · Appendix · Annexes
+
+(
+
+11
+
+7
+
+1%
+5
+
+(9
+
+.:
+
+(
+11
+0
+
+
+
+Abb. / Fig. / Fig. 2.2:
+
+A-IV
+
+Monoenergetischer Wärmepumpenbetrieb mit zwei Heizkreisen und Warmwasserbereitung /
+Mono energy heat pump operation with 2 heating circuits and domestic hot water preparation /
+Mode mono-énergétique de la pompe à chaleur avec 2 circuits de chauffage et production d’eau
+chaude
+
+1.1 Luft/Wasser-WP
+2
+Wärmepumpenmanager
+3
+Pufferspeicher
+4
+Warmwasserspeicher
+E10.1Tauchheizkörper
+E9 Flanschheizung
+Warmwasser
+M13 Heizungsumwälzpumpe
+Hauptkreis / 1. Heizkreis
+M15 Heizungsumwälzpumpe
+2. Heizkreis
+M18 Warmwasserpumpe
+1.1 Air-to-water HP
+2
+Heat pump manager
+3
+Buffer tank
+4
+Hot water cylinder
+E10.1Immersion heater
+E9 Flange heater
+Domestic hot water
+M13 Heat circulating pump
+Main circuit / heating
+circuit 1
+M15 Heat circulating pump
+Heating circuit 2
+M18 Hot water pump
+1.1
+2
+
+PAC air/eau
+Gestionnaire de pompe à
+chaleur
+3
+Ballon tampon
+4
+Préparateur d’eau chaude
+sanitaire
+E10.1Thermoplongeur
+E9 Résistance électrique
+chauffante
+Eau chaude sanitaire
+M13 Circulateur de chauffage
+Circuit principal / 1er
+circuit de chauffage
+M15 Circulateur de chauffage
+2e circuit de chauffage
+M18 Pompe d’eau chaude
+sanitaire
+
+Hydraulische Einbindung / Hydraulic Integration / Intégration hydraulique
+
+2.1
+
+1.1 Wärmepumpe
+2
+Wärmepumpenmanager
+3
+Pufferspeicher
+7
+Heizsystem
+E10.2Öl-/Gaskessel
+TC Raumtemperaturregler
+
+
+
+7&
+
+11
+0
+
+1
+
+(9
+
+
+;;
+
+7
+
+
+
+11
+(
+
+7
+
+1%
+5
+
+1.1 Heat pump
+2
+Heat pump manager
+3
+Buffer tank
+7
+Heating system
+E10.2Oil/gas boiler
+TC Room temperature
+controller
+1.1
+2
+
+Pompe à chaleur
+Gestionnaire de pompe à
+chaleur
+3
+Ballon tampon
+7
+Système de chauffage
+E10.2Chaudière fuel
+domestique / gaz
+TC Régulateur de
+température ambiante
+
+(
+0 111
+0$0=0
+
+
+
+Abb. / Fig. / Fig. 2.3:
+
+Bivalenter Wärmepumpenbetrieb mit differenzdrucklosem Verteiler /
+Bivalent heat pump operation with differential pressureless manifold /
+Mode bivalent de la pompe à chaleur avec collecteur sans pression différentielle
+
+7&
+
+11
+0
+
+::
+(
+
+1
+
+(9
+
+
+1%
+5
+
+
+
+7
+
+;;
+
+1%
+5
+
+11
+11
+0
+
+(
+.:
+
+11
+0
+11
+
+
+
+(9
+(
+7
+
+1%
+5
+
+1%
+5
+
+
+
+į
+
+0
+111
+0$0=0
+
+ȣ
+
+Abb. / Fig. / Fig. 2.4:
+
+
+-%
+5
+
+(
+
+7
+
+1.1 Wärmepumpe
+2
+Wärmepumpenmanager
+3
+Pufferspeicher
+3.1 Speicher regenerativ
+R2 Rücklauffühler
+R9 Vorlauffühler
+R13 Fühler regenerativ
+E10.3Festbrennstoffkessel
+E10.5Solaranlage
+TC Raumtemperaturregler
+1.1 Heat pump
+2
+Heat pump manager
+3
+Buffer tank
+3.1 Renewable cylinder
+R2 Return flow sensor
+R9 Flow sensor
+R13 Renewable sensor
+E10.3Solid fuel boiler
+E10.5Solar energy system
+TC Room temperature
+controller
+
+Einbindungsschema für den bivalent-regenerativen Wärmepumpenbetrieb mit
+Warmwasserbereitung /
+Integration diagram for bivalent-renewable heat pump operation with domestic hot water preparation /
+1.1
+Schéma d’intégration du mode bivalent-régénératif de la pompe à chaleur avec production d’eau
+2
+chaude
+
+Pompe à chaleur
+Gestionnaire de pompe à
+chaleur
+3
+Ballon tampon
+3,1 Accumulateur régénératif
+R2 Sonde de retour
+R9 Sonde de départ
+R13 Sonde régénérative
+E10.3Chaudière à combustible
+solide
+E10.3Installation solaire
+TC Régulateur de
+température ambiante
+
+A-V
+
+Anhang · Appendix · Annexes
+
+1%
+5
+
+11
+0
+
+2.2
+
+2.2
+
+Wärmepumpenanlage Heizen/Kühlen mit Zusatzwärmetauscher /
+Heat Pump System Heating/Cooling with Additional Heat Exchanger /
+Installation de pompe à chaleur chauffage/rafraîchissement avec
+échangeur thermique supplémentaire
+1%
+5
+7
+
+7&
+
+
+
+7&
+
+
+
+1.4
+2
+11
+
+
+11
+0
+
+11
+0
+
+3
+4
+5
+
+1
+
+(9
+
+1
+
+111
+0$0=0
+
+;;
+
+0
+1%
+5
+::
+
+Anhang · Appendix · Annexes
+
+1%
+5
+
+7
+
+11
+
+
+
+11
+0
+
+7
+
+6
+7
+1.4
+
+(9
+(
+.:
+11
+
+2
+
+
+
+(9
+(
+
+
+11
+0
+11
+0
+
+5
+
+
+
+3
+4
+5
+6
+7
+
+Abb. / Fig. / Fig. 2.5:
+
+Einbindungsschema für den monoenergetischen Wärmepumpenbetrieb mit zwei Heiz-/ Kühlkreisen 1.4
+für dynamische oder stille Heizung / Kühlung (aktiv) und effektiver Abwärmenutzung für
+Warmwasser- und Schwimmbadbereitung. /
+Integration diagram for mono energy heat pump operation with two heating/cooling circuits for
+2
+dynamic or silent heating/cooling (active) and effective waste heat recovery for domestic hot water
+preparation and swimming pool water preparation. /
+Schéma d’intégration pour le mode chauffage mono-énergétique des pompes à chaleur avec deux
+circuits de chauffage/rafraîchissement pour chauffage/rafraîchissement dynamique ou passif et
+3
+utilisation effective de la chaleur perdue pour la production d’eau chaude sanitaire et d’eau de
+4
+piscine.
+
+5
+6
+7
+
+A-VI
+
+Reversible Luft/WasserWärmepumpe
+Wärmepumpenmanager
+Heizen / Kühlen
+Pufferspeicher
+Warmwasserspeicher
+Schwimmbadwärmetauscher
+Warmwasserspeicher
+Heiz-/Kühlsystem
+Reversible air-to-water
+heat pump
+Heat pump manager
+heating/cooling
+Buffer tank
+Hot water cylinder
+Swimming pool heat
+exchanger
+Hot water cylinder
+Heating/cooling system
+Pompe à chaleur
+réversible
+pompe à chaleur
+Gestionnaire de pompe à
+chaleur chauffage /
+rafraîchissement
+Ballon tampon
+Préparateur d’eau chaude
+sanitaire
+Echangeur de chaleur
+d’eau de piscine
+Préparateur d’eau chaude
+sanitaire
+Système chauffage/
+rafraîchissement
+
+Stromlaufpläne / Circuit Diagrams / Schémas électriques
+
+3.1
+
+3 Stromlaufpläne / Circuit Diagrams / Schémas électriques
+Wärmepumpenmanager Heizen / Heat Pump Manager for Heating /
+Gestionnaire de pompe à chaleur chauffage
+
+Anhang · Appendix · Annexes
+
+3.1
+
+Abb. / Fig. / Fig. 3.1:
+
+Anschlussplan des wandmontierten Wärmepumpenmanagers WPM 2006 plus /
+Circuit Diagram of the Wall-Mounted Heat Pump Manager WPM 2006 plus /
+Schéma électrique du gestionnaire de pompe à chaleur mural WPM 2006 plus
+
+A-VII
+
+3.2
+
+3.2
+
+Wärmepumpenmanager Heizen und Kühlen /
+Heat Pump Manager for Heating and Cooling /
+Gestionnaire de pompe à chaleur chauffage/rafraîchissement
+
+Anhang · Appendix · Annexes
+Abb. / Fig. / Fig. 3.2:
+
+A-VIII
+
+Anschlussplan des wandmontierten Wärmepumpenmanagers WPM 2006 R – N1 /
+Circuit diagram for the WPM 2006 R - N1 wall-mounted heat pump manager /
+Schéma électrique du gestionnaire de pompe à chaleur mural WPM 2006 R – N1
+
+3.2
+
+Anhang · Appendix · Annexes
+
+Stromlaufpläne / Circuit Diagrams / Schémas électriques
+
+Abb. / Fig. / Fig. 3.3:
+
+Anschlussplan des wandmontierten Wärmepumpenmanagers WPM 2006 R – N2 /
+Circuit diagram for the WPM 2006 R - N2 wall-mounted heat pump manager /
+Schéma électrique du gestionnaire de pompe à chaleur mural WPM 2006 R – N2
+
+A-IX
+
+3.3
+
+3.3
+
+Legende zu Stromlaufplänen / Legend For Circuit Diagrams / Légende
+des schémas électriques
+
+A
+
+Brücken
+
+Bridges
+
+Ponts
+
+A1
+
+Brücke: EnergieVersorgerSperre muss eingelegt werden, wenn die
+Lastspannung nicht durch den
+Energieversorger unterbrochen wird
+Brücke: Sperre Wärmepumpe Frostschutz gewährleistet
+Brücke bei Wärmepumpen ohne
+Motorschutzkontakt der Primärpumpe
+oder des Ventilators
+Brücke bei Wärmepumpen ohne
+Motorschutzkontakt des Verdichters
+
+Bridges: Utility company block
+(EnergieVersogerSperre - EVS) - must
+be installed if the supply voltage is not
+interrupted by the energy provider
+Bridges: Heat pump block - frost
+protection guaranteed
+Bridge for heat pumps without motor
+protection contact of the primary pump
+or the ventilator
+Bridge for heat pumps without motor
+protection contact of the compressor
+
+A7
+A8
+A9
+
+Brücke für Parallelbetrieb von M13/
+M17 m. PKS
+Brücke für Parallelbetrieb von M11/
+M12
+Brücke Zusatzheizung
+Brücke Warmwasseranforderung
+Brücke Fußbodenheizung
+
+Bridge for parallel operation of M13/
+M17 with PKS
+Bridge for parallel operation of M11/
+M12
+Bridge, supplementary heating
+Bridge, request for hot water
+Bridge, underfloor heating
+
+Pont : Intégrer blocage du fournisseur
+d’électricitéEJP si la tension de charge
+n’est pas interrompue par le
+fournisseur d’électricité
+Pont : Blocage pompe à chaleur antigel garanti
+Pont pour pompes à chaleur sans
+contact protection moteur de la pompe
+primaire ou du ventilateur
+Pont pour pompes à chaleur sans
+contact protection moteur du
+compresseur
+Pont pour fonctionnement parallèle de
+M13/M17 m. PKS
+Pont pour fonctionnement parallèle de
+M11/M12
+Pont chauffage d’appoint
+Pont demande d’eau chaude
+Pont chauffage par le sol
+
+B
+
+Hilfsschalter
+
+Auxiliary switch
+
+Commutateur auxiliaire
+
+B2*
+
+Pressostat Niederdruck Sole
+
+Low-pressure brine controller
+
+B3*
+B4*
+
+Thermostat Warmwasser
+Thermostat Schwimmbadwasser
+
+Hot water thermostat
+Swimming pool water thermostat
+
+Pressostat eau glycolée basse
+pression
+Thermostat d’eau chaude
+Thermostat d’eau de piscine
+
+E
+
+Heiz-, Kühl- und Hilfsorgane
+
+Heating, cooling and auxiliary
+units
+
+Dispositifs de chauffage,
+rafraîchissement et auxiliaires
+
+E3
+E5
+E9
+E10*
+E13*
+
+Abtauende - Pressostat
+Kondensationsdruck - Pressostat
+Flanschheizung Warmwasser
+2. Wärmeerzeuger (Funktion über
+Regler wählbar)
+2. Kälteerzeuger
+
+Defrost end pressure switch
+Condensation pressure switch
+Flange heater, hot water
+Heat generator 2 (function selectable
+via controller)
+2nd Chiller 2
+
+Pressostat fin de dégivrage
+Pressostat pression condensation
+Résistance électrique chauffante ECS
+2. Générateur de chaleur (fonction
+sélectionnable via régulateur)
+2. Générateur de froid
+
+F
+
+Sicherheitsorgane
+
+Safety unit
+
+Dispositifs de sécurité
+
+F1
+F2
+
+Steuersicherung von N2 / N6
+Lastsicherung für Steckklemmen J12
+u. J13 5x20/4,0ATr
+
+Control fuse of N2 / N6
+Load fuse for plug-in terminals J12 and
+J13 5 x 20 / 4.0 A slow-acting
+
+F3
+
+Lastsicherung für Steckklemmen J15
+bis J18 5x20/4,0ATr
+
+Load fuse for plug-in terminals J15 to
+J18 5 x 20 / 4.0 A slow-acting
+
+F4
+F5
+F6
+F7
+F23
+
+Pressostat - Hochdruck
+Pressostat - Niederdruck
+Eingefrierschutz Thermostat
+Sicherheitstemperaturwächter
+Motorschutz M1 / M11
+
+High-pressure switch
+Low-pressure switch
+Flow temp. limit thermostat
+Safety temperature monitor
+Motor protection M1 / M11
+
+Fusible de commande de N2 / N6
+Fusible de puissance pour bornes
+enfichables J12 et J13 5x20 / 4,0 A
+action retardée
+Fusible de puissance pour bornes
+enfichables de J15 à J18 5x20 / 4,0 A
+action retardée
+Pressostat haute pression
+Pressostat basse pression
+Thermostat protection antigel
+Contrôleur de température de sécurité
+Protection moteur M1 / M11
+
+H
+
+Leuchten
+
+Lamps
+
+Voyants
+
+H5*
+
+Leuchte Störfernanzeige
+
+Remote fault indicator lamp
+
+Voyant télédétection de pannes
+
+K
+
+Schütze, Relais, Kontakte
+
+Contactors, relays, contacts
+
+Contacteurs, relais, contacts
+
+K1
+K1.1
+K1.2
+K2
+K3
+K3.1
+K3.2
+K4
+K5
+K6
+K7
+K8
+
+Schütz Verdichter 1
+Anlauf-Schütz Verdichter 1
+Zeitrelais Verdichter 1
+Schütz (Relais) Ventilator 1
+Schütz Verdichter 2
+Anlauf-Schütz Verdichter 2
+Zeitrelais Verdichter 2
+Schütz Venitlator 2
+Schütz Primärpumpe - M11
+Schütz Primärpumpe 2 - M20
+Halbleiterrelais - Abtauung
+Schütz / Relais-Zusatzheizung
+
+Contactor for compressor 1
+Start-up contactor for compressor 1
+Time relay for compressor 1
+Contactor (relay) ventilator 1
+Contactor for compressor 2
+Start-up contactor for compressor 2
+Time relay for compressor 2
+Contactor ventilator 2
+Contactor, primary pump - M11
+Contactor, primary pump 2 - M20
+Semiconductor relay, defrosting
+Contactor / relay for supplementary
+heating
+
+Contacteur compresseur 1
+Contacteur démarrage compresseur 1
+Relais temporisé compresseur 1
+Contacteur (relais) ventilateur 1
+Contacteur compresseur 2
+Contacteur démarrage compresseur 2
+Relais temporisé compresseur 2
+Contacteur ventilateur 2
+Contacteur pompe primaire (M11)
+Contacteur pompe primaire 2 (M20)
+Dégivrage relais statique
+Chauffage d’appoint contacteur / relais
+
+A2
+A3
+
+A4
+
+A5
+
+Anhang · Appendix · Annexes
+
+A6
+
+A-X
+
+Stromlaufpläne / Circuit Diagrams / Schémas électriques
+
+K20*
+
+Koppelrelais 230V/24V für Abtauende
+oder Eingefrierschutz
+Elektronisches Relais für
+Störfernanzeige
+Elektronisches Relais für
+Schwimmbadwasserumwälzpumpe
+Schütz 2. Wärmeerzeuger
+
+Coupling relay 230 V/24 V for defrost
+end or flow temperature limit
+Electronic relay for remote fault
+indicator
+Electronic relay for swimming pool
+water circulating pump
+Contactor for 2nd heat generator
+
+K21*
+
+Schütz Flanschheizung Warmwasser
+
+Contactor, flange heater for hot water
+
+K22*
+
+EVU-Sperrschütz (EVS)
+
+Utility blocking contactor (EVS)
+
+K23*
+K28*
+
+Hilfsrelais für Sperre
+externe Umschaltung Betriebsart
+Kühlen
+
+Auxiliary relay for block
+External switching to “cooling”
+operation
+
+Contacteur du 2ème générateur de
+chaleur
+Contacteur résistance électrique
+chauffante eau chaude sanitaire
+Contacteur de blocage du fournisseur
+d’électricité EJP
+Relais auxiliaire de blocage
+Commutation externe mode opératoire
+rafraîchissement
+
+Moteurs
+
+K11*
+K12*
+
+Relais de couplage 230 V / 24 V pour
+fin de dégivrage ou protection antigel
+Relais électronique pour télédétection
+de pannes
+pour circulateur d’eau de piscine
+
+M
+
+Motoren
+
+Motors
+
+M1
+M2
+M3
+M11*
+M12*
+
+Verdichter 1
+Ventilator
+Verdichter 2
+Primärpumpe Wärmequelle
+Primärpumpe Kühlen passiv
+
+Compressor 1
+Ventilator
+Compressor 2
+Heat source primary pump
+Primary pump passive cooling
+
+N
+
+Regelelemente
+
+Control elements
+
+Eléments de régulation
+
+N1
+N2
+
+Heizungsregler
+Kühlregler (reversible Wärmepumpe)
+
+N3
+N4
+N5
+N6
+
+Raumklimastation 1
+Raumklimastation 2
+Taupunktwächter
+Kühlregler (passive Kühlung)
+
+Heating controller
+Cooling controller (reversible heat
+pump)
+Room climate control station 1
+Room climate control station 2
+Dew point monitor
+Cooling controller (passive cooling)
+
+N9
+N10*
+N11*
+N14
+
+Raumthermostat (umschaltbar)
+Fernbedienung
+Relaisbaugruppe
+Bedienteil für WPM 2007
+
+Room thermostat (switchable)
+Remote control
+Relay module
+Control panel for WPM 2007
+
+Régulateur de chauffage
+Régulateur de rafraîchissement
+(pompe à chaleur réversible)
+Station de climatisation 1
+Station de climatisation 2
+Contrôleur du point de rosée
+Régulateur de rafraîchissement
+(rafraîchissement passif)
+Thermostat d’ambiance (commutable)
+Télécommande
+Module de relais
+Commande pour WPM 2007
+
+R
+
+Fühler, Widerstände
+
+Sensor, resistors
+
+Sondes, résistances
+
+R1
+R2
+R3*
+R4
+R5*
+R6
+R7
+R8
+R9
+R10.1
+- 5*
+R11
+
+Außenfühler
+Rücklauffühler
+Warmwasserfühler
+Rücklauffühler Kühlwasser
+Fühler 2. Heizkreis
+Eingefrierschutzfühler
+Kodierwiderstand
+Frostschutzfühler Kühlen
+Vorlauffühler (Frostschutzfühler)
+Feuchtesensoren von N5 - maximal 5
+Stück
+Vorlauffühler Kühlwasser
+
+External sensor
+Return flow sensor
+Hot water sensor
+Return flow sensor for cooling water
+Sensor for heating circuit 2
+Flow temoerature limit sensor
+Coding resistor
+Flow sensor, cooling
+Flow sensor (antifreeze sensor)
+Humidity sensors for N5 (max. of 5
+sensors)
+Flow sensor for cooling water
+
+R12
+
+Abtauendefühler
+
+Defrost end sensor
+
+Sonde extérieure
+Sonde de retour
+Sonde d’eau chaude sanitaire
+Sonde de retour eau froide
+Sonde du 2ème circuit de chauffage
+Sonde antigel
+Résistance de codage
+Sonde antigel rafraîchissement
+Sonde de départ (sonde antigel)
+Capteurs d’humidité de N5 - 5
+maximum
+Sonde de départ eau de
+rafraîchissement
+Sonde fin dégivrage
+
+M13*
+M14*
+M15*
+M16*
+M17*
+M18*
+M19*
+M20*
+M21*
+M22*
+
+1er compresseur
+Ventilateur
+2ème compresseur
+Pompe primaire source de chaleur
+Popmpe primaire rafraîchissement
+passif
+Heizungsumwälzpumpe Hauptkreis
+Heat circulating pump for main circuit
+Circulateur de chauffage circuit
+principal
+Heizungsumwälzpumpe 1. Heizkreis
+Heat circulating pump for heating
+Circulateur de chauffage 1er circuit de
+bei Kühlung
+circuit 1 for cooling
+chauffage à rafraîchissement
+Heizungsumwälzpumpe 2./3. Heizkreis Heat circulating pump for heating
+Circulateur de chauffage 2ème/3ème
+circuit 2/3
+circuit de chauffage
+Zusatzumwälzpumpe
+Auxiliary circulating pump
+Circulateur supplémentaire
+Kühlumwälzpumpe
+Cooling circulating pump
+Circulateur de rafraîchissement
+Warmwasserumwälzpumpe
+Hot water circulating pump (load pump) Circulateur d’eau chaude sanitaire
+(Speicherladepumpe)
+(pompe de suralimentation du ballon)
+Schwimmbadwasserumwälzpumpe
+Swimming pool water circulating pump Circulateur d’eau de piscine
+Primärpumpe 2. Wärmequelle
+Primary pump for 2nd heat source
+Pompe primaire 2ème source de
+chaleur
+Mischer bivalent oder 3. Heizkreis
+Mixer for bivalent or heating circuit 3
+Vanne mélangeuse bivalente ou 3ème
+circuit de chauffage
+Mischer 2. Heizkreis
+Mixer for heating circuit 2
+Vanne mélangeuse 2ème circuit de
+chauffage
+
+A-XI
+
+Anhang · Appendix · Annexes
+
+K9
+
+3.3
+
+3.4
+
+R13
+
+Fühler 3. Heizkreis / Fühler regenerativ Sensor for heating circuits 2/3 /
+renewable sensor
+Raumtemperaturfühler
+Room temperature sensor
+Heißgasfühler
+Hot gas sensor
+
+Sonde 3ème circuit de chauffage /
+sonde mode régénératif
+Sonde de température ambiante
+Sonde gaz chaud
+
+T
+
+T-Transformator
+
+T-Transformer
+
+Transformateur T
+
+T1
+
+Sicherheitstransformator 230/24V AC
+
+Safety transformer 230/24V AC
+
+Transformateur de sécurité 230/24 V
+AC
+
+W
+
+Leitungen
+
+Cables
+
+Conduites
+
+W1
+W1 - #
+
+Steuerleitung 15polig
+Adernummer von Leitung W1
+W1-#8 muss immer angeschlossen
+werden!
+
+Control line, 15-pole
+Core number of cable W1
+W1-#8 must always be connected!
+
+Câble de commande 15 pôles
+Numéro de fil du câble W1
+W1-#8 doit toujours être raccordé !
+
+X
+
+Klemmen, Verteiler, Stecker
+
+Terminals, manifold, plugs
+
+Bornes, collecteurs,
+connecteurs
+
+X1
+
+Klemmleiste Netzanschluss 230V (L/N/
+PE)
+Kleinspannung
+Kleinspannung
+Klemme Steckverbinder
+Verteilerklemme 0V AC
+Steckverbinder Steuerleitung
+(Kleinspannung)
+Steckverbinder Steuerleitung 230V AC
+
+Supply connection terminal strip 230 V
+(L/N/PE)
+Extra-low voltage
+Extra-low voltage
+Plug connector terminal
+Distribution board terminal 0V AC
+Control line plug connector (extra-low
+voltage)
+Control line plug connector 230 V AC
+
+Bornier branchement secteur 230V (L/
+N/PE)
+Tension de sécurité
+Tension de sécurité
+Borne connecteur
+Réglette 0V AC
+Connecteur câble de commande
+(faible tension)
+Connecteur câble de commande 230V
+AC
+
+R17*
+R18
+
+Anhang · Appendix · Annexes
+
+X2
+X3
+X4
+X5
+X8
+X11
+
+Y
+
+Ventile
+
+Valve
+
+Vannes
+
+Y1
+Y5*
+Y6*
+
+4-Wege-Umschaltventil
+3-Wege-Verteilventil
+2-Wege-Absperrventil
+
+Four-way reversing valve
+Three-way distribution valve
+Two-way shutoff valve
+
+Vanne d’inversion 4 voies
+Vanne de distribution 3 voies
+Robinet d’arrêt 2 voies
+
+*
+
+optional extern beizustellen
+
+Supplied by the customer, optional
+
+En option à fournir par le client
+
+3.4
+
+Klemmenbelegung Wärmepumpenmanager /
+Heat pump manager terminal assignation /
+Affectation broches Gestionnaire de pompe à chaleur
+
+N1
+
+Heizungsregler
+
+Heating controller
+
+Régulateur de chauffage
+
+N1-J1
+
+Stromversorgung (24V AC / 50Hz)
+
+Power supply (24 V AC / 50 Hz)
+
+N1-J2-B1
+N1-J2-B2
+N1-J2-B3
+N1-J3-B4
+N1-J3-B5
+
+Außenfühler - R1
+Rücklauffühler - R2
+Warmwasserfühler - R3
+Kodierung - R7
+Vorlauf- bzw. Frostschutzfühler Heizen
+- R9
+Abtauung
+Leuchte Störfernanzeige - H5 über K11
+
+External sensor - R1
+Return flow sensor - R2
+Hot water sensor - R3
+Coding - R7
+Flow sensor or antifreeze sensor
+heating - R9
+Defrosting
+Fault indicator lamp - H5 via K11
+
+Schwimmbadwasserumwälzpumpe M19 über K12
+Thermostat Warmwasser - B3
+Thermostat Schwimmbadwasser - B4
+Energieversorgersperre
+Sperre
+Störung Lüfter / Primärpume - M2 /
+M11
+Störung Verdichter - M1 / M3
+Abtauende - Pressostat - E3;
+Eingefrierschutz - Pressostat - F6
+Fühler 2. Heizkreis - R5 und
+Abtauendefühler
+Eingefrierschutzfühler - R6;
+Abtauendefühler - R12
+Frostschutzfühler Kühlen - R8; Fühler
+3. Heizkreis / Fühler regenerativ - R13
+
+Swimming pool water circulating pump
+- M19 via K12
+Hot water thermostat - B3
+Swimming pool water thermostat - B4
+Utility company block
+Block
+Fan fault / primary pump - M2 / M11
+
+Alimentation électrique (24V AC /
+50Hz)
+Sonde extérieure R1
+Sonde de retour R2
+Sonde d’eau chaude sanitaire R3
+Codage R7
+Sonde de départ ou sonde antigel
+chauffage R9
+Dégivrage
+Voyant télédétection de pannes - H5
+via K11
+Circulateur d’eau de piscine - M19 via
+K12
+Thermostat eau chaude B3
+Thermostat eau de piscine B4
+Blocage du fournisseur d’électricité
+Blocage
+Défaut ventilateur / pompe primaire M2
+/ M11
+Défaut compresseur M1 / M3
+Pressostat fin de dégivrage E3;
+pressostat protection antigel F6
+Sonde 2ème circuit de chauffage - R5
+et sonde de fin de dégivrage
+Sonde antigel R6; sonde fin de
+dégivrage R12
+Sonde antigel rafraîchissement R8;
+sonde 3ème circuit de chauffage /
+sonde régénératif R13
+
+N1-J4-Y1
+N1-J4-Y2
+N1-J4-Y3
+N1-J5-ID1
+N1-J5-ID2
+N1-J5-ID3
+N1-J5-ID4
+N1-J5-ID5
+N1-J5-ID6
+N1-J5-ID7
+N1-J6-B6
+N1-J6-B7
+N1-J6-B8
+
+A-XII
+
+Compressor fault - M1 / M3
+Defrost end pressure switch - E3; Flow
+temp. limit pressure switch - F6
+Sensor for heating circuit 2 - R5 and
+defrost end sensor
+Flow temperature limit sensor - R6;
+defrost end sensor - R12
+Flow sensor, cooling - R8; sensor for
+heating circuit 3 / renewable sensor R13
+
+N1-J7-ID9
+
+Pressostat Niederdruck-Sole - B2
+
+N1-J7-ID10
+N1-J7-ID11
+N1-J7-ID12
+
+Low pressure brine controller - B2
+
+Heißgasthermostat - F7
+Umschaltung Protokoll TAE
+externe Umschaltung Betriebsart
+Kühlen - K28
+N1-J8-ID13H Pressostat Hochdruck - 230V AC - F4
+
+Hot gas thermostat - F7
+Switching protocol TAE
+External switching to “cooling”
+operation - K28
+High-pressure switch - 230 V AC - F4
+
+N1-J8-ID13
+
+Pressostat Hochdruck - 24V AC - F4
+
+High-pressure switch - 24 V AC - F4
+
+N1-J8-ID14
+
+Pressostat Niederdruck - 24V AC - F5
+
+Low-pressure switch - 24 V AC - F5
+
+N1-J8-ID14H Pressostat Niederdruck - 230V AC - F5 Low-pressure switch - 230 V AC - F5
+N1-J10
+
+Fernbedienung - N10 / Bedienteil - N14 Remote control - N10 / control panel N14
+N1-J11
+pLAN - Anschluss
+Connection for pLAN
+N1-J12-NO1 Verdichter 1 - M1
+Compressor 1 - M1
+N1-J13-NO2 Verdichter 2 - M3
+Compressor 2 - M3
+N1-J13-NO3 Primärpumpe - M11 / Ventilator - M2
+Primary pump - M11 / ventilator - M2
+
+3.4
+
+Pressostat eau glycolée basse
+pression B2
+Thermostat gaz chaud F7
+Commutation protocole TAE
+Commutation externe mode opératoire
+rafraîchissement K28
+Pressostat haute pression - 230V AC F4
+Pressostat haute pression - 24V AC F4
+Pressostat basse pression - 24V AC F5
+Pressostat basse pression - 230V AC F5
+Télécommande - N10 / élément de
+commande - N14
+Connexion pLAN
+Compresseur 1 M1
+Compresseur 2 - M3
+Pompe primaire - M11 / Ventilateur M2
+2. Générateur de chaleur (E10)
+Circulateur de chauffage M13
+Circulateur d’eau chaude sanitaire M18
+Vanne mélangeuse ouverte 1er circuit
+de chauffage M14
+Vanne mélangeuse fermée 1er circuit
+de chauffage M14
+Circulateur supplémentaire M16
+Résistance électrique chauffante eau
+chaude E9
+Circulateur de chauffage 2ème/3ème
+circuit de chauffage M15
+Vanne mélangeuse ouverte 2ème circ.
+chauff. M22
+Vanne mélangeuse fermée 2ème circ.
+chauff. M22
+
+N1-J13-NO4 2. Wärmeerzeuger (E10)
+N1-J13-NO5 Heizungsumwälzpumpe - M13
+N1-J13-NO6 Warmwasserumwälzpumpe - M18
+N1-J14-NO7 Mischer 1. Heizkreis Auf - M14
+
+2. Heat generator (E10)
+Heat circulating pump - M13
+Hot water circulating pump - M18
+Mixer open - heating circuit 1 - M14
+
+N1-J15-NO8 Mischer 1. Heizkreis Zu - M14
+
+Mixer closed - heating circuit 1 - M14
+
+N1-J16-NO9 Zusatzumwälzpumpe - M16
+N1-J16Flanschheizung Warmwasser - E9
+NO10
+N1-J16Heizungsumwälzpumpe 2./3. Heizkreis
+NO11
+- M15
+N1-J17Mischer 2. Heizkreis Auf - M22
+NO12
+N1-J18Mischer 2. Heizkreis Zu - M22
+NO13
+
+Auxiliary circulating pump - M16
+Flange heater for hot water - E9
+
+N2 (N6)
+
+Kühlregler
+
+Cooling controller
+
+Régulateur de
+rafraîchissement
+
+N2-J1
+
+Stromversorgung (24VAC / 50Hz)
+
+Power supply (24 V AC / 50 Hz)
+
+N2-J2-B1
+
+Feuchte Raumklimastation - N3
+
+N2-J2-B2
+
+Feuchte Raumklimastation - N4
+
+N2-J2-B3
+N2-J2-B4
+
+Vorlauffühler Kühlwasser - R11 /
+Heißgasfühler - R18
+Rücklauffühler Kühlwasser - R4
+
+N2-J3-B5
+
+Temperatur Raumklimastation - N3
+
+N2-J3-B6
+
+Temperatur Raumklimastation - N4
+
+N2-J5-ID1
+N2-J5-ID3
+
+Taupunktwächter - N5
+Pressostat Kondensationsdruck - E5
+
+Humidity room climate control station N3
+Humidity room climate control station N4
+Flow sensor for cooling water - R11 /
+hot gas sensor - R18
+Return flow sensor for cooling water R4
+Temperature room climate control
+station - N3
+Temperature room climate control
+station - N4
+Dew point monitor - N5
+Condensation pressure switch - E5
+
+Alimentation électrique (24 V AC / 50
+Hz)
+Humidité station de climatisation N3
+
+N2-J11
+pLAN - Anschluss
+N2-J12-NO1 Heizungsumwälzpumpe 1. Heizkreis M14
+N2-J12-NO2 Schwimmbadwasserumwälzpumpe M19
+N2-J12-NO3 Störfernanzeige - H5
+N2-J13-NO4 4-Wege-Umschaltventil
+N2-J14-NO7 2. Kälteerzeuger
+N2-J15-NO8 Raumthermostat (umschaltbar) - N9
+
+Connection for pLAN
+Heat circulating pump of heating circuit
+1 - M14
+Swimming pool water circulating pump
+- M19
+Fault indicator lamp - H5
+Four-way reversing valve
+2nd Chiller 2
+Room thermostat (switchable) - N9
+
+*
+
+Supplied by the customer, optional
+
+optional extern beizustellen
+
+Heat circulating pump for heating
+circuit 2/3 - M15
+Mixer open - heating circuit 2 - M22
+Mixer closed - heating circuit 2 - M22
+
+Humidité station de climatisation N4
+Sonde de départ eau froide - R11 /
+sonde gaz chaud - R18
+Sonde de retour eau froide - R4
+Température station de climatisation
+N3
+Température station de climatisation
+N4
+Contrôleur du point de rosée N5
+Pressostat pression de condensation
+E5
+Connexion pLAN
+Circulateur de chauffage 1er circuit de
+chauffage (M14)
+Circulateur d’eau de piscine M19
+Télédétection de pannes H5
+Vanne d’inversion 4 voies
+2. Générateur de froid
+Thermostat d’ambiance (commutable)
+N9
+En option à fournir par le client
+
+A-XIII
+
+Anhang · Appendix · Annexes
+
+Stromlaufpläne / Circuit Diagrams / Schémas électriques
+
+3.4
+
+HINWEIS
+
+REMARQUE
+
+Relaisbaugruppe:
+Die Anbindung von Störfernanzeige und Schwimmbadpumpe erfolgt
+beim WPM 2006 plus mit der als Sonderzubehör erhältlichen
+Relaisbaugruppe RBG WPM.
+
+Module de relais :
+Le raccordement de la télédétection de pannes et de la pompe de piscine
+s’effectue, pour le WPM 2006 plus, via le module de relais RBG WPM
+disponible comme accessoire spécial.
+
+NOTE
+Relay module:
+With the WPM 2006 plus, the remote fault indicator and the swimming
+pool pump are connected via the RBG WPM relay module which is
+available as a special accessory.
+
+4 Diagnose Störungen - Alarm / Troubleshooting - Alarm /
+Diagnostic écran perturbations - alarmes
+Anhang · Appendix · Annexes
+
+Erklärung / Explanation / Explication
+
+Maßnahmen / Measures / Mesures à prendre
+
+Die Wärmepumpe wurde durch Erreichen der
+unteren Einsatzgrenze ausgeschaltet bzw.
+Wärmequelle liefert zu wenig Energie
+
+ Sieb im Schmutzfänger reinigen.
+
+The heat pump is switched off when the lower
+operating limit has been reached and/or the heat
+source delivers insufficient energy
+
+ Clean the dirt trap filter
+
+ Wärmequellenanlage entlüften
+ Sole bzw. Wasserdurchsatz prüfen
+ De-aerate the heat source system
+ Check brine or water flow
+
+La pompe à chaleur a été mise hors service car la  Nettoyer le filtre dans le collecteur d'impuretés.
+limite inférieure d’utilisation a été atteinte ou la
+ Purger l'installation source de chaleur
+source de chaleur fournit trop peu d’énergie.
+ Contrôler l'eau glycolée ou le débit d’eau
+
+ Verdamfper vereist oder Systemtemperaturen
+zu gering (< 18 °C).
+ Evaporator iced or the system temperatures
+are too low (< 18 °C).
+ Evaporateur givré ou températures du système
+trop faibles (< 18 °C).
+Die Wärmepumpe wurde durch Erreichen der
+maximalen Vorlauftemperatur ausgeschaltet.
+
+ Heizkurve niedriger einstellen
+ Heizwasserdurchsatz erhöhen
+ Überströmventil weiter öffnen
+
+The heat pump is switched off when the
+maximum flow temperature has been reached.
+
+ Set lower heating curve
+ Increase heating water flow
+ Open overflow valve wider
+
+La pompe à chaleur a été mise hors service car la  Régler la courbe de chauffe plus bas
+température de départ maximale a été atteinte.
+ Augmenter le débit d’eau chaude.
+ Ouvrir complètement la vanne de trop-plein
+Wärmepumpe ist gesperrt
+
+ Betriebsmodus durch mehrmaliges Drücken
+der Modustaste auf Automatik stellen
+ Externe Sperre am Regler (ID3,4) freigeben
+
+The heat pump is blocked
+
+ Set the operating mode to automatic by
+repeatedly pressing the modus button.
+ Release external block on the controller (ID3,4)
+
+La pompe à chaleur est bloquée
+
+ Régler le mode de fonctionnement sur
+Automatique en appuyant plusieurs fois sur la
+touche Mode
+ Blocage externe
+débloqué
+
+sur
+
+régulateur
+
+(ID3,4)
+
+Temperaturdifferenz zwischen Vor- und Rücklauf  Heizwasserdurchsatz prüfen
+für die Abtauung zu groß oder negativ
+ Überströmventil und Pumpengröße prüfen
+ Vor- und Rücklauf vertauscht
+
+A-XIV
+
+Stromlaufpläne / Circuit Diagrams / Schémas électriques
+
+Erklärung / Explanation / Explication
+Temperature difference between flow and return
+flow is too large or negative for defrosting
+
+3.4
+
+Maßnahmen / Measures / Mesures à prendre
+ Check heating water flow
+ Check overflow valve and pump size
+ Flow and return flow mixed up
+
+Différence de température entre départ et retour
+pour le dégivrage trop grand ou négatif
+
+ Contrôler le débit d’eau chaude
+ Contrôler la vanne trop-plein et la taille de la
+pompe
+ Départ et retour ont été permutés
+ Kundendienst ist zu informieren
+ Inform your after-sales service
+
+Stromaufnahme der Brunnen- oder Solepumpe
+über dem Schaltwert
+
+ Einstellwert prüfen
+
+Power consumption of the well pump or brine
+circulating pump above the switching value
+
+ Check setting
+
+Courant absorbé de la pompe de puits ou de la
+pompe à eau glycolée supérieur à la valeur de
+commutation
+
+ Vérifier valeur de réglage
+
+Durchflussschalter schaltet nicht
+
+ Wasserdurchsatz Brunnen zu gering
+
+Flow rate switch does not switch
+
+ Water flow through the well is insufficient
+
+Non enclenchement du commutateur de débit
+
+ Débit d’eau puits trop faible
+
+Erreichbare Warmwassertemperatur im
+Wärmepumpenbetrieb unter 35 °C
+
+ Durchsatz
+gering
+
+Warmwasserumwälzpumpen
+
+zu
+
+ Rückschlagventil Heizung defekt
+Attainable hot water temperature during heat
+pump operation below 35 °C
+
+ Hot water circulating pump flow is insufficient
+ Heating check valve is defective
+
+Température d’eau chaude sanitaire accessible
+ Débit circulateur d’eau chaude sanitaire trop
+pendant le fonctionnement de la pompe à chaleur
+faible
+en dessous de 35 °C
+ Clapet anti-retour chauffage défectueux
+Vorlauftemperatur Heizung unter 7 °C
+
+ Heizwassertemperatur anheben
+ Heizwasserdurchsatz erhöhen
+
+Heating flow temperature below 7 °C
+
+ Raise heating water temperature
+ Increase heating water flow
+
+Température de départ chauffage inférieure à
+7 °C
+
+ Augmenter température eau de chauffage
+ Augmenter le débit d’eau de chauffage
+
+A-XV
+
+Anhang · Appendix · Annexes
+
+ Veuillez informer le service après-vente.
+
+Garantiebedingungen
+und
+Kundendienstadresse
+Montage- und Gebrauchsanweisung Wärmepumpe.
+
+siehe
+
+For the terms of the guarantee and after-sales service
+addresses, please refer to the Installation and Operating
+Instructions for Heat Pumps.
+Pour les conditions de garantie et les adresses SAV, se référer
+aux instructions de montage et d'utilisation de la pompe à
+chaleur.
+
+Irrtümer und Änderungen vorbehalten.
+Subject to alterations and errors.
+Sous réserve d’erreurs et modifications.
+
+

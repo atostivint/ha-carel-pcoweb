@@ -1,0 +1,40 @@
+index recensés : 621  (par type {1: 207, 2: 207, 3: 207})
+avec libellé FR : {1: 146, 2: 77, 3: 107}  — provenance {'doc-2023': 22, 'ui-js-de': 8, 'ui-row': 254, 'hypothese': 9, 'ui-near': 20, 'ui-flag': 12, 'ui-page': 5}
+avec valeur live: {1: 207, 2: 207, 3: 207}
+non nuls/actifs : 140   non initialisés (0xCCCCCCCC) : 168
+sans libellé    : 291   sans valeur : 0
+valeurs hors bornes documentées : 32
+
+Valeurs hors bornes (association libellé à confirmer) :
+  .1[79] = 0 hors [1,1] RTM Econ
+  .2[21] = 200 hors [15,30] Consigne température ambiante
+  .2[46] = 0 hors [15,30] Consigne température ambiante
+  .3[2] = 40 hors [0,2] Externe
+  .3[8] = 15 hors [1,7] Jour de la semaine
+  .3[14] = 64 hors [0,4] Mode de fonctionnement
+  .3[16] = 0 hors [1,150] Nombre de jours
+  .3[18] = -25 hors [-8,15] Protection hors-gel
+  .3[19] = 60 hors [-25,35] Température limite
+  .3[20] = 0 hors [1,6] Temps de basculement 2ème génératuer de chaleur
+  .3[21] = 50 hors [0,3] Blocage EJP
+  .3[22] = 45 hors [-10,10] Température limite
+  .3[38] = 5 hors [25,70] Température retour valeur max.
+  .3[39] = 5 hors [0,2] Circuit de chauffage régulation par
+  .3[40] = 1 hors [18,30] Température retour valeur mini.
+  .3[42] = 1234 hors [10,30] Rafraichissement dynamique
+  .3[46] = 1 hors [30,85] Température de consigne
+  .3[47] = 10 hors [30,85] Température max. parallele
+  .3[50] = 2 hors [5,60] Température de consigne
+  .3[55] = 7 hors [25,50] Température max.
+  .3[57] = 0 hors [1,480] Programme individuel
+  .3[58] = 0 hors [1,120] Programme individuel
+  .3[59] = 0 hors [1,10] Programme individuel
+  .3[60] = 0 hors [1,10] Programme individuel
+  .3[83] = 0 hors [20,70] Point final courbe de chauffe
+  .3[84] = 0 hors [15,60] Contrôle valeur fixée
+  .3[86] = 0 hors [1,6] Mélangeur
+  .3[87] = 0 hors [25,70] Température retour valeur max.
+  .3[92] = 0 hors [2,10] Mot de passe
+  .3[108] = 0 hors [10,420] Post-circualtion pompe secondaire
+  .3[123] = 0 hors [10,420] Départ de la pompe primaire
+  .3[124] = 0 hors [1,15] Circulation

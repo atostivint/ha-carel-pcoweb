@@ -1,0 +1,349 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- h12 27.03.2013 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+<!--  <style type="text/css">
+    ul {list-style-type: none; font-size: 14px; margin: 10px; padding: 0px;}
+    li {list-style-type: none; font-size: 14px; margin: 10px; padding: 0px;}
+    form {border: 1px solid #cccccc; padding-bottom: 10px;}
+  </style>   -->
+  <script type="text/javascript" src="../script/language.js"></script>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript">
+  function getEnabled() {
+
+        var emailEnabled='<%checkdbradio('notifycfg','enable_log_sending','YES')%>'
+        if ( emailEnabled=="checked=\"checked\"" ) {
+                document.getElementById("send_logger_enabled_a").checked=false;
+                document.getElementById("send_logger_enabled_b").checked=true;
+        } else {
+                document.getElementById("send_logger_enabled_a").checked=true;
+                document.getElementById("send_logger_enabled_b").checked=false;
+        }
+        var BodyType="<%getdb('ssmtp.conf','email40_body_type')%>";
+
+        if (BodyType=="TEXT") {
+                //alert("BodyType="+BodyType+", Processing TEXT");
+                document.getElementById("form").BodyFromText.disabled=false;
+        } else {
+                //alert("BodyType="+BodyType+", Processing ALTRO");
+                document.getElementById("form").BodyFromText.disabled=true;
+                document.getElementById("form").BodyFromTextRadio.checked=false;
+                document.getElementById("form").BodyFromFileRadio.checked=true;
+        }
+}
+function popitup(url,name) {
+  newwindow=window.open( url, name,'height=500, width=500,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes');
+  if (window.focus) {
+    newwindow.focus()
+  }
+  return false;
+}
+  </script>
+</head>
+<body  onLoad=getEnabled();>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,31)%>;
+            date[1]=<%var(0,3,29)%>;
+            date[2]=<%var(0,3,32)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,27)%>;
+            time[1]=<%var(0,3,28)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id=hilfe class="oben" rel="nofollow" target="_blank" href=><script>document.write(Hilfe);</script></a>
+<a id=mail class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="h_index.html" id="startseite" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="h_clock.html" id="einstellungen" class="aktiv" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="h_operatingdata.html" id="betriebsdaten" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="h_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="h_service.html" id="service" title=><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="h_contact.html" id="AZKontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+var anz = '<%getdb('userpage','user_oem')%>';
+if (anz == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<a href="h_network.html" id="network" class="aktiv" title=><script>document.write(Network);</script></a>
+<script type="text/javascript">
+document.getElementById('network').title=Network;
+</script>
+</div><!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+<li>
+<a href="h_network.html" id="network" title=><script>document.write(Network);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('network').title=Network;
+</script>
+<li class="aktiv">
+<a href="h_email.html" id="email" title=><script>document.write(Email);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('email').title=Email;
+</script>
+<ul>
+<li>
+<a href="#" onclick="window.open('/usr-cgi/kill.cgi?app=pcod&sig=SIGUSR2&text=Launching%20all%20the%20notifications','kill','height=300, width=600,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;" id="emailtest" title=><script>document.write(Testfunktion);</script></a>
+</li>
+</ul>
+<script type="text/javascript">
+ document.getElementById('emailtest').title=Testfunktion;
+</script>
+<ul>
+<li>
+<a href="h_email_logger.html" id="emaillogger" title=><script>document.writeln(Logger);document.write(Email);</script></a>
+</li>
+</ul>
+<script type="text/javascript">
+ document.getElementById('emaillogger').title=Email;
+</script>
+<li id='anz_pco2'>
+<a href="#" id="stoerm" target="result" onclick="window.open('/usr-cgi/notifycfg.cgi?type=1&var=8','Result','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;"><script>document.write(Stoermeldung);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('stoerm').title=Stoermeldung;
+ var Val = parseInt("<%var(0,1,174)%>");
+    if (Val == 0)
+    document.getElementById('anz_pco2').value = "<%CurrUnit.anz_pco2%>";
+    else
+    document.getElementById('anz_pco2').style.display = 'none';
+</script>
+<li id='anz_pco3'>
+<a href="#" id="stoerm" target="result" onclick="window.open('/usr-cgi/notifycfg.cgi?type=1&var=8','Result','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;"><script>document.write(Stoermeldung);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('stoerm').title=Stoermeldung;
+ var Val = parseInt("<%var(0,1,174)%>");
+    if (Val == 1)
+    document.getElementById('anz_pco3').value = "<%CurrUnit.anz_pco3%>";
+    else
+    document.getElementById('anz_pco3').style.display = 'none';
+</script>
+<li>
+<a href="h_logger.html" id="logger" title=><script>document.write(Logger);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('logger').title=Logger;
+</script>
+<li>
+<a href="h_users.html" id="users" title=><script>document.writeln(Users);document.write(Einstellungen);</script></a>
+</li>
+<script type="text/javascript">
+ document.getElementById('users').title=Users;
+</script>
+<li>
+<a href="#" target="Changepassword" onclick="window.open('../../config/changepassword.cgi','Changepassword','height=500, width=600,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">Web Page Passwords</a>
+</li>
+<li>
+<a href="#" target="ChangeUsers" onclick="window.open('pw_changeusers.html','ChangeUsers','height=350, width=700,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes'); return false;">FTP Password</a>
+</li>
+<p>
+<li>
+ <form method='POST' action="h_result.html" name="ParamsForm">
+ <input type="hidden" name="?script:rccmd('reboot')" value='0' style='display:none'>
+ <input id='restart' type="submit" class="knopf" onmouseover="this.style.backgroundColor='#b1b1b1'; this.style.color='#cf3030'" onmouseout="this.style.backgroundColor='#b1b1b1'; this.style.color='#000000'" title= value=>
+ </form>
+</li>
+<script type="text/javascript">
+document.getElementById('restart').value=Restart;
+document.getElementById('restart').title=Restart;
+</script>
+<p>
+<li>
+<a href="#" id="firmware" target="firmware" onclick="window.open('../../config/pw_firmware.html','Firmware','height=500, width=750, toolbar=no, status=no, menubar=no, scrollbars=yes, resizable=yes'); return false;">Firmware</a>
+<br>
+<%fw_release%>
+</li>
+<li>
+<script>document.write(Software);</script><br>
+<script>document.write(Version);</script>
+</li>
+<li>
+Mac Address<br>
+<%macaddress%>
+</li>
+<li>
+IP address (Eth0)<br>
+<%ipaddr,eth0%>
+</li>
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1><script>document.writeln(Logger);document.writeln(Email);document.write(Konfiguration);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+<form id="form" method="POST" action="h_email_logger.html">
+  <tbody>
+    <tr class="header">
+      <td bgcolor="#dddddd" width="50%">
+      <h3>
+      <script>document.write(Beschreibung);</script></h3>
+      </td>
+      <td align="right" bgcolor="#dddddd" width="30%">
+      <h3>
+      <script>document.writeln(AktuelleEinstellungen);</script></h3>
+      </td>
+      <td bgcolor="#dddddd" width="15%"></td>
+      <td bgcolor="#dddddd" width="5%"></td>
+    </tr>
+<!-- -->
+<tr>
+ <td>&nbsp;</td>
+</tr>
+<tr>
+ <td><script>document.writeln(Logger);document.write(Email);</script></td>
+ <td align='right'>
+  <input type="radio" name="?script:setdb('notifycfg','enable_log_sending')" value="NO" id='send_logger_enabled_a'><script>document.write(Disabled);</script>
+  <input type="radio" name="?script:setdb('notifycfg','enable_log_sending')" value="YES" id='send_logger_enabled_b'><script>document.write(Enabled);</script>
+ </td>
+ <td></td>
+</tr>
+<tr>
+ <td><script>document.write(Betreff);</script>*</td>
+ <td align='right'>
+     <input class='inputline2mail' type="text" name="?script:setdb('ssmtp.conf','email40_subject')" value="<%getdb('ssmtp.conf','email40_subject')%>">
+ </td>
+ <td></td>
+</tr>
+<tr>
+ <td><script>document.write(Body);</script></td>
+  <td align='right'>
+     <input class='inputline2mail' id="BodyFromText" type="text" name="?script:setdb('ssmtp.conf','email40_body_text')" value="<%getdb('ssmtp.conf','email40_body_text')%>">
+ </td>
+ <td></td>
+</tr>
+<tr>
+ <td>
+<!--<input type="hidden" name="?script:setdb('notifycfg','handler_type_3')" value="trap">-->
+<input type="hidden" name="?script:setdb('ssmtp.conf','email40_attach_type')" value="1">
+<input type="hidden" name="?script:setdb('ssmtp.conf','email40_attach" value="YES">
+<!--<input type="hidden" name="?script:setdb('notifycfg','notify_updated')" value="1" >-->
+<!--<input type="hidden" name="?script:setdb('notifycfg','notify_40_updated')" value="1" >-->
+ </td>
+</tr>
+<!-- -->
+<tr>
+ <td>&nbsp;</td>
+</tr>
+<tr>
+ <td colspan=4>*<script>document.write(EmailZusatztext);</script></td>
+</tr>
+<!-- versteckte Felder -->
+<tr>
+ <td>&nbsp;</td>
+</tr>
+</tbody>
+  <tr>
+    <td align="center" colspan=4><input id="abbrechen" class="submit" type="button" onClick="location.href='h_email.html'" value=>
+      &nbsp;&nbsp;<input type='submit' id="uebertragen" class="submit" onClick="location.href='h_email_logger.html'" value=>
+                  <input type='submit' size='10' id='uebertragen' name='' style='display:none' value=>
+         <script type="text/javascript">
+         document.getElementById('abbrechen').value=Abbrechen;
+         document.getElementById('uebertragen').value=Uebertragen;
+         </script>
+    </td>
+  </tr>
+</form>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

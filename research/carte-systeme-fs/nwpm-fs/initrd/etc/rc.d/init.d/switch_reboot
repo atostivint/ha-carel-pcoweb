@@ -1,0 +1,37 @@
+#!/bin/bash
+
+#  Include some functions
+. /etc/init.d/functions/highlight
+
+case "$1" in
+    start)
+        showMsg "Starting switch_reboot..."
+
+	#  Run switch_reboot script daemon
+	(switch_reboot &) > /dev/null
+
+	showStatus "$?"
+	;;
+
+    stop)
+	showMsg "Stopping switch_reboot..."
+	id=$(pidof switch_reboot)
+	kill $id
+
+	showStatus "$?"
+        ;;
+
+    restart)
+	$0 stop
+	$0 start
+	;;
+
+    status)
+	echo "switch_reboot:    " $(pidof switch_reboot)
+	;;
+
+    *)
+    echo $"Usage: $0 {start|stop|restart|status}"
+    exit 1
+    ;;
+esac

@@ -1,0 +1,38 @@
+
+<script type="text/javascript">
+function processForm(form)
+{
+    objName = form.uname;
+    name = objName.value;
+    objPwd = form.pwd;
+    pwd = objPwd.value;
+		
+    url = "/config/changepassword.cgi?do=u]" + name + "]d]" + chgpath + "]p]" + pwd;
+    location = url;
+}
+</script>
+			
+<html>
+<H1>Change password</h1><hr>
+<P>
+<P>
+Enter the username and password in the form below,<br>
+then press the button (Note that ENTER doesn't work properly!!)<br>
+<form>
+<table>
+  <tr>
+    <td>Username:</td>
+    <td><input type="text" name="uname"></td>
+  </tr>
+  <tr>
+    <td>Password:</td>
+    <td><input type="password" name="pwd"></td>
+  </tr>
+</table>
+<input type="button" value="Submit" onClick="processForm(this.form);">
+</form>
+<div style="text-decoration: none; padding-left: 10px; padding-bottom: 10px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+<a href="javascript:window.close();">Close Window</a>
+</div>
+</body>
+</html>

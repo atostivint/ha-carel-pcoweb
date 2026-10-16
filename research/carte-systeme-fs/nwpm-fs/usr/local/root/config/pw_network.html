@@ -1,0 +1,139 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="/config/style.css" type="text/css">
+  <title>pCOWeb Configuration</title>
+</head>
+
+<body>
+
+<center>
+<table cellspacing="0" cellpadding="0" border="0" class="gen">
+  <tr> 
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_administrator.html">General</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_tlefts.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="seltab">Network</td>
+    <td class="imagetab"><img src="/config/img/pw_trights.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_pcocom.html">pCO Com</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_snmp.html">SNMP</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_bacnet.html">BACNet</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="scanplugins.cgi">Plugins</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_users.html">Users</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="imagetab"><img src="/config/img/pw_trightg.jpg" width="12" height="20" border="0" alt="margin"></td>
+    <td class="graytab"><a class=gtablink href="pw_firmware.html">Firmware</a></td>
+    <td class="imagetab"><img src="/config/img/pw_tleftg.jpg" width="12" height="20" border="0" alt="margin"></td>
+  </tr>
+</table>
+
+<div id="list-menu">
+  <ul>
+    <li><a href="pw_view_network.cgi" target="result" onclick="window.open('pw_view_network.cgi','Result','height=400, width=750,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes'); return false;">View network configuration</a></li>
+  </ul>
+  <form id="network-menu" method="POST" action="/config/pw_ifconfig-done.html">
+  <ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Ip Addresses and Subnet Masks</li>
+  </ul>
+  <table style="width: 100%">
+    <tbody style="font-size: 14px;">
+      <tr>
+        <td style="text-align: left; color: #FF0000; padding-left: 20px; padding-top: 10px">Eth0</td>
+      </tr>
+      <tr>
+        <td style="width: 180px; padding-left: 30px">IP Address main</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','ip00')" value="<%getdb('ifcfg','ip00')%>">  <div style="display: inline; font-size: 12px">(Write here DHCP or leave it empty to set dhcp function)</div></td>
+      </tr>
+      <tr>
+        <td style="width: 180px; padding-left: 30px">NetMask main</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','mask00')" value="<%getdb('ifcfg','mask00')%>"></td>
+      </tr>
+      <tr>
+        <td style="text-align: left; color: #FF0000; padding-left: 20px; padding-top: 10px">Eth0:1</td>
+      </tr>
+      <tr>
+        <td style="width: 180px; padding-left: 30px">IP Alias 1</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','ip01')" value="<%getdb('ifcfg','ip01')%>"></td>
+      </tr>
+      <tr>
+        <td style="width: 180px; padding-left: 30px">Netmask 1</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','mask01')" value="<%getdb('ifcfg','mask01')%>"></td>
+      </tr>
+      <tr>
+        <td style="text-align: left; color: #FF0000; padding-left: 20px; padding-top: 10px">Eth0:2</td>
+      </tr>
+      <tr>
+        <td style="width: 180px; padding-left: 30px">IP Alias 2</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','ip02')" value="<%getdb('ifcfg','ip02')%>"></td>
+      </tr>
+      <tr>
+        <td style="width: 180px; padding-left: 30px">Netmask 2</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','mask02')" value="<%getdb('ifcfg','mask02')%>"></td>
+      </tr>
+      <tr>
+        <td style="text-align: left; color: #FF0000; padding-left: 20px; padding-top: 10px">Eth0:3</td>
+      </tr>
+      <tr>
+        <td style="width: 180px; padding-left: 30px">IP Alias 3</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','ip03')" value="<%getdb('ifcfg','ip03')%>"></td>
+      </tr>
+      <tr>
+        <td style="width: 180px; padding-left: 30px">Netmask 3</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','mask03')" value="<%getdb('ifcfg','mask03')%>"></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <ul>
+    <li style="padding-top: 10px; font-weight: bold; color: #000000">Gateway</li>
+  </ul>
+
+  <table>
+    <tbody style="font-size: 14px;">
+      <tr>
+        <td style="width: 180px; padding-left: 30px">Gateway Address:</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','gateway')" value="<%getdb('ifcfg','gateway')%>"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ul>
+    <li style="padding-top: 10px; font-weight: bold; color: #000000">DNS servers</li>
+  </ul>
+
+  <table style="width: 100%">
+    <tbody style="font-size: 14px;">
+      <tr>
+        <td style="width: 180px; padding-left: 30px">Primary DNS:</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','dns1')" value="<%getdb('ifcfg','dns1')%>"></td>
+      </tr>
+      <tr>
+        <td style="width: 180px; padding-left: 30px">Secondary DNS:</td>
+        <td><input style="width: 200px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="text" name="?script:setdb('ifcfg','dns2')" value="<%getdb('ifcfg','dns2')%>"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <input style="width: 100px; margin-left: 20px; margin-top: 10px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 12px" type="submit" value="Submit">
+</form>
+
+</div>
+</center>
+
+<div id="back-bottom">
+(C) Copyright 2003-2008 by Carel S.p.A., Brugine (PD) - Italy. All rights reserved. Contact: <a href="mailto:pcoweb@carel.com">pcoweb@carel.com</a>
+</div>
+</body>
+</html>

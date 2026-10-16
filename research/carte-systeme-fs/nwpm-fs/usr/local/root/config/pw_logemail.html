@@ -1,0 +1,114 @@
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>Logger by E-Mail Configurator</title>
+  <style type="text/css">
+    ul {list-style-type: none; font-size: 14px; margin: 10px; padding: 0px;}
+    li {list-style-type: none; font-size: 14px; margin: 10px; padding: 0px;}
+    table {font-size: 14px; font-family: Verdana, Arial, Helvetica, sans-serif;}
+    form {border: 1px solid #cccccc; padding-bottom: 10px;}
+  </style>
+  <script type="text/javascript">
+
+function getEnabled() {
+
+	var emailEnabled='<%checkdbradio('notifycfg','enable_log_sending','YES')%>'
+
+	if ( emailEnabled=="checked=\"checked\"" ) {
+		document.getElementById("send_logger_enabled_a").checked=false;
+		document.getElementById("send_logger_enabled_b").checked=true;
+	} else {
+		document.getElementById("send_logger_enabled_a").checked=true;
+		document.getElementById("send_logger_enabled_b").checked=false;
+	}
+
+	var BodyType="<%getdb('ssmtp.conf','email40_body_type')%>";
+	
+	if (BodyType=="TEXT") {
+		//alert("BodyType="+BodyType+", Processing TEXT");
+		document.getElementById("form").BodyFromFile.disabled=true;
+		document.getElementById("form").BodyFromText.disabled=false;
+		document.getElementById("form").BodyFromFileRadio.checked=false;
+		document.getElementById("form").BodyFromTextRadio.checked=true;
+	} else {
+		//alert("BodyType="+BodyType+", Processing ALTRO");
+		document.getElementById("form").BodyFromText.disabled=true;
+		document.getElementById("form").BodyFromFile.disabled=false;
+		document.getElementById("form").BodyFromTextRadio.checked=false;
+		document.getElementById("form").BodyFromFileRadio.checked=true;
+	}
+}
+
+function popitup(url,name) {
+  newwindow=window.open( url, name,'height=500, width=500,toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes');
+  if (window.focus) {
+    newwindow.focus()
+  }
+  return false;
+}
+
+  </script>
+
+</head>
+<body  onLoad=getEnabled();>
+<form id="form" method="POST" action="pw_logemail.html">
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000"><a style="text-decoration: none; color: black" name=email>Logger by e-Mail Configurator</a></li>
+</ul>
+<table style="padding-left: 20px;">
+  <tr>
+    <td style="font-weight: bold; width: 270px; height: 40px">Enable sending logger via email</td>
+    <td>
+      <input type="radio" name="?script:setdb('notifycfg','enable_log_sending')" value="NO" id='send_logger_enabled_a'>Disabled
+      <input type="radio" name="?script:setdb('notifycfg','enable_log_sending')" value="YES" id='send_logger_enabled_b'>Enabled
+    </td>
+  </tr>
+  <tr>
+    <td style="font-weight: bold; width: 200px">Subject*</td>
+    <td>
+      <input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','email40_subject')" value="<%getdb('ssmtp.conf','email40_subject')%>">
+    </td>
+  </tr>
+  <tr>
+    <td style="font-weight: bold; width: 200px">Body</td>
+    <td>
+      <table style="margin: 0px; padding: 0px;">
+        <tr>
+          <td><input style="padding: 0px; margin: 0px" id="BodyFromFileRadio" type="radio" name="?script:setdb('ssmtp.conf','email40_body_type')" value="FILE" onclick="this.form.elements['BodyFromText'].disabled=true, this.form.elements['BodyFromFile'].disabled=false" checked="checked"></td>
+          <td style="width: 80px">From file</td>
+          <td><input style="width: 196px" id="BodyFromFile" type="text" name="?script:setdb('ssmtp.conf','email40_body_file')" value="<%getdb('ssmtp.conf','email40_body_file')%>"></td>
+          <td><input style="margin-left: 10px; width: 100px; color:red;font-weight:bold;text-decoration: underline" type=button value="Pick" onClick="return popitup('/config/pw_choose_html_smtp.cgi?type=4&var=0','filechoser')"></td>
+        </tr>
+        <tr>
+          <td><input style="padding: 0px; margin: 0px" id="BodyFromTextRadio" type="radio" name="?script:setdb('ssmtp.conf','email40_body_type')" value="TEXT" onclick="this.form.elements['BodyFromFile'].disabled=true, this.form.elements['BodyFromText'].disabled=false"></td>
+          <td style="width: 80px">From text</td>
+          <td><input style="width: 196px" id="BodyFromText" type="text" name="?script:setdb('ssmtp.conf','email40_body_text')" value="<%getdb('ssmtp.conf','email40_body_text')%>"></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<!--<input type="hidden" name="?script:setdb('notifycfg','handler_type_3')" value="trap">-->
+<input type="hidden" name="?script:setdb('ssmtp.conf','email40_attach_type')" value="1">
+<input type="hidden" name="?script:setdb('ssmtp.conf','email40_attach" value="YES">
+<!--<input type="hidden" name="?script:setdb('notifycfg','notify_updated')" value="1" >-->
+<!--<input type="hidden" name="?script:setdb('notifycfg','notify_40_updated')" value="1" >-->
+<br>
+
+<ul style="margin-left: 20px;">
+    <li style="font-size: 10px; font-weight: bold">(*) Adding "(date)" to the initial part of "Subject", pCOWeb will substitute (date) with the pCOWeb's system clock date.<br> Using <i>(date) Logger</i> will give, as examples, "2006-07-27 Logger" where 2006 is the year, 7 the month, 27 the day.</li>
+</ul>
+
+<input style="width: 100px; margin-left: 20px; margin-top: 10px" type="submit" value="Submit">
+</form>
+
+<div style="text-decoration: none; padding-left: 10px; padding-bottom: 10px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+  <a href="javascript:window.close();">Close Window</a>
+</div>
+
+</body>
+</html>
+

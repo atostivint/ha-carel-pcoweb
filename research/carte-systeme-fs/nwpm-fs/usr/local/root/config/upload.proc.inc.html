@@ -1,0 +1,26 @@
+<!-- upload.proc.inc.html -->
+<hr>
+Image has been successfully uploaded and verified.<br>
+To permanently write the image on system flash,<br>
+confirm by pressing the following button<br>
+<br>
+NOTE: During the write operation, the LED will<br>
+change color with a variable frequency, depending<br>
+on the operation type that the system will perform.<br>
+At the end of this procedure, the led will indicate<br>
+the status of operation (red=Error, gree=all ok) for<br>
+about ten seconds. After that, the system will be <br>
+automaticcally resetted.
+<br>
+<br>
+<form method="GET" action="flash.cgi">
+<input type="submit" value="Proceed and reboot">
+</form>
+<hr>
+If you don't proceed click the following<br>
+button to remove temporary uploaded file<br>
+<br>
+<form method="GET" action="flash.cgi">
+<input type="hidden" name="clear" value="ram">
+<input type="submit" value="Cancel and clear ram">
+</form>

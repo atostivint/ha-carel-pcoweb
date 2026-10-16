@@ -1,0 +1,549 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- h12 27.03.2013 -->
+<html>
+<head>
+<!--tagparser="/pcotagfilt"-->
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <link rel="SHORTCUT ICON" href="../index_img/favicon.ico">
+  <link rel="stylesheet" type="text/css" href="../style/styles.css">
+  <title>diagnostic</title>
+  <script type="text/javascript" src="../script/javascript_757c080409.js"></script>
+  <script type="text/javascript" src="../script/language.js"></script>
+</head>
+<body>
+<script type="text/javascript" language="JavaScript" src="../script/pagefunctions.js"></script>
+<a name="oben"></a>
+<div class="logo"><a id="link" href=><img id="logo" src="../index_img/logo.gif" border="0" height= width= alt=></a>
+<script type="text/javascript">
+document.getElementById('link').href=Linkadresse;
+document.getElementById('logo').alt=Logo;
+document.getElementById('logo').height=LogoH;
+document.getElementById('logo').width=LogoW;
+</script>
+</div>
+<!-- logo -->
+<div class="sprachen">
+<a>
+<script>var date=new Array(3);
+            date[0]=<%var(0,3,31)%>;
+            date[1]=<%var(0,3,29)%>;
+            date[2]=<%var(0,3,32)%>;
+            date[3]=("20");
+            for (i=0;i<3;i++) {if (date[i]<10) date[i]="0"+date[i]}
+            var date1=date[0]+"."+date[1]+"."+date[3]+date[2];
+            document.writeln(date1);</script>&nbsp;
+       <script>var time=new Array(2);
+            time[0]=<%var(0,3,27)%>;
+            time[1]=<%var(0,3,28)%>;
+            for (i=0;i<2;i++) {if (time[i]<10) time[i]="0"+time[i]}
+            var time1=time[0]+":"+time[1];
+            document.writeln(time1);</script>
+       <script>document.writeln(Uhr);</script>
+</a>
+</div>
+<div class="weisserkasten">
+<div class="suche">
+<a id=hilfe class="oben" rel="nofollow" target="_blank" href=><script>document.write(Hilfe);</script></a>
+<a id=mail class="oben" rel="nofollow" href=><script>document.write(emailkontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('mail').href=Linkemailadresse;
+document.getElementById('hilfe').href=Linkhilfe;
+</script>
+</div>
+<br>
+</div>
+<div class="grauekaesten">
+<div class="rotekaesten_unter">
+<div class="hauptmenue">
+<a href="h_index.html" id="startseite" title=><script>document.write(Startseite);</script></a>
+<script type="text/javascript">
+document.getElementById('startseite').title=Startseite;
+</script>
+<a href="h_clock.html" id="einstellungen" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="h_operatingdata.html" id="betriebsdaten" title=><script>document.write(Betriebsdaten);</script></a>
+<script type="text/javascript">
+document.getElementById('betriebsdaten').title=Betriebsdaten;
+</script>
+<a href="h_history.html" id="historie" title=><script>document.write(Historie);</script></a>
+<script type="text/javascript">
+document.getElementById('historie').title=Historie;
+</script>
+<a href="h_service.html" id="service" class="aktiv" title=><script>document.write(Service);</script></a>
+<script type="text/javascript">
+document.getElementById('service').title=Service;
+</script>
+<a href="h_contact.html" id="AZKontakt" title=><script>document.write(Kontakt);</script></a>
+<script type="text/javascript">
+document.getElementById('AZKontakt').title=Kontakt;
+var anz = '<%getdb('userpage','user_oem')%>';
+if (anz == 1)
+document.getElementById('AZKontakt').value = "<%CurrUnit.AZKontakt%>";
+else
+document.getElementById('AZKontakt').style.display = 'none';
+</script>
+</div>
+<!-- hauptmenue -->
+<div class="zentral_unter" xstyle="border: 1px solid #FF0000; width: 950px">
+<div class="untermenue1">
+<!-- Vorkonfiguration mit biv.reg. -->
+<a href="h_preconf.html" id="vorkonfiguration" title=><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+document.getElementById('vorkonfiguration').title=Vorkonfiguration;
+var Start = '<%getdb('userpage','user_page_1')%>';
+  var Val = <%var(0,2,53)%>*10;
+  if ((Start == 1)&&((Val < 5)|(Val > 6)))
+  document.getElementById('vorkonfiguration').value = "<%CurrUnit.vorkonfiguration%>";
+  else
+  document.getElementById('vorkonfiguration').style.display = 'none';
+</script>
+<!-- Vorkonfiguration ohne biv.reg. -->
+<a href="h_preconf_br.html" id="vorkonfiguration_br" title=><script>document.write(Vorkonfiguration);</script></a>
+<script type="text/javascript">
+document.getElementById('vorkonfiguration').title=Vorkonfiguration;
+var Start = '<%getdb('userpage','user_page_1')%>';
+  var Val = <%var(0,2,53)%>*10;
+  if ((Start == 1)&&((Val == 5)|(Val == 6)))
+  document.getElementById('vorkonfiguration_br').value = "<%CurrUnit.vorkonfiguration_br%>";
+  else
+  document.getElementById('vorkonfiguration_br').style.display = 'none';
+</script>
+<a href="h_settings.html" id="einstellungen" title=><script>document.write(Einstellungen);</script></a>
+<script type="text/javascript">
+document.getElementById('einstellungen').title=Einstellungen;
+</script>
+<a href="h_outputs.html" id="ausgaenge" title=><script>document.write(Ausgaenge);</script></a>
+<script type="text/javascript">
+document.getElementById('ausgaenge').title=Ausgaenge;
+</script>
+<a href="h_inputs.html" id="eingaenge" title=><script>document.write(Eingaenge);</script></a>
+<script type="text/javascript">
+document.getElementById('eingaenge').title=Eingaenge;
+</script>
+<a href="h_specialfunctions.html" id="sonderfunktionen" class="aktiv" title=><script>document.write(Sonderfunktionen);</script></a>
+<script type="text/javascript">
+document.getElementById('sonderfunktionen').title=Sonderfunktionen;
+</script>
+<a href="h_modem.html" id="modem" title=><script>document.write(Modem);</script></a>
+<script type="text/javascript">
+document.getElementById('modem').title=Modem;
+</script>
+</div>
+<!-- untermenue1 -->
+<div class="untermenue2">
+<div class="untermenue2innen">
+<ul class="eins">
+</ul>
+</div>
+</div>
+<!-- untermenue2 -->
+<div class="inhalt">
+<div class="csc-textpic csc-textpic-intext-right csc-textpic-border">
+<div class="csc-textpic-imagewrap">
+<dl class="csc-textpic-image csc-textpic-firstcol csc-textpic-lastcol" style="width: 252px;">
+  <dd class="csc-textpic-caption"></dd>
+</dl>
+</div>
+<div class="csc-textpic-text">
+<h1>
+<script>document.writeln(Sonderfunktionen);</script></h1>
+</div>
+</div>
+<div class="produkt">
+<div class="csc-frame csc-frame-invisible">
+<div class="csc-textpic csc-textpic-intext-left-nowrap">
+<div style="margin-left: 5px;">
+<div class="csc-textpic-text">
+<div class="div_terminologieliste">
+<table cellpadding="1" cellspacing="0" width="680">
+<form method=post action="" name="ParamsForm">
+  <tbody>
+    <tr class="header">
+      <td bgcolor="#dddddd" width="55%">
+      <h3>
+      <script>document.write(Beschreibung);</script></h3>
+      </td>
+      <td align="right" bgcolor="#dddddd" width="25%">
+      <h3>
+      <script>document.writeln(AktuellerWert);</script></h3>
+      </td>
+      <td bgcolor="#dddddd" width="15%"></td>
+      <td bgcolor="#dddddd" width="5%"></td>
+    </tr>
+<!-- Verdichterwechsel -->
+<tr id=en_t_hand_vdw>
+ <td><script>document.writeln(Verdichterwechsel);</script></td>
+ <td align='right'><select class='inputline2' id='t_hand_vdw' name='?script:var(0,1,67,0,1)'>
+       <option value=0 <%assint(var(0,1,67),"SELECTED","","","")%>><script>document.writeln(Nein);</script></option>
+       <option value=1 <%assint(var(0,1,67),"","SELECTED","","")%>><script>document.writeln(Ja);</script></option>
+       </select>
+     </td>
+ <td></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,1,67)%>");
+document.getElementById('t_hand_vdw').options[ind].selected=true;
+  var Val = parseInt("<%var(0,1,100)%>");
+  var Val1 = parseInt("<%var(0,1,144)%>");
+  if ((Val == 1)&&(Val1 == 0))
+   document.getElementById('en_t_hand_vdw').value = "<%CurrUnit.en_t_hand_vdw%>";
+  else
+   document.getElementById('en_t_hand_vdw').style.display = 'none';
+</script>
+<!-- Schnellstart -->
+<tr>
+ <td><script>document.writeln(Schnellstart);</script></td>
+ <td align='right'><select class='inputline2' id='t_hand_vsp' name='?script:var(0,1,68,0,1)'>
+    <option value=0 <%assint(var(0,1,68),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+    <option value=1 <%assint(var(0,1,68),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+    </select>
+     </td>
+ <td></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,1,68)%>");
+document.getElementById('t_hand_vsp').options[ind].selected=true;
+</script>
+<!-- UEGausschalten -->
+<tr id=anz_t_hand_ueg>
+ <td><script>document.writeln(UEGausschalten);</script></td>
+ <td align='right'><select class='inputline2' id='t_hand_ueg' name='?script:var(0,1,69,0,1)'>
+       <option value=0 <%assint(var(0,1,69),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+       <option value=1 <%assint(var(0,1,69),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+       </select>
+     </td>
+ <td></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,1,69)%>");
+document.getElementById('t_hand_ueg').options[ind].selected=true;
+  var Val = parseInt("<%var(0,1,142)%>");
+  if (Val == 1)
+   document.getElementById('anz_t_hand_ueg').value = "<%CurrUnit.anz_t_hand_ueg%>";
+   else
+   document.getElementById('anz_t_hand_ueg').style.display = 'none';
+</script>
+<!-- Inbetriebnahme -->
+<tr id=anz_p_inbnap>
+ <td><script>document.writeln(Inbetriebnahme);</script></td>
+ <td align='right'><select class='inputline2' id='p_inbnap' name='?script:var(0,1,72,0,1)'>
+       <option value=0 <%assint(var(0,1,72),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+       <option value=1 <%assint(var(0,1,72),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+       </select>
+     </td>
+ <td></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,1,72)%>");
+document.getElementById('p_inbnap').options[ind].selected=true;
+  var Val = parseInt("<%var(0,1,160)%>");
+  if (Val == 1)
+  document.getElementById('anz_p_inbnap').value = "<%CurrUnit.anz_p_inbnap%>";
+  else
+  document.getElementById('anz_p_inbnap').style.display = 'none';
+</script>
+<tr>
+ <td>&nbsp;</td>
+ <td></td>
+ <td></td>
+</tr>
+<tr>
+ <td><script>document.writeln(Systemkontrolle);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<!-- Primaerseite -->
+<tr>
+ <td>&nbsp;<script>document.writeln(Primaerseite);</script></td>
+ <td align='right'><select class='inputline2' id='p_sk_prim' name='?script:var(0,1,114,0,1)'>
+   <option value=0 <%assint(var(0,1,114),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+   <option value=1 <%assint(var(0,1,114),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+   </select>
+   <script>
+    var ind = parseInt("<%var(0,1,114)%>");
+    document.getElementById('p_sk_prim').options[ind].selected=true;
+  </script>
+ </td>
+ <td></td>
+</tr>
+<!-- Sekundaerseite -->
+<tr>
+ <td>&nbsp;<script>document.writeln(Sekundaerseite);</script></td>
+ <td align='right'><select class='inputline2' id='p_sk_sek' name='?script:var(0,1,115,0,1)'>
+    <option value=0 <%assint(var(0,1,115),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+    <option value=1 <%assint(var(0,1,115),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+   </select>
+   <script>
+   var ind = parseInt("<%var(0,1,115)%>");
+   document.getElementById('p_sk_sek').options[ind].selected=true;
+  </script>
+ </td>
+ <td></td>
+</tr>
+<!-- Warmwasserpumpe -->
+<tr id=anz_p_sk_wup>
+ <td>&nbsp;<script>document.writeln(Warmwasserpumpe);</script></td>
+ <td align='right'><select class='inputline2' id='p_sk_wup' name='?script:var(0,1,116,0,1)'>
+     <option value=0 <%assint(var(0,1,116),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+     <option value=1 <%assint(var(0,1,116),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+     </select>
+     </td>
+ <td></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,1,116)%>");
+document.getElementById('p_sk_wup').options[ind].selected=true;
+var Val = parseInt("<%var(0,1,42)%>");
+if (Val == 1)
+document.getElementById('anz_p_sk_wup').value = "<%CurrUnit.anz_p_sk_wup%>";
+else
+document.getElementById('anz_p_sk_wup').style.display = 'none';
+</script>
+<!-- SK Mischer -->
+<tr>
+ <td>&nbsp;<script>document.writeln(Mischer);</script></td>
+ <td align='right'><select class='inputline2' id='p_sk_mi' name='?script:var(0,1,117,0,1)'>
+       <option value=0 <%assint(var(0,1,117),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+       <option value=1 <%assint(var(0,1,117),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+       </select>
+       <script>
+       var ind = parseInt("<%var(0,1,117)%>");
+       document.getElementById('p_sk_mi').options[ind].selected=true;
+       </script>
+ </td>
+ <td></td>
+</tr>
+<tr>
+ <td>&nbsp;</td>
+ <td>&nbsp;</td>
+ <td>&nbsp;</td>
+</tr>
+<tr>
+ <td><script>document.writeln(Anheizprogramm);</script></td>
+ <td></td>
+ <td></td>
+</tr>
+<!-- Maximaltemperatur -->
+<tr id=anz_max>
+ <td>&nbsp;<script>document.writeln(Maximaltemperatur);</script></td>
+ <td align='right'><input class='inputline2s' type='text' maxlength='2' size='2' value='' id='p_anheizp_max_temp' name='?script:var(0,3,34,25,50)'></td>
+ <td>&deg;C</td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,3,34)%>");
+document.getElementById('p_anheizp_max_temp').value=ind;
+var Val = parseInt("<%var(0,1,71)%>");
+   Val1 = parseInt("<%var(0,1,73)%>");
+   Val2 = parseInt("<%var(0,1,74)%>");
+if ((Val == 1)|(Val1 == 1)|(Val2 == 1))
+document.getElementById('anz_max').style.display = 'none';
+else
+document.getElementById('anz_max').value = "<%CurrUnit.anz_max%>";
+</script>
+<!-- Warmwasser/Schwimmbad Aktiv -->
+<tr id=anz_p_anheizp_ww_ok>
+ <td>&nbsp;<script>document.writeln(Warmwasser);document.writeln(Schwimmbad);document.writeln(Aktiv);</script></td>
+ <td align='right'><select class='inputline2' id='p_anheizp_ww_ok' name='?script:var(0,1,70,0,1)'>
+       <option value=0 <%assint(var(0,1,70),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+       <option value=1 <%assint(var(0,1,70),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+       </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,1,70)%>");
+document.getElementById('p_anheizp_ww_ok').options[ind].selected=true;
+var Val = parseInt("<%var(0,1,71)%>");
+   Val1 = parseInt("<%var(0,1,73)%>");
+   Val2 = parseInt("<%var(0,1,74)%>");
+  if ((Val == 1)|(Val1 == 1)|(Val2 == 1))
+  document.getElementById('anz_p_anheizp_ww_ok').style.display = 'none';
+  else
+  document.getElementById('anz_p_anheizp_ww_ok').value = "<%CurrUnit.anz_p_anheizp_ww_ok%>";
+</script>
+<!-- Funktionsheizen -->
+<tr id=anz_p_anheizp_fun>
+ <td>&nbsp;<script>document.writeln(Funktionsheizen);</script></td>
+ <td align='right'><select class='inputline2' id='p_anheizp_fun' name='?script:var(0,1,71,0,1)'>
+     <option value=0 <%assint(var(0,1,71),"SELECTED","")%>><script>document.writeln(Nein);</script></option>
+     <option value=1 <%assint(var(0,1,71),"","SELECTED")%>><script>document.writeln(Ja);</script></option>
+     </select>
+     </td>
+ <td></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,1,71)%>");
+document.getElementById('p_anheizp_fun').options[ind].selected=true;
+  var Val = parseInt("<%var(0,1,196)%>");
+  if (Val == 1)
+   document.getElementById('anz_p_anheizp_fun').value = "<%CurrUnit.anz_p_anheizp_fun%>";
+  else
+   document.getElementById('anz_p_anheizp_fun').style.display = 'none';
+</script>
+<!-- Standardprogramm -->
+<tr id=anz_p_anheizp_stand>
+ <td>&nbsp;<script>document.writeln(Standardprogramm);document.writeln(Belegreifheizen);</script></td>
+ <td align='right'><select class='inputline2' id='p_anheizp_stand' name='?script:var(0,1,73,0,1)'>
+  <option value=0 <%assint(var(0,1,73),"SELECTED","","","")%>><script>document.writeln(Nein);</script></option>
+  <option value=1 <%assint(var(0,1,73),"","SELECTED","","")%>><script>document.writeln(Ja);</script></option>
+  </select>
+ </td>
+ <td></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,1,73)%>");
+document.getElementById('p_anheizp_stand').options[ind].selected=true;
+  var Val = parseInt("<%var(0,1,197)%>");
+  if (Val == 1)
+   document.getElementById('anz_p_anheizp_stand').value = "<%CurrUnit.anz_p_anheizp_stand%>";
+  else
+   document.getElementById('anz_p_anheizp_stand').style.display = 'none';
+</script>
+<!-- Individualprogramm Zeitdauer Aufheizen -->
+<tr id=anz_p_anheizp_zeit_auf>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(Zeitdauer);document.writeln(Aufheizen);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='3' size='2' value='' id='p_anheizp_zeit_auf' name='?script:var(0,3,35,1,120)'></td>
+ <td><script>document.writeln(Stunden);</script></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,3,35)%>");
+document.getElementById('p_anheizp_zeit_auf').value=ind;
+  var Val = parseInt("<%var(0,1,198)%>");
+     Val1 = parseInt("<%var(0,1,74)%>");
+  if ((Val == 1)&&(Val1 == 0))
+   document.getElementById('anz_p_anheizp_zeit_auf').value = "<%CurrUnit.anz_p_anheizp_zeit_auf%>";
+  else
+   document.getElementById('anz_p_anheizp_zeit_auf').style.display = 'none';
+</script>
+<!-- Individualprogramm Zeitdauer Halten -->
+<tr id=anz_p_anheizp_zeit_halt>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(Zeitdauer);document.writeln(Halten);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='3' size='2' value='' id='p_anheizp_zeit_halt' name='?script:var(0,3,36,1,480)'></td>
+ <td><script>document.writeln(Stunden);</script></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,3,36)%>");
+document.getElementById('p_anheizp_zeit_halt').value=ind;
+var Val = parseInt("<%var(0,1,198)%>");
+   Val1 = parseInt("<%var(0,1,74)%>");
+  if ((Val == 1)&&(Val1 == 0))
+   document.getElementById('anz_p_anheizp_zeit_halt').value = "<%CurrUnit.anz_p_anheizp_zeit_halt%>";
+  else
+   document.getElementById('anz_p_anheizp_zeit_halt').style.display = 'none';
+</script>
+<!-- Individualprogramm Zeitdauer Abheizen -->
+<tr id=anz_p_anheizp_zeit_ab>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(Zeitdauer);document.writeln(Abheizen);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='3' size='2' value='' id='p_anheizp_zeit_ab' name='?script:var(0,3,37,1,120)'></td>
+ <td><script>document.writeln(Stunden);</script></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,3,37)%>");
+document.getElementById('p_anheizp_zeit_ab').value=ind;
+var Val = parseInt("<%var(0,1,198)%>");
+   Val1 = parseInt("<%var(0,1,74)%>");
+  if ((Val == 1)&&(Val1 == 0))
+   document.getElementById('anz_p_anheizp_zeit_ab').value = "<%CurrUnit.anz_p_anheizp_zeit_ab%>";
+  else
+   document.getElementById('anz_p_anheizp_zeit_ab').style.display = 'none';
+  </script>
+<!-- Individualprogramm TemperaturDiff Aufheizen -->
+<tr id=anz_p_anheizp_diff_auf>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(DiffTemp);document.write(Aufheizen);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='2' size='2' value='' id='p_anheizp_diff_auf' name='?script:var(0,3,39,1,10)'></td>
+ <td>K</td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,3,39)%>");
+document.getElementById('p_anheizp_diff_auf').value=ind
+ var Val = parseInt("<%var(0,1,198)%>");
+    Val1 = parseInt("<%var(0,1,74)%>");
+  if ((Val == 1)&&(Val1 == 0))
+ document.getElementById('anz_p_anheizp_diff_auf').value = "<%CurrUnit.anz_p_anheizp_diff_auf%>";
+ else
+ document.getElementById('anz_p_anheizp_diff_auf').style.display = 'none';
+</script>
+<!-- Individualprogramm TemperaturDiff Abheizen -->
+<tr id=anz_p_anheizp_diff_ab>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(DiffTemp);document.write(Abheizen);</script></td>
+ <td align='right'><input class='inputline2' type='text' maxlength='2' size='2' value='' id='p_anheizp_diff_ab' name='?script:var(0,3,38,1,10)'></td>
+ <td>K</td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,3,38)%>");
+document.getElementById('p_anheizp_diff_ab').value=ind
+  var Val = parseInt("<%var(0,1,198)%>");
+     Val1 = parseInt("<%var(0,1,74)%>");
+  if ((Val == 1)&&(Val1 == 0))
+  document.getElementById('anz_p_anheizp_diff_ab').value = "<%CurrUnit.anz_p_anheizp_diff_ab%>";
+  else
+  document.getElementById('anz_p_anheizp_diff_ab').style.display = 'none';
+</script>
+<!-- Individualprogramm Belegreifheizen -->
+<tr id=anz_ind_anheizp>
+ <td>&nbsp;<script>document.writeln(Individualprogramm);document.writeln(Belegreifheizen);</script></td>
+ <td align='right'><select class='inputline2' id='p_anheizp_ind' name='?script:var(0,1,74,0,1)'>
+     <option value=0 <%assint(var(0,1,74),"SELECTED","","","")%>><script>document.writeln(Nein);</script></option>
+     <option value=1 <%assint(var(0,1,74),"","SELECTED","","")%>><script>document.writeln(Ja);</script></option>
+     </select>
+</td>
+<td></td>
+</tr>
+<script>
+var ind = parseInt("<%var(0,1,74)%>");
+document.getElementById('p_anheizp_ind').options[ind].selected=true;
+  var Val = parseInt("<%var(0,1,199)%>");
+  if (Val == 1)
+  document.getElementById('anz_ind_anheizp').value = "<%CurrUnit.anz_ind_anheizp%>";
+  else
+  document.getElementById('anz_ind_anheizp').style.display = 'none';
+</script>
+<tr>
+ <td>&nbsp;</td>
+ <td>&nbsp;</td>
+ <td>&nbsp;</td>
+</tr>
+<!-- versteckte Felder -->
+<tr>
+ <td>&nbsp;</td>
+ <td></td>
+ <td></td>
+ <td></td>
+</tr>
+</tbody>
+  <tr>
+    <td align="center" colspan=4><input id="abbrechen" class="submit" type="button" onclick='document.location="h_specialfunctions.html"' value=>
+      &nbsp;&nbsp;<input id="speichern" class="submit" type="submit" value=>
+         <script type="text/javascript">
+         document.getElementById('abbrechen').value=Abbrechen;
+         document.getElementById('speichern').value=Speichern;
+         </script>
+    </td>
+  </tr>
+</form>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- inhalt -->
+<div class="fusszeile">
+<div style="float: left;"><a href="javascript:print();"><img src="../index_img/drucken.gif" id="seitedrucken" border="0" title=>
+<script>document.writeln(Drucken);</script></a>
+<script type="text/javascript">
+document.getElementById('seitedrucken').title=seitedrucken;
+</script>
+</div>
+<div style="float: right;"><a href="#oben"><img src="../index_img/pfeilnachoben.gif" alt="Nach Oben" border="0" height="5" width="7"> <script>document.writeln(nachOben);</script></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

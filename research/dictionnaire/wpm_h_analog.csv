@@ -1,0 +1,18 @@
+h,nom,type,acces,unite,section
+27,Außentemperatur (R1),Float 16 bit,R,°C,Mesures / Betriebsdaten
+29,Temperatur Ruecklauf (R2),Float 16 bit,R,°C,Mesures / Betriebsdaten
+28,Temperatur Rücklaufsoll,Float 16 bit,R,°C,Mesures / Betriebsdaten
+30,Temperatur Warmwasser (R3),Float 16 bit,R,°C,Mesures / Betriebsdaten
+40,Temperatur Warmwassersoll,Float 16 bit,R,°C,Mesures / Betriebsdaten
+31,Temperatur Vorlauf (R9),Float 16 bit,R,°C,Mesures / Betriebsdaten
+41,Temperatur Wärmequellenaustritt (R6),Float 16 bit,R,°C,Mesures / Betriebsdaten
+32,Solltemperatur 2.Heizkreis,Float 16 bit,R,°C,Mesures / Betriebsdaten
+33,Temperatur 2.Heizkreis (R5),Float 16 bit,R,°C,Mesures / Betriebsdaten
+34,Solltemperatur 3.Heizkreis,Float 16 bit,R,°C,Mesures / Betriebsdaten
+35,Temperatur 3.Heizkreis (R13),Float 16 bit,R,°C,Mesures / Betriebsdaten
+36,Raumtemperatur 1 / RT-RTH Econ,Float 16 bit,R,°C,Mesures / Betriebsdaten
+38,Raumtemperatur 2,Float 16 bit,R,°C,Mesures / Betriebsdaten
+37,Raumfeuchte 1 / RT-RTH Econ,Float 16 bit,R,°C,Mesures / Betriebsdaten
+39,Raumfeuchte 2,Float 16 bit,R,°C,Mesures / Betriebsdaten
+42,Vorlauftemperatur (R11),Float 16 bit,R,°C,Mesures / Betriebsdaten
+43,Rücklauftemperatur (R4),Float 16 bit,R,°C,Mesures / Betriebsdaten

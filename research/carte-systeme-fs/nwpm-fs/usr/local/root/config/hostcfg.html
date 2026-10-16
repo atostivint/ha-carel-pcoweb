@@ -1,0 +1,735 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!--tagparser="/pcotagfilt"-->
+<head>
+  <meta content="text/html; charset=ISO-8859-15" http-equiv="content-type">
+  <link rel="stylesheet" href="style.css" type="text/css">
+  <title>Notification Editor</title>
+  <style type="text/css">
+    ul {list-style-type: none; font-size: 14px; margin: 10px; padding: 0px;}
+    li {list-style-type: none; font-size: 14px; margin: 10px; padding: 0px;}
+    table {font-size: 14px; font-family: Verdana, Arial, Helvetica, sans-serif;}
+    form {border: 1px solid #cccccc; padding-bottom: 10px;}
+    td {font-weight: bold; width: 200px}
+    input {width: 300px; font-weight: normal}
+  </style>
+  <script type="text/javascript">
+
+function getTimeZone()
+{
+        timezone="<%getdb('ssmtp.conf','email_offset_utc')%>"
+	if ( timezone == "" )
+		timezone="+0000"
+
+	 document.getElementById('timezone'+timezone).selected = true;
+}
+
+function popitup(url,name)
+
+{
+    newwindow=window.open(url,name,'height=400, width=500,toolbar=no,status=no,menubar=no,scrollbars=no,resizable=yes');
+        if (window.focus) {newwindow.focus()}
+        return false;
+}
+
+function showftp(name) {
+   if ( name == "tab_host_1" ) {
+   	document.getElementById('host_1').style.display = 'block';
+	document.getElementById('host_2').style.display = 'none';
+   	document.getElementById('host_3').style.display = 'none';
+	document.getElementById('host_4').style.display = 'none';
+	document.getElementById('host_5').style.display = 'none';
+   }
+
+   if ( name == "tab_host_2" ) {
+   	document.getElementById('host_1').style.display = 'none';
+	document.getElementById('host_2').style.display = 'block';
+   	document.getElementById('host_3').style.display = 'none';
+	document.getElementById('host_4').style.display = 'none';
+	document.getElementById('host_5').style.display = 'none';
+   }
+
+   if ( name == "tab_host_3" ) {
+   	document.getElementById('host_1').style.display = 'none';
+	document.getElementById('host_2').style.display = 'none';
+   	document.getElementById('host_3').style.display = 'block';
+	document.getElementById('host_4').style.display = 'none';
+	document.getElementById('host_5').style.display = 'none';
+   }
+
+   if ( name == "tab_host_4" ) {
+   	document.getElementById('host_1').style.display = 'none';
+	document.getElementById('host_2').style.display = 'none';
+   	document.getElementById('host_3').style.display = 'none';
+	document.getElementById('host_4').style.display = 'block';
+	document.getElementById('host_5').style.display = 'none';
+   }
+
+   if ( name == "tab_host_5" ) {
+   	document.getElementById('host_1').style.display = 'none';
+	document.getElementById('host_2').style.display = 'none';
+   	document.getElementById('host_3').style.display = 'none';
+	document.getElementById('host_4').style.display = 'none';
+	document.getElementById('host_5').style.display = 'block';
+   }
+
+}
+
+// function hide(name) {
+//    document.getElementById(name).style.visibility="hidden";
+// }
+
+  </script>
+</head>
+
+<body style="background-color: #ffffff; margin: 0px; border: 0px" onLoad="showftp('tab_host_1'); getTimeZone();">
+
+<table style="width: 100%; border: 0px; vertical-align: middle;" cellpadding="0" cellspacing="0">
+  <tbody>
+    <tr style="background-image: url('img/pw_background_logo.jpg');">
+      <td style="width: 435px; height: 112px; text-align: left;"><img style="width: 435px; height: 112px" alt="Logo pCOWeb" src="img/pw_logo.jpg"></td>
+      <td style="height: 112px;"><img style="width: 1px; height: 112px;" alt="background" src="img/pw_background_logo.jpg" border="0"></td>
+      <td style="width: 182px; height: 112px; text-align: right;"><a href="http://www.carel.com" target="_blank"><img style="width: 182px; height: 112px;" alt="Logo Carel" src="img/pw_logo_carel.jpg" border="0"></a></td>
+    </tr>
+    <tr style="height: 4px; background-image: url('img/pw_shadow.jpg')">
+     <td colspan="3" rowspan="1"><img style="width: 1px; height: 4px" alt="Shadow" src="img/pw_shadow.jpg" border="0"></td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
+<div style="margin: 10px; padding: 10px;">
+
+<form id="form1" method="POST" action="hostcfg.html#snmp">
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold"><a style="text-decoration: none; color: black" name=snmp>SNMP Configuration</a></li>
+</ul>
+
+<!-- TODO copiare da configurazione FTP per la gestione dei recipients-->
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Recipient 1</li>
+</ul>
+
+<table style="margin-left: 20px">
+	<tr>
+    	    <td>Hostname*</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host1_hostname')" value="<%getdb('snmptrap','host1_hostname')%>" size="20">
+	    </td>
+	</tr>
+	<tr>
+	    <td>Community</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host1_community')" value="<%getdb('snmptrap','host1_community')%>" size="20">	
+	    </td>
+	</tr>
+</table>
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Recipient 2</li>
+</ul>
+
+
+<table style="margin-left: 20px">
+	<tr>
+    	    <td>Hostname</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host2_hostname')" value="<%getdb('snmptrap','host2_hostname')%>" size="20">
+	    </td>
+	</tr>
+	<tr>
+	    <td>Community</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host2_community')" value="<%getdb('snmptrap','host2_community')%>" size="20">	
+	    </td>
+	</tr>
+</table>
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Recipient 3</li>
+</ul>
+
+<table style="margin-left: 20px">
+	<tr>
+    	    <td>Hostname</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host3_hostname')" value="<%getdb('snmptrap','host3_hostname')%>" size="20">
+	    </td>
+	</tr>
+	<tr>
+	    <td>Community</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host3_community')" value="<%getdb('snmptrap','host3_community')%>" size="20">	
+	    </td>
+	</tr>
+</table>
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Recipient 4</li>
+</ul>
+
+<table style="margin-left: 20px">
+	<tr>
+    	    <td>Hostname</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host4_hostname')" value="<%getdb('snmptrap','host4_hostname')%>" size="20">
+	    </td>
+	</tr>
+	<tr>
+	    <td>Community</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host4_community')" value="<%getdb('snmptrap','host4_community')%>" size="20">	
+	    </td>
+	</tr>
+</table>
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000">Recipient 5</li>
+</ul>
+
+<table style="margin-left: 20px">
+	<tr>
+    	    <td>Hostname</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host5_hostname')" value="<%getdb('snmptrap','host5_hostname')%>" size="20">
+	    </td>
+	</tr>
+	<tr>
+	    <td>Community</td>
+    	    <td>
+		<input type="text" name="?script:setdb('snmptrap','host5_community')" value="<%getdb('snmptrap','host5_community')%>" size="20">	
+	    </td>
+	</tr>
+</table>
+
+<ul style="width: 650px; margin-left: 20px;">
+    <li style="font-size: 10px; font-weight: bold">(*) Mandatory</li>
+</ul>
+
+<input style="margin-left: 20px;" type="submit" value="Store the SNMP configuration">
+
+</form>
+
+<form id="form2" method="GET" action="hostcfg.html#email">
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000"><a style="text-decoration: none; color: black" name=email>E-Mail Configuration</a></li>
+</ul>
+
+<table style="margin-left: 20px;">
+    <tr>
+        <td style="font-weight: bold; width: 200px">Username</td>
+	<td><input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','USERNAME')" value="<%getdb('ssmtp.conf','USERNAME')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Password</td>
+        <td>
+			<input style="width: 300px" type="password" name="?script:setdb('ssmtp.conf','PASSWORD')" value="<%getdb('ssmtp.conf','PASSWORD')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">E-Mail Account*</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','SENDER')" value="<%getdb('ssmtp.conf','SENDER')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Identification</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','IDENTIFY')" value="<%getdb('ssmtp.conf','IDENTIFY')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Reply to</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','REPLY_TO')" value="<%getdb('ssmtp.conf','REPLY_TO')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Destination #1*</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','DESTINATION1')" value="<%getdb('ssmtp.conf','DESTINATION1')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Destination #2</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','DESTINATION2')" value="<%getdb('ssmtp.conf','DESTINATION2')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Destination #3</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','DESTINATION3')" value="<%getdb('ssmtp.conf','DESTINATION3')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Destination #4</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','DESTINATION4')" value="<%getdb('ssmtp.conf','DESTINATION4')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Destination #5</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','DESTINATION5')" value="<%getdb('ssmtp.conf','DESTINATION5')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">SMTP Server Address*</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','MAILHUB')" value="<%getdb('ssmtp.conf','MAILHUB')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">XML template for attachment</td>
+        <td>
+            <table style="margin: 0px; padding: 0px;" border="0" cellpadding="0" cellspacing="0">
+              <tr>
+                <td><input style="width: 300px" id=attachement_smtp type="text" name="?script:setdb('ssmtp.conf','attach_file')" value="<%getdb('ssmtp.conf','attach_file')%>"></td>
+                <td><input style="margin-left: 10px; width: 100px; color:red;font-weight:bold;text-decoration: underline" type=button value="Pick" onClick="return popitup('pw_choose_xml_smtp.cgi','filechoser')"></td>
+              </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Attached file name**</td>
+        <td>
+		<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','email_attach_name')" value="<%getdb('ssmtp.conf','email_attach_name')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Offset from UTC***</td>
+        <!--<td>
+		<input style="width: 300px" type="text" name="?script:setdb('ssmtp.conf','email_offset_utc')" value="<%getdb('ssmtp.conf','email_offset_utc')%>">
+        </td>-->
+	<td>
+	<select name="?script:setdb('ssmtp.conf','email_offset_utc')">
+		<option value="-1100" id="timezone-1100">-11:00</option>
+		<option value="-1000" id="timezone-1000">-10:00</option>
+		<option value="-0930" id="timezone-0930">-09:30</option>
+		<option value="-0900" id="timezone-0900">-09:00</option>
+		<option value="-0800" id="timezone-0800">-08:00</option>
+		<option value="-0700" id="timezone-0700">-07:00</option>
+		<option value="-0600" id="timezone-0600">-06:00</option>
+		<option value="-0500" id="timezone-0500">-05:00</option>
+		<option value="-0430" id="timezone-0430">-04:30</option>
+		<option value="-0400" id="timezone-0400">-04:00</option>
+		<option value="-0330" id="timezone-0330">-03:30</option>
+		<option value="-0300" id="timezone-0300">-03:00</option>
+		<option value="-0200" id="timezone-0200">-02:00</option>
+		<option value="-0100" id="timezone-0100">-01:00</option>
+		<option value="+0000" id="timezone+0000">+00:00</option>
+		<option value="+0100" id="timezone+0100">+01:00</option>
+		<option value="+0200" id="timezone+0200">+02:00</option>
+		<option value="+0300" id="timezone+0300">+03:00</option>
+		<option value="+0330" id="timezone+0330">+03:30</option>
+		<option value="+0400" id="timezone+0400">+04:00</option>
+		<option value="+0430" id="timezone+0430">+04:30</option>
+		<option value="+0500" id="timezone+0500">+05:00</option>
+		<option value="+0530" id="timezone+0530">+05:30</option>
+		<option value="+0600" id="timezone+0600">+06:00</option>
+		<option value="+0630" id="timezone+0630">+06:30</option>
+		<option value="+0700" id="timezone+0700">+07:00</option>
+		<option value="+0800" id="timezone+0800">+08:00</option>
+		<option value="+0900" id="timezone+0900">+09:00</option>
+		<option value="+0930" id="timezone+0930">+09:30</option>
+		<option value="+1000" id="timezone+1000">+10:00</option>
+		<option value="+1100" id="timezone+1100">+11:00</option>
+		<option value="+1130" id="timezone+1130">+11:30</option>
+		<option value="+1200" id="timezone+1200">+12:00</option>
+		<option value="+1300" id="timezone+1300">+13:00</option>
+		<option value="+1400" id="timezone+1400">+14:00</option>
+		<!--
+		<option value="-1100" <%checkdbsel('ssmtp.conf','email_offset_utc','-1100')%>>-11:00</option>
+		<option value="-1000" <%checkdbsel('ssmtp.conf','email_offset_utc','-1000')%>>-10:00</option>
+		<option value="-0930" <%checkdbsel('ssmtp.conf','email_offset_utc','-0930')%>>-09:30</option>
+		<option value="-0900" <%checkdbsel('ssmtp.conf','email_offset_utc','-0900')%>>-09:00</option>
+		<option value="-0800" <%checkdbsel('ssmtp.conf','email_offset_utc','-0800')%>>-08:00</option>
+		<option value="-0700" <%checkdbsel('ssmtp.conf','email_offset_utc','-0700')%>>-07:00</option>
+		<option value="-0600" <%checkdbsel('ssmtp.conf','email_offset_utc','-0600')%>>-06:00</option>
+		<option value="-0500" <%checkdbsel('ssmtp.conf','email_offset_utc','-0500')%>>-05:00</option>
+		<option value="-0430" <%checkdbsel('ssmtp.conf','email_offset_utc','-0430')%>>-04:30</option>
+		<option value="-0400" <%checkdbsel('ssmtp.conf','email_offset_utc','-0400')%>>-04:00</option>
+		<option value="-0330" <%checkdbsel('ssmtp.conf','email_offset_utc','-0330')%>>-03:30</option>
+		<option value="-0300" <%checkdbsel('ssmtp.conf','email_offset_utc','-0300')%>>-03:00</option>
+		<option value="-0200" <%checkdbsel('ssmtp.conf','email_offset_utc','-0200')%>>-02:00</option>
+		<option value="-0100" <%checkdbsel('ssmtp.conf','email_offset_utc','-0100')%>>-01:00</option>
+		<option value="+0000" <%checkdbsel('ssmtp.conf','email_offset_utc','+0000')%>>+00:00</option>
+		<option value="+0100" <%checkdbsel('ssmtp.conf','email_offset_utc','+0100')%>>+01:00</option>
+		<option value="+0200" <%checkdbsel('ssmtp.conf','email_offset_utc','+0200')%>>+02:00</option>
+		<option value="+0300" <%checkdbsel('ssmtp.conf','email_offset_utc','+0300')%>>+03:00</option>
+		<option value="+0330" <%checkdbsel('ssmtp.conf','email_offset_utc','+0330')%>>+03:30</option>
+		<option value="+0400" <%checkdbsel('ssmtp.conf','email_offset_utc','+0400')%>>+04:00</option>
+		<option value="+0430" <%checkdbsel('ssmtp.conf','email_offset_utc','+0430')%>>+04:30</option>
+		<option value="+0500" <%checkdbsel('ssmtp.conf','email_offset_utc','+0500')%>>+05:00</option>
+		<option value="+0530" <%checkdbsel('ssmtp.conf','email_offset_utc','+0530')%>>+05:30</option>
+		<option value="+0600" <%checkdbsel('ssmtp.conf','email_offset_utc','+0600')%>>+06:00</option>
+		<option value="+0630" <%checkdbsel('ssmtp.conf','email_offset_utc','+0630')%>>+06:30</option>
+		<option value="+0700" <%checkdbsel('ssmtp.conf','email_offset_utc','+0700')%>>+07:00</option>
+		<option value="+0800" <%checkdbsel('ssmtp.conf','email_offset_utc','+0800')%>>+08:00</option>
+		<option value="+0900" <%checkdbsel('ssmtp.conf','email_offset_utc','+0900')%>>+09:00</option>
+		<option value="+0930" <%checkdbsel('ssmtp.conf','email_offset_utc','+0930')%>>+09:30</option>
+		<option value="+1000" <%checkdbsel('ssmtp.conf','email_offset_utc','+1000')%>>+10:00</option>
+		<option value="+1100" <%checkdbsel('ssmtp.conf','email_offset_utc','+1100')%>>+11:00</option>
+		<option value="+1130" <%checkdbsel('ssmtp.conf','email_offset_utc','+1130')%>>+11:30</option>
+		<option value="+1200" <%checkdbsel('ssmtp.conf','email_offset_utc','+1200')%>>+12:00</option>
+		<option value="+1300" <%checkdbsel('ssmtp.conf','email_offset_utc','+1300')%>>+13:00</option>
+		<option value="+1400" <%checkdbsel('ssmtp.conf','email_offset_utc','+1400')%>>+14:00</option>
+		-->
+	</select>
+	</td>
+    </tr>
+</table>
+
+<ul style="width: 650px; margin-left: 20px;">
+    <li style="font-size: 10px; font-weight: bold">(*) Mandatory</li>
+    <li style="font-size: 10px; font-weight: bold">(**) Adding "(date)" to the initial part of "Attached filename name", pCOWeb will substitute (date) with the pCOWeb's system clock date.<br> Using <i>(date)-output.xml</i> will give, as examples, 2006-07-27_105523-output.xml where 2006 is the year, 7 the month, 27 the day and 105523 are the hours, minutes and seconds.</li>
+    <li style="font-size: 10px; font-weight: bold">(***) This represents the offset between local time (where pCOWeb is installed) and UTC. It has to be expressed, as examples, +0100 (Paris,Rome,Berlin time), -0500 (New York time) or +0530 (Mumbay time).</li>
+</ul>
+
+<input style="margin-left: 20px;" type="submit" value="Store the E-MAIL configuration">
+
+</form>
+
+<form id="form3" method="POST" action="hostcfg.html#ftppush">  <!-- FTP PUSH -->
+
+<ul>
+    <li style="padding-top: 10px; border: 0px; margin: 0px; font-weight: bold; color: #000000"><a style="text-decoration: none; color: black" name=ftppush>Ftp Push Configuration</a></li>
+</ul>
+
+<table id=tab_main style="width: 630px; margin-left:20px; padding-bottom:20px"> <!-- FTP PUSH Common -->
+    <tr>
+        <td style="font-weight: bold; width: 200px">Input FileName*</td>
+        <td><table border="0" cellpadding="0" cellspacing="0">
+		<tr>
+			<td><input style="width: 300px" id=attachement_ftpp type="text" name="?script:setdb('ftppush.conf','filename_input')" value="<%getdb('ftppush.conf','filename_input')%>"></td>
+			<td><input style="margin-left: 10px; width: 100px; color:red;font-weight:bold;text-decoration: underline" type=button value="Pick" onClick="return popitup('pw_choose_xml_ftpp.cgi','filechoser')"></td>
+		</tr>
+	</table></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Output FileName**</td>
+        <td><input style="width: 300px" type="text" name="?script:setdb('ftppush.conf','filename_output')" value="<%getdb('ftppush.conf','filename_output')%>"></td>
+    </tr>
+<!--
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Proxy Address</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ftppush.conf','proxy_address')" value="<%getdb('ftppush.conf','proxy_address')%>">
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Proxy Port</td>
+        <td>
+			<input style="width: 300px" type="text" name="?script:setdb('ftppush.conf','proxy_port')" value="<%getdb('ftppush.conf','proxy_port')%>">
+        </td>
+    </tr>
+-->
+</table>
+
+<!-- TODO commento per completare campi-->
+
+<div id=host_1 style="display: block">  <!-- HOST 1 -->
+
+<table class="gen1">
+  <tr> 
+    <td class="imagetabls"></td>
+    <td class="seltabm"><a class=gtablink style="color: black" href='hostcfg.html#ftppush' onClick="showftp('tab_host_1');">Recipient 1</a></td>
+    <td class="imagetabrs"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_2');">Recipient 2</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_3');">Recipient 3</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_4');">Recipient 4</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_5');">Recipient 5</a></td>
+    <td class="imagetabr"></td>
+  </tr>
+</table>
+
+<table style="margin-left: 20px; width: 535px; padding: 10px 20px; border: 1px solid #cccccc">
+    <tr style="height: 30px">
+       <td style="font-weight: bold; color: #000000">Recipient 1</td>
+    </tr>
+    <tr style=" height: 30px">
+        <td style="font-weight: bold; width: 200px">Enabled</td>
+        <td>
+          <input style="width: 13px;" type="radio" id='en_ftp_server_1a' name="?script:setdb('ftppush.conf','server_enable_1')" value='1' <%checkdbradio('ftppush.conf','server_enable_1','1')%>>Yes
+          <input style="width: 13px" type="radio" id='en_ftp_server_1b' name="?script:setdb('ftppush.conf','server_enable_1')" value='0' <%checkdbradio('ftppush.conf','server_enable_1','0')%>>No
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Address*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_address')" value="<%getdb('ftppush.conf','server_address')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Port</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_port')" value="<%getdb('ftppush.conf','server_port')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Username*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_username')" value="<%getdb('ftppush.conf','server_username')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Password*</td>
+        <td><input type="password" name="?script:setdb('ftppush.conf','server_password')" value="<%getdb('ftppush.conf','server_password')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Path</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_path')" value="<%getdb('ftppush.conf','server_path')%>"></td>
+    </tr>
+</table>
+</div>
+
+<div id=host_2 style="display: none">  <!-- HOST 2 -->
+
+<table class="gen1">
+  <tr> 
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_1');">Recipient 1</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabls"></td>
+    <td class="seltabm"><a class=gtablink style="color: black" href='hostcfg.html#ftppush' onClick="showftp('tab_host_2');">Recipient 2</a></td>
+    <td class="imagetabrs"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_3');">Recipient 3</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_4');">Recipient 4</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_5');">Recipient 5</a></td>
+    <td class="imagetabr"></td>
+  </tr>
+</table>
+
+<table style="margin-left: 20px; width: 535px; padding: 10px 20px; border: 1px solid #cccccc">
+    <tr style="height: 30px">
+       <td style="font-weight: bold; color: #000000">Recipient 2</td>
+    </tr>
+    <tr style=" height: 30px">
+        <td style="font-weight: bold; width: 200px">Enabled</td>
+        <td>
+          <input style="width: 13px;" type="radio" id='en_ftp_server_2a' name="?script:setdb('ftppush.conf','server_enable_2')" value='1' <%checkdbradio('ftppush.conf','server_enable_2','1')%>>Yes
+          <input style="width: 13px" type="radio" id='en_ftp_server_2b' name="?script:setdb('ftppush.conf','server_enable_2')" value='0' <%checkdbradio('ftppush.conf','server_enable_2','0')%>>No
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Address*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_address_2')" value="<%getdb('ftppush.conf','server_address_2')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Port</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_port_2')" value="<%getdb('ftppush.conf','server_port_2')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Username*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_username_2')" value="<%getdb('ftppush.conf','server_username_2')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Password*</td>
+        <td><input type="password" name="?script:setdb('ftppush.conf','server_password_2')" value="<%getdb('ftppush.conf','server_password_2')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Path</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_path_2')" value="<%getdb('ftppush.conf','server_path_2')%>"></td>
+    </tr>
+</table>
+</div>
+
+<div id=host_3 style="display: none">  <!-- HOST 3 -->
+
+<table class="gen1">
+  <tr> 
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_1');">Recipient 1</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_2');">Recipient 2</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabls"></td>
+    <td class="seltabm"><a class=gtablink style="color: black" href='hostcfg.html#ftppush' onClick="showftp('tab_host_3');">Recipient 3</a></td>
+    <td class="imagetabrs"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_4');">Recipient 4</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_5');">Recipient 5</a></td>
+    <td class="imagetabr"></td>
+  </tr>
+</table>
+
+<table style="margin-left: 20px; width: 535px; padding: 10px 20px; border: 1px solid #cccccc">
+    <tr style="height: 30px">
+       <td style="font-weight: bold; color: #000000">Recipient 3</td>
+    </tr>
+    <tr style=" height: 30px">
+        <td style="font-weight: bold; width: 200px">Enabled</td>
+        <td>
+          <input style="width: 13px;" type="radio" id='en_ftp_server_3a' name="?script:setdb('ftppush.conf','server_enable_3')" value='1' <%checkdbradio('ftppush.conf','server_enable_3','1')%>>Yes
+          <input style="width: 13px" type="radio" id='en_ftp_server_3b' name="?script:setdb('ftppush.conf','server_enable_3')" value='0' <%checkdbradio('ftppush.conf','server_enable_3','0')%>>No
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Address*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_address_3')" value="<%getdb('ftppush.conf','server_address_3')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Port</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_port_3')" value="<%getdb('ftppush.conf','server_port_3')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Username*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_username_3')" value="<%getdb('ftppush.conf','server_username_3')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Password*</td>
+        <td><input type="password" name="?script:setdb('ftppush.conf','server_password_3')" value="<%getdb('ftppush.conf','server_password_3')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Path</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_path_3')" value="<%getdb('ftppush.conf','server_path_3')%>"></td>
+    </tr>
+</table>
+</div>
+
+<div id=host_4 style="display: none">  <!-- HOST 4 -->
+
+<table class="gen1">
+  <tr> 
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_1');">Recipient 1</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_2');">Recipient 2</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_3');">Recipient 3</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabls"></td>
+    <td class="seltabm"><a class=gtablink style="color: black" href='hostcfg.html#ftppush' onClick="showftp('tab_host_4');">Recipient 4</a></td>
+    <td class="imagetabrs"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_5');">Recipient 5</a></td>
+    <td class="imagetabr"></td>
+  </tr>
+</table>
+
+<table style="margin-left: 20px; width: 535px; padding: 10px 20px; border: 1px solid #cccccc">
+        <tr style="height: 30px">
+       <td style="font-weight: bold; color: #000000">Recipient 4</td>
+    </tr>
+    <tr style=" height: 30px">
+        <td style="font-weight: bold; width: 200px">Enabled</td>
+        <td>
+          <input style="width: 13px;" type="radio" id='en_ftp_server_4a' name="?script:setdb('ftppush.conf','server_enable_4')" value='1' <%checkdbradio('ftppush.conf','server_enable_4','1')%>>Yes
+          <input style="width: 13px" type="radio" id='en_ftp_server_4b' name="?script:setdb('ftppush.conf','server_enable_4')" value='0' <%checkdbradio('ftppush.conf','server_enable_4','0')%>>No
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Address*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_address_4')" value="<%getdb('ftppush.conf','server_address_4')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Port</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_port_4')" value="<%getdb('ftppush.conf','server_port_4')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Username*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_username_4')" value="<%getdb('ftppush.conf','server_username_4')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Password*</td>
+        <td><input type="password" name="?script:setdb('ftppush.conf','server_password_4')" value="<%getdb('ftppush.conf','server_password_4')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Path</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_path_4')" value="<%getdb('ftppush.conf','server_path_4')%>"></td>
+    </tr>
+</table>
+</div>
+
+<div id=host_5 style="display: none">  <!-- HOST 5 -->
+
+<table class="gen1">
+  <tr> 
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_1');">Recipient 1</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_2');">Recipient 2</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_3');">Recipient 3</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabl"></td>
+    <td class="graytabm"><a class=gtablink href='hostcfg.html#ftppush' onClick="showftp('tab_host_4');">Recipient 4</a></td>
+    <td class="imagetabr"></td>
+    <td class="imagetabls"></td>
+    <td class="seltabm"><a class=gtablink style="color: black" href='hostcfg.html#ftppush' onClick="showftp('tab_host_5');">Recipient 5</a></td>
+    <td class="imagetabrs"></td>
+  </tr>
+</table>
+
+<table style="margin-left: 20px; width: 535px; padding: 10px 20px; border: 1px solid #cccccc">
+    <tr style="height: 30px">
+       <td style="font-weight: bold; color: #000000">Recipient 5</td>
+    </tr>
+    <tr style=" height: 30px">
+        <td style="font-weight: bold; width: 200px">Enabled</td>
+        <td>
+          <input style="width: 13px;" type="radio" id='en_ftp_server_5a' name="?script:setdb('ftppush.conf','server_enable_5')" value='1' <%checkdbradio('ftppush.conf','server_enable_5','1')%>>Yes
+          <input style="width: 13px" type="radio" id='en_ftp_server_5b' name="?script:setdb('ftppush.conf','server_enable_5')" value='0' <%checkdbradio('ftppush.conf','server_enable_5','0')%>>No
+        </td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Address*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_address_5')" value="<%getdb('ftppush.conf','server_address_5')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">Server Port</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_port_5')" value="<%getdb('ftppush.conf','server_port_5')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Username*</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_username_5')" value="<%getdb('ftppush.conf','server_username_5')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Password*</td>
+        <td><input type="password" name="?script:setdb('ftppush.conf','server_password_5')" value="<%getdb('ftppush.conf','server_password_5')%>"></td>
+    </tr>
+    <tr>
+        <td style="font-weight: bold; width: 200px">FTP Path</td>
+        <td><input type="text" name="?script:setdb('ftppush.conf','server_path_5')" value="<%getdb('ftppush.conf','server_path_5')%>"></td>
+    </tr>
+</table>
+
+</div>
+
+<ul style="width: 650px; margin-left: 20px">
+    <li style="font-size: 10px; font-weight: bold">(*) Mandatory</li>
+    <li style="font-size: 10px; font-weight: bold">(**) Adding "(date)" to the initial part of "Output FileName", pCOWeb will substitute (date) with the pCOWeb's system clock date. Using <i>(date)-output.xml</i> will give, as examples, 2006-07-27_105523-output.xml where 2006 is the year, 7 the month, 27 the day and 105523 are the hours, minutes and seconds.</li>
+    <li style="font-size: 10px; font-weight: bold">(***) The button stores ALL the recipients' parameters, even those parameters of hidden recipients</li>
+</ul>
+
+<input type="hidden" name="?script:setdb('notifycfg','handler_type_3')" value="ftppush">
+<input style="margin-left: 20px;" type="submit" value="Store the FTP PUSH configuration***">
+
+
+</form>
+
+</div>
+
+<div style="text-decoration: none; padding-left: 10px; padding-bottom: 10px; border: 0px none 0; vertical-align: bottom; text-align: center; text-decoration: none;">
+  <a href="javascript:window.close();">Close Window</a>
+</div>
+</body>
+</html>
