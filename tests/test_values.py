@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import importlib
 import re
+from datetime import datetime, timezone
 import sys
 import types
 from pathlib import Path
@@ -19,12 +20,26 @@ client = importlib.import_module("carel_under_test.client")
 
 
 def test_oids_et_cles_uniques():
-    """Un OID = une variable : attrape les doublons du type other.integer28."""
+    """Un OID = une variable, sauf alias déclaré : attrape les doublons d'OID.
+
+    `other.integer28` était un doublon exact de `circuit_setpoint` (même OID, deux
+    capteurs). Seul un alias inscrit dans `ALIASED_OIDS` — et justifié en commentaire —
+    a le droit de faire exception.
+    """
     oids = [v.oid for v in const.VARIABLES]
     keys = [v.key for v in const.VARIABLES]
-    assert len(set(oids)) == len(oids)
+    doublons = {o for o in oids if oids.count(o) > 1}
+    assert doublons <= const.ALIASED_OIDS, doublons
     assert len(set(keys)) == len(keys)
     assert all(o.startswith("1.3.6.1.") for o in oids)
+
+
+def test_requete_par_etage_sans_doublon():
+    """Une requête groupée n'énumère jamais deux fois le même registre."""
+    for tier in (const.TIER_FAST, const.TIER_SLOW):
+        oids = const.oids_for_tier(tier)
+        assert len(set(oids)) == len(oids), tier
+        assert len(oids) == len({v.oid for v in const.variables_for_tier(tier)})
 
 
 def test_champ_de_lecture_par_defaut_et_lecture_seule():
@@ -292,6 +307,28 @@ def test_tout_registre_numerique_nomme_a_une_borne():
     assert sans_borne == [], sans_borne
     # le bornier ne documente que des indices de la table 1
     assert all(i.isdigit() for i in const.TERMINALS)
+
+
+def test_instant_de_demarrage_du_controleur():
+    """Le controleur publie une DUREE de fonctionnement ; l'integration en fait une DATE.
+
+    « 31 200 000 s » ne dit rien a personne, « demarre le ... » si. Les deux capteurs lisent
+    le meme registre (sysUpTime, en centiemes de seconde) : la duree brute d'un cote,
+    l'instant calcule de l'autre.
+    """
+    duree = const.VARIABLES_BY_KEY["controller_uptime"]
+    demarre = const.VARIABLES_BY_KEY["controller_started"]
+    assert demarre.oid == duree.oid
+    assert demarre.device_class == "timestamp"
+    assert demarre.state_class is None and demarre.unit is None  # une date ne s'agrege pas
+    assert duree.convert("3120000000") == 31200000               # la duree reste un nombre
+    valeur = demarre.convert("3120000000")
+    assert isinstance(valeur, datetime) and valeur.tzinfo is not None
+    age = (datetime.now(timezone.utc) - valeur).total_seconds()
+    assert abs(age - 31200000) <= 5, age
+    # une lecture absente ne doit pas fabriquer une date
+    assert demarre.convert("") is None
+    assert demarre.convert("No Such Instance currently exists at this OID") is None
 
 
 def test_migration_des_cles_renommees():

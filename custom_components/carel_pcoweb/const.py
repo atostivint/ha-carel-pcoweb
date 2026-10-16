@@ -22,6 +22,7 @@ Un registre que les deux sources laissent sans libellé garde un nom descriptif
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from datetime import datetime, timedelta, timezone
 from typing import Any
 
 DOMAIN = "carel_pcoweb"
@@ -149,6 +150,8 @@ class CarelVariable:
     binary_class: str | None = None
     # Valeur brute considérée comme "allumée" (binary_sensor).
     on_values: tuple[str, ...] = ("1",)
+    # Durée de fonctionnement en secondes à convertir en instant de mise sous tension.
+    as_boot_time: bool = False
     # Correspondance brute -> texte (capteurs à états).
     enums: dict[str, str] = field(default_factory=dict)
 
@@ -169,6 +172,12 @@ class CarelVariable:
             number = float(text) * self.scale
         except ValueError:
             return None
+        if self.as_boot_time:
+            # « Démarré le » : le contrôleur publie une DURÉE de fonctionnement, pas une
+            # date. On la retranche de l'instant de lecture. La valeur est stable — les
+            # deux termes avancent ensemble — et ne dépend donc pas de la cadence de
+            # lecture.
+            return datetime.now(timezone.utc) - timedelta(seconds=number)
         if self.scale == 0.1:
             return round(number, 1)
         if self.scale in (1.0, 0.01):
@@ -245,6 +254,11 @@ VARIABLES: tuple[CarelVariable, ...] = (
        tier=TIER_SLOW, unit="h", state_class="total_increasing"),
     _v("controller_uptime", OID_SYS_UPTIME, "Controller uptime", tier=TIER_SLOW,
        scale=0.01, unit="s", device_class="duration", state_class="total_increasing"),
+    # Même registre, autre lecture : la date de mise sous tension du contrôleur (16/10/2026).
+    # Une durée de 31 200 000 s ne dit rien à personne ; la date, si. Aucun `state_class` :
+    # une date n'est pas une mesure qui s'agrège.
+    _v("controller_started", OID_SYS_UPTIME, "Controller started", tier=TIER_SLOW,
+       scale=0.01, device_class="timestamp", as_boot_time=True),
 
     # --- Registres identifiés par la liste de points 08/2023 ----------------
     # Ces registres alimentaient le tableau de bord de diagnostic sous le nom
@@ -418,11 +432,29 @@ RENAMED_KEYS: dict[str, str] = {
 }
 
 
+# Registres volontairement lus DEUX fois, sous deux formes différentes.
+#
+# `test_oids_et_cles_uniques` interdit par défaut un OID porté par deux variables :
+# c'est le test qui a attrapé le doublon `integer27`/`integer28` de l'ancien YAML.
+# Une exception doit donc être déclarée ici, et justifiée : `sysUpTime` se lit comme
+# une durée (« 31 200 000 s ») et comme une date (« démarré le … »), deux informations
+# distinctes tirées d'un seul registre.
+ALIASED_OIDS: frozenset[str] = frozenset({OID_SYS_UPTIME})
+
+
 def variables_for_tier(tier: str) -> tuple[CarelVariable, ...]:
     """Variables d'un étage de rafraîchissement."""
     return tuple(v for v in VARIABLES if v.tier == tier)
 
 
 def oids_for_tier(tier: str) -> list[str]:
-    """Liste d'OID d'un étage, dans un ordre stable."""
-    return [v.oid for v in variables_for_tier(tier)]
+    """Liste d'OID d'un étage, dans un ordre stable et sans doublon.
+
+    Deux variables peuvent partager un registre (voir `ALIASED_OIDS`) : la requête
+    groupée ne doit l'énumérer qu'une fois, sinon le contrôleur répond deux fois à
+    la même question et l'étage coûte plus cher que nécessaire.
+    """
+    vus: dict[str, None] = {}
+    for variable in variables_for_tier(tier):
+        vus.setdefault(variable.oid, None)
+    return list(vus)

@@ -1,5 +1,21 @@
 # Journal des changements
 
+## 0.4.1 — 2026-10-16
+
+**« Démarré le » devient une date, et non plus une durée en secondes.**
+
+- Nouveau capteur `2.1.…` — le même registre que la durée de fonctionnement (`sysUpTime`,
+  en centièmes de seconde) — exposé en **date de mise sous tension** du contrôleur
+  (`device_class: timestamp`, sans `state_class` : une date ne s'agrège pas). Le calcul
+  retranche la durée de l'instant de lecture ; les deux termes avancent ensemble, la
+  valeur est donc stable et indépendante de la cadence de lecture.
+- La durée brute reste exposée : c'est la donnée du contrôleur, utile au diagnostic.
+- `2.1.2.67` s'appelle désormais « Heures 2e générateur (E10) », le nom que lui donne la
+  liste de points 08/2023 § 6.2 — « heures chaudière fioul » désignait la même sortie vue
+  par le générateur.
+- Tests : 23. Vérifié sur le contrôleur réel : `3121753165` centièmes de seconde donnent
+  361 jours de fonctionnement.
+
 ## 0.4.0 — 2026-10-16
 
 **Entrées et sorties numériques identifiées, borne par borne.** Six entités en plus,
