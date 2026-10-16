@@ -34,9 +34,38 @@ n'existe aucun code d'accès (le seul code du manuel est celui du télédiagnost
 * **menu utilisateur** (`Choix` → Réglages / Caract. exploitation / Historique) :
   tenir MENU appuyée quelques secondes — le manuel § 8.1 écrit « env. 5 secondes »,
   le guide rapide relié au même document écrit « MENU ou ESC, 2 secondes » ;
-* **pré-configuration** (mise en service) : ECHAP + MENU simultanément, env. 5 s ;
-* **niveau étendu, réservé aux professionnels** (ajoute Sorties, Entrées, Fonctions
-  spéciales, Modem) : MENU + ENTREE simultanément, env. 5 s.
+* **pré-configuration** (mise en service) : ECHAP + MENU simultanément, env. 5 s —
+  sortie par ECHAP ;
+* **niveau étendu, réservé aux professionnels** : MENU + ENTREE simultanément,
+  env. 5 s.
+
+**Le menu `Choix` et sa numérotation (relevés sur l'afficheur, 16/10/2026).**
+Le menu de niveau utilisateur compte trois entrées ; le niveau professionnel en
+ajoute quatre, et l'afficheur les **numérote** — ce que la notice ne donne jamais :
+
+| N° | Entrée | Niveau |
+|---|---|---|
+| 1 | `REGLAGES` | utilisateur |
+| 2 | `CARACT.EXPLOIT` | utilisateur |
+| 3 | `HISTORIQUE` | utilisateur |
+| 4 | `SORTIES` | professionnel |
+| 5 | `ENTREES` | professionnel |
+| 6 | `FONC. SPECIALE` | professionnel |
+| 7 | `MODEM` | professionnel |
+
+**Menus `SORTIES` et `ENTREES` : un contrôle direct sur l'écran.** L'afficheur
+écrit « Arrêt / Marche » en face de chaque sortie et « Contact ouvert / fermé » en
+face de chaque entrée numérique — les deux pressostats `F4` (haute pression) et
+`F5` (basse pression) sont donc lisibles **sans SNMP**, machine en marche. C'est le
+geste le plus simple pour voir si une entrée décroche sur place.
+
+**Télédiagnostic : le menu `MODEM` est renseigné sur cette installation** (relevé
+du 16/10/2026) — `Protocole` = `Local`, `Adresse` = `001`, `Débit en bauds` =
+`19200`, `Mode selection` = `TONALITE`, `Nombre sonneries avant réponse` = `1`,
+`Mot de passe` = `1234`. La notice § 9 prévoit exactement cette adresse `001` et un
+code dans la plage `0…1234…9999` : le raccordement à distance est donc **armé**, et
+c'est un moyen de lire la mémoire de défauts sans se déplacer. Le code appartient à
+l'appareil, pas à une personne.
 
 Le guide rapide ajoute deux gestes utiles : ESC tenue 3 s ramène à l'affichage
 standard, et une touche tenue 5 s active ou coupe le verrouillage du clavier.
@@ -78,6 +107,24 @@ OID_CAREL_PROBE = "1.3.6.1.4.1.9839.2.1.2.29.0"
 
 TIER_FAST = "fast"
 TIER_SLOW = "slow"
+
+# Frontière, dans la table digitale (`…9839.2.1.1.<index>.0`), entre une E/S
+# CÂBLÉE et un RÉGLAGE.
+#
+# Jusqu'à 99, les emplacements de cette table sont des entrées et des sorties
+# qui existent physiquement : le bornier `N1-J5/J7/J8` (entrées `ID<n>`) et
+# `N1-J12…J18` (sorties `NO<n>`) les porte, et une borne se vérifie sur le
+# schéma de raccordement. À partir de 100, ce sont des paramètres de
+# configuration — `.1[102]` « type de commutation du pressostat HP
+# (Oeffner/Schliesser) », `.1[103]` idem pour la basse pression,
+# `.1[106]` optimisation de la pompe de chauffage. **Un réglage n'a pas de
+# borne** : le bornier ne dit rien de lui, et exiger une borne pour un réglage
+# ferait inventer un câblage.
+#
+# Frontière OBSERVÉE sur cette installation, pas une règle publiée par le
+# constructeur : c'est pourquoi elle est nommée ici plutôt que codée en dur
+# dans un test.
+FIRST_SETTING_INDEX = 100
 
 # --- Codes du régulateur (WPM_H_55) ---------------------------------------
 # Trois registres analogiques portent un code numérique. Chaque table est
@@ -418,6 +465,22 @@ VARIABLES: tuple[CarelVariable, ...] = (
     # rosée N5) et `.1[66]` (basse pression eau glycolée B2) : le § 6.3 du
     # manuel les conditionne à une configuration absente ici, et les sept
     # lisent 1 à l'état flottant — les exposer produirait sept alarmes fausses.
+    #
+    # Ce que le menu « ENTREES » de l'afficheur écrit en face (16/10/2026) :
+    #
+    #   Haute pression      Pressostat    Contact fermé   →  `.1[54]` = 0
+    #   Basse pression      Pressostat    Contact fermé   →  `.1[53]` = 0
+    #   Fin degivrage       Pressostat    Contact ouvert  →  `.1[55]` = 1
+    #   Protection moteur   Compresseur   Contact fermé   →  `.1[60]` = 0
+    #   Protection moteur   Ventilateur   Contact fermé   →  `.1[61]` = 0
+    #   Blocage distrib.                  Contact fermé   →  `.1[56]` = 0
+    #   Contact ext. bloque               Contact fermé   →  `.1[63]` = 0
+    #
+    # Les sept valeurs ont été lues sur le contrôleur au moment même des photos
+    # (écart maximum 3 s) : « Contact fermé » correspond bien à 0 et « Contact
+    # ouvert » à 1. C'est la vérification qui manquait au sens de commutation,
+    # et elle confirme `on_values` : `.1[55]` est à 1 quand le dégivrage n'est
+    # PAS terminé, donc « allumé » = fermé = 0, comme ci-dessous.
     _v("defrost_end_pressostat", "1.3.6.1.4.1.9839.2.1.1.55.0",
        "Defrost end pressostat (E3)", tier=TIER_SLOW, binary=True,
        on_values=("0",), enums={"0": "closed", "1": "open"}),
@@ -439,6 +502,21 @@ VARIABLES: tuple[CarelVariable, ...] = (
     # bornier (J14-NO7 / J15-NO8) avec un autre repère, M14 — le repère du
     # moteur de vanne sur le schéma de raccordement. Deux sources nomment le
     # registre, la troisième nomme le bornier : voir DECISIONS.md § 11.
+    #
+    # Ce que le menu « SORTIES » de l'afficheur écrit en face (16/10/2026,
+    # valeurs lues sur le contrôleur la même seconde) :
+    #
+    #   Compresseur 1     Arrêt    →  `.1[80]` = 0
+    #   Ventilateur       Arrêt    →  `.1[82]` = 0
+    #   2e generat. chal. Arrêt    →  `.1[83]` = 0
+    #   Melangeur ouvert  Arrêt    →  `.1[86]` = 0
+    #   Melangeur ferme   Marche   →  `.1[87]` = 1
+    #   Pompe chauffage   Marche   →  `.1[84]` = 1
+    #   Pompe supplément. Arrêt    →  `.1[88]` = 0
+    #
+    # L'afficheur nomme donc lui-même ces sorties en français, et ses états
+    # coïncident avec le registre : la correspondance registre ↔ organe ne
+    # repose plus sur la seule liste de points.
     #
     # Écarté volontairement : `.1[85]` (pompe ECS M18, `.1[42]` = 0), `.1[89]`
     # (thermoplongeur E9, même condition), `.1[91]` (vanne M22 ouverture, dont
@@ -492,6 +570,38 @@ VARIABLES: tuple[CarelVariable, ...] = (
                    "1.3.6.1.4.1.9839.2.1.2.82.0", "1.3.6.1.4.1.9839.2.1.2.83.0",
                    "1.3.6.1.4.1.9839.2.1.2.84.0"),
        combine=_alarm_memory_reader(79)),
+
+    # --- Réglages confirmés par l'afficheur (0.6.0, 16/10/2026) -------------
+    # Deux registres que l'écran affiche en clair « 2.0 K » et « Non », et dont
+    # la valeur lue sur le contrôleur au moment de la photo coïncide : 20 et 1.
+    #
+    # Ces deux réglages comptent pour le dossier « alarme haute pression » :
+    # l'hystérésis de la consigne de retour règle le nombre de cycles courts, et
+    # l'optimisation de la pompe décide si elle tourne en continu ou par à-coups.
+    # Ils sont en lecture seule comme tout le reste — la version n'implémente
+    # aucune écriture.
+
+    # « Réglages > Hysteresis circ.1 > Temp. consig. ret. » = 2.0 K à l'écran,
+    # `.2[22]` = 20. Liste de points 08/2023 (colonne WPM_H) : `P_HK_HYST`,
+    # « Hysterese Rücklaufsolltemperatur », bornes 5…50 — donc une valeur en
+    # dixièmes de kelvin, ce que confirme la lecture. La page
+    # `h_settings_hkone.html` du plugin NWPM place ce réglage sur le circuit 1.
+    _v("hysteresis_return_setpoint", "1.3.6.1.4.1.9839.2.1.2.22.0",
+       "Hysteresis of circuit 1 return setpoint",
+       tier=TIER_SLOW, scale=0.1, unit="K", state_class="measurement"),
+
+    # « Réglages > Optim. Installation > Pompe chauffage » = Non à l'écran,
+    # `.1[106]` = 1. Le registre porte « Optimisation pompe de chauffage
+    # (Ja/Nein — 1 = Nein = optimisation désactivée) ». L'écran répond « Non »
+    # et le registre lit 1 : les deux lectures concordent si l'écran demande
+    # « l'optimisation est-elle active ? ». Le libellé vient d'un relevé de
+    # voisinage de ligne (`ui-flag`), pas d'une source constructeur directe :
+    # preuve plus faible que celle des registres voisins, consignée comme telle
+    # dans DECISIONS.md § 15.
+    _v("heating_pump_optimisation", "1.3.6.1.4.1.9839.2.1.1.106.0",
+       "Heating pump optimisation",
+       tier=TIER_SLOW, device_class="enum",
+       enums={"0": "activée", "1": "désactivée"}),
 )
 
 # --- Affectation des bornes du bornier N1 (0.4.0, 16/10/2026) --------------

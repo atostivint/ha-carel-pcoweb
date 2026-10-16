@@ -1,5 +1,43 @@
 # Journal des changements
 
+## 0.6.0 — 2026-10-16
+
+**Le niveau professionnel de l'afficheur, deux réglages confirmés, et une corrélation horodatée.**
+
+- **Deux capteurs ajoutés.**
+  - « Hystérésis consigne retour circuit 1 » (`…2.22.0`, en kelvins). L'écran
+    *Réglages > Hysteresis circ.1 > Temp. consig. ret.* affiche `2.0 K` ; le registre lit `20` au
+    même instant. La liste de points 08/2023 borne ce réglage à 5…50, donc en dixièmes de kelvin :
+    trois sources concordantes.
+  - « Optimisation pompe de chauffage » (`…1.106.0`, *activée* / *désactivée*). L'écran
+    *Réglages > Optim. Installation > Pompe chauffage* répond `Non` ; le registre lit `1`, ce qui
+    correspond au `1 = Nein` du libellé. **Preuve plus faible que la précédente** : ce libellé vient
+    d'un relevé de voisinage de ligne, pas d'une source constructeur directe. C'est écrit dans le
+    code et dans `DECISIONS.md` § 15.
+- **Les menus de l'afficheur sont désormais numérotés et complets** : `1 REGLAGES`,
+  `2 CARACT.EXPLOIT`, `3 HISTORIQUE`, `4 SORTIES`, `5 ENTREES`, `6 FONC. SPECIALE`, `7 MODEM`. La
+  notice décrivait les quatre derniers sans jamais donner leur numéro.
+- **Le sens de commutation des entrées est vérifié, plus déduit.** Les 78 photos du 16/10/2026 portent
+  leur heure de prise, et le service de veille lisait le contrôleur toutes les 10 s à ce moment-là :
+  chaque écran a donc été rapproché de l'échantillon le plus proche (écart ≤ 3 s). **Vingt écrans sur
+  vingt concordent** — « Contact fermé » = `0`, « Contact ouvert » = `1`, « Arrêt » = `0`,
+  « Marche » = `1`. Cela confirme `on_values` sur les entrées, et notamment que `.1[55]` (fin de
+  dégivrage) est à `1` quand le dégivrage n'est pas terminé.
+- **Un faux désaccord levé.** Un relevé du soir donnait `.1[56]` (blocage distributeur) à `1` alors
+  que l'écran de 15:02 disait « Contact fermé ». Il n'y avait pas de contradiction : à l'instant de
+  la photo le registre valait bien `0`, et l'entrée a changé d'état plus tard. **Comparer deux
+  instants différents fabrique de fausses contradictions** : la règle est maintenant de corréler à
+  l'instant, pas à la journée.
+- **Télédiagnostic relevé** : le menu `MODEM` est renseigné sur cette installation (adresse `001`,
+  code `1234`, 19200 bauds, tonalité). La notice § 9 prévoit exactement cette adresse et cette plage
+  de code : le raccordement à distance est **armé** et permet de lire la mémoire de défauts sans se
+  déplacer. Noté dans le README.
+- **Documentation** : les libellés français que l'afficheur écrit en face des entrées et des sorties
+  (`Melangeur ouvert/ferme`, `Pompe supplément.`, `2e generat. chal.`, `Protection moteur`,
+  `Blocage distrib.`, `Contact ext. bloque`…) sont consignés dans `const.py`, au-dessus des variables
+  concernées.
+- Tests : 28.
+
 ## 0.5.1 — 2026-10-16
 
 **Les notices de l'appareil deviennent une source : libellés du mode de fonctionnement et accès aux
