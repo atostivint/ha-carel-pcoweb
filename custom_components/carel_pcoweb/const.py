@@ -22,7 +22,7 @@ Un registre que les deux sources laissent sans libellé garde un nom descriptif
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any, Callable
 
 DOMAIN = "carel_pcoweb"
 NAME = "Carel pCOWeb"
@@ -98,6 +98,14 @@ STATUS_CODES: dict[str, str] = {
 }
 
 FAULT_CODES: dict[str, str] = {
+    # ATTENTION — écart NON résolu, mesuré le 16/10/2026 : la mémoire des
+    # alarmes du régulateur (`.2[78]` et `.2[84]`) vaut 6 pour deux défauts que
+    # l'afficheur nomme « Haute pression ». Or cette table-ci place « Haute
+    # pression » au code 17 et le code 6 à « Protection antigel ». Deux
+    # lectures restent possibles : soit ce sixième emplacement n'est pas le
+    # numéro de défaut, soit la numérotation du registre diffère de celle du
+    # tableau documentaire. Tant que ce n'est pas tranché, aucune valeur de
+    # cette table ne sert à décoder la mémoire des alarmes.
     "0": "Aucun défaut",  # kein Fehler
     "3": "Charge compresseur",  # Last Verdichter
     "4": "Codage",  # Codierung
@@ -151,6 +159,24 @@ class CarelVariable:
     on_values: tuple[str, ...] = ("1",)
     # Correspondance brute -> texte (capteurs à états).
     enums: dict[str, str] = field(default_factory=dict)
+    # Registre composite : quelques emplacements qu'il faut lire ENSEMBLE pour
+    # n'en faire qu'une valeur (une mémoire d'alarmes est stockée en six
+    # emplacements consécutifs). `oid` reste le premier d'entre eux — la lecture
+    # simple et le test d'unicité des registres gardent donc leur sens — et
+    # `combine` fabrique la valeur à partir des bruts de tous les `oids`.
+    extra_oids: tuple[str, ...] = ()
+    combine: Callable[[dict[str, Any]], Any] | None = None
+
+    @property
+    def oids(self) -> tuple[str, ...]:
+        """Tous les registres à lire pour cette variable."""
+        return (self.oid, *self.extra_oids)
+
+    def value(self, readings: dict[str, Any]) -> Any:
+        """Valeur d'entité, à partir des bruts lus pour l'étage de cette variable."""
+        if self.combine is not None:
+            return self.combine(readings)
+        return self.convert(readings.get(self.oid))
 
     def convert(self, raw: Any) -> float | int | str | None:
         """Convertit la valeur brute lue sur le contrôleur."""
@@ -184,6 +210,35 @@ class CarelVariable:
 
 def _v(key, oid, name, **kwargs) -> CarelVariable:
     return CarelVariable(key=key, oid=oid, name=name, **kwargs)
+
+
+def _alarm_memory_reader(first_index: int) -> Callable[[dict[str, Any]], str | None]:
+    """Lecteur d'une mémoire d'alarmes : six emplacements consécutifs de la table 2.
+
+    Mise au jour le 16/10/2026 en comparant l'écran « Historique > Mém. alarmes »
+    de l'afficheur mural à la lecture SNMP du même moment : les six valeurs
+    coïncident avec l'heure, la minute, l'année, le mois, le jour et un code.
+
+    La fonction renvoie une phrase de la forme `JJ/MM/AA HH:MM · code N`, ou
+    `None` quand la mémoire est vide. Le code reste BRUT (voir l'avertissement
+    au-dessus de `FAULT_CODES`) : le nommer serait affirmer un décodage que deux
+    sources se contredisent encore.
+    """
+
+    def lire(readings: dict[str, Any]) -> str | None:
+        bruts = [readings.get(f"1.3.6.1.4.1.9839.2.1.2.{first_index + offset}.0")
+                 for offset in range(6)]
+        try:
+            heure, minute, annee, mois, jour, code = (int(str(valeur).strip())
+                                                      for valeur in bruts)
+        except (TypeError, ValueError):
+            return None
+        if (heure, minute, annee, mois, jour) == (0, 0, 0, 0, 0):
+            return None
+        return (f"{jour:02d}/{mois:02d}/{annee:02d} "
+                f"{heure:02d}:{minute:02d} · code {code}")
+
+    return lire
 
 
 # --- Table des variables (vérifiée sur le contrôleur le 15/10/2026) --------
@@ -230,17 +285,26 @@ VARIABLES: tuple[CarelVariable, ...] = (
     _v("evu", "1.3.6.1.4.1.9839.2.1.1.56.0", "Utility lock (EVU)", binary=True, enums={"0": "no", "1": "yes"}),
 
     # --- Compteurs d'heures et valeurs lentes ------------------------------
+    # Les quatre compteurs ci-dessous sont confirmés par une TROISIÈME source
+    # depuis le 16/10/2026 : les menus « Historique » de l'afficheur mural
+    # (élément de commande N14) affichent le libellé et la valeur, et la valeur
+    # lue coïncide exactement avec le registre SNMP (photos horodatées du
+    # 16/10/2026 10:40, recoupées avec la lecture SNMP du même instant).
     _v("compressor_runtime", "1.3.6.1.4.1.9839.2.1.2.64.0", "Compressor runtime",
        tier=TIER_SLOW, unit="h", state_class="total_increasing"),
-    # 2.1.2.66 = même sortie M11 vue en heures (voir `fan_primary_pump`) :
-    # le libellé d'origine est conservé, la page h_outputs.html du plugin NWPM
-    # le nomme « Ventilator/Primärpumpe ».
+    # 2.1.2.66 = même sortie M11 vue en heures : l'afficheur la nomme
+    # « Ventilateur, Durée de fonct. » (24265 h), la page h_outputs.html du
+    # plugin NWPM « Ventilator/Primärpumpe ». Deux sources disent donc
+    # « ventilateur », ce qui confirme le nom retenu ici.
     _v("fan_runtime", "1.3.6.1.4.1.9839.2.1.2.66.0", "Fan runtime",
        tier=TIER_SLOW, unit="h", state_class="total_increasing"),
     _v("fuelbackup_runtime", "1.3.6.1.4.1.9839.2.1.2.67.0", "Fuel backup runtime",
        tier=TIER_SLOW, unit="h", state_class="total_increasing"),
     # 2.1.2.68 = Heizungspumpe (M13) : ce n'est pas la pompe à chaleur
     # (le compresseur est compté en 2.1.2.64), c'est la pompe de chauffage.
+    # L'afficheur écrit « Pompe chauffage, Durée de fonct. » (29283 h), ce qui
+    # ferme le doute : une entité Home Assistant qui afficherait ce compteur
+    # comme « heures pompe à chaleur » porte un nom faux.
     _v("heatingpump_runtime", "1.3.6.1.4.1.9839.2.1.2.68.0", "Heating pump runtime (M13)",
        tier=TIER_SLOW, unit="h", state_class="total_increasing"),
     # ATTENTION — ce compteur n'est PAS la durée de marche du contrôleur (mesuré le
@@ -355,6 +419,38 @@ VARIABLES: tuple[CarelVariable, ...] = (
     _v("mixing_valve_generator2_close", "1.3.6.1.4.1.9839.2.1.1.87.0",
        "Mixing valve 2nd generator — closing (M21)", tier=TIER_SLOW, binary=True,
        enums={"0": "off", "1": "on"}),
+
+    # --- Mémoire des alarmes (afficheur, 16/10/2026) ------------------------
+    # Deux mémoires de six emplacements chacune, lues ici comme des registres
+    # composites : l'écran « Historique > Mém. alarmes No.1 / No.2 » affiche une
+    # date, une heure et un défaut, et les six valeurs du registre les
+    # reproduisent exactement.
+    #
+    # `.2[73..78]` = mémoire n°1 (écran : 09:00, 05/04/26) ;
+    # `.2[79..84]` = mémoire n°2 (écran : 01:40, 06/04/26).
+    #
+    # Les libellés « 2e générateur de chaleur », « Pompe de chauffage », « Pompe
+    # ECS », « Thermoplongeur » et « Pompe piscine » que le registre portait
+    # jusqu'ici sur `.2[75..79]` venaient des pages `j_*`, c'est-à-dire de
+    # l'espace d'adressage J/L : ils sont faux ici. C'est l'afficheur, propre à
+    # CETTE installation, qui tranche.
+    #
+    # Le numéro affiché n'est pas un ordre de fraîcheur : le 16/10/2026 la
+    # mémoire n°2 portait la date la plus récente des deux (06/04 contre 05/04).
+    # Les noms reprennent donc la numérotation de l'afficheur, sans rien
+    # promettre sur ce que « n°1 » veut dire.
+    _v("alarm_memory_1", "1.3.6.1.4.1.9839.2.1.2.73.0", "Alarm memory 1",
+       tier=TIER_SLOW,
+       extra_oids=("1.3.6.1.4.1.9839.2.1.2.74.0", "1.3.6.1.4.1.9839.2.1.2.75.0",
+                   "1.3.6.1.4.1.9839.2.1.2.76.0", "1.3.6.1.4.1.9839.2.1.2.77.0",
+                   "1.3.6.1.4.1.9839.2.1.2.78.0"),
+       combine=_alarm_memory_reader(73)),
+    _v("alarm_memory_2", "1.3.6.1.4.1.9839.2.1.2.79.0", "Alarm memory 2",
+       tier=TIER_SLOW,
+       extra_oids=("1.3.6.1.4.1.9839.2.1.2.80.0", "1.3.6.1.4.1.9839.2.1.2.81.0",
+                   "1.3.6.1.4.1.9839.2.1.2.82.0", "1.3.6.1.4.1.9839.2.1.2.83.0",
+                   "1.3.6.1.4.1.9839.2.1.2.84.0"),
+       combine=_alarm_memory_reader(79)),
 )
 
 # --- Affectation des bornes du bornier N1 (0.4.0, 16/10/2026) --------------
@@ -433,9 +529,11 @@ def oids_for_tier(tier: str) -> list[str]:
     """Liste d'OID d'un étage, dans un ordre stable et sans doublon.
 
     Un registre nommé deux fois enverrait deux fois la même question au contrôleur :
-    le dédoublonnage garde l'étage au coût minimal.
+    le dédoublonnage garde l'étage au coût minimal. Un registre composite (mémoire
+    d'alarmes) apporte ses emplacements supplémentaires ici, une fois pour toutes.
     """
     vus: dict[str, None] = {}
     for variable in variables_for_tier(tier):
-        vus.setdefault(variable.oid, None)
+        for oid in variable.oids:
+            vus.setdefault(oid, None)
     return list(vus)

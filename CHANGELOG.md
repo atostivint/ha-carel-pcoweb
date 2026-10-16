@@ -1,5 +1,38 @@
 # Journal des changements
 
+## 0.5.0 — 2026-10-16
+
+**L'afficheur mural devient une source : la mémoire des alarmes est lue par SNMP.**
+
+- **Deux capteurs ajoutés** — « Mémoire alarmes n°1 » et « Mémoire alarmes n°2 ». Chaque
+  mémoire occupe six emplacements consécutifs de la table analogique (`.2[73..78]` et
+  `.2[79..84]`), assemblés en une phrase `JJ/MM/AA HH:MM · code N`. L'écran
+  *Historique > Mém. alarmes* affichait 09:00 le 05/04/26 (n°1) et 01:40 le 06/04/26
+  (n°2) ; les six valeurs de chaque bloc reproduisent exactement ces couples. Douze
+  valeurs sur douze.
+- **Le code reste brut, volontairement.** L'afficheur nomme « Haute pression » les deux
+  défauts enregistrés, or la table documentaire place « Hochdruck » au code 17 et le
+  code 6 à « Frostschutz ». Tant que ce désaccord n'est pas tranché, publier un nom
+  serait affirmer un décodage que les sources se contredisent encore : le capteur
+  affiche le numéro, et l'avertissement est dans `const.py` au-dessus de `FAULT_CODES`.
+- **Quatre libellés confirmés par une troisième source** — les menus *Historique* de
+  l'afficheur donnent le nom et la valeur des compteurs d'heures : compresseur 1
+  (24 978 h), ventilateur (24 265 h), 2e générateur (5 456 h) et **pompe de chauffage**
+  M13 (29 283 h). Ce dernier point ferme le doute ouvert : `.2[68]` est bien la pompe de
+  chauffage, jamais la pompe à chaleur.
+- **Cinq libellés faux retirés** — `.2[75..79]` portait « 2e générateur de chaleur »,
+  « Pompe de chauffage », « Pompe ECS », « Thermoplongeur » et « Pompe piscine », repris
+  des pages `j_*`. Ces pages décrivent l'espace d'adressage J/L ; ce contrôleur tourne
+  en `WPM_H_55`, et l'afficheur le prouve. Un test empêche le retour de ces noms.
+- **Nouveau : registres composites.** Une variable peut désormais déclarer plusieurs
+  registres (`extra_oids`) et fabriquer sa valeur à partir de tous (`combine`). Les OID
+  supplémentaires entrent une seule fois dans la requête groupée de l'étage — l'étage
+  lent passe de 25 à 37 registres pour deux entités de plus, une requête toutes les
+  5 minutes.
+- Tests : 26 (dont 2 nouveaux sur la mémoire des alarmes). Vérifié en lecture sur le
+  contrôleur réel : les deux mémoires s'assemblent en `05/04/26 09:00 · code 6` et
+  `06/04/26 01:40 · code 6`.
+
 ## 0.4.2 — 2026-10-16
 
 **Retrait d'un capteur qui affirmait une date fausse.**

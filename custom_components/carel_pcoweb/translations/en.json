@@ -50,7 +50,9 @@
       "analog_8": {"name": "Analog input 8 (unlabelled)"},
       "analog_11": {"name": "Analog input 11 (unlabelled)"},
       "analog_25": {"name": "Analog input 25 (unlabelled)"},
-      "analog_26": {"name": "Analog input 26 (unlabelled)"}
+      "analog_26": {"name": "Analog input 26 (unlabelled)"},
+      "alarm_memory_1": {"name": "Alarm memory 1"},
+      "alarm_memory_2": {"name": "Alarm memory 2"}
     },
     "binary_sensor": {
       "compressor": {"name": "Compressor 1 (M1)"},

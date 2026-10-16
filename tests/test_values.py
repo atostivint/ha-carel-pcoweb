@@ -23,9 +23,11 @@ def test_oids_et_cles_uniques():
 
     `other.integer28` était un doublon exact de `circuit_setpoint` (même OID, deux
     capteurs). Seul un alias inscrit dans `ALIASED_OIDS` — et justifié en commentaire —
-    a le droit de faire exception.
+    a le droit de faire exception. Un registre composite (mémoire d'alarmes) entre
+    dans ce compte avec ses emplacements supplémentaires : deux variables ne doivent
+    jamais lire le même emplacement.
     """
-    oids = [v.oid for v in const.VARIABLES]
+    oids = [oid for v in const.VARIABLES for oid in v.oids]
     keys = [v.key for v in const.VARIABLES]
     assert len(set(oids)) == len(oids), "un registre lu deux fois"
     assert len(set(keys)) == len(keys)
@@ -37,7 +39,8 @@ def test_requete_par_etage_sans_doublon():
     for tier in (const.TIER_FAST, const.TIER_SLOW):
         oids = const.oids_for_tier(tier)
         assert len(set(oids)) == len(oids), tier
-        assert len(oids) == len({v.oid for v in const.variables_for_tier(tier)})
+        attendus = {oid for v in const.variables_for_tier(tier) for oid in v.oids}
+        assert len(oids) == len(attendus), tier
 
 
 def test_champ_de_lecture_par_defaut_et_lecture_seule():
@@ -336,3 +339,61 @@ def test_migration_des_cles_renommees():
         assert ancienne not in cles, ancienne
         assert actuelle in cles, actuelle
     assert len(set(const.RENAMED_KEYS.values())) == len(const.RENAMED_KEYS)
+
+
+def test_memoire_des_alarmes():
+    """La mémoire d'alarmes : six emplacements assemblés en une phrase (16/10/2026).
+
+    Découverte en comparant l'écran « Historique > Mém. alarmes » de l'afficheur
+    mural à la lecture SNMP du même instant : les six valeurs reproduisent
+    exactement l'heure, la minute, l'année, le mois, le jour et un code. Les
+    valeurs de référence ci-dessous sont celles lues sur le contrôleur.
+    """
+    memoire = const.VARIABLES_BY_KEY["alarm_memory_1"]
+    assert memoire.oid == "1.3.6.1.4.1.9839.2.1.2.73.0"
+    assert memoire.oids == tuple(f"1.3.6.1.4.1.9839.2.1.2.{i}.0" for i in range(73, 79))
+    assert memoire.tier == const.TIER_SLOW
+    # une phrase ne porte ni unité ni statistique
+    assert memoire.unit is None and memoire.state_class is None
+    assert memoire.binary is False
+
+    # écran du 16/10/2026 : « Mém. alarmes No.1 — 09:00 05/04/26 »
+    bruts = {f"1.3.6.1.4.1.9839.2.1.2.{i}.0": str(v)
+             for i, v in {73: 9, 74: 0, 75: 26, 76: 4, 77: 5, 78: 6}.items()}
+    assert memoire.value(bruts) == "05/04/26 09:00 · code 6"
+
+    # écran du 16/10/2026 : « Mém. alarmes No.2 — 01:40 06/04/26 »
+    memoire2 = const.VARIABLES_BY_KEY["alarm_memory_2"]
+    assert memoire2.oid == "1.3.6.1.4.1.9839.2.1.2.79.0"
+    bruts2 = {f"1.3.6.1.4.1.9839.2.1.2.{i}.0": str(v)
+              for i, v in {79: 1, 80: 40, 81: 26, 82: 4, 83: 6, 84: 6}.items()}
+    assert memoire2.value(bruts2) == "06/04/26 01:40 · code 6"
+
+    # une mémoire vide ne doit pas se lire comme une alarme de l'an 2000
+    assert memoire.value({oid: "0" for oid in memoire.oids}) is None
+    # une lecture incomplète n'invente ni date ni code
+    assert memoire.value({}) is None
+    assert memoire.value({memoire.oid: "9"}) is None
+    # le code reste BRUT : la table des défauts n'est pas appliquée, parce que
+    # l'afficheur nomme « Haute pression » ce que la table appelle « code 6 »
+    assert "code 6" in memoire.value(bruts)
+    assert const.FAULT_CODES["6"] not in memoire.value(bruts)
+
+
+def test_memoire_des_alarmes_remplace_les_libelles_de_l_espace_j():
+    """`.2[73..84]` n'est plus lu au titre des pages de l'espace J/L.
+
+    Le registre portait « 2e générateur de chaleur », « Pompe de chauffage »,
+    « Pompe ECS », « Thermoplongeur » et « Pompe piscine » sur `.2[75..79]`,
+    libellés repris des pages `j_*` — donc de l'autre variante d'adressage. Le
+    contrôleur tourne en `WPM_H_55` : ces noms étaient faux, et l'afficheur le
+    prouve. Chaque emplacement de la mémoire des alarmes n'a qu'un porteur.
+    """
+    for index in range(73, 85):
+        oid = f"1.3.6.1.4.1.9839.2.1.2.{index}.0"
+        porteurs = [v.key for v in const.VARIABLES if oid in v.oids]
+        assert len(porteurs) == 1, (oid, porteurs)
+    # les douze emplacements sont bien couverts par les deux mémoires
+    couverts = {oid for cle in ("alarm_memory_1", "alarm_memory_2")
+                for oid in const.VARIABLES_BY_KEY[cle].oids}
+    assert couverts == {f"1.3.6.1.4.1.9839.2.1.2.{i}.0" for i in range(73, 85)}
