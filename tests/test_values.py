@@ -5,7 +5,6 @@ from __future__ import annotations
 import asyncio
 import importlib
 import re
-from datetime import datetime, timezone
 import sys
 import types
 from pathlib import Path
@@ -28,8 +27,7 @@ def test_oids_et_cles_uniques():
     """
     oids = [v.oid for v in const.VARIABLES]
     keys = [v.key for v in const.VARIABLES]
-    doublons = {o for o in oids if oids.count(o) > 1}
-    assert doublons <= const.ALIASED_OIDS, doublons
+    assert len(set(oids)) == len(oids), "un registre lu deux fois"
     assert len(set(keys)) == len(keys)
     assert all(o.startswith("1.3.6.1.") for o in oids)
 
@@ -309,26 +307,20 @@ def test_tout_registre_numerique_nomme_a_une_borne():
     assert all(i.isdigit() for i in const.TERMINALS)
 
 
-def test_instant_de_demarrage_du_controleur():
-    """Le controleur publie une DUREE de fonctionnement ; l'integration en fait une DATE.
+def test_aucune_date_de_demarrage_fabriquee():
+    """Garde-fou : le `sysUpTime` SNMP de cette carte ne date PAS son allumage.
 
-    « 31 200 000 s » ne dit rien a personne, « demarre le ... » si. Les deux capteurs lisent
-    le meme registre (sysUpTime, en centiemes de seconde) : la duree brute d'un cote,
-    l'instant calcule de l'autre.
+    Mesure du 16/10/2026 : la carte annonce 361 jours alors que son noyau declare 23 h
+    (`/proc/uptime` = 83 810 s par FTP, `/proc/stat` btime = 15/10/2026 15:53 avec une
+    horloge en avance de ~5,5 h). L'agent SNMP calcule donc son compteur sur une base
+    fausse. Une version precedente en deduisait un capteur « demarre le » — il affirmait
+    une date fausse. Il ne doit pas revenir.
     """
-    duree = const.VARIABLES_BY_KEY["controller_uptime"]
-    demarre = const.VARIABLES_BY_KEY["controller_started"]
-    assert demarre.oid == duree.oid
-    assert demarre.device_class == "timestamp"
-    assert demarre.state_class is None and demarre.unit is None  # une date ne s'agrege pas
-    assert duree.convert("3120000000") == 31200000               # la duree reste un nombre
-    valeur = demarre.convert("3120000000")
-    assert isinstance(valeur, datetime) and valeur.tzinfo is not None
-    age = (datetime.now(timezone.utc) - valeur).total_seconds()
-    assert abs(age - 31200000) <= 5, age
-    # une lecture absente ne doit pas fabriquer une date
-    assert demarre.convert("") is None
-    assert demarre.convert("No Such Instance currently exists at this OID") is None
+    assert "controller_started" not in const.VARIABLES_BY_KEY
+    compteur = const.VARIABLES_BY_KEY["controller_uptime"]
+    assert compteur.device_class == "duration"          # une duree brute, pas une date
+    assert "unreliable" in compteur.name                # le nom ne pretend rien
+    assert compteur.convert("3120000000") == 31200000
 
 
 def test_migration_des_cles_renommees():

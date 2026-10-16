@@ -1,5 +1,21 @@
 # Journal des changements
 
+## 0.4.2 — 2026-10-16
+
+**Retrait d'un capteur qui affirmait une date fausse.**
+
+- La 0.4.1 exposait « Contrôleur — démarré le », calculé en retranchant le `sysUpTime` SNMP de
+  l'instant de lecture. **C'était faux.** Mesure du 16/10/2026 : la carte annonce 361 jours alors
+  que son noyau déclare 23 h — `/proc/uptime` lu par FTP donne 83 810 s, `/proc/stat` un
+  démarrage au 15/10/2026 15:53 (horloge de la carte, en avance de ~5,5 h : allumage réel vers
+  10:25). L'agent SNMP de cette carte calcule donc `sysUpTime` sur une base fausse.
+- Le capteur est retiré, et un test empêche son retour.
+- Le compteur brut reste exposé comme **témoin du défaut** : « pCOWeb — compteur de marche SNMP
+  (non fiable) ». Un nom qui ne prétend rien vaut mieux qu'une date inventée.
+- La leçon vaut au-delà de ce cas : sur ce contrôleur, la durée de marche réelle se lit par FTP
+  (`/proc/uptime`), pas par SNMP.
+- Tests : 24.
+
 ## 0.4.1 — 2026-10-16
 
 **« Démarré le » devient une date, et non plus une durée en secondes.**
