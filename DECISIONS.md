@@ -450,3 +450,57 @@ appel.
 **Leçon générale retenue.** Un compteur qui avance au bon rythme n'est pas pour autant un
 compteur qui part du bon endroit. Mesurer la **pente** prouve l'unité ; elle ne prouve pas
 l'origine.
+
+---
+
+## 13. L'afficheur mural comme source de libellés, et la mémoire des alarmes — 0.5.0 (16/10/2026)
+
+**Question.** Deux sources (liste de points 08/2023, pages du plugin NWPM) laissaient des
+doutes sur plusieurs compteurs, et rien ne nommait `.2[73..84]`. Existe-t-il une troisième
+source, propre à CETTE installation ?
+
+**Méthode.** Oui : l'**élément de commande N14** (afficheur mural, « Bedienteil für WPM 2007 »),
+qui affiche lui-même les noms et les valeurs. Trente-huit photos ont été prises le 16/10/2026
+entre 10:38 et 10:42, écran par écran, et recoupées avec une lecture SNMP complète (621
+valeurs). Les métadonnées EXIF ne nomment rien — elles donnent l'instant, ce qui permet de
+rapprocher une valeur affichée de la lecture SNMP prise au même moment.
+
+**Résultat.** Huit grandeurs recoupées à l'identique (température extérieure `.2[27]`, consigne
+retour `.2[28]`, retour `.2[29]`, départ `.2[31]`, et les quatre compteurs d'heures), et une
+découverte :
+
+| Écran « Historique > Mém. alarmes » | Registre |
+|---|---|
+| No.1 — 09:00 05/04/26, Haute pression | `.2[73]`=9, `.2[74]`=0, `.2[75]`=26, `.2[76]`=4, `.2[77]`=5, `.2[78]`=6 |
+| No.2 — 01:40 06/04/26, Haute pression | `.2[79]`=1, `.2[80]`=40, `.2[81]`=26, `.2[82]`=4, `.2[83]`=6, `.2[84]`=6 |
+
+Six emplacements par mémoire : heure, minute, année, mois, jour, code. **Douze valeurs sur
+douze** concordent. Le registre ne nommait que `.2[80..84]` (« Mémoire Alarme n°2 », avec un
+décalage d'un cran), et les libellés `.2[75..79]` venaient des pages `j_*`.
+
+**Décisions.**
+- Les deux mémoires sont exposées en **capteurs composites** (0.5.0) : une variable peut
+  désormais lire plusieurs registres (`extra_oids`) et fabriquer sa valeur (`combine`).
+- Le **code reste brut** : l'afficheur nomme « Haute pression » un défaut que la table
+  documentaire code 17 (« Hochdruck ») alors que le registre porte 6 (« Frostschutz »). Deux
+  lectures restent ouvertes — soit le sixième emplacement n'est pas le numéro de défaut, soit
+  la numérotation du registre diffère du tableau. Trancher demande un défaut provoqué ou la
+  liste de points du régulateur ; d'ici là, publier un nom serait affirmer un décodage
+  contredit par une autre source.
+- Les **cinq libellés de l'espace J/L** sur `.2[75..79]` sont retirés, avec un test qui empêche
+  leur retour. `.2[68]` est bien la **pompe de chauffage (M13)**, jamais la pompe à chaleur :
+  une entité qui afficherait ce compteur sous un autre nom est fausse, et l'écran le montre.
+- Le numéro de mémoire **n'est pas un ordre de fraîcheur** : le 16/10/2026 la n°2 portait la date
+  la plus récente (06/04 contre 05/04). Les noms reprennent la numérotation de l'afficheur sans
+  rien promettre de plus.
+
+**Deux horloges distinctes, à ne pas confondre.** Le § 12 mesure **+5,47 h** pour l'horloge du
+noyau de la **carte pCOWeb**. Le même jour, l'**afficheur du régulateur** indiquait 14:07 à
+10:38 réelles, soit **+3 h 29** (et la lecture SNMP `.3[27..32]` le confirme : 14 / 27 / 10 /
+16 / 26). Ce sont deux horloges indépendantes — celle du régulateur (réglable sur l'afficheur,
+passage automatique à l'heure d'été activé) et celle de la carte Linux. Les citer de mémoire
+comme une seule dérive « d'environ 3 h 20 à 5 h » mélange deux appareils.
+
+**Leçon générale retenue.** Une troisième source locale (l'appareil lui-même, photographié) peut
+trancher ce que deux documents se contredisent à nommer — à condition d'horodater la photo, car
+c'est l'instant qui relie la valeur affichée au registre.

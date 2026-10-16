@@ -35,6 +35,16 @@ class CarelPcoWebEntity(CoordinatorEntity[CarelPcoWebCoordinator]):
         return self.coordinator.raw(self.variable)
 
     @property
+    def raw_map(self) -> dict[str, object]:
+        """Valeurs brutes de TOUS les registres de la variable.
+
+        Un registre composite (mémoire d'alarmes) en lit plusieurs : le capteur
+        assemble sa valeur à partir de cette table, pas d'un seul brut.
+        """
+        data = self.coordinator.data or {}
+        return {oid: data.get(oid) for oid in self.variable.oids}
+
+    @property
     def available(self) -> bool:
         """Disponible seulement si le dernier passage a réussi."""
         return super().available and self.raw_value is not None

@@ -40,5 +40,5 @@ class CarelPcoWebSensor(CarelPcoWebEntity, SensorEntity):
 
     @property
     def native_value(self):
-        """Valeur convertie."""
-        return self.variable.convert(self.raw_value)
+        """Valeur convertie (un registre simple, ou plusieurs assemblés)."""
+        return self.variable.value(self.raw_map)

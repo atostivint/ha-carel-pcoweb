@@ -13,13 +13,13 @@ une seule configuration, des entités nommées, deux cadences de lecture, et auc
 Le contrôleur est une carte **ARM 16 Mo** (Linux 2.4, gcc 2.95, build 2006). En YAML,
 Home Assistant relisait chaque capteur toutes les 10 secondes, soit environ
 **666 lectures par minute** — mesuré à environ 11 % du CPU de la carte.
-L'intégration garde seulement les variables utiles (16 rapides, 25 lentes), groupées par cadence, et lit
+L'intégration garde seulement les variables utiles (16 rapides, 27 lentes), groupées par cadence, et lit
 chaque étage **en une seule requête** :
 
 | Étage | Contenu | Cadence par défaut | Requêtes/minute |
 |---|---|---|---|
-| `fast` | températures, mode, codes d'état / défaut / blocage, alarmes (16 variables) | 30 s | ~2 |
-| `slow` | compteurs d'heures, démarrage contrôleur, registres bruts, entrées et sorties numériques (25 variables) | 300 s | ~0,2 |
+| `fast` | températures, mode, codes d'état / défaut / blocage, alarmes (16 registres) | 30 s | ~2 |
+| `slow` | compteurs d'heures, mémoire des alarmes, démarrage contrôleur, registres bruts, entrées et sorties numériques (27 variables, 37 registres) | 300 s | ~0,2 |
 
 Débit réellement reçu par le contrôleur, mesuré sur son propre compteur `snmpInPkts`
 avant/après la réduction : **~28 requêtes/minute** (contre 666), soit **−96 %**.
@@ -48,25 +48,31 @@ Les deux cadences et la communauté se règlent ensuite dans **Options**.
 
 ## Entités
 
-**23 capteurs** — températures extérieure (R1), retour circuit 1 (R2), départ PAC (R9),
+**25 capteurs** — températures extérieure (R1), retour circuit 1 (R2), départ PAC (R9),
 eau chaude sanitaire (R3), circuit 2 (R5), circuit 3 (R13), ambiante (RT/RTH) ; consignes
 retour circuit 1, circuit 2 et circuit 3 ; mode de fonctionnement ; codes d'état (30
 valeurs), de défaut (19 valeurs) et de blocage (8 valeurs) ; heures compresseur,
 ventilateur (M11), chauffage fuel et pompe de chauffage (M13) ; démarrage du contrôleur ;
-quatre entrées analogiques sans libellé documenté.
+deux **mémoires d'alarmes** (date, heure et code brut du dernier défaut enregistré par
+chaque mémoire) ; quatre entrées analogiques sans libellé documenté.
 
-**12 capteurs binaires** — compresseur 1, ventilateur / pompe primaire (M11), pompe de
+**18 capteurs binaires** — compresseur 1, ventilateur / pompe primaire (M11), pompe de
 chauffage (M13), circulateur additionnel (M16), pompe de chauffage du circuit 2 (M15),
 vanne mélangeuse du circuit 2 (M22), chaudière fuel, alarme haute pression, alarme basse
-pression, blocage réseau (EVU), deux digitaux sans libellé documenté.
+pression, blocage réseau (EVU), fin de dégivrage (E3), protections moteur compresseur et
+ventilateur, blocage externe, vanne mélangeuse du 2e générateur (ouverture et fermeture),
+deux digitaux sans libellé documenté.
 
 Chaque libellé vient de **deux sources concordantes** quand elles existent : la liste de
 points officielle Glen Dimplex « Modbus RTU Anbindung » (08/2023, colonne `WPM_H`, valable
 pour les régulateurs WPM à partir de la version H50 — ce contrôleur tourne en `WPM_H_55`)
 et les pages HTML du plugin web NWPM du régulateur lui-même, qui affichent le libellé
-allemand à côté de chaque indice. Un registre que les deux laissent sans libellé garde un
-nom descriptif (« sans libellé ») : c'est un choix documenté dans `DECISIONS.md` (§ 10),
-pas un oubli.
+allemand à côté de chaque indice. Une **troisième source** est venue s'y ajouter le
+16/10/2026 : les menus de l'**afficheur mural** (élément de commande N14), photographiés
+écran par écran et recoupés avec une lecture SNMP du même instant. C'est elle qui a
+tranché les quatre compteurs d'heures — et qui a révélé la mémoire des alarmes. Un
+registre que ces sources laissent sans libellé garde un nom descriptif
+(« sans libellé ») : c'est un choix documenté dans `DECISIONS.md` (§ 10), pas un oubli.
 
 Toutes les adresses sont vérifiées en lecture sur un contrôleur réel
 (Carell pCOWeb, firmware A1.3.4 / B1.2.1) ; elles sont documentées dans
@@ -91,13 +97,13 @@ donc l'entité et son historique suivent le renommage au lieu d'être dupliquée
 - L'export CSV du contrôleur (`/config/latest_csv.cgi`) est **indisponible par
   construction** : il dépend du journaliseur, lui-même dépendant de cinq variables
   superviseur que le programme pCO n'envoie pas. Ce n'est pas un problème de droits.
-- L'horloge du contrôleur dérive (environ 3 h 20) pour la même raison : voir
-  `clockcfg` dans `DECISIONS.md`.
+- L'horloge du contrôleur dérive (**3 h 29** mesurées le 16/10/2026) pour la même raison :
+  voir `clockcfg` dans `DECISIONS.md`.
 
 ## Développement
 
 ```bash
-# logique pure : 18 tests, aucun accès réseau, aucun Home Assistant requis
+# logique pure : 26 tests, aucun accès réseau, aucun Home Assistant requis
 python -m pytest tests/test_values.py -q
 
 # sonde manuelle en lecture seule sur un contrôleur réel
