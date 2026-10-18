@@ -9,5 +9,5 @@
   "iot_class": "local_polling",
   "loggers": ["pysnmp", "custom_components.carel_pcoweb"],
   "requirements": ["pysnmp==7.1.27"],
-  "version": "0.7.0"
+  "version": "0.8.0"
 }

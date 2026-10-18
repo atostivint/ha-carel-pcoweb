@@ -239,7 +239,7 @@ def test_codes_etat_defaut_blocage():
 
 def test_tables_de_codes_coherentes():
     """Chaque table ne contient que des libellés non vides."""
-    for cle, taille in (("status_code", 30), ("fault_code", 19), ("lock_code", 8)):
+    for cle, taille in (("status_code", 30), ("fault_code", 23), ("lock_code", 8)):
         table = const.VARIABLES_BY_KEY[cle].enums
         assert len(table) == taille, cle
         assert all(isinstance(v, str) and v.strip() for v in table.values()), cle
@@ -386,27 +386,69 @@ def test_memoire_des_alarmes():
     assert memoire.unit is None and memoire.state_class is None
     assert memoire.binary is False
 
-    # écran du 16/10/2026 : « Mém. alarmes No.1 — 09:00 05/04/26 »
+    # écran du 16/10/2026 : « Mém. alarmes No.1 — 09:00 05/04/26 » + « Haute pression »
     bruts = {f"1.3.6.1.4.1.9839.2.1.2.{i}.0": str(v)
              for i, v in {73: 9, 74: 0, 75: 26, 76: 4, 77: 5, 78: 6}.items()}
-    assert memoire.value(bruts) == "05/04/26 09:00 · code 6"
+    assert memoire.value(bruts) == "05/04/26 09:00 · Haute pression (code 6)"
 
-    # écran du 16/10/2026 : « Mém. alarmes No.2 — 01:40 06/04/26 »
+    # écran du 16/10/2026 : « Mém. alarmes No.2 — 01:40 06/04/26 » + « Haute pression »
     memoire2 = const.VARIABLES_BY_KEY["alarm_memory_2"]
     assert memoire2.oid == "1.3.6.1.4.1.9839.2.1.2.79.0"
     bruts2 = {f"1.3.6.1.4.1.9839.2.1.2.{i}.0": str(v)
               for i, v in {79: 1, 80: 40, 81: 26, 82: 4, 83: 6, 84: 6}.items()}
-    assert memoire2.value(bruts2) == "06/04/26 01:40 · code 6"
+    assert memoire2.value(bruts2) == "06/04/26 01:40 · Haute pression (code 6)"
 
     # une mémoire vide ne doit pas se lire comme une alarme de l'an 2000
     assert memoire.value({oid: "0" for oid in memoire.oids}) is None
     # une lecture incomplète n'invente ni date ni code
     assert memoire.value({}) is None
     assert memoire.value({memoire.oid: "9"}) is None
-    # le code reste BRUT : la table des défauts n'est pas appliquée, parce que
-    # l'afficheur nomme « Haute pression » ce que la table appelle « code 6 »
+    # un code absent de la liste reste brut : la phrase ne lui invente pas un nom
+    hors_liste = dict(bruts)
+    hors_liste["1.3.6.1.4.1.9839.2.1.2.78.0"] = "42"
+    assert memoire.value(hors_liste) == "05/04/26 09:00 · code 42"
+    assert "42" not in const.ALARM_MEMORY_CODES
+
+    # Les deux numérotations coexistent, et c'est le point qui a fermé la question
+    # du 16/10/2026 : « Haute pression » vaut 17 dans le registre des défauts et
+    # 6 dans la liste d'alarmes que lit la mémoire. Le libellé publié vient bien
+    # de la seconde, pas de la première.
+    assert const.FAULT_CODES["17"] == "Haute pression"
+    assert const.ALARM_MEMORY_CODES["6"] == "Haute pression"
+    assert const.FAULT_CODES["6"] == "Protection antigel"
     assert "code 6" in memoire.value(bruts)
     assert const.FAULT_CODES["6"] not in memoire.value(bruts)
+
+
+def test_la_memoire_des_alarmes_suit_la_liste_du_regulateur():
+    """La liste d'alarmes vient des pages du plugin, identiques dans les 3 paquets.
+
+    La table est transcrite de `http/index/h_history.html`, qui décode lui-même
+    `var(0,2,78)` et `var(0,2,84)` — c'est-à-dire les deux sixièmes emplacements
+    des mémoires d'alarmes. Les libellés français viennent de
+    `http/lang/fr_language.js` du même paquet.
+    """
+    # les 21 codes de la page, sans trou ni doublon
+    assert set(const.ALARM_MEMORY_CODES) == {str(i) for i in range(21)}
+    assert len(set(const.ALARM_MEMORY_CODES.values())) == 20  # seul 14/15 se répète
+    assert const.ALARM_MEMORY_CODES["14"] == const.ALARM_MEMORY_CODES["15"]
+    # les deux tables se recouvrent sans se contredire sur les noms : sept noms
+    # sont communs, et chacun y porte un numéro différent
+    communs = {nom for nom in const.FAULT_CODES.values()
+               if nom in const.ALARM_MEMORY_CODES.values()}
+    assert len(communs) >= 7, sorted(communs)
+
+
+def test_le_code_etat_10_suppose_la_lecture_du_code_de_blocage():
+    """`.2[14]` = 10 renvoie au registre des blocages, il ne nomme pas la cause.
+
+    Vérifié sur les relevés du 17/10/2026 : les deux occurrences d'un état 10
+    portaient `.2[94]` = 7 (EVU-Sperre), avec l'entrée de blocage EVU active.
+    Un état 10 publié seul se lit donc avec le capteur de blocage à côté.
+    """
+    assert "Blocage" in const.STATUS_CODES["10"]
+    assert const.LOCK_CODES["7"] == "Blocage réseau (EVU)"
+    assert const.STATUS_CODES["10"] != const.LOCK_CODES["7"]
 
 
 def test_memoire_des_alarmes_remplace_les_libelles_de_l_espace_j():

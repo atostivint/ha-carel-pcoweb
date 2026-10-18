@@ -55,11 +55,12 @@ Les deux cadences et la communauté se règlent ensuite dans **Options**.
 **27 capteurs** — températures extérieure (R1), retour circuit 1 (R2), départ PAC (R9),
 eau chaude sanitaire (R3), circuit 2 (R5), circuit 3 (R13), ambiante (RT/RTH) ; consignes
 retour circuit 1, circuit 2 et circuit 3 ; mode de fonctionnement ; codes d'état (30
-valeurs), de défaut (19 valeurs) et de blocage (8 valeurs) ; heures compresseur,
+valeurs), de défaut (23 valeurs) et de blocage (8 valeurs) ; heures compresseur,
 ventilateur (M11), chauffage fuel et pompe de chauffage (M13) ; démarrage du contrôleur ;
-deux **mémoires d'alarmes** (date, heure et code brut du dernier défaut enregistré par
-chaque mémoire) ; **hystérésis de la consigne de retour circuit 1** et **optimisation de
-la pompe de chauffage** (les deux réglages confirmés le 16/10/2026) ; quatre entrées
+deux **mémoires d'alarmes** (date, heure et cause décodée du dernier défaut enregistré
+par chaque mémoire — la mémoire a sa propre liste de codes, voir plus bas) ;
+**hystérésis de la consigne de retour circuit 1** et **optimisation de la
+pompe de chauffage** (les deux réglages confirmés le 16/10/2026) ; quatre entrées
 analogiques sans libellé documenté.
 
 **18 capteurs binaires** — compresseur 1, ventilateur / pompe primaire (M11), pompe de
@@ -82,6 +83,28 @@ avec le journal du même instant : c'est ce qui a confirmé, sans ambiguïté, q
 fermé » vaut `0` et « Contact ouvert » vaut `1`. Un registre que ces sources laissent
 sans libellé garde un nom descriptif (« sans libellé ») : c'est un choix documenté dans
 `DECISIONS.md` (§ 10), pas un oubli.
+
+### Deux listes de codes, à ne pas confondre
+
+Le régulateur numérote ses défauts **deux fois**, et c'est la source d'une confusion qui a
+tenu trois jours :
+
+| Registre | Ce qu'il contient | Liste appliquée | « Haute pression » |
+|---|---|---|---|
+| `.2[13]` | le défaut **courant**, latché jusqu'à acquittement | messages de défaut (`FAULT_CODES`, 23 valeurs) | `17` |
+| `.2[78]` et `.2[84]` | le 6ᵉ emplacement des **mémoires d'alarmes** | liste d'alarmes du régulateur (`ALARM_MEMORY_CODES`, 21 valeurs) | **`6`** |
+
+La seconde liste n'a pas été devinée : les pages web du plugin NWPM livrées avec le WPM
+décodent elles-mêmes ces deux emplacements (`h_history.html`), et la table est identique
+dans les trois paquets disponibles (2013, 2021). C'est ce qui a permis de nommer la cause
+affichée — « Haute pression » face au code `6` — au lieu de publier un chiffre nu.
+Le code brut reste **toujours** écrit dans la phrase (`… · Haute pression (code 6)`), y
+compris quand la liste ne connaît pas le code (`… · code 42`).
+
+Deux autres codes méritent d'être lus ensemble : l'**état `10`** (« Sperre ») ne nomme pas
+sa cause, il renvoie au registre des blocages `.2[94]` — qui lisait `7` (`EVU-Sperre`) sur
+les deux seules occurrences où l'entrée de blocage EVU était active. Détail et cas restant
+ouvert : `DECISIONS.md` § 17.
 
 Toutes les adresses sont vérifiées en lecture sur un contrôleur réel
 (Carell pCOWeb, firmware A1.3.4 / B1.2.1) ; elles sont documentées dans
@@ -238,7 +261,7 @@ elle-même plutôt que d'attendre une source constructeur.
 ## Développement
 
 ```bash
-# logique pure : 29 tests, aucun accès réseau, aucun Home Assistant requis
+# logique pure : 31 tests, aucun accès réseau, aucun Home Assistant requis
 python -m pytest tests/test_values.py -q
 
 # sonde manuelle en lecture seule sur un contrôleur réel
