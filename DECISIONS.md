@@ -481,7 +481,8 @@ décalage d'un cran), et les libellés `.2[75..79]` venaient des pages `j_*`.
 **Décisions.**
 - Les deux mémoires sont exposées en **capteurs composites** (0.5.0) : une variable peut
   désormais lire plusieurs registres (`extra_oids`) et fabriquer sa valeur (`combine`).
-- Le **code reste brut** : l'afficheur nomme « Haute pression » un défaut que la table
+- Le **code reste brut** — décision du 16/10/2026, **remplacée le 19/10/2026 (§ 17)** : l'afficheur nomme
+  « Haute pression » un défaut que la table
   documentaire code 17 (« Hochdruck ») alors que le registre porte 6 (« Frostschutz »). Deux
   lectures restent ouvertes — soit le sixième emplacement n'est pas le numéro de défaut, soit
   la numérotation du registre diffère du tableau. Trancher demande un défaut provoqué ou la
@@ -532,7 +533,8 @@ n'avaient pas été ouvertes sous cet angle :
   rafraîchissement absent ici, et son code n'a jamais été observé. Un test empêche de l'ajouter à
   l'estime. C'est la règle de la maison : un code non observé reste dehors.
 - La **mémoire des alarmes** gagne sa source documentaire ; son sixième champ (la « cause ») reste
-  brut, l'accord entre les deux tables de défauts n'étant pas tranché.
+  brut, l'accord entre les deux tables de défauts n'étant pas tranché. **TRANCHÉ le 19/10/2026 (§ 17)** :
+  c'étaient deux listes parallèles, et la cause se décode.
 - L'item laissé ouvert le 16/10/2026 est **fermé** : l'écran « Chauffage charp… » est le programme de
   **chauffage séchage de chape** (§ 8.3) — le mot tronqué était « chape », et la question méritait
   une source, pas une impression.
@@ -637,7 +639,9 @@ complètes (iPhone 14 Pro, `2026:10:16 15:00:51` → `15:03:35`, GPS de la maiso
   mais non vérifiée lettre à lettre.
 - La liste `0:65 … 11:65` du même écran de test n'est pas identifiée.
 - La grille des alarmes reste brute, comme en § 13 : le sixième champ vaut `6` pour deux défauts
-  affichés « Haute pression », alors que la table place « Hochdruck » à `17`.
+  affichés « Haute pression », alors que la table place « Hochdruck » à `17`. **TRANCHÉ le 19/10/2026
+  (§ 17)** : `6` est le code de « Haute pression » dans la liste d'alarmes du régulateur, celle que sa
+  mémoire range — pas dans la table des messages de défaut.
 
 ## 16. Le contrôleur identifié, et la limite de cadence nommée — 0.7.0 (17/10/2026)
 
@@ -707,12 +711,105 @@ repères. C'est ce qui autorise à écrire « le régulateur est un pCO3 » dans
 - La **mesure au bornier J8 n'a jamais été faite** sur cette machine : c'est la procédure d'usine,
   dix minutes au multimètre TRMS (capot retiré hors tension, jamais `ID13H`/`ID14H` en cours de
   mesure). Tant qu'elle n'est pas faite, « entrée dégradée » reste une hypothèse.
-- Le **code `6` contre `17`** de la mémoire des alarmes (§ 13) n'est pas tranché : les deux défauts
-  affichés « Haute pression » portent `6`, la table place « Hochdruck » à `17`.
-- Le **code d'état `10`** (18 occurrences le 17/10/2026) n'est pas documenté par nos sources : il
-  reste à trancher avec les deux tables de la notice.
+- Le **code `6` contre `17`** de la mémoire des alarmes (§ 13) — **TRANCHÉ le 19/10/2026 (§ 17)** :
+  les deux numérotations coexistent, la mémoire des alarmes range un numéro dans la liste d'alarmes du
+  régulateur (où « Haute pression » vaut `6`), pas dans le registre des défauts (où elle vaut `17`).
+- Le **code d'état `10`** (relevés du 16 au 18/10/2026) — **TRANCHÉ le 19/10/2026 (§ 17)** : il est
+  documenté (« Sperre ») et renvoie au registre des blocages `.2[94]`, qui portait `7` (EVU) sur les
+  deux seules occurrences où l'entrée de blocage EVU était active.
 - La question « le condensateur remplacé en 2023 était-il au bornier ou sur la carte ? » n'a pas de
   réponse : elle décide pourtant de la lecture à faire du test négatif (un compensateur remplacé par
   un compensateur équivalent ne pouvait rien changer).
+
+---
+
+## 17. Les deux codes qui restaient ouverts : mémoire des alarmes et état `10` — 0.8.0 (19/10/2026)
+
+**Question.** Deux codes relevés le 16/10/2026 restaient sans décodage, et tous les deux bloquaient une
+publication : le **sixième emplacement des mémoires d'alarmes** valait `6` alors que l'afficheur nommait
+« Haute pression » et que la table des défauts place « Hochdruck » à `17` (§ 13, § 16) ; et le **code
+d'état `10`**, vu 23 fois par la veille `chauffage-hp-monitor` entre le 16 et le 18/10/2026, n'était
+documenté par aucune des sources alors en main (§ 16).
+
+**Ce qui a tranché, et à quelle enseigne.** La source manquante n'était pas chez le constructeur : elle
+était **dans les pages du plugin NWPM livrées avec le WPM**, celles-là mêmes qui avaient déjà servi pour
+les libellés des entrées et des sorties. La page `http/index/h_history.html` **décode elle-même** le
+sixième emplacement de chaque mémoire — elle teste `var(0,2,78)` et `var(0,2,84)` et écrit le libellé du
+défaut. Sa liste n'est pas celle du registre des défauts, et c'est tout le problème :
+
+| Source | « Haute pression » | « Protection antigel » |
+|---|---|---|
+| Registre des défauts `.2[13]` (liste de points 08/2023, colonne `WPM_H`) | `17` | `6` |
+| Mémoire des alarmes `.2[78]` (page `h_history.html` du plugin) | **`6`** | `1` |
+
+Les deux numérotations sont donc réelles et **parallèles** : la mémoire d'alarmes range un numéro dans
+la **liste d'alarmes du régulateur**, pas dans la table des messages de défaut. Ce que l'écran
+« Mém. alarmes » affichait — « Haute pression » face à `6` — décide entre les deux lectures laissées
+ouvertes le 16/10/2026 : le sixième emplacement *est* bien le numéro de la cause, mais il est écrit
+dans l'autre liste. La table a été **transcrite dans le code** (`ALARM_MEMORY_CODES`, 21 entrées `0…20`),
+avec les libellés allemands de la page et les libellés français de `http/lang/fr_language.js`. Elle est
+**identique dans les trois paquets** du plugin disponibles ici : `h12 A149` (2013), `h13` et
+`h13_Hx` (2021).
+
+Le même contrôle a servi pour l'**état `10`** : la page `h_index.html` décode `.2[14]` = `10` en
+« Sperre », et le registre voisin `.2[94]` — `Wärmepumpe Sperre`, décodé juste à côté — porte la cause.
+Le code n'était donc pas « non documenté » : il était documenté depuis le premier jour, et c'est la
+note du § 16 qui était en retard sur nos propres sources.
+
+**Ce que les relevés disent, et ce qu'ils ne disent pas.** Sur les 23 occurrences d'un état `10` de la
+veille (16/10 20:10 → 18/10 22:08) :
+
+- **deux** — 17/10 à 05:19:26 et 16:17:08 — portent `.2[94]` = `7` **avec l'entrée de blocage EVU
+  active** (`.1[56]` = `1`) : la cause est vérifiée, `7` = `EVU-Sperre`, et la page du plugin
+  traduit ce libellé par « EJP », comme l'entrée du même nom dans le code ;
+- **vingt et une** n'en déclarent aucune (`.2[94]` = `0`). L'instantané de contexte le plus proche —
+  au plus **10 s avant** l'événement, c'est la cadence du contexte — y montre le compresseur à
+  l'arrêt, la pompe de chauffage M13 en marche et une température de retour de 19,7…21,1 °C
+  **au-dessus de la consigne dans 18 cas sur 21** (de 1,0 à 3,1 K), en dessous dans les trois
+  derniers (le 18/10 au soir, consigne montée à 20,6 °C) : machine tenue à l'arrêt, sans blocage
+  nommé.
+
+**Décisions.**
+
+- Le code publie désormais le nom **et** le code brut : `05/04/26 09:00 · Haute pression (code 6)`. Le
+  brut reste visible pour qu'un décalage entre la table et l'appareil saute aux yeux au lieu d'être
+  masqué par un libellé.
+- Un code absent de la liste **reste brut** (`· code 42`) : la phrase n'invente pas de nom.
+- Le code `5` de la liste est **dédoublé par la page** selon `.1[142]` (ventilateur si `0`, pompe
+  primaire si `1`). Ce registre n'étant pas lu ici, les deux causes sont nommées ensemble plutôt qu'une
+  choisie à l'estime.
+- La table des défauts `.2[13]` est **complétée** de quatre valeurs que seule la page du plugin nomme
+  (`18` blocage par entrée digitale, `21`/`22` régulateur 2, `30` extension E/S) : la page est d'accord
+  avec la liste de points sur toutes les autres lignes, et les nommer vaut mieux que publier un
+  chiffre nu. Les deux états qu'elle nomme aussi (`1` limite d'utilisation manuelle, `2` démarrage
+  rapide manuel) sont **laissés dehors** : ce ne sont pas des défauts.
+- L'avertissement « écart non résolu » qui interdisait de nommer le code de la mémoire d'alarmes est
+  **retiré** : il avait raison tant que la liste manquait, il est faux maintenant.
+- La veille `chauffage-hp-monitor` portait `6: "antigel (champ observé dans la mémoire d'alarmes)"` —
+  libellé trompeur, corrigé : `6` est l'antigel **dans le registre des défauts**, la mémoire d'alarmes
+  lit une autre liste.
+- 31 tests (au lieu de 29) : les deux nouveaux vérifient que la liste d'alarmes couvre exactement
+  `0…20` sans trou et que l'état `10` se lit avec le registre des blocages.
+
+**Ce qui reste ouvert, et pourquoi.**
+
+- **Un état `10` sans cause déclarée** (21 cas sur 23) n'est pas expliqué. La piste est dans la page
+  elle-même : une seconde table y traduit `8`, `9` et `10` par « WPwartet » — « la PAC attend ». Un
+  relevé à cadence rapide **du registre `.2[94]` en même temps que l'état** trancherait : soit la cause
+  est trop brève pour l'échantillonnage de contexte (10 s), soit l'état `10` a bien deux sens.
+- La page du plugin et la liste de points **se contredisent encore sur deux points voisins**, relevés
+  en passant, non tranchés : l'**état `19`** (page : « WP gesperrt » ; liste de points : `2.Wärmeerzeuger`)
+  et le **blocage `4`** (page : « Bivalent-Alternativ » ; liste de points : `Rücklauf`), plus le blocage
+  `8` (« Abtauen ») que la page nomme et que la liste de points ne connaît pas. Aucune mesure ne les
+  départage aujourd'hui : les valeurs observées (`10`, `15`, `18`, `21`, `2`) n'y touchent pas.
+- Le `5` de la liste d'alarmes restera ambigu tant que `.1[142]` n'est pas lu, et le code `0`
+  (« Codage ») n'a jamais été observé sur cette installation.
+
+**Leçon générale retenue.** Quand deux documents nomment le même défaut avec deux numéros, le réflexe
+utile n'est pas de choisir le document le plus officiel : c'est de chercher **qui écrit le numéro**.
+Ici, l'appareil lui-même l'écrit — dans les pages web de son plugin, qui ne font que rejouer sa propre
+liste. Deux numérotations parallèles ne sont pas une contradiction, c'est une erreur de lecture ; et
+une note qui dit « non documenté » doit être relue avant d'être crue, parce que c'est souvent la note
+qui est en retard, pas la documentation.
 
 

@@ -1,5 +1,41 @@
 # Journal des changements
 
+## 0.8.0 — 2026-10-19
+
+**Les deux codes qui restaient ouverts sont tranchés : la mémoire des alarmes se
+décode, et l'état `10` se lit avec le registre des blocages.**
+
+- **Le sixième emplacement d'une mémoire d'alarmes est enfin nommé.** Il valait
+  `6` face à un écran qui affichait « Haute pression », alors que la table des
+  défauts place « Hochdruck » à `17` — l'écart laissé ouvert le 16/10/2026. La
+  réponse était dans les pages du plugin NWPM du régulateur : `h_history.html`
+  **décode lui-même** `var(0,2,78)` et `var(0,2,84)` avec une **liste d'alarmes
+  propre**, où « Haute pression » vaut `6`. Ce ne sont pas deux tables
+  contradictoires mais **deux numérotations parallèles** : le registre des défauts
+  `.2[13]` et la liste d'alarmes de la mémoire. La liste est transcrite dans
+  `const.py` (`ALARM_MEMORY_CODES`, `0…20`), identique dans les trois paquets du
+  plugin (2013, 2021).
+- **Le capteur de mémoire d'alarmes passe de `· code 6` à `· Haute pression
+  (code 6)`** : le nom est publié, **le code brut reste visible**, et un code
+  absent de la liste reste brut (`· code 42`) — la phrase n'invente pas de nom.
+- **L'état `10` était documenté depuis le début.** La page décode `.2[14]` = `10`
+  en « Sperre » et la cause se lit dans `.2[94]` (`Wärmepumpe Sperre`). Sur les
+  23 occurrences relevées du 16 au 18/10/2026, **deux** portaient `7` (EVU/EJP)
+  avec l'entrée de blocage active — cause vérifiée — et **vingt et une** portaient
+  `0`, machine tenue à l'arrêt sans blocage nommé : ce dernier cas reste ouvert
+  et est écrit comme tel.
+- **La table des défauts `.2[13]` est complétée de quatre valeurs** que seule la
+  page du plugin nomme (`18` blocage par entrée digitale, `21`/`22` régulateur 2,
+  `30` extension E/S) ; les deux états `1` et `2` qu'elle nomme aussi restent
+  dehors, ce ne sont pas des défauts.
+- **Un libellé trompeur corrigé dans la veille** `chauffage-hp-monitor` : elle
+  présentait `6` comme « antigel (champ observé dans la mémoire d'alarmes) »,
+  alors que `6` est l'antigel **du registre des défauts** — la mémoire lit l'autre
+  liste.
+- Tests : **31** (au lieu de 29). **Aucune écriture** sur le contrôleur : la
+  nouvelle table vient de documents déjà présents, et les relevés cités sont des
+  lectures SNMP.
+
 ## 0.7.0 — 2026-10-17
 
 **Le contrôleur porte un nom : Carel pCO3. Et l'entrée des pressostats est

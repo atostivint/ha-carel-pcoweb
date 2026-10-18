@@ -13,7 +13,11 @@ Trois sources concordantes quand elles existent :
   la version H50 — le contrôleur de cette installation tourne en `WPM_H_55` ;
 * les pages HTML du plugin web NWPM du régulateur lui-même (`h_outputs.html`,
   `h_inputs.html`), qui affichent chaque variable avec son libellé allemand à côté
-  de son indice (`var(0,TYPE,INDEX)`, mêmes indices que la table SNMP) ;
+  de son indice (`var(0,TYPE,INDEX)`, mêmes indices que la table SNMP). Ces pages
+  décodent aussi les codes : `h_index.html` pour le défaut, l'état et le blocage,
+  `h_history.html` pour la cause rangée dans les mémoires d'alarmes — cette
+  dernière liste est transcrite dans `ALARM_MEMORY_CODES` (voir § 17 de
+  `DECISIONS.md`) ;
 * les **notices constructeur de l'appareil**, ajoutées le 16/10/2026 : le manuel
   d'utilisation « WärmepumpenManager » (§ 8.1 Réglages, § 8.2 Caractéristiques
   d'exploitation, § 8.3 Historique, § 9.2 Messages de dysfonctionnements) et les
@@ -181,6 +185,10 @@ STATUS_CODES: dict[str, str] = {
     "7": "ECS + 2ᵉ générateur",
     "8": "Pré-marche pompe primaire",  # Primärpumpenvorlauf
     "9": "Ringage chauffage",  # Heizung Spülen
+    # Le code 10 ne dit pas la cause : il dit que le régulateur bloque la PAC et
+    # que la cause est dans le registre des blocages `.2[94]` (voir `LOCK_CODES`).
+    # Vérifié sur les relevés du 17/10/2026 : les deux occurrences d'un état 10
+    # portaient `.2[94]` = 7 (EVU-Sperre), avec l'entrée de blocage EVU active.
     "10": "Blocage (voir code de blocage)",  # Sperre
     "11": "Limite de service basse",  # Untere Einsatzgrenze
     "12": "Seuil basse pression",  # Niederdruckgrenze
@@ -204,14 +212,19 @@ STATUS_CODES: dict[str, str] = {
 }
 
 FAULT_CODES: dict[str, str] = {
-    # ATTENTION — écart NON résolu, mesuré le 16/10/2026 : la mémoire des
-    # alarmes du régulateur (`.2[78]` et `.2[84]`) vaut 6 pour deux défauts que
-    # l'afficheur nomme « Haute pression ». Or cette table-ci place « Haute
-    # pression » au code 17 et le code 6 à « Protection antigel ». Deux
-    # lectures restent possibles : soit ce sixième emplacement n'est pas le
-    # numéro de défaut, soit la numérotation du registre diffère de celle du
-    # tableau documentaire. Tant que ce n'est pas tranché, aucune valeur de
-    # cette table ne sert à décoder la mémoire des alarmes.
+    # Cette table décode le registre des défauts `.2[13]` (Störmeldungen). Elle
+    # ne décode PAS la mémoire des alarmes : celle-ci range un numéro dans la
+    # liste d'alarmes du régulateur, qui est une autre table — voir
+    # `ALARM_MEMORY_CODES`. Les deux numérotent les mêmes noms différemment
+    # (« Haute pression » vaut 17 ici et 6 là), et c'est ce qui avait fait
+    # paraître contradictoires l'écran « Mém. alarmes » et le registre.
+    #
+    # Source : liste de points 08/2023, colonne `WPM_H` (défauts 0, 3…23).
+    # Quatre valeurs de plus (18, 21, 22, 30) viennent de la page `h_index.html`
+    # du plugin NWPM, seule source qui les nomme ; elle est d'accord avec la
+    # liste de points sur toutes les autres lignes. Les deux états `1` et `2`
+    # qu'elle nomme aussi (« limite d'utilisation manuelle », « démarrage rapide
+    # manuel ») ne sont pas repris : ce ne sont pas des défauts.
     "0": "Aucun défaut",  # kein Fehler
     "3": "Charge compresseur",  # Last Verdichter
     "4": "Codage",  # Codierung
@@ -228,9 +241,57 @@ FAULT_CODES: dict[str, str] = {
     "15": "Débit",  # Durchfluss
     "16": "Eau chaude sanitaire",  # Warmwasser
     "17": "Haute pression",  # Hochdruck
+    "18": "Blocage par entrée digitale",  # dig. Sperreingang — page plugin seule
     "19": "Thermostat gaz chaud",  # Heissgasthermostat
     "20": "Limite de service rafraîchissement",  # Einsatzgrenze Kühlung
+    "21": "Régulateur 2",  # Regler 2 — page plugin seule
+    "22": "Sonde du régulateur 2",  # Fühler Regler 2 — page plugin seule
     "23": "Écart de température",  # Temperatur Differenz
+    "30": "Extension E/S",  # EA-Erweiterung — page plugin seule
+}
+
+# --- Liste d'alarmes du régulateur : le décodage de la mémoire des alarmes ---
+# ATTENTION : ce n'est PAS la table des codes de défaut ci-dessus. Le sixième
+# emplacement d'une mémoire d'alarmes (`.2[78]` et `.2[84]`) range un numéro
+# dans la LISTE D'ALARMES du régulateur, et cette liste numérote autrement :
+# « Haute pression » y vaut 6, alors que la table des défauts la place à 17.
+#
+# Ce qui tranche, et qui ferme la question laissée ouverte le 16/10/2026 : les
+# pages web du plugin NWPM livrées avec le WPM décodent elles-mêmes ces deux
+# emplacements, avec exactement cette liste — `http/index/h_history.html` teste
+# `var(0,2,78)` et `var(0,2,84)` et écrit le libellé du défaut. La table est
+# identique dans les trois paquets disponibles (`h12 A149` de 2013, `h13` et
+# `h13_Hx` de 2021). Recoupement décisif : l'écran « Historique > Mém. alarmes »
+# affichait « Haute pression » face au code 6 (relevé du 16/10/2026), ce que
+# cette liste explique et que la table des défauts ne pouvait pas expliquer.
+#
+# Libellés allemands repris de `http/lang/de_language.js`, français de
+# `fr_language.js` du même paquet.
+ALARM_MEMORY_CODES: dict[str, str] = {
+    "0": "Codage",  # AlarmCodierung
+    "1": "Protection antigel",  # Frostschutz
+    "2": "Basse pression",  # Niederdruck
+    "3": "Charge compresseur",  # Last Verdichter
+    "4": "Basse pression eau glycolée",  # Niederdruck Sole
+    # La page dédouble ce code selon `.1[142]` : ventilateur quand il vaut 0,
+    # pompe primaire quand il vaut 1. Ce registre n'est pas lu ici, donc les
+    # deux causes sont nommées au lieu d'en choisir une.
+    "5": "Protection moteur (ventilateur ou pompe primaire)",
+    "6": "Haute pression",  # Hochdruck — vérifié face à l'écran le 16/10/2026
+    "7": "Débit",  # Durchfluss
+    "8": "Thermostat gaz chaud",  # Heissgasthermostat
+    "9": "Écart de température",  # Temperaturdifferenz
+    "10": "Eau chaude sanitaire",  # Warmwasser
+    "11": "Entrée de blocage digitale",  # dig. Sperreingang
+    "12": "Limite de service",  # Einsatzgrenze
+    "13": "Régulateur 2",  # Regler 2
+    "14": "Sonde du régulateur 2",  # Fühler Regler 2 (la page teste aussi 15)
+    "15": "Sonde du régulateur 2",  # Fühler Regler 2
+    "16": "Sonde retour",  # Ruecklauffuehler
+    "17": "Sonde ECS",  # Warmwasserfuehler
+    "18": "Sonde antigel",  # Frostschutzfuehler
+    "19": "Sonde du 2e circuit de chauffage",  # Fuehler Heizkreis 2
+    "20": "Température hors gel",  # Eingefrierschutztemperatur
 }
 
 LOCK_CODES: dict[str, str] = {
@@ -325,10 +386,16 @@ def _alarm_memory_reader(first_index: int) -> Callable[[dict[str, Any]], str | N
     de l'afficheur mural à la lecture SNMP du même moment : les six valeurs
     coïncident avec l'heure, la minute, l'année, le mois, le jour et un code.
 
-    La fonction renvoie une phrase de la forme `JJ/MM/AA HH:MM · code N`, ou
-    `None` quand la mémoire est vide. Le code reste BRUT (voir l'avertissement
-    au-dessus de `FAULT_CODES`) : le nommer serait affirmer un décodage que deux
-    sources se contredisent encore.
+    Depuis le 19/10/2026, ce code est **nommé** avec `ALARM_MEMORY_CODES` — la
+    liste d'alarmes du régulateur, que ses propres pages web utilisent pour
+    décoder ces deux emplacements. C'est une autre numérotation que
+    `FAULT_CODES` : « Haute pression » y vaut 6, et l'écran affichait bien
+    « Haute pression » face à ce 6. Le code brut reste écrit dans la phrase,
+    pour qu'un décalage futur entre la table et l'appareil reste visible.
+
+    La fonction renvoie une phrase de la forme `JJ/MM/AA HH:MM · Haute pression
+    (code 6)`, ou `JJ/MM/AA HH:MM · code 42` pour un code absent de la liste, ou
+    `None` quand la mémoire est vide.
     """
 
     def lire(readings: dict[str, Any]) -> str | None:
@@ -341,8 +408,11 @@ def _alarm_memory_reader(first_index: int) -> Callable[[dict[str, Any]], str | N
             return None
         if (heure, minute, annee, mois, jour) == (0, 0, 0, 0, 0):
             return None
-        return (f"{jour:02d}/{mois:02d}/{annee:02d} "
-                f"{heure:02d}:{minute:02d} · code {code}")
+        quand = f"{jour:02d}/{mois:02d}/{annee:02d} {heure:02d}:{minute:02d}"
+        nom = ALARM_MEMORY_CODES.get(str(code))
+        if nom is None:
+            return f"{quand} · code {code}"
+        return f"{quand} · {nom} (code {code})"
 
     return lire
 
@@ -587,8 +657,10 @@ VARIABLES: tuple[CarelVariable, ...] = (
     # Le manuel d'utilisation § 8.3 nomme les deux entrées : « affichage du dernier
     # dysfonctionnement apparu avec DATE, HEURE et CAUSE » puis « affichage de
     # l'avant-dernier dysfonctionnement ». Le champ « cause » est donc bien le
-    # sixième emplacement — mais il reste brut, voir l'avertissement ci-dessus
-    # `FAULT_CODES`.
+    # sixième emplacement — et il est nommé depuis le 19/10/2026 par
+    # `ALARM_MEMORY_CODES`, la liste d'alarmes du régulateur. C'est une autre
+    # numérotation que celle du registre des défauts : 6 y vaut « Haute
+    # pression », pas 17 (voir l'avertissement au-dessus de `ALARM_MEMORY_CODES`).
     #
     # `.2[73..78]` = mémoire n°1 (écran : 09:00, 05/04/26) ;
     # `.2[79..84]` = mémoire n°2 (écran : 01:40, 06/04/26).
