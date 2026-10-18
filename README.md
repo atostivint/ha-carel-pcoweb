@@ -52,13 +52,15 @@ Les deux cadences et la communauté se règlent ensuite dans **Options**.
 
 ## Entités
 
-**25 capteurs** — températures extérieure (R1), retour circuit 1 (R2), départ PAC (R9),
+**27 capteurs** — températures extérieure (R1), retour circuit 1 (R2), départ PAC (R9),
 eau chaude sanitaire (R3), circuit 2 (R5), circuit 3 (R13), ambiante (RT/RTH) ; consignes
 retour circuit 1, circuit 2 et circuit 3 ; mode de fonctionnement ; codes d'état (30
 valeurs), de défaut (19 valeurs) et de blocage (8 valeurs) ; heures compresseur,
 ventilateur (M11), chauffage fuel et pompe de chauffage (M13) ; démarrage du contrôleur ;
 deux **mémoires d'alarmes** (date, heure et code brut du dernier défaut enregistré par
-chaque mémoire) ; quatre entrées analogiques sans libellé documenté.
+chaque mémoire) ; **hystérésis de la consigne de retour circuit 1** et **optimisation de
+la pompe de chauffage** (les deux réglages confirmés le 16/10/2026) ; quatre entrées
+analogiques sans libellé documenté.
 
 **18 capteurs binaires** — compresseur 1, ventilateur / pompe primaire (M11), pompe de
 chauffage (M13), circulateur additionnel (M16), pompe de chauffage du circuit 2 (M15),
