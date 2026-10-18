@@ -4,6 +4,10 @@ Intégration Home Assistant, **en lecture seule**, pour les pompes à chaleur Di
 pilotées par un contrôleur **Carel pCOWeb** (agent SNMP propriétaire, OID entreprise
 `1.3.6.1.4.1.9839`).
 
+Deux cartes, pas une : la carte qui **répond** est la carte réseau Carel **pCOWeb**
+(`PCO100WB0`, celle qui porte l'agent SNMP) ; elle est enfichée sur le
+**régulateur**, un **Carel pCO3** — voir *Le régulateur : un Carel pCO3* plus bas.
+
 Elle remplace ~111 capteurs YAML `platform: snmp` par une intégration propre :
 une seule configuration, des entités nommées, deux cadences de lecture, et aucune
 écriture sur le contrôleur.
@@ -121,6 +125,81 @@ Deux conséquences pratiques :
   `001` et un code dans la plage `0…1234…9999` : le **télédiagnostic est armé**. Un technicien peut
   donc lire la mémoire de défauts à distance, sans se déplacer.
 
+## Le régulateur : un Carel pCO3
+
+Recherche du 17/10/2026. Le régulateur du WPM 2006/2007 est un **Carel pCO3**. Deux
+sources indépendantes se rejoignent, et **aucun document Dimplex ne nomme la carte** —
+c'est écrit comme tel dans `DECISIONS.md` § 16 :
+
+- un réparateur cherche le schéma « *Elektronikschema zu Dimplex WPM 2007plus > Carel
+  PCO 3* » sur un forum de dépannage, pour la même série de machines ;
+- et surtout : la **documentation Carel du pCO3 publie le bornier J8** tel que l'annexe
+  A-XII du manuel WPM l'imprime pour cette installation — `J8-1 ID13H`, `J8-2 ID13`,
+  `J8-3 IDC13`, `J8-4 ID14`, `J8-5 ID14H`. C'est le bornier que la table `TERMINALS`
+  du code désigne pour les deux pressostats.
+
+| Broche | Repère | Ce que c'est |
+|---|---|---|
+| `J8-1` | `ID13H` | entrée 13, **230 Vac** — pressostat haute pression F4 (indice SNMP `54`) |
+| `J8-2` | `ID13` | entrée 13, **24 Vac/Vdc** — le même contact, autre tension |
+| `J8-3` | `IDC13` | **commun des entrées 13 et 14** (pôle négatif en continu) |
+| `J8-4` | `ID14` | entrée 14, **24 Vac/Vdc** — pressostat basse pression F5 (indice `53`) |
+| `J8-5` | `ID14H` | entrée 14, **230 Vac** — le même contact, autre tension |
+
+Trois conséquences que la documentation Carel impose, et qui sont dans le code :
+
+- les entrées numériques sont **opto-isolées** ; `J8` et `J19` sont en **catégorie III
+  230 Vac**, les autres (`J5`, `J7`, `J20`) en **catégorie I 24 Vac/Vdc** ;
+- `ID13` et `ID14` **partagent le commun `IDC13`** : les deux voies sont forcément à la
+  même tension ;
+- **temps minimal de détection d'une impulsion** : ≈ 200 ms sur un contact normalement
+  ouvert, ≈ 400 ms sur un contact normalement fermé. Une fausse ouverture vue par le
+  régulateur dure donc **au moins 400 ms** — la boucle des deux pressostats n'est pas un
+  contact sec alimenté par le régulateur, elle vient de l'unité extérieure.
+
+Carel demande par ailleurs d'**éloigner les câbles de sonde et d'entrée numérique des
+câbles de puissance et des charges inductives** : la perturbation électromagnétique est
+un risque que le constructeur de la carte documente lui-même.
+
+**Et une honnêteté qui compte pour lire ces entités** : un faux contact dans la boucle
+et une entrée dégradée produisent **le même symptôme** — `.1[54]` qui passe à `1`. Cette
+intégration publie l'état vu par le régulateur ; elle ne dit pas laquelle des deux causes
+est la bonne.
+
+## L'alarme haute pression : la procédure d'usine, dix minutes au multimètre
+
+Le WPM ne mesure **aucune pression** : il lit un contact (pressostat F4, dans l'unité
+extérieure). Le constructeur a une procédure chiffrée pour savoir si c'est l'entrée du
+régulateur qui décroche. Elle a été envoyée par le service client Dimplex, avec le kit,
+et recopiée publiquement :
+
+| Mesure | Bornes | Attendu |
+|---|---|---|
+| Voie haute pression, 230 V | `IDC13` ↔ `ID13H` | ≈ **230 V AC** — le signal est présent |
+| Voie haute pression, 24 V | `IDC13` ↔ `ID13` | **> 20 V AC** = entrée saine ; **< 20 V** = poser le **Service Kit J8** |
+| Voie basse pression, 230 V | `IDC13` ↔ `ID14H` | ≈ **230 V AC** |
+| Voie basse pression, 24 V | `IDC13` ↔ `ID14` | **> 20 V AC** |
+
+(Les deux voies partagent le **même commun** `IDC13` : c'est lui qui sert de référence aux
+quatre mesures.)
+
+Le **Service Kit J8** est composé de **deux condensateurs 47 nF classe X2, 275 V AC**,
+posés sur les voies 230 V. Ils **symétrisent** une entrée AC haute impédance qui, sans
+eux, est asymétrique — d'où les fausses détections. En pratique, ce kit est renouvelé
+tous les ~5 ans, parce que c'est l'entrée de la carte qui continue de vieillir : le kit
+compense, il ne répare pas.
+
+Deux précautions, parce que c'est du 230 V : mesure **hors tension** capot retiré avant
+de brancher les pointes, multimètre **TRMS à impédance ≥ 1 MΩ**, et on ne touche jamais
+`ID13H`/`ID14H` en cours de mesure.
+
+**Et ce que cette intégration ne peut pas faire ici.** Elle lit l'état du régulateur à
+la cadence de l'étage `fast` (30 s par défaut) : elle publie un **état**, jamais des
+impulsions. Un défaut qui dure quelques secondes n'existe pas pour elle, alors qu'il
+existe pour le régulateur dès 400 ms. Pour voir ces événements-là, il faut une veille
+dédiée qui échantillonne beaucoup plus vite que Home Assistant — ici, un service hors
+Home Assistant lit ce même contrôleur plusieurs fois par seconde.
+
 ## Ce que le constructeur ne fournit plus (16/10/2026)
 
 Interrogé par écrit, Glen Dimplex Thermal Solutions répond que la **carte réseau NWPM est obsolète
@@ -157,7 +236,7 @@ elle-même plutôt que d'attendre une source constructeur.
 ## Développement
 
 ```bash
-# logique pure : 27 tests, aucun accès réseau, aucun Home Assistant requis
+# logique pure : 29 tests, aucun accès réseau, aucun Home Assistant requis
 python -m pytest tests/test_values.py -q
 
 # sonde manuelle en lecture seule sur un contrôleur réel

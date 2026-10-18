@@ -1,5 +1,41 @@
 # Journal des changements
 
+## 0.7.0 — 2026-10-17
+
+**Le contrôleur porte un nom : Carel pCO3. Et l'entrée des pressostats est
+décrite par son constructeur.**
+
+- **Le régulateur est un Carel pCO3**, et ce n'est plus une déduction seule : la
+  documentation Carel du pCO3 publie **le bornier J8 tel que l'annexe A-XII du
+  manuel WPM l'imprime pour cette machine** — `J8-1 ID13H`, `J8-2 ID13`,
+  `J8-3 IDC13`, `J8-4 ID14`, `J8-5 ID14H`. Deux sources indépendantes se
+  rejoignent sur le bornier des deux pressostats. Le brochage est repris dans
+  `const.py` (`J8_PINOUT`) et fixé par un test. À distinguer : ce que l'on
+  interroge en SNMP est la **carte réseau pCOWeb** posée sur le pCO3.
+- **Ce que la documentation Carel décide pour la lecture** : les entrées
+  numériques sont opto-isolées ; `J8` et `J19` sont en **catégorie III 230 Vac**,
+  `J5`/`J7`/`J20` en **catégorie I 24 Vac/Vdc** ; `ID13` et `ID14` **partagent le
+  commun `IDC13`**, donc les deux voies sont forcément à la même tension.
+- **La conséquence est écrite noir sur blanc dans le code** : un faux contact
+  dans la boucle et une entrée dégradée produisent **le même symptôme** dans les
+  deux entités de pressostat. L'intégration publie l'état du régulateur ; elle
+  ne dit pas laquelle des deux causes est la bonne.
+- **Une limite de l'intégration, nommée au lieu d'être laissée implicite** :
+  le pCO3 ne détecte pas une impulsion plus courte que **400 ms** sur un contact
+  fermé (200 ms sur un contact ouvert). L'étage `fast` (30 s par défaut) publie
+  un état, jamais des impulsions : il ne verra pas un défaut de cet ordre. Une
+  veille dédiée est l'instrument qu'il faut pour ça — l'intégration ne prétend
+  pas le remplacer.
+- **La procédure d'usine Dimplex entre dans le README** : la mesure au bornier
+  J8 (commun ↔ entrée 24 V, seuil constructeur **20 V AC**) et le « Service Kit
+  J8 » (2 × 47 nF classe X2, 275 V AC) qui compense une entrée haute impédance
+  vieillissante. La perturbation électromagnétique que Carel demande d'éviter
+  (éloigner les câbles d'entrée des câbles de puissance) est citée à sa source,
+  pas supposée.
+- **Aucun registre ajouté, aucune écriture.** Cette version n'ajoute pas
+  d'entité : elle documente du matériel, avec des sources vérifiables.
+- Tests : 29.
+
 ## 0.6.0 — 2026-10-16
 
 **Le niveau professionnel de l'afficheur, deux réglages confirmés, et une corrélation horodatée.**

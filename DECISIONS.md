@@ -639,3 +639,80 @@ complètes (iPhone 14 Pro, `2026:10:16 15:00:51` → `15:03:35`, GPS de la maiso
 - La grille des alarmes reste brute, comme en § 13 : le sixième champ vaut `6` pour deux défauts
   affichés « Haute pression », alors que la table place « Hochdruck » à `17`.
 
+## 16. Le contrôleur identifié, et la limite de cadence nommée — 0.7.0 (17/10/2026)
+
+**Question.** Après trois jours de lecture SNMP, l'appareil restait décrit par ce qu'il **répond**, pas
+par ce qu'il **est** : quelle carte Carel y a-t-il dans ce WPM 2006 plus, et que dit le constructeur
+de l'entrée à laquelle sont raccordés les deux pressostats — celle qui produit l'alarme haute pression
+intermittente du dossier ?
+
+**Ce qui a été trouvé, avec le niveau de preuve de chaque élément.**
+
+*Vérifié dans la documentation du constructeur de la carte* (notice technique pCO3, doc
+`+050003290` rév. 1.6, p. 12 ; manuel de la gamme pCO pour les temps) :
+
+- brochage du bornier **J8** : `J8-1 ID13H` (entrée 13, 230 Vac), `J8-2 ID13` (24 Vac/Vdc), `J8-3
+  IDC13` (commun des entrées 13 et 14), `J8-4 ID14`, `J8-5 ID14H` ;
+- entrées numériques **opto-isolées**, **catégorie III 230 Vac** pour `J8` et `J19`, **catégorie I
+  24 Vac/Vdc** pour `J5`, `J7`, `J20` ;
+- **les deux voies 230/24 V partagent le même commun** et doivent donc être à la même tension ;
+- **temps minimal de détection d'une impulsion** : 200 ms (contact normalement ouvert), 400 ms
+  (normalement fermé) ;
+- avertissement explicite : éloigner les câbles de sonde et d'entrée numérique des câbles de
+  puissance et des charges inductives, « pour éviter les perturbations électromagnétiques
+  possibles ».
+
+*Concordant, mais de source communautaire* — et présenté comme tel :
+
+- l'identification du **régulateur** comme un **Carel pCO3** : un réparateur cherche le schéma
+  « Elektronikschema zu Dimplex WPM 2007plus > Carel PCO 3 » sur un forum de dépannage, pour la
+  même série de machines. Aucun document Dimplex ne nomme la carte ; ce qui rend l'identification
+  solide, c'est le recoupement ci-dessous ;
+- la **procédure d'usine Dimplex** pour le bornier J8 : mesure de `IDC13` vers `ID13H` (≈ 230 V AC),
+  puis de `IDC13` vers `ID13` — **plus de 20 V AC = entrée saine, moins de 20 V = poser le Service
+  Kit J8**. Elle a été recopiée sur un forum par un utilisateur à qui le service client Dimplex
+  l'avait envoyée avec le kit. Le seuil est du constructeur, le canal est communautaire ;
+- le kit lui-même : deux condensateurs **47 nF classe X2 275 V AC** posés sur les voies 230 V, qui
+  **symétrisent** une entrée AC haute impédance ; en pratique renouvelé tous les ~5 ans.
+
+*Recoupement interne, et c'est le point qui tranche* : l'annexe A-XII du manuel WPM 2006/2007 de cette
+machine imprime **le même bornier** — `N1-J8-ID13` = F4 (haute pression, indice SNMP `54`),
+`N1-J8-ID14` = F5 (indice `53`). Deux sources indépendantes décrivent donc le même J8, avec les mêmes
+repères. C'est ce qui autorise à écrire « le régulateur est un pCO3 » dans le code, plutôt que
+« probablement ».
+
+**Décisions.**
+
+- Le brochage est consigné **dans le code** (`const.py`, `J8_PINOUT`) et non seulement dans la
+  documentation : c'est la seule table du projet où le fichier de câblage et l'indice SNMP se
+  rencontrent, et un test empêche qu'elle dérive de `TERMINALS`.
+- Les deux nombres pris au constructeur (seuil **20 V AC**, plancher d'impulsion **400 ms**) sont
+  fixés par un test. Ce ne sont pas des réglages à ajuster ; s'ils changent, c'est la source qui a
+  changé.
+- La **limite de l'intégration est écrite** : l'étage `fast` (30 s) publie un **état**, jamais des
+  impulsions. Un défaut plus court que 400 ms n'existe pas pour le régulateur, mais un défaut de
+  quelques secondes est invisible pour l'intégration. La veille dédiée `chauffage-hp-monitor`
+  (4 Hz sur ce même contrôleur, hors Home Assistant) est l'instrument qui couvre ce trou — et
+  l'intégration ne prétend pas le couvrir.
+- Il est aussi écrit que **deux causes différentes produisent le même symptôme** ici : un faux
+  contact dans la boucle (borne, connecteur, brin oxydé) et une entrée dégradée. L'intégration
+  publie ce que le régulateur voit ; elle ne départage pas les causes, et aucun libellé ne doit
+  laisser croire le contraire.
+- **Aucun registre, aucune entité** n'est ajouté par cette version : rien de nouveau n'a été lu, la
+  connaissance porte sur le matériel. Une entité créée pour « dire » le modèle serait un affichage,
+  pas une mesure.
+
+**Ce qui reste ouvert.**
+
+- La **mesure au bornier J8 n'a jamais été faite** sur cette machine : c'est la procédure d'usine,
+  dix minutes au multimètre TRMS (capot retiré hors tension, jamais `ID13H`/`ID14H` en cours de
+  mesure). Tant qu'elle n'est pas faite, « entrée dégradée » reste une hypothèse.
+- Le **code `6` contre `17`** de la mémoire des alarmes (§ 13) n'est pas tranché : les deux défauts
+  affichés « Haute pression » portent `6`, la table place « Hochdruck » à `17`.
+- Le **code d'état `10`** (18 occurrences le 17/10/2026) n'est pas documenté par nos sources : il
+  reste à trancher avec les deux tables de la notice.
+- La question « le condensateur remplacé en 2023 était-il au bornier ou sur la carte ? » n'a pas de
+  réponse : elle décide pourtant de la lecture à faire du test négatif (un compensateur remplacé par
+  un compensateur équivalent ne pouvait rien changer).
+
+

@@ -447,3 +447,39 @@ def test_reglages_confirmes_par_l_afficheur():
     assert optimisation.convert("1") == "désactivée"
     assert optimisation.convert("0") == "activée"
     assert optimisation.tier == const.TIER_SLOW
+
+
+def test_bornier_j8_confirme_par_la_documentation_du_pco3():
+    """Le bornier des deux pressostats est le même des deux côtés du dossier.
+
+    L'annexe A-XII du manuel WPM 2006/2007 donne la borne physique
+    (`N1-J8-ID13` pour F4, `N1-J8-ID14` pour F5) et la liste de points 08/2023
+    nomme les registres. La documentation Carel du pCO3 publie le brochage de
+    ce même J8 : `ID13H`/`ID13`, le commun `IDC13`, `ID14`/`ID14H`. Les deux
+    sources se rejoignent sur un point qui décide de la lecture : **les deux
+    voies partagent le commun `IDC13`**, donc elles sont forcément à la même
+    tension (24 Vac/Vdc ou 230 Vac).
+
+    Ce test fixe aussi les deux nombres pris au constructeur : le seuil de la
+    procédure d'usine (20 V AC) et le temps minimal de détection d'une
+    impulsion (400 ms sur un contact fermé). Ce ne sont pas des réglages à
+    ajuster au vu d'une mesure — s'ils changent, c'est la source qui change.
+    """
+    assert const.TERMINALS["54"] == ("N1-J8-ID13", "F4")
+    assert const.TERMINALS["53"] == ("N1-J8-ID14", "F5")
+
+    # le brochage publié par Carel, broche par broche
+    assert const.J8_PINOUT["J8-1"].startswith("ID13H")
+    assert const.J8_PINOUT["J8-2"].startswith("ID13 ")
+    assert const.J8_PINOUT["J8-3"].startswith("IDC13")
+    assert const.J8_PINOUT["J8-4"].startswith("ID14 ")
+    assert const.J8_PINOUT["J8-5"].startswith("ID14H")
+    # un seul commun pour les deux voies : la conséquence électrique
+    assert "commun des entrées 13 et 14" in const.J8_PINOUT["J8-3"]
+    # chaque broche employée par un pressostat cite son indice SNMP
+    assert "indice 54" in const.J8_PINOUT["J8-2"]
+    assert "indice 53" in const.J8_PINOUT["J8-4"]
+
+    assert const.J8_FACTORY_MIN_VAC == 20
+    assert (const.MIN_PULSE_MS_NO, const.MIN_PULSE_MS_NC) == (200, 400)
+
