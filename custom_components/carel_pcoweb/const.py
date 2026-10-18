@@ -26,6 +26,42 @@ Un registre que ces sources laissent sans libellé garde un nom descriptif
 (« sans libellé ») : c'est un choix, pas un oubli. Voir `DECISIONS.md` (§ 4, § 10
 et § 14).
 
+Ce que l'appareil contient : deux cartes, pas une
+-----------------------------------------------
+Le contrôleur qui répond en SNMP n'est pas le régulateur : c'est la **carte
+réseau** Carel pCOWeb (`PCO100WB0`, l'agent SNMP de l'OID 9839) enfichée sur le
+régulateur. Le régulateur du WPM 2006/2007 est un **Carel pCO3**. Deux indices
+concordants, et aucun document Dimplex ne le nomme — c'est dit ainsi :
+
+* un réparateur cherche le « Elektronikschema zu Dimplex WPM 2007plus > Carel
+  PCO 3 » sur un forum de dépannage, pour la même série de machines ;
+* et surtout : la **documentation Carel du pCO3 publie exactement le bornier J8**
+  que l'annexe A-XII du manuel WPM imprime pour cette installation (voir
+  `J8_PINOUT`) — `J8-1 ID13H`, `J8-2 ID13`, `J8-3 IDC13`, `J8-4 ID14`,
+  `J8-5 ID14H`. C'est ce bornier que `TERMINALS` désigne pour les deux
+  pressostats (indices 54 et 53).
+
+Ce que cette documentation ajoute, et qui compte pour lire ces entrées (notice
+technique pCO3, doc `+050003290` rév. 1.6, p. 12 ; manuel de la gamme pCO pour
+les temps de détection) :
+
+* les entrées numériques sont **opto-isolées** ; `J8` et `J19` appartiennent à
+  la **catégorie III 230 Vac**, les autres (`J5`, `J7`, `J20`) à la
+  **catégorie I 24 Vac/Vdc** ;
+* `ID13` et `ID14` **partagent le commun `IDC13`** : les deux voies sont donc
+  forcément à la même tension, et le bornier porte les deux formes de chacune
+  (24 V sur `ID13`/`ID14`, 230 V sur `ID13H`/`ID14H`) ;
+* **temps minimal de détection d'une impulsion** : ≈ 200 ms sur un contact
+  normalement ouvert, ≈ 400 ms sur un contact normalement fermé. Une fausse
+  ouverture vue par le régulateur dure **au moins 400 ms** : l'étage `fast`
+  de cette intégration (30 s par défaut) publie un état, jamais des impulsions,
+  et ne peut donc pas suivre un défaut de cet ordre — c'est écrit dans
+  `DECISIONS.md` § 16, et c'est le rôle d'une veille dédiée ;
+* Carel demande explicitement d'**éloigner les câbles de sonde et d'entrée
+  numérique des câbles de puissance et des charges inductives** : la
+  perturbation électromagnétique est documentée par le constructeur de la carte,
+  pas supposée ici.
+
 Lire l'appareil depuis son afficheur
 ------------------------------------
 Trois niveaux de menu, atteints uniquement par des combinaisons de touches — il
@@ -459,6 +495,15 @@ VARIABLES: tuple[CarelVariable, ...] = (
     # « allumé » quand la grandeur surveillée est vraie, pas quand le contact
     # est ouvert. C'est la seule lecture qui ne produise pas d'alarme inversée.
     #
+    # Le régulateur est un Carel pCO3 (brochage du bornier J8 : `J8_PINOUT`
+    # ci-dessous). Sur ce bornier, `ID13` et `ID14` partagent le commun `IDC13`
+    # et appartiennent à la catégorie III 230 Vac : la boucle des deux
+    # pressostats vient de l'unité extérieure par la ligne de commande, ce n'est
+    # pas un contact sec alimenté par le régulateur. Conséquence assumée : un
+    # faux contact dans cette boucle et une entrée dégradée produisent **le même
+    # symptôme** dans ces deux entités — l'intégration publie l'état du
+    # régulateur, elle ne dit pas laquelle des deux causes est la bonne.
+    #
     # Écarté volontairement : `.1[57]` (thermostat ECS B3), `.1[58]` (thermostat
     # piscine B4), `.1[59]` (antigel F6), `.1[62]` (contrôle du débit, réservé
     # aux PAC eau), `.1[64]` (thermostat gaz chaud F7), `.1[65]` (point de
@@ -643,6 +688,42 @@ TERMINALS: dict[str, tuple[str, str]] = {
 
 VARIABLES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in VARIABLES}
 VARIABLES_BY_OID: dict[str, CarelVariable] = {v.oid: v for v in VARIABLES}
+
+# --- Bornier J8 du régulateur (0.7.0, 17/10/2026) ------------------------
+# Broche par broche, tel que la **documentation Carel du pCO3** le publie
+# (notice technique pCO3, doc `+050003290` rév. 1.6, p. 12, et manuel de la
+# gamme pCO). Il est repris ici parce qu'il sert au contrôle au multimètre
+# décrit dans le README (« la procédure d'usine ») : c'est le seul endroit où
+# l'électricité et le registre se rencontrent.
+#
+# Les deux pressostats sont sur ces broches : `ID13` = F4 haute pression
+# (indice SNMP 54), `ID14` = F5 basse pression (indice 53), et les deux voies
+# partagent le commun `IDC13` — donc obligatoirement la même tension.
+J8_PINOUT: dict[str, str] = {
+    "J8-1": "ID13H — entrée 13, 230 Vac : pressostat haute pression (F4, indice 54)",
+    "J8-2": "ID13 — entrée 13, 24 Vac/Vdc : même contact (F4, indice 54), autre tension",
+    "J8-3": "IDC13 — commun des entrées 13 et 14 (pôle négatif en continu)",
+    "J8-4": "ID14 — entrée 14, 24 Vac/Vdc : pressostat basse pression (F5, indice 53)",
+    "J8-5": "ID14H — entrée 14, 230 Vac : même contact (F5, indice 53), autre tension",
+}
+
+# Seuil de la **procédure d'usine Dimplex** pour ce bornier : mesurée entre le
+# commun et l'entrée 24 V, une voie est saine au-dessus de 20 V AC ; en dessous,
+# le constructeur fait poser le « Service Kit J8 » (deux condensateurs
+# 47 nF classe X2 275 V AC), qui compense une entrée AC haute impédance
+# vieillissante. Ces 20 V sont le seuil du constructeur, pas une invention :
+# ils ne doivent pas être « ajustés » ici au vu d'une mesure.
+J8_FACTORY_MIN_VAC = 20
+
+# Temps minimal de détection d'une impulsion par les entrées numériques du pCO3
+# (manuel de la gamme pCO). C'est la borne basse de ce que le régulateur
+# lui-même peut voir : une ouverture de contact plus courte que `MIN_PULSE_MS_NC`
+# n'existe pas pour lui. L'étage `fast` de cette intégration (30 s par défaut)
+# publie un état et ne verra donc jamais un défaut de cet ordre — voir
+# DECISIONS.md § 16. Ces valeurs bornent ce qu'on a le droit d'affirmer à partir
+# des entités de cette intégration.
+MIN_PULSE_MS_NO = 200
+MIN_PULSE_MS_NC = 400
 
 # Anciennes clés → clés actuelles (renommages de la 0.3.0).
 #
