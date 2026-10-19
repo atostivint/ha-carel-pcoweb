@@ -35,6 +35,17 @@ décode, et l'état `10` se lit avec le registre des blocages.**
 - Tests : **31** (au lieu de 29). **Aucune écriture** sur le contrôleur : la
   nouvelle table vient de documents déjà présents, et les relevés cités sont des
   lectures SNMP.
+- **Déployée sur l'instance le 19/10/2026 et vérifiée en direct** : copie SSH dans
+  `/config/custom_components/carel_pcoweb` (sauvegarde `carel_pcoweb-0.7.0-20261019`
+  hors de `custom_components/`, 14 fichiers comparés par `md5sum`), puis
+  redémarrage. Après redémarrage : **45 entités, aucune `unavailable`**, un
+  capteur de l'étage rapide daté de moins d'une minute, et la mémoire d'alarmes
+  qui sort enfin en clair — `19/10/26 11:47 · Haute pression (code 6)`. Le
+  tableau de bord `dashboard-chauffage` reçoit une carte **« Erreurs (en clair) »**
+  (état, défaut, blocage, et les deux mémoires).
+  Un fichier périmé vivait sur l'instance et pas dans le dépôt
+  (`translations/strings.json`, du 15/10) : il a été sorti dans les sauvegardes,
+  pour que l'arborescence déployée soit exactement celle du dépôt.
 
 ## 0.7.0 — 2026-10-17
 
