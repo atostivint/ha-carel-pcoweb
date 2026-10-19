@@ -14,12 +14,17 @@ PARALLEL_UPDATES = 1
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry, async_add_entities: AddEntitiesCallback) -> None:
-    """Crée les capteurs des variables non binaires."""
+    """Crée les capteurs des variables non binaires.
+
+    Un réglage écrivable (`number=True`) est exclu : il est exposé par la
+    plateforme `number`, pas ici — sinon le même registre porterait deux
+    entités, dont une en lecture seule à côté d'une écrivable.
+    """
     runtime = hass.data[DOMAIN][entry.entry_id]
     async_add_entities(
         CarelPcoWebSensor(runtime.coordinators.for_variable(variable), variable, entry, runtime.description)
         for variable in VARIABLES
-        if not variable.binary
+        if not variable.binary and not variable.number
     )
 
 

@@ -140,11 +140,29 @@ de miroir du firmware. La lecture du contrôleur n'en dépend pas.
 
 ---
 
-## 6. Périmètre d'écriture — TRANCHÉ
+## 6. Périmètre d'écriture — TRANCHÉ, puis OUVERT sur un seul registre (0.9.0, 19/10/2026)
 
-Version 1 **lecture seule** : aucune écriture n'est implémentée. Les écritures
-(commutation des deux interrupteurs, puis consigne) viendront dans une version
-ultérieure, chacune après identification du registre et validation explicite.
+**État initial (0.1.0 → 0.7.0).** Lecture seule : aucune écriture n'était implémentée. Les
+écritures (commutation des deux interrupteurs, puis consigne) devaient venir plus tard,
+chacune après identification du registre et validation explicite.
+
+**Ce qui a changé le 19/10/2026.** Un seul registre a passé les trois portes, et lui seul :
+le décalage parallèle de la courbe de chauffe (`…9839.2.1.3.1.0`). Il est exposé en entité
+`number` **uniquement si l'option `enable_writes` de l'entrée de configuration est cochée**,
+et l'écriture utilise une **communauté SNMP distincte** de celle du chemin de scrutation
+(`write_community`, `carel` par défaut). Le détail de la preuve est au § 18.
+
+Ce qui reste vrai, et qui n'est pas négociable :
+
+- **le cycle de rafraîchissement n'écrit jamais** : `async_get` ne fait que des `GET`, avec la
+  communauté RO ;
+- **aucune autre variable n'est écrivable** : `number=True` n'est porté que par
+  `heating_curve_shift`, et un test le vérifie (`test_champ_de_lecture_par_defaut_et_lecture_seule`) ;
+- **la porte est fermée par défaut** (`DEFAULT_ENABLE_WRITES = False`) : installer ou mettre à
+  jour l'intégration n'arme rien ;
+- **les autres réglages identifiés** (consigne ambiante `.2[21]`, consigne fixe `.3[2]`,
+  hystérésis `.2[22]`, mode `.3[6]`) restent en lecture : leur écriture n'a pas été testée,
+  donc elle n'existe pas dans le code.
 
 ---
 
@@ -813,3 +831,198 @@ une note qui dit « non documenté » doit être relue avant d'être crue, parce
 qui est en retard, pas la documentation.
 
 
+
+---
+
+## 18. Le registre de la consigne : identification puis première écriture — 0.9.0 (19/10/2026)
+
+**La question posée depuis le 15/10/2026.** Quel registre porte la consigne que l'utilisateur
+change au boîtier, et accepte-t-il une écriture ? Le dossier laissait trois candidats et deux
+inconnues : `.2[28]` (lu 18,0 °C, mais **calculé** par la régulation), `.3[1]` (lu `0`, pris
+d'abord pour un registre non identifié puis requalifié « consigne externe » par Alexandre), et
+`.2[21]` (« consigne température ambiante », libellé d'interface, valeur 200 = 20,0 °C).
+
+**Méthode : la corrélation sur le geste réel, avant toute écriture.** Alexandre est descendu
+monter la consigne d'un cran au boîtier, la surveillance en lecture seule tournant déjà sur les
+trois tables SNMP. Résultat, à la seconde près :
+
+| Registre | Avant | Après le geste | Verdict |
+|---|---|---|---|
+| `.3[1]` | 2 | **3** à 12:23:35 | c'est lui |
+| `.2[28]` consigne retour calculée | 18,0 °C | 19,0 °C à 12:23:31 | suit, mais calculé |
+| `.2[21]` « consigne ambiante » | 200 | **200, inchangé** | écarté |
+
+`.2[21]` est donc un réglage que ce bouton-là ne touche pas — il est resté à 20,0 °C pendant
+des jours. Et le libellé « Mode de fonctionnement » que le dictionnaire donnait à `.3[1]` venait
+d'une page `j_*`, donc de l'espace d'adresses **J/L** : c'est le piège documentaire déjà identifié
+au § 10, appliqué une fois de plus.
+
+**Ce que le constructeur dit de ce registre, une fois qu'on sait où regarder.** L'interface web du
+NWPM (`http/index/h_hkone.html`, paquets H13/Hx et H12/A149) contient le réglage du circuit 1 :
+
+```html
+var I1 = <%var(0,3,1)%>;          <!-- le registre -->
+var I1New = I1 - 19;              <!-- le niveau affiché -->
+<input type='range' min='-19' max='19' step='1' id='slider'>
+<input name="?script:var(0,3,1,0,38)">   <!-- écriture, bornes officielles -->
+```
+
+Soit : **niveau = valeur − 19**, bornes **0…38**, pas de 1. La liste de points Dimplex 08/2023
+nomme l'adresse H `5002` « Parallelverschiebung », R/W, bornes 0…38, avec l'énumération
+`0: -19, 1: -18, … 19: 0` : même convention, en clair, dans une source indépendante.
+
+**Ce que le régulateur a répondu, mesuré.** Huit valeurs écrites (0, 1, 3, 4, 6, 8, 10, 12) :
+le registre miroir `.2[11]` vaut **exactement `10 × (valeur − 19)`** à chaque fois, soit le
+niveau en dixièmes de kelvin. La consigne retour calculée `.2[28]` suit puis revient exactement
+quand on restaure la valeur. Aucun défaut, aucun blocage, mode inchangé, compresseur non
+touché. L'écriture est donc **acceptée, effective et réversible** — ce que le plan du 15/10
+appelait « la seule inconnue fonctionnelle du projet » (§ 5.5 du plan HACS) est levé.
+
+**Ce que l'écran affiche, et pourquoi ce n'est pas des °C.** Une barre de cases, 10 de chaque
+côté du centre, chaque case valant 2 K : un cran = 1 K = une demi-case. Le minimum de la barre
+(`0`) a été photographié le 16/10/2026, jour où le registre lisait `0`. D'où l'unité de
+l'entité : **K**, un écart de courbe, pas une température absolue — la même confusion que celle
+qui avait fait chercher une « consigne en °C » pendant quatre jours.
+
+**Ce qui a été livré, et derrière quelle porte.** Une entité `number` « Décalage courbe de
+chauffe », bornée **−19…+19 K**, pas de 1, qui écrit `niveau + 19` et publie la valeur **relue**
+par le contrôleur (jamais celle demandée). Elle n'existe que si l'option `enable_writes` est
+cochée ; l'écriture passe par la communauté RW, la lecture reste sur la RO. Voir § 6.
+
+**Ce qui reste ouvert.**
+
+- La borne haute réelle : `0…38` est la borne **de l'interface vendeur**, et le régulateur a
+  accepté `12` sans broncher. Aucun test n'a été fait au-delà de `12`, par choix : une montée
+  de 10 K sur une maison habitée n'est pas un test à faire pour le plaisir.
+- Le devenir du réglage si quelqu'un touche le boîtier ensuite : la valeur est la même variable,
+  donc l'entité doit suivre — mais cela n'a pas encore été observé sur un cycle complet.
+- `.2[21]` et `.3[2]` (consigne fixe, lue `40`) restent en lecture : leur sémantique n'est pas
+  établie, et un registre qu'on ne sait pas nommer ne s'écrit pas.
+
+**Leçon générale.** Le registre cherché était celui qui **bouge quand l'utilisateur agit**, pas
+celui dont le libellé ressemble le plus à « consigne » : trois sources documentaires
+concordaient pour désigner `.2[21]`, et aucune ne parlait du bon registre. Le geste réel, horodaté,
+tranche en une minute ce que quatre jours de documentation n'avaient pas tranché — et il ne coûte
+aucune écriture.
+
+---
+
+## 19. L'automatisation « Dimplex Setpoint Integration » : réparée, puis bloquée par l'environnement — 19/10/2026
+
+**Deux défauts, pas un.** L'automatisation créée en 2024 (`automation.dimplex_setpoint_integration`)
+n'a jamais rien écrit, et pour deux raisons indépendantes :
+
+1. **Payload cassé.** L'action passait `input: {"[object Object]": null}` — un objet là où la
+   commande attend un entier. Aucun nombre n'atteignait `snmpset`.
+2. **La commande n'existe pas dans Home Assistant.** Une fois le payload corrigé et l'automatisation
+   déclenchée pour de vrai (3 exécutions : 16:38:06, 16:39:48, 16:40:35), le journal donne la cause :
+   `FileNotFoundError: [Errno 2] No such file or directory: '/usr/bin/snmpset'`. HAOS n'embarque pas
+   `snmpset` dans le conteneur Home Assistant, et `shell_command` ne peut donc pas le lancer. La
+   lecture SNMP fonctionne parce qu'elle passe par `pysnmp` dans le cœur de HA, pas par la CLI.
+
+**Ce qui a été corrigé sur l'instance, et vérifié.**
+
+- La cible est la bonne : `.3[1].0`, le décalage parallèle de courbe identifié au § 18. Côté
+  régulateur, `.2[11]` vaut bien `-160`, soit `10 × (3 − 19)`.
+- Le payload est calculé : `raw = niveau + 19`, borné 0…38, avec une condition `numeric_state`
+  qui refuse toute valeur hors −20…+20 K. Testé avec `ha_eval_template` : il rend `3` pour −16 K.
+- Le helper `input_number.dimplex_input_setpoint` a été requalifié : il s'appelle maintenant
+  « Décalage courbe de chauffe », va de **−19 à +19 K**, pas de 1, unité `K`. Il est calé sur la
+  valeur réelle du régulateur (−16 K = brut 3). Avant, il allait de 0 à 28 °C et valait 9 :
+  un curseur qui aurait envoyé `28`, soit +9 K.
+- L'automatisation est **désactivée** et sa description porte le blocage, pour ne plus produire
+  d'erreur à chaque mouvement du curseur.
+
+**Aucune écriture réelle sur la pompe n'a été nécessaire.** Les trois déclenchements ont échoué
+avant d'atteindre la carte ; le registre est resté à `3`, `.2[28]` à `180` (18,0 °C) et `.2[13]`
+(état) à `0`. Rien à annuler.
+
+**La réparation propre passe par 0.9.0.** L'entité `number` de l'intégration fait l'écriture en
+`pysnmp` depuis l'intérieur de HA, relit la valeur et publie la valeur relue — là où l'automatisation
+`shell_command` est structurellement incapable d'écrire. Mise en service : copier
+`custom_components/carel_pcoweb` (0.9.0) sur l'instance, redémarrer, cocher `enable_writes`.
+L'automatisation devient alors inutile et doit être supprimée plutôt que réparée.
+
+**Leçon.** Une automatisation peut être « verte » (activée, sans erreur au repos) et morte depuis
+deux ans. Le seul verdict qui compte est l'exécution réelle, avec le journal en face : ici, corriger
+le template n'a fait que déplacer la panne d'un cran, et il a fallu la voir échouer pour découvrir
+que le binaire n'existait pas.
+
+### 19 bis. Mise en service réelle et écriture vérifiée — 19/10/2026, 18 h 20
+
+**Ce qui était déjà vrai.** Les fichiers 0.9.0 étaient **déjà** sur l'instance
+(`/config/custom_components/carel_pcoweb`, md5 identiques au dépôt), mais Home Assistant tournait
+encore sur le module 0.8.0 chargé en mémoire : copier des fichiers ne recharge pas un module Python.
+La preuve en une ligne : le schéma d'options servi par l'API ne listait que trois champs
+(cadences + communauté), sans `enable_writes` ni `write_community`.
+
+**Ce qui a été fait, dans l'ordre.**
+
+1. Sauvegarde `/config/backup-carelpcoweb-20261019-1650.tar.gz` (intégration + automations.yaml +
+   sensors.yaml + switch.yaml + configuration.yaml).
+2. Redémarrage de Home Assistant Core (`ha core check` puis restart). Après redémarrage, le schéma
+   d'options expose bien les cinq champs, dont `enable_writes`.
+3. Option `enable_writes: true` posée par le flux d'options, communauté d'écriture `carel`.
+4. L'entité est apparue : `number.carel_pcoweb_decalage_courbe_de_chauffe`, à `-16` — la valeur
+   réelle du registre (brut `3`).
+
+**Le test d'écriture, par l'entité et non par un outil externe.** `number.set_value(-15)` a fait
+passer le registre de `3` à `4` et le miroir `.2[11]` de `-160` à `-150` ; `number.set_value(-16)`
+les a ramenés à `3` et `-160`, `.2[28]` restant à `180` et l'état `.2[13]` à `0`. C'est la première
+fois que la chaîne complète fonctionne depuis Home Assistant : entité → `pysnmp` → carte Carel →
+relecture. Rien n'est resté décalé.
+
+**Deux réserves à garder en tête.**
+
+- Le service `number.set_value` répond `partial: true` (« state change could not be verified »)
+  parce que l'entité publie la valeur au cycle de lecture suivant (30 s), pas dans la réponse au
+  service. L'écriture est réelle ; c'est l'accusé de réception de HA qui est en avance sur la
+  publication.
+- Au démarrage, deux avertissements `blocking call to listdir/open` réapparaissent : c'est le
+  premier `SnmpEngine()` du cycle de préparation, construit dans la boucle d'événements. Deux
+  avertissements par démarrage, pas de rafale — à traiter séparément du présent sujet.
+
+**Reste à faire.** Supprimer `automation.dimplex_setpoint_integration` et le helper
+`input_number.dimplex_input_setpoint`, tous deux devenus redondants (l'automatisation est déjà
+désactivée et ne peut pas fonctionner). Décision d'Alexandre.
+
+**Suite du 19/10/2026, 19 h 10.** `automation.dimplex_setpoint_integration` a été **supprimée**
+(accord d'Alexandre) : l'entité renvoie 404 et `automations.yaml` n'en garde aucune trace.
+`number.carel_pcoweb_decalage_courbe_de_chauffe` reste la seule voie d'écriture, à `-16 K`, et le
+registre est toujours cohérent (`.3[1]` = 3, `.2[11]` = -160).
+
+Restes connus, non traités :
+
+- `shell_command.snmp_set_integer` est **défini** dans `commands.yaml` et pointe vers
+  `/usr/bin/snmpset`, absent du conteneur. Il ne sert plus à rien : à retirer.
+- Le helper `input_number.dimplex_input_setpoint` fait doublon avec l'entité `number` (même
+  sémantique, même valeur). Conservé par prudence ; à supprimer si Alexandre le confirme.
+- Les deux avertissements `blocking call` restants au démarrage viennent de la plateforme SNMP du
+  **cœur** de Home Assistant, donc des capteurs YAML hérités — pas de cette intégration. Ils
+  disparaîtront avec le nettoyage du YAML (sujet § 8, à moitié fait).
+
+### 19 ter. Nettoyage des restes — 19/10/2026, 20 h 10
+
+Trois choses supprimées, une limite actée.
+
+1. **`shell_command.snmp_set_integer`** : retiré de `commands.yaml`, et l'inclusion
+   `shell_command: !include commands.yaml` commentée dans `configuration.yaml`. La commande pointait
+   vers un binaire absent ; la garder n'aurait fait qu'entretenir la confusion.
+2. **`sensor.dimplex_setpoint`** : c'était le capteur YAML témoin du registre `.3[1]`, doublon exact
+   de l'entité `number`. Les deux cartes du tableau de bord `dashboard-chauffage` qui le lisaient
+   (un `entities` et un `logbook`) pointent maintenant sur
+   `number.carel_pcoweb_decalage_courbe_de_chauffe`, et l'inclusion `sensor: !include sensors.yaml`
+   est commentée. Vérifié après écriture : aucune carte ne cite plus l'ancien identifiant.
+3. **`input_number.dimplex_input_setpoint`** : supprimé. Plus aucun consommateur depuis la
+   suppression de l'automatisation ; le garder aurait laissé deux curseurs pour un seul registre.
+
+Sauvegardes sur l'instance : `configuration.yaml.bak-20261019-suppressions`, `sensors.yaml.bak-20261019`,
+`commands.yaml.bak-20261019`. `ha core check` passe, Home Assistant redémarré, entrée `carel_pcoweb`
+`loaded`, `number` à `-16`, les deux interrupteurs SNMP intacts.
+
+**La limite, mesurée.** Après ce nettoyage il reste **deux avertissements `blocking call` au
+démarrage**, et ils ne viennent plus de cette intégration : ils viennent de la plateforme `snmp` du
+cœur de Home Assistant, donc des deux interrupteurs restés dans `switch.yaml` (`switch.dimplex_switch_auto`,
+`switch.dimplex_switch_highpressure_reset`), qui écrivent encore sur le contrôleur. Les faire taire
+demanderait de porter ces deux écritures dans l'intégration — un chantier, pas un nettoyage. Tant
+qu'ils restent, Home Assistant chargera `__SNMPv2-MIB` dans la boucle une fois par démarrage.

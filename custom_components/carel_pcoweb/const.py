@@ -128,10 +128,29 @@ CONF_COMMUNITY = "community"
 CONF_SCAN_FAST = "scan_interval_fast"
 CONF_SCAN_SLOW = "scan_interval_slow"
 CONF_SYS_DESCR = "sys_descr"
+# --- Écriture (0.9.0, 19/10/2026) ------------------------------------------
+# Deux réglages distincts, et deux seulement :
+#
+#   * `enable_writes` — la porte. Tant qu'elle est fermée, la plateforme
+#     `number` n'est même pas créée : aucune entité écrivable n'existe dans
+#     Home Assistant. C'est un choix, pas une commodité — une entité absente
+#     ne peut pas être écrite par un automatisme ni par une erreur de clic.
+#   * `write_community` — la communauté RW du contrôleur. Elle est SÉPARÉE de
+#     la communauté de lecture : la lecture reste sur la communauté RO, et la
+#     communauté d'écriture reste hors du chemin de scrutation (voir
+#     DECISIONS.md § 6). Un contrôleur d'usine porte `carel` en RW et `public`
+#     en RO, mais rien ne l'impose : d'où le réglage.
+CONF_ENABLE_WRITES = "enable_writes"
+CONF_WRITE_COMMUNITY = "write_community"
 
 DEFAULT_PORT = 161
 # Communauté RO du contrôleur : elle ne permet aucune écriture.
 DEFAULT_COMMUNITY = "public"
+# Communauté RW d'usine de la carte pCOWeb. Elle n'est utilisée que par les
+# entités de la plateforme `number`, et seulement si `enable_writes` est coché.
+DEFAULT_WRITE_COMMUNITY = "carel"
+# Fermée par défaut : une mise à jour de l'intégration n'arme pas l'écriture.
+DEFAULT_ENABLE_WRITES = False
 DEFAULT_SCAN_FAST = 30
 DEFAULT_SCAN_SLOW = 300
 # Plancher volontaire : la carte est un ARM 16 Mo. Mesure du 15/10/2026 :
@@ -333,6 +352,22 @@ class CarelVariable:
     # `combine` fabrique la valeur à partir des bruts de tous les `oids`.
     extra_oids: tuple[str, ...] = ()
     combine: Callable[[dict[str, Any]], Any] | None = None
+    # Réglage ÉCRIVABLE exposé en entité `number` (0.9.0, 19/10/2026).
+    #
+    # La valeur native est `brut - number_offset` : le décalage de courbe du
+    # régulateur se lit « niveau = brut − 19 », convention publiée par le
+    # constructeur ET retrouvée sur le registre miroir `.2[11]` du régulateur
+    # lui-même (`miroir = 10 × (brut − 19)`, mesuré sur huit valeurs le
+    # 19/10/2026). Les bornes sont celles de l'interface vendeur
+    # (`?script:var(0,3,1,0,38)`), pas une plage devinée.
+    #
+    # `number=True` n'arme rien à lui seul : la plateforme `number` n'existe que
+    # si l'option `enable_writes` de l'entrée de configuration est cochée.
+    number: bool = False
+    number_offset: float = 0.0
+    number_min: float = 0.0
+    number_max: float = 0.0
+    number_step: float = 1.0
 
     @property
     def oids(self) -> tuple[str, ...]:
@@ -373,6 +408,37 @@ class CarelVariable:
         if raw is None:
             return None
         return str(raw).strip() in self.on_values
+
+    def number_value(self, raw: Any) -> float | None:
+        """Niveau d'un réglage `number`, à partir du registre brut.
+
+        Le registre porte une valeur brute bornée (0…38 pour le décalage de
+        courbe) ; l'entité expose le niveau tel que l'afficheur le montre
+        (`brut − 19`, donc −19…+19).
+        """
+        if raw is None:
+            return None
+        try:
+            return int(str(raw).strip()) - self.number_offset
+        except (TypeError, ValueError):
+            return None
+
+    def number_raw(self, level: Any) -> int:
+        """Valeur brute à écrire pour un niveau natif donné.
+
+        Le calcul est centralisé ici pour que la conversion soit testable sans
+        Home Assistant — et pour qu'un changement d'offset ne se retrouve pas
+        recopié à trois endroits dans la plateforme.
+        """
+        brut = int(round(float(level) + self.number_offset))
+        minimum = int(round(self.number_min + self.number_offset))
+        maximum = int(round(self.number_max + self.number_offset))
+        if not minimum <= brut <= maximum:
+            raise ValueError(
+                f"{self.key}: niveau {level} hors bornes "
+                f"({self.number_min}…{self.number_max})"
+            )
+        return brut
 
 
 def _v(key, oid, name, **kwargs) -> CarelVariable:
@@ -719,6 +785,38 @@ VARIABLES: tuple[CarelVariable, ...] = (
        "Heating pump optimisation",
        tier=TIER_SLOW, device_class="enum",
        enums={"0": "activée", "1": "désactivée"}),
+
+    # --- Décalage parallèle de la courbe de chauffe (0.9.0, 19/10/2026) -----
+    # LE réglage que l'utilisateur change au boîtier, et le seul registre
+    # écrivable de cette intégration. Trois sources concordantes :
+    #
+    #   * l'interface vendeur du NWPM (`h_hkone.html` du plugin H13/Hx) dessine
+    #     un curseur `min='-19' max='19' step='1'`, l'alimente avec
+    #     `<%var(0,3,1)%>`, affiche `I1New = I1 - 19` et écrit par
+    #     `?script:var(0,3,1,0,38)` — bornes officielles 0…38, niveau = brut − 19 ;
+    #   * la liste de points Dimplex 08/2023 nomme l'adresse H `5002`
+    #     « Parallelverschiebung », R/W, bornes 0…38, énumération `0: -19,
+    #     1: -18, … 19: 0` : la même convention, en clair ;
+    #   * le régulateur lui-même, mesuré le 19/10/2026 : le registre miroir
+    #     `.2[11]` vaut `10 × (brut − 19)` sur huit valeurs testées (0, 1, 3, 4,
+    #     6, 8, 10, 12), et la consigne retour calculée `.2[28]` suit puis
+    #     revient exactement quand on restaure la valeur.
+    #
+    # L'afficheur mural ne montre ni degrés ni kelvins : une barre de cases,
+    # 10 par côté du centre, chaque case valant 2 K (un cran = 1 K = une
+    # demi-case). D'où l'unité `K` : c'est un ÉCART de courbe, pas une
+    # température absolue.
+    #
+    # L'identification vient d'une corrélation sur le geste réel : Alexandre a
+    # monté la consigne d'un cran au boîtier, le registre est passé de 2 à 3 à
+    # la seconde près (et le candidat `.2[21]`, « consigne ambiante », n'a pas
+    # bougé). Le test d'écriture supervisé du 19/10/2026 a ensuite montré que la
+    # carte accepte un SET sur cet index, sans défaut, et que l'effet est
+    # réversible. Voir DECISIONS.md § 18.
+    _v("heating_curve_shift", "1.3.6.1.4.1.9839.2.1.3.1.0",
+       "Heating curve parallel shift",
+       tier=TIER_FAST, unit="K",
+       number=True, number_offset=19, number_min=-19, number_max=19, number_step=1),
 )
 
 # --- Affectation des bornes du bornier N1 (0.4.0, 16/10/2026) --------------

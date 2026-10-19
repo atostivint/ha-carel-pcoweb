@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Carel pCOWeb",
-        "description": "Address of the pCOWeb controller. The SNMP community is used read-only: this integration never writes.",
+        "description": "Address of the pCOWeb controller. The SNMP community entered here is used READ-ONLY: writing, when armed in the options, uses a separate community.",
         "data": {"host": "Address (IP or hostname)", "port": "SNMP port", "community": "SNMP community (read-only)"}
       }
     },
@@ -16,17 +16,22 @@
   "options": {
     "step": {
       "init": {
-        "title": "Read intervals",
-        "description": "This is a small ARM controller: live values and hour counters do not need the same interval.",
+        "title": "Read intervals and writing",
+        "description": "This is a small ARM controller: live values and hour counters do not need the same interval. Writing is off by default: until it is armed, no writable setting exists in Home Assistant.",
         "data": {
           "scan_interval_fast": "Live values interval (seconds)",
           "scan_interval_slow": "Counters interval (seconds)",
-          "community": "SNMP community (read-only)"
+          "community": "SNMP community (read-only)",
+          "enable_writes": "Arm writing to the controller",
+          "write_community": "SNMP write community (RW)"
         }
       }
     }
   },
   "entity": {
+    "number": {
+      "heating_curve_shift": {"name": "Heating curve shift"}
+    },
     "sensor": {
       "outside_temperature": {"name": "Outside temperature"},
       "circuit_setpoint": {"name": "Heating circuit 1 return setpoint"},

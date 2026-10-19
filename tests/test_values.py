@@ -44,12 +44,66 @@ def test_requete_par_etage_sans_doublon():
 
 
 def test_champ_de_lecture_par_defaut_et_lecture_seule():
-    """Toutes les variables sont lisibles, aucune écriture n'existe."""
+    """Toutes les variables sont lisibles, et l'écriture est derrière une porte.
+
+    Depuis la 0.9.0 l'intégration sait écrire UN registre (le décalage de
+    courbe). Le garde-fou n'est donc plus « aucune méthode d'écriture n'existe »
+    mais « l'écriture n'est atteignable que par une porte explicite » : la
+    plateforme `number` n'est créée que si l'option est cochée, et seule une
+    variable porte `number=True`. Le test vérifie les deux.
+    """
     assert const.variables_for_tier(const.TIER_FAST)
     assert const.variables_for_tier(const.TIER_SLOW)
     total = len(const.variables_for_tier(const.TIER_FAST)) + len(const.variables_for_tier(const.TIER_SLOW))
     assert total == len(const.VARIABLES)
-    assert not hasattr(client.CarelPcoWebClient, "async_set")
+    # Une seule variable écrivable, et c'est le décalage de courbe.
+    ecrivables = [v.key for v in const.VARIABLES if v.number]
+    assert ecrivables == ["heating_curve_shift"]
+    # La porte est fermée par défaut, et la communauté d'écriture est distincte
+    # de la communauté de lecture.
+    assert const.DEFAULT_ENABLE_WRITES is False
+    assert const.DEFAULT_WRITE_COMMUNITY != const.DEFAULT_COMMUNITY
+    # L'écriture passe par une méthode dédiée, jamais par le silence d'un défaut.
+    import inspect
+    signature = inspect.signature(client.CarelPcoWebClient.async_set_int)
+    assert "community" in signature.parameters
+    assert signature.parameters["community"].default is inspect.Parameter.empty
+
+
+def test_decalage_de_courbe_ecrivable():
+    """Le seul registre écrivable : bornes vendeur, offset 19, et conversion.
+
+    Bornes et offset viennent de l'interface vendeur du NWPM
+    (`?script:var(0,3,1,0,38)`, curseur −19…+19 alimenté par `I1 - 19`), et la
+    conversion a été vérifiée sur le régulateur le 19/10/2026 : le registre
+    miroir `.2[11]` vaut `10 × (brut − 19)` sur huit valeurs testées.
+    """
+    decalage = const.VARIABLES_BY_KEY["heating_curve_shift"]
+    assert decalage.oid == "1.3.6.1.4.1.9839.2.1.3.1.0"
+    assert (decalage.number_min, decalage.number_max, decalage.number_step) == (-19, 19, 1)
+    assert decalage.number_offset == 19
+    assert decalage.unit == "K"
+    assert decalage.tier == const.TIER_FAST
+    # niveau = brut − 19, dans les deux sens
+    assert decalage.number_value("3") == -16
+    assert decalage.number_value("19") == 0
+    assert decalage.number_value("38") == 19
+    assert decalage.number_value(None) is None
+    assert decalage.number_raw(-16) == 3
+    assert decalage.number_raw(0) == 19
+    assert decalage.number_raw(19) == 38
+    # Hors bornes : refusé côté Home Assistant, jamais envoyé au régulateur.
+    for interdit in (-20, 20, 38, -19.6):
+        try:
+            decalage.number_raw(interdit)
+        except ValueError:
+            continue
+        raise AssertionError(f"niveau {interdit} accepté alors qu'il est hors bornes")
+    # Le miroir du régulateur suit la même convention : brut du miroir =
+    # 10 × (brut − 19), et l'entité du miroir divise par 10 (échelle 0,1).
+    miroir = const.VARIABLES_BY_KEY["analog_11"]
+    brut = decalage.number_raw(-16)
+    assert miroir.convert(str(10 * (brut - 19))) == brut - 19
 
 
 def test_conversion_temperature():
@@ -149,11 +203,29 @@ def test_moteur_snmp_cree_une_seule_fois():
 
 
 def test_aucune_resolution_de_mib_et_aucun_moteur_jetable():
-    """Les OID sont numériques : pas de résolution de MIB, pas de moteur jetable."""
+    """Les OID sont numériques : pas de résolution de MIB, un seul moteur.
+
+    Le moteur est construit en un seul point (`build_engine`) et ce point est
+    appelé dans un thread : c'est là que pysnmp lit ses MIB.
+    """
     source = (PKG_DIR / "client.py").read_text(encoding="utf-8")
     assert "lookupMib=False" in source
     assert "self._engine" in source
-    assert "SnmpEngine()" not in source
+    assert source.count("SnmpEngine()") == 1
+    assert "None, build_engine" in source
+
+
+def test_prechargement_des_mib_du_premier_ordre():
+    """Le moteur arrive avec les MIB que le premier ordre réclame déjà chargées.
+
+    Mesure du 19/10/2026 : au premier `get_cmd`, pysnmp charge PYSNMP-SOURCE-MIB,
+    PYSNMP-MIB et SNMPv2-TM, soit 6 `listdir` + 3 `open` — dans la boucle
+    d'événements, puisque c'est la résolution des varbinds qui les demande.
+    `build_engine` les précharge hors boucle ; ce test vérifie qu'elles y sont.
+    """
+    moteur = client.build_engine()
+    chargees = set(moteur.get_mib_builder().mibSymbols)
+    assert set(client.EAGER_MIBS) <= chargees
 
 
 def test_registres_identifies_par_la_liste_de_points():
@@ -248,13 +320,19 @@ def test_tables_de_codes_coherentes():
 
 
 def test_etage_rapide_tient_dans_une_requete():
-    """16 variables rapides : un seul GET groupé par cycle (paquet de 20)."""
+    """17 variables rapides : un seul GET groupé par cycle (paquet de 20).
+
+    Le décalage de courbe (0.9.0) est de l'étage rapide : c'est un réglage que
+    l'utilisateur change et qu'il veut voir revenir vite après écriture. Le
+    paquet de 20 varbinds reste au-dessus.
+    """
     rapides = const.variables_for_tier(const.TIER_FAST)
-    assert len(rapides) == 16
+    assert len(rapides) == 17
     assert len(rapides) <= 20
     cles = {v.key for v in rapides}
     assert {"status_code", "fault_code", "lock_code"} <= cles
     assert {"compressor", "heating_pump", "additional_pump"} <= cles
+    assert "heating_curve_shift" in cles
 
 
 def test_entrees_et_sorties_numeriques_du_wpm_2006_plus():

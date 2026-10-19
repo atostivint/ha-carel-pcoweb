@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Carel pCOWeb",
-        "description": "Adresse du contrôleur pCOWeb. La communauté SNMP est utilisée en lecture seule : cette intégration n'écrit jamais.",
+        "description": "Adresse du contrôleur pCOWeb. La communauté SNMP saisie ici sert en LECTURE seule : l'écriture, si elle est armée dans les options, utilise une communauté distincte.",
         "data": {
           "host": "Adresse (IP ou nom)",
           "port": "Port SNMP",
@@ -20,17 +20,22 @@
   "options": {
     "step": {
       "init": {
-        "title": "Cadences de lecture",
-        "description": "Le contrôleur est un petit ARM : les valeurs vivantes et les compteurs d'heures n'ont pas besoin de la même cadence.",
+        "title": "Cadences de lecture et écriture",
+        "description": "Le contrôleur est un petit ARM : les valeurs vivantes et les compteurs d'heures n'ont pas besoin de la même cadence. L'écriture est fermée par défaut : tant qu'elle ne l'est pas armée, aucun réglage écrivable n'existe dans Home Assistant.",
         "data": {
           "scan_interval_fast": "Cadence des valeurs vivantes (secondes)",
           "scan_interval_slow": "Cadence des compteurs (secondes)",
-          "community": "Communauté SNMP (lecture seule)"
+          "community": "Communauté SNMP (lecture seule)",
+          "enable_writes": "Armer l'écriture sur le régulateur",
+          "write_community": "Communauté SNMP d'écriture (RW)"
         }
       }
     }
   },
   "entity": {
+    "number": {
+      "heating_curve_shift": {"name": "Décalage courbe de chauffe"}
+    },
     "sensor": {
       "outside_temperature": {"name": "Température extérieure"},
       "circuit_setpoint": {"name": "Consigne retour circuit 1"},
