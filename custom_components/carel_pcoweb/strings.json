@@ -53,7 +53,7 @@
       "circuit3_temperature": {"name": "Heating circuit 3 temperature (R13)"},
       "room_temperature": {"name": "Room temperature (RT/RTH Econ)"},
       "analog_8": {"name": "Analog input 8 (unlabelled)"},
-      "analog_11": {"name": "Analog input 11 (unlabelled)"},
+      "curve_shift_mirror": {"name": "Heating curve shift mirror"},
       "analog_25": {"name": "Analog input 25 (unlabelled)"},
       "analog_26": {"name": "Analog input 26 (unlabelled)"},
       "alarm_memory_1": {"name": "Alarm memory 1"},

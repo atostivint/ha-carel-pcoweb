@@ -101,9 +101,13 @@ def test_decalage_de_courbe_ecrivable():
         raise AssertionError(f"niveau {interdit} accepté alors qu'il est hors bornes")
     # Le miroir du régulateur suit la même convention : brut du miroir =
     # 10 × (brut − 19), et l'entité du miroir divise par 10 (échelle 0,1).
-    miroir = const.VARIABLES_BY_KEY["analog_11"]
+    miroir = const.VARIABLES_BY_KEY["curve_shift_mirror"]
     brut = decalage.number_raw(-16)
     assert miroir.convert(str(10 * (brut - 19))) == brut - 19
+    # Son unité est bien le kelvin : c'est un écart, pas une température.
+    assert miroir.unit == "K"
+    # Et la migration de clé est déclarée, sinon l'entité deviendrait orpheline.
+    assert const.RENAMED_KEYS["analog_11"] == "curve_shift_mirror"
 
 
 def test_conversion_temperature():
@@ -260,15 +264,18 @@ def test_registres_identifies_par_la_liste_de_points():
 
 
 def test_registres_sans_libelle_conserves():
-    """Six emplacements que les deux sources laissent sans nom.
+    """Cinq emplacements que les sources laissent sans nom.
 
     Ils restent exposés (tableau de bord de diagnostic) sous un nom descriptif :
     leur donner un nom métier inventerait une sémantique. La table des noms de
     ces variables appartient au projet pCO (EasyTools), pas aux documents
     Dimplex.
+
+    `.2[11]` n'en fait plus partie depuis la 0.9.4 : sa valeur est mesurée sur
+    le régulateur (`10 × (décalage − 19)`, le miroir du réglage de courbe), donc
+    il est nommé et il a une unité.
     """
-    sans_nom = {"analog_8", "analog_11", "analog_25", "analog_26",
-                "digital_46", "digital_79"}
+    sans_nom = {"analog_8", "analog_25", "analog_26", "digital_46", "digital_79"}
     assert sans_nom <= set(const.VARIABLES_BY_KEY)
     for cle in sans_nom:
         assert "unlabelled" in const.VARIABLES_BY_KEY[cle].name, cle
