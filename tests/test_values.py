@@ -275,7 +275,7 @@ def test_registres_sans_libelle_conserves():
     le régulateur (`10 × (décalage − 19)`, le miroir du réglage de courbe), donc
     il est nommé et il a une unité.
     """
-    sans_nom = {"analog_8", "analog_25", "analog_26", "digital_46", "digital_79"}
+    sans_nom = {"analog_7", "analog_8", "analog_25", "analog_26", "digital_46", "digital_79"}
     assert sans_nom <= set(const.VARIABLES_BY_KEY)
     for cle in sans_nom:
         assert "unlabelled" in const.VARIABLES_BY_KEY[cle].name, cle
@@ -288,6 +288,26 @@ def test_conversion_registres_bruts():
     assert const.VARIABLES_BY_KEY["digital_79"].is_on("1") is True
     assert const.VARIABLES_BY_KEY["digital_79"].is_on("0") is False
     assert const.VARIABLES_BY_KEY["digital_79"].binary is True
+
+
+def test_analog_7_publie_pour_etre_observe():
+    """`.2[7]` est publié pour être OBSERVÉ, pas pour être nommé.
+
+    Trois choses sont verrouillées ici : le registre lu est bien celui qui porte
+    une valeur vivante inexpliquée, il reste dans l'étage lent (un registre de
+    plus dans le GET groupé, aucune requête de plus par minute), et son nom ne
+    prétend rien — il ne doit jamais devenir un libellé inventé avant que la
+    corrélation sur un cycle réel ait tranché.
+    """
+    v = const.VARIABLES_BY_KEY["analog_7"]
+    assert v.oid == "1.3.6.1.4.1.9839.2.1.2.7.0"
+    assert v.tier == const.TIER_SLOW
+    assert v.scale == 0.1 and v.convert("181") == 18.1
+    assert not v.binary and not v.number
+    assert "unlabelled" in v.name
+    assert v.oid in const.oids_for_tier(const.TIER_SLOW)
+    # Le nombre de registres rapides ne bouge pas : 17, dans un seul GET.
+    assert len(const.oids_for_tier(const.TIER_FAST)) == 17
 
 
 def test_codes_etat_defaut_blocage():

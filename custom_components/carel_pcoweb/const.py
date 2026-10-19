@@ -604,10 +604,25 @@ VARIABLES: tuple[CarelVariable, ...] = (
     # Ni la liste de points 08/2023 ni les pages du plugin NWPM ne nomment ces
     # emplacements pour WPM_H_55 : la table des noms appartient au projet pCO
     # (EasyTools). Le nom reste donc descriptif, et ne prétend rien de plus.
-    # Coût : étage lent, un seul GET groupé toutes les 5 min pour ces six.
+    # Coût : étage lent, un seul GET groupé toutes les 5 min pour ces sept.
     # Attention : 2.1.2.27.0 (température extérieure) et 2.1.2.28.0 (consigne)
     # sont déjà ci-dessus ; l'ancien YAML les reprenait sous les noms
     # `integer27` et `integer28`, un doublon d'OID qui n'existe plus.
+    #
+    # `.2[7]` est exposé pour être OBSERVÉ, pas pour être nommé. C'est le seul
+    # emplacement analogique qui porte encore une valeur vivante sans
+    # explication : 18,1 °C au relevé du 19/10/2026 à 22:17 UTC, alors que la
+    # sonde extérieure (`.2[27]`) était à 9,2 °C et le départ à 19,8 °C. Ni la
+    # liste de points 08/2023, ni les pages du plugin NWPM, ni les notices ne
+    # le nomment : le dossier `chauffage-dimplex` le classe « ≈ emplacement de
+    # température générique ». Le publier dans Home Assistant met son histoire
+    # à côté des températures déjà nommées, ce qui permet de trancher par
+    # corrélation sur un cycle réel (démarrage compresseur, dégivrage, ECS)
+    # sans rien écrire sur le contrôleur. Coût : un registre de plus dans le
+    # GET groupé de l'étage lent, donc les trois requêtes par minute restent
+    # inchangées.
+    _v("analog_7", "1.3.6.1.4.1.9839.2.1.2.7.0", "Analog input 7 (unlabelled)",
+       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
     _v("analog_8", "1.3.6.1.4.1.9839.2.1.2.8.0", "Analog input 8 (unlabelled)",
        tier=TIER_SLOW, scale=0.1, state_class="measurement"),
     _v("curve_shift_mirror", "1.3.6.1.4.1.9839.2.1.2.11.0",
