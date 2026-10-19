@@ -4,7 +4,7 @@
 
 **`.2[7]`, dernier registre analogique inexpliqué, devient observable.**
 
-- La variable `analog_7` entre dans l'étage lent : `sensor.carel_pcoweb_entree_analogique_7`,
+- La variable `analog_7` entre dans l'étage lent : `sensor.carel_pcoweb_entree_analogique_7_sans_libelle`,
   en dixièmes, sans nom inventé (« Entrée analogique 7 (sans libellé) »). Coût : un registre de
   plus dans le GET groupé de 5 min, donc **aucune requête supplémentaire par minute**.
 - **Pourquoi ce registre.** C'est le seul emplacement analogique qui porte encore une valeur

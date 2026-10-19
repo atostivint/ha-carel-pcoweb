@@ -1038,7 +1038,8 @@ plugin NWPM, aucune notice ne le nomme. `.2[44]` n'est pas dans ce cas : sa vale
 la signature d'une sonde non raccordée, comme `.2[30]`, `.2[33]`, `.2[36]` et `.2[41]`.
 
 **La décision.** Le publier **sans le nommer**, à l'étage lent, sous
-`sensor.carel_pcoweb_entree_analogique_7`. Ce n'est pas une identification, c'est une mise sous
+`sensor.carel_pcoweb_entree_analogique_7_sans_libelle` (le suffixe vient du libellé, comme pour
+les entrées analogiques voisines). Ce n'est pas une identification, c'est une mise sous
 observation : Home Assistant enregistre son historique à côté du compresseur (`binary_sensor`),
 de la température extérieure et du départ, et c'est la corrélation sur un cycle réel qui tranchera.
 Coût vérifié : un registre de plus dans le GET groupé de 5 min, donc **les trois requêtes par
