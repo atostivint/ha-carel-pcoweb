@@ -243,8 +243,17 @@ elle-même plutôt que d'attendre une source constructeur.
 
 ## Sécurité et limites
 
-- **Aucune écriture.** Seules des opérations SNMP `GET` sont implémentées ; aucune
-  fonction `SET` n'existe dans le code, et la communauté par défaut ne le permettrait pas.
+- **Écriture : un seul registre, derrière une porte.** Depuis la 0.9.0, l'intégration sait
+  écrire **le décalage parallèle de la courbe de chauffe** (`…9839.2.1.3.1.0`), et rien
+  d'autre. L'entité `number` n'est créée que si l'option **« Armer l'écriture »** est cochée,
+  la porte est fermée par défaut, et l'écriture utilise une **communauté SNMP d'écriture
+  distincte** de celle de la lecture. Le cycle de rafraîchissement, lui, ne fait que des `GET`
+  avec la communauté de lecture. Toute valeur écrite est **relue** sur le contrôleur avant
+  d'être publiée.
+- **Ce qui n'est pas écrivable.** La consigne retour (`…2.28.0`) est **calculée** par la
+  régulation : elle se lit, elle ne s'écrit pas. Les autres réglages identifiés (consigne
+  ambiante, consigne fixe, hystérésis, mode) restent en lecture tant que leur écriture n'a pas
+  été testée.
 - **Un seul échange à la fois.** Les deux cadences partagent un client sérialisé par
   un verrou : jamais deux requêtes simultanées sur la carte.
 - Les cadences sont bornées (plancher 10 s pour les valeurs vivantes).

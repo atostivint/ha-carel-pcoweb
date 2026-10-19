@@ -1,5 +1,47 @@
 # Journal des changements
 
+## 0.9.3 — 2026-10-19
+
+**L'entité de réglage affiche la valeur prise par le régulateur dans la seconde, pas au cycle suivant.**
+
+- La 0.9.2 avait remplacé `async_request_refresh()` par `async_refresh()` en croyant
+  supprimer le délai d'affichage. **Mesure du même jour : ça ne suffit pas.** Après une
+  écriture acceptée (registre `4`, miroir `−150`), l'entité est restée sur `−16` et ne s'est
+  alignée qu'au cycle de scrutation suivant (20:39:37 pour une écriture à 18:39:07 UTC), soit
+  jusqu'à 30 s pendant lesquelles l'interface semble revenir en arrière.
+- Correctif réel : l'entité publie immédiatement la valeur **que le contrôleur a renvoyée**
+  dans sa réponse d'écriture (`_pending`), et la conserve jusqu'à ce que la scrutation la
+  confirme. Ce n'est jamais la valeur demandée : si la carte répond autre chose, c'est la
+  réponse qui est affichée, et si la scrutation annonce encore autre chose plus tard, c'est
+  elle qui gagne — la carte reste la seule autorité.
+- Tests : 33, inchangés (le comportement vit dans la couche Home Assistant).
+
+## 0.9.2 — 2026-10-19
+
+**L'entité de réglage affiche la valeur écrite tout de suite, pas 30 s plus tard.**
+
+- `async_set_native_value` relisait la carte avec `async_request_refresh()`, qui passe
+  par le *debounce* du coordinateur : l'entité gardait donc l'ancienne valeur jusqu'au
+  cycle de scrutation suivant. Mesuré le 19/10/2026 sur l'instance : écriture de `−15`
+  acceptée par le régulateur (registre `4`, miroir `−150`), mais entité encore à `−16`
+  pendant 30 s — l'interface semblait revenir en arrière alors que la carte avait pris
+  la valeur. Remplacé par `async_refresh()`, qui relance la lecture immédiatement.
+- Les tests ne changent pas (33) : ce comportement est dans la couche Home Assistant,
+  pas dans la logique pure.
+
+## 0.9.1 — 2026-10-19
+
+**Plus aucune lecture de MIB dans la boucle d'événements, même au premier ordre.**
+
+- Le moteur SNMP était déjà construit dans un thread, mais pysnmp résout les
+  varbinds au premier `get_cmd` et charge à ce moment-là `PYSNMP-SOURCE-MIB`,
+  `PYSNMP-MIB` et `SNMPv2-TM` : 6 `listdir` + 3 `open` **dans la boucle**, que
+  Home Assistant signalait par deux avertissements `Detected blocking call` à
+  chaque démarrage. Ces MIB sont désormais préchargées par `build_engine()`,
+  appelé lui aussi dans un thread. Mesure : 6/3 avant, **0/0** après ; les
+  cycles suivants étaient déjà à zéro.
+- Tests : 33 (un test de plus, qui vérifie le préchargement).
+
 ## 0.8.0 — 2026-10-19
 
 **Les deux codes qui restaient ouverts sont tranchés : la mémoire des alarmes se

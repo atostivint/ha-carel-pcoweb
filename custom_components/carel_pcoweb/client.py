@@ -1,8 +1,13 @@
-"""Client SNMP en lecture seule pour le contrôleur Carel pCOWeb.
+"""Client SNMP du contrôleur Carel pCOWeb.
 
 Le contrôleur est un ARM 16 Mo : les requêtes sont groupées en un minimum
 d'appels, sérialisées par un verrou, et jamais émises en parallèle.
-Seules des opérations GET sont implémentées : aucune écriture.
+
+La LECTURE est le mode normal, et elle se fait avec la communauté RO. Une
+seule opération d'écriture existe (`async_set_int`), elle est appelée
+uniquement par la plateforme `number`, avec une communauté RW distincte de
+celle du chemin de scrutation. Rien dans le cycle de rafraîchissement
+n'écrit quoi que ce soit.
 """
 
 from __future__ import annotations
@@ -15,11 +20,13 @@ from typing import Any
 from pysnmp.hlapi.v3arch.asyncio import (
     CommunityData,
     ContextData,
+    Integer32,
     ObjectIdentity,
     ObjectType,
     SnmpEngine,
     UdpTransportTarget,
     get_cmd,
+    set_cmd,
 )
 
 from .const import (
@@ -32,6 +39,14 @@ from .const import (
 _LOGGER = logging.getLogger(__name__)
 
 MAX_VARBINDS_PER_REQUEST = 20
+
+# Modules que pysnmp charge au tout premier ordre, et seulement là : la
+# résolution des varbinds les demande, donc ils se chargent depuis la boucle
+# d'événements. Mesuré le 19/10/2026 : 6 `listdir` + 3 `open` sur les MIB au
+# premier `get_cmd`, puis zéro aux suivants. On les précharge avec le moteur,
+# dans le thread, pour que la boucle n'en voie aucun.
+EAGER_MIBS = ("PYSNMP-SOURCE-MIB", "PYSNMP-MIB", "SNMPv2-TM")
+
 NO_SUCH_VALUE = (
     "No Such Instance currently exists at this OID",
     "No Such Object currently exists at this OID",
@@ -56,6 +71,22 @@ def chunked(items: Iterable[Any], size: int) -> list[list[Any]]:
     """Découpe une liste en paquets de taille maximale `size`."""
     seq = list(items)
     return [seq[i:i + size] for i in range(0, len(seq), size)] or [[]]
+
+
+def build_engine() -> SnmpEngine:
+    """Construit un moteur SNMP prêt à l'emploi. À appeler HORS de la boucle.
+
+    Le moteur charge déjà ses MIB de base ; on force en plus celles que la
+    résolution des varbinds réclame au tout premier ordre, parce que c'est le
+    seul moment où pysnmp lit encore le disque. Une MIB introuvable ne doit pas
+    empêcher le démarrage : on se contente de la tracer.
+    """
+    engine = SnmpEngine()
+    try:
+        engine.get_mib_builder().load_modules(*EAGER_MIBS)
+    except Exception:  # noqa: BLE001 - dépend de la version de pysnmp
+        _LOGGER.debug("Préchargement des MIB incomplet", exc_info=True)
+    return engine
 
 
 class CarelPcoWebClient:
@@ -89,7 +120,7 @@ class CarelPcoWebClient:
         """
         if self._engine is None:
             self._engine = await asyncio.get_running_loop().run_in_executor(
-                None, SnmpEngine
+                None, build_engine
             )
 
     async def async_get(self, oids: list[str]) -> dict[str, Any]:
@@ -134,6 +165,57 @@ class CarelPcoWebClient:
             text = var_bind[1].prettyPrint()
             values[oid] = None if text in NO_SUCH_VALUE else text
         return values
+
+    async def async_set_int(self, oid: str, value: int, community: str) -> int:
+        """Écrit un entier dans un registre. Renvoie la valeur relue par la carte.
+
+        Trois règles, dans cet ordre :
+
+        1. **La communauté d'écriture est passée explicitement.** Elle n'est pas
+           un défaut du client : sans elle, la méthode lève. Un appel oublié ne
+           peut donc pas retomber silencieusement sur la communauté de lecture.
+        2. **Le verrou est le même que celui des lectures.** Le contrôleur a un
+           seul CPU : une écriture ne doit jamais croiser une scrutation en
+           cours.
+        3. **La valeur renvoyée est celle de la RÉPONSE, pas celle demandée.**
+           C'est la seule preuve que le contrôleur a bien pris l'écriture ; un
+           `noError` sur une valeur différente est un refus déguisé.
+        """
+        if not community:
+            raise CarelPcoWebError(
+                "aucune communauté d'écriture configurée : écriture refusée"
+            )
+        async with self._lock:
+            if self._engine is None:
+                await self.async_setup()
+            transport = await UdpTransportTarget.create(
+                (self.host, self.port), timeout=self.timeout, retries=self.retries
+            )
+            error_indication, error_status, error_index, var_binds = await set_cmd(
+                self._engine,
+                CommunityData(community, mpModel=1),
+                transport,
+                ContextData(),
+                ObjectType(ObjectIdentity(oid), Integer32(int(value))),
+                # Tous les OID sont numériques : aucune résolution de MIB.
+                lookupMib=False,
+            )
+            if error_indication:
+                raise CarelPcoWebConnectionError(
+                    f"{self.host}: {error_indication} (écriture refusée ou contrôleur injoignable)"
+                )
+            if error_status:
+                raise CarelPcoWebResponseError(
+                    f"{self.host}: écriture de {value} sur {oid} refusée : "
+                    f"{error_status.prettyPrint()}"
+                )
+            text = var_binds[0][1].prettyPrint()
+            try:
+                return int(text)
+            except (TypeError, ValueError) as err:
+                raise CarelPcoWebResponseError(
+                    f"{self.host}: relecture d'écriture illisible ({text!r})"
+                ) from err
 
     async def async_probe(self) -> tuple[str, str | None]:
         """Vérifie qu'on parle bien à un pCOWeb. Renvoie (sysDescr, MAC)."""

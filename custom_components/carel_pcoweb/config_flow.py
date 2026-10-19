@@ -15,14 +15,18 @@ from homeassistant.helpers import selector
 from .client import CarelPcoWebClient, CarelPcoWebConnectionError, CarelPcoWebError
 from .const import (
     CONF_COMMUNITY,
+    CONF_ENABLE_WRITES,
     CONF_PORT,
     CONF_SCAN_FAST,
     CONF_SCAN_SLOW,
     CONF_SYS_DESCR,
+    CONF_WRITE_COMMUNITY,
     DEFAULT_COMMUNITY,
+    DEFAULT_ENABLE_WRITES,
     DEFAULT_PORT,
     DEFAULT_SCAN_FAST,
     DEFAULT_SCAN_SLOW,
+    DEFAULT_WRITE_COMMUNITY,
     DOMAIN,
     MIN_SCAN_FAST,
     NAME,
@@ -50,6 +54,19 @@ def _options_schema(options: dict[str, Any]) -> vol.Schema:
             ): vol.All(int, vol.Range(min=60, max=24 * 3600)),
             vol.Optional(
                 CONF_COMMUNITY, default=options.get(CONF_COMMUNITY, DEFAULT_COMMUNITY)
+            ): str,
+            # --- Écriture ------------------------------------------------
+            # La porte, et la communauté RW. Les deux sont dans le même
+            # formulaire parce qu'elles vont ensemble : armer l'écriture sans
+            # communauté d'écriture ne donne rien, et une communauté sans la
+            # porte n'expose rien.
+            vol.Optional(
+                CONF_ENABLE_WRITES,
+                default=options.get(CONF_ENABLE_WRITES, DEFAULT_ENABLE_WRITES),
+            ): bool,
+            vol.Optional(
+                CONF_WRITE_COMMUNITY,
+                default=options.get(CONF_WRITE_COMMUNITY, DEFAULT_WRITE_COMMUNITY),
             ): str,
         }
     )
