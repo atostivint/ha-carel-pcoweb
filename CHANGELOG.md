@@ -1,5 +1,22 @@
 # Journal des changements
 
+## 0.9.4 — 2026-10-19
+
+**`.2[11]` cesse d'être « sans libellé » : c'est le miroir du décalage de courbe.**
+
+- La variable `analog_11` devient `curve_shift_mirror` (« Miroir du décalage de courbe »),
+  avec l'unité **K**. Sa valeur est mesurée sur le régulateur : `10 × (décalage − 19)`, soit
+  le réglage en dixièmes de kelvin — la même convention que le registre écrivable `.3[1]`,
+  vérifiée sur huit valeurs le même jour (§ 18 de `DECISIONS.md`).
+- **Migration déclarée** dans `RENAMED_KEYS` : l'entité existante garde son `entity_id`
+  (`sensor.carel_pcoweb_entree_analogique_11`) et donc son historique ; seule sa clé interne
+  et son nom changent. Sans cette reprise, l'ancienne entité serait devenue orpheline et une
+  seconde aurait été créée à côté.
+- L'étage de scrutation ne change pas (étage lent) : ce n'est pas une valeur vivante, et le
+  nombre de registres lus par cycle reste identique.
+- Tests : 33, dont un qui vérifie que la migration est bien déclarée et que l'unité est le
+  kelvin.
+
 ## 0.9.3 — 2026-10-19
 
 **L'entité de réglage affiche la valeur prise par le régulateur dans la seconde, pas au cycle suivant.**

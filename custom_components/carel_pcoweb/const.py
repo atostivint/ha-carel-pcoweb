@@ -610,8 +610,9 @@ VARIABLES: tuple[CarelVariable, ...] = (
     # `integer27` et `integer28`, un doublon d'OID qui n'existe plus.
     _v("analog_8", "1.3.6.1.4.1.9839.2.1.2.8.0", "Analog input 8 (unlabelled)",
        tier=TIER_SLOW, scale=0.1, state_class="measurement"),
-    _v("analog_11", "1.3.6.1.4.1.9839.2.1.2.11.0", "Analog input 11 (unlabelled)",
-       tier=TIER_SLOW, scale=0.1, state_class="measurement"),
+    _v("curve_shift_mirror", "1.3.6.1.4.1.9839.2.1.2.11.0",
+       "Heating curve shift mirror",
+       tier=TIER_SLOW, scale=0.1, unit="K", state_class="measurement"),
     _v("analog_25", "1.3.6.1.4.1.9839.2.1.2.25.0", "Analog input 25 (unlabelled)",
        tier=TIER_SLOW, scale=0.1, state_class="measurement"),
     _v("analog_26", "1.3.6.1.4.1.9839.2.1.2.26.0", "Analog input 26 (unlabelled)",
@@ -919,6 +920,11 @@ RENAMED_KEYS: dict[str, str] = {
     "analog_35": "circuit3_temperature",
     "analog_36": "room_temperature",
     "heatpump_runtime": "heatingpump_runtime",
+    # 0.9.4 (19/10/2026) : `.2[11]` n'est plus « sans libellé ». Mesuré sur le
+    # régulateur, il vaut exactement `10 × (décalage − 19)`, soit le miroir du
+    # réglage en dixièmes de kelvin. Le renommer était nécessaire pour que le
+    # catalogue ne mente pas ; l'entité garde son `entity_id` et son historique.
+    "analog_11": "curve_shift_mirror",
 }
 
 
