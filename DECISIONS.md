@@ -1026,3 +1026,35 @@ cœur de Home Assistant, donc des deux interrupteurs restés dans `switch.yaml` 
 `switch.dimplex_switch_highpressure_reset`), qui écrivent encore sur le contrôleur. Les faire taire
 demanderait de porter ces deux écritures dans l'intégration — un chantier, pas un nettoyage. Tant
 qu'ils restent, Home Assistant chargera `__SNMPv2-MIB` dans la boucle une fois par démarrage.
+
+## 20. `.2[7]` : publier un registre inexpliqué pour pouvoir le trancher — 0.9.5 (19/10/2026)
+
+**Le constat.** Sur les 207 emplacements de la table analogique, les 80 libres et les 50 à zéro
+ne disent rien. Restait **un seul emplacement qui porte une valeur vivante sans explication** :
+`.2[7]`, lu à `181` (donc 18,1 °C) le 19/10/2026 à 22:17 UTC, quand la sonde extérieure `.2[27]`
+lisait `92` (9,2 °C) et le départ `.2[31]` `198` (19,8 °C). Le dossier `chauffage-dimplex` le
+classe « ≈ emplacement de température générique » : aucune source constructeur, aucune page du
+plugin NWPM, aucune notice ne le nomme. `.2[44]` n'est pas dans ce cas : sa valeur `−49,4 °C` est
+la signature d'une sonde non raccordée, comme `.2[30]`, `.2[33]`, `.2[36]` et `.2[41]`.
+
+**La décision.** Le publier **sans le nommer**, à l'étage lent, sous
+`sensor.carel_pcoweb_entree_analogique_7`. Ce n'est pas une identification, c'est une mise sous
+observation : Home Assistant enregistre son historique à côté du compresseur (`binary_sensor`),
+de la température extérieure et du départ, et c'est la corrélation sur un cycle réel qui tranchera.
+Coût vérifié : un registre de plus dans le GET groupé de 5 min, donc **les trois requêtes par
+minute restent inchangées** ; la carte n'est pas sollicitée davantage.
+
+**Ce que la version ne fait pas, volontairement.**
+
+* elle ne devine pas de libellé : le nom reste « sans libellé », et un test refuse qu'on y
+  glisse une sémantique avant la mesure ;
+* elle n'ajoute rien pour `.1[78]`, `.1[172]`, `.1[192]` : ces trois digitaux valent `1` et
+  ressemblent à des drapeaux d'option internes, sans usage de diagnostic ;
+* elle laisse `.2[8]`, `.2[25]`, `.2[26]` en place comme avant (tous à zéro).
+
+**Comment la question se fermera.** Trois issues possibles, dans l'ordre de probabilité :
+la valeur suit la température extérieure (c'est alors un doublon de sonde, à exclure) ; elle
+suit le départ ou le retour (c'est une température de circuit secondaire) ; elle décroche
+franchement au démarrage du compresseur et pendant le dégivrage (c'est alors le côté source,
+entre détente et évaporateur). Aucune de ces trois lectures n'est acquise aujourd'hui : seule
+la corrélation datée la donnera, et c'est elle qui justifiera un nom — pas l'inverse.

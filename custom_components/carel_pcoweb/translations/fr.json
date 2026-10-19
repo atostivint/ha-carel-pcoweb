@@ -56,6 +56,7 @@
       "circuit3_setpoint": {"name": "Consigne circuit 3"},
       "circuit3_temperature": {"name": "Température circuit 3 (R13)"},
       "room_temperature": {"name": "Température ambiante (RT/RTH Econ)"},
+      "analog_7": {"name": "Entrée analogique 7 (sans libellé)"},
       "analog_8": {"name": "Entrée analogique 8 (sans libellé)"},
       "curve_shift_mirror": {"name": "Miroir du décalage de courbe"},
       "analog_25": {"name": "Entrée analogique 25 (sans libellé)"},

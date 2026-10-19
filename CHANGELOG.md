@@ -1,5 +1,24 @@
 # Journal des changements
 
+## 0.9.5 — 2026-10-19
+
+**`.2[7]`, dernier registre analogique inexpliqué, devient observable.**
+
+- La variable `analog_7` entre dans l'étage lent : `sensor.carel_pcoweb_entree_analogique_7`,
+  en dixièmes, sans nom inventé (« Entrée analogique 7 (sans libellé) »). Coût : un registre de
+  plus dans le GET groupé de 5 min, donc **aucune requête supplémentaire par minute**.
+- **Pourquoi ce registre.** C'est le seul emplacement analogique qui porte encore une valeur
+  vivante sans explication : `18,1 °C` au relevé du 19/10/2026 à 22:17 UTC, quand la sonde
+  extérieure lisait `9,2 °C` et le départ `19,8 °C`. Ni la liste de points 08/2023, ni les pages
+  du plugin NWPM, ni les notices ne le nomment ; le dossier `chauffage-dimplex` le classe
+  « ≈ emplacement de température générique ». Publié dans Home Assistant, son historique se
+  compare aux températures déjà nommées et au compresseur, ce qui tranche par corrélation sur
+  un cycle réel (démarrage, dégivrage, ECS) sans rien écrire sur le contrôleur.
+- Ce que la version ne fait pas : elle ne nomme pas le registre, et elle n'ajoute aucune entité
+  pour `.2[44]` (sonde non raccordée, `−49,4 °C`), ni pour `.1[78]`, `.1[172]`, `.1[192]`.
+- Tests : 34, dont un qui verrouille l'OID, l'étage lent, l'échelle et le refus d'un libellé
+  inventé.
+
 ## 0.9.4 — 2026-10-19
 
 **`.2[11]` cesse d'être « sans libellé » : c'est le miroir du décalage de courbe.**

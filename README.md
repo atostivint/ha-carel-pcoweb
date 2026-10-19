@@ -17,13 +17,13 @@ une seule configuration, des entités nommées, deux cadences de lecture, et auc
 Le contrôleur est une carte **ARM 16 Mo** (Linux 2.4, gcc 2.95, build 2006). En YAML,
 Home Assistant relisait chaque capteur toutes les 10 secondes, soit environ
 **666 lectures par minute** — mesuré à environ 11 % du CPU de la carte.
-L'intégration garde seulement les variables utiles (16 rapides, 27 lentes), groupées par cadence, et lit
+L'intégration garde seulement les variables utiles (17 rapides, 30 lentes), groupées par cadence, et lit
 chaque étage **en une seule requête** :
 
 | Étage | Contenu | Cadence par défaut | Requêtes/minute |
 |---|---|---|---|
-| `fast` | températures, mode, codes d'état / défaut / blocage, alarmes (16 registres) | 30 s | ~2 |
-| `slow` | compteurs d'heures, mémoire des alarmes, démarrage contrôleur, registres bruts, entrées et sorties numériques (27 variables, 37 registres) | 300 s | ~0,2 |
+| `fast` | températures, mode, codes d'état / défaut / blocage, décalage de courbe (17 registres) | 30 s | ~2 |
+| `slow` | compteurs d'heures, mémoire des alarmes, démarrage contrôleur, registres bruts, entrées et sorties numériques (30 variables, 40 registres) | 300 s | ~0,2 |
 
 Débit réellement reçu par le contrôleur, mesuré sur son propre compteur `snmpInPkts`
 avant/après la réduction : **~28 requêtes/minute** (contre 666), soit **−96 %**.
@@ -52,7 +52,7 @@ Les deux cadences et la communauté se règlent ensuite dans **Options**.
 
 ## Entités
 
-**27 capteurs** — températures extérieure (R1), retour circuit 1 (R2), départ PAC (R9),
+**28 capteurs** — températures extérieure (R1), retour circuit 1 (R2), départ PAC (R9),
 eau chaude sanitaire (R3), circuit 2 (R5), circuit 3 (R13), ambiante (RT/RTH) ; consignes
 retour circuit 1, circuit 2 et circuit 3 ; mode de fonctionnement ; codes d'état (30
 valeurs), de défaut (23 valeurs) et de blocage (8 valeurs) ; heures compresseur,
@@ -61,7 +61,8 @@ deux **mémoires d'alarmes** (date, heure et cause décodée du dernier défaut 
 par chaque mémoire — la mémoire a sa propre liste de codes, voir plus bas) ;
 **hystérésis de la consigne de retour circuit 1** et **optimisation de la
 pompe de chauffage** (les deux réglages confirmés le 16/10/2026) ; quatre entrées
-analogiques sans libellé documenté.
+analogiques sans libellé documenté, dont `.2[7]` qui est publiée **pour être observée** (son
+historique se compare aux températures nommées, ce qui doit trancher ce qu'elle mesure).
 
 **18 capteurs binaires** — compresseur 1, ventilateur / pompe primaire (M11), pompe de
 chauffage (M13), circulateur additionnel (M16), pompe de chauffage du circuit 2 (M15),

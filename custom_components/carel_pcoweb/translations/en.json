@@ -52,6 +52,7 @@
       "circuit3_setpoint": {"name": "Heating circuit 3 setpoint"},
       "circuit3_temperature": {"name": "Heating circuit 3 temperature (R13)"},
       "room_temperature": {"name": "Room temperature (RT/RTH Econ)"},
+      "analog_7": {"name": "Analog input 7 (unlabelled)"},
       "analog_8": {"name": "Analog input 8 (unlabelled)"},
       "curve_shift_mirror": {"name": "Heating curve shift mirror"},
       "analog_25": {"name": "Analog input 25 (unlabelled)"},
