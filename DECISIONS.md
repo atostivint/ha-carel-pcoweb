@@ -1059,3 +1059,54 @@ suit le départ ou le retour (c'est une température de circuit secondaire) ; el
 franchement au démarrage du compresseur et pendant le dégivrage (c'est alors le côté source,
 entre détente et évaporateur). Aucune de ces trois lectures n'est acquise aujourd'hui : seule
 la corrélation datée la donnera, et c'est elle qui justifiera un nom — pas l'inverse.
+
+---
+
+## 21. Les deux interrupteurs YAML passent dans l'intégration — 0.10.0 (20/10/2026)
+
+**Ce qui existait vraiment.** `/config/switch.yaml` contenait deux `switch` `platform: snmp`
+qui écrivaient déjà sur le contrôleur, avec la communauté RW `carel` :
+
+| Entité | Registre | `payload_on` | `payload_off` | Sens |
+|---|---|---|---|---|
+| `switch.dimplex_switch_auto` | `…9839.2.1.3.6.0` (`.3[6]`) | `1` | `0` | direct : `1` = mode Auto |
+| `switch.dimplex_switch_highpressure_reset` | `…9839.2.1.1.79.0` (`.1[79]`) | `0` | `1` | **inversé** : « allumé » = `0` |
+
+Relevé sur l'instance le 20/10/2026, et valeurs confirmées en lecture sur la carte :
+`.3[6]` = `1` (Auto) et `.1[79]` = `0` (repos). C'est ce dispositif qui permettait de changer
+l'état à distance ; il ne dépendait pas du `shell_command` mort de la 0.9.0, mais de la
+plateforme `snmp` du cœur de Home Assistant — celle qui chargeait `__SNMPv2-MIB` dans la
+boucle d'événements au démarrage.
+
+**Le portage, à comportement identique.** Une plateforme `switch` générée depuis une table
+`SWITCHES` de `const.py`, avec les mêmes OID, les mêmes valeurs brutes et la même inversion
+pour le reset HP. Trois décisions méritent d'être gardées :
+
+1. **Les commutateurs ne sont pas dans `VARIABLES`.** Ce ne sont pas des grandeurs à
+   cataloguer, et leurs registres sont **déjà lus** par `mode` (`.3[6]`, étage rapide) et
+   `digital_79` (`.1[79]`, étage lent). Les y ajouter aurait dupliqué deux OID et cassé le
+   test d'unicité — qui a raison : on n'interroge pas deux fois la carte pour la même valeur.
+   Coût du portage : **zéro requête supplémentaire**.
+2. **Les `entity_id` du YAML sont réattribués.** `switch.dimplex_switch_auto` et
+   `switch.dimplex_switch_highpressure_reset` sont posés à la construction de l'entité. Sans
+   cela, le préfixe d'appareil aurait donné `switch.carel_pcoweb_*`, les deux cartes du
+   tableau de bord et l'automatisation « Alarme HP Dimplex » (`switch.turn_off`) auraient
+   cassé silencieusement.
+3. **L'inversion du reset HP est conservée, pas « corrigée ».** `turn_on` écrit `0`,
+   `turn_off` écrit `1`. C'est la convention du YAML d'origine, et c'est `switch.turn_off`
+   que l'automatisation HP utilise pour déclencher le reset. La corriger aurait inversé
+   l'effet de l'automatisation. Le modèle reste discutable — un `button` serait plus juste
+   qu'un interrupteur pour une impulsion — mais changer de modèle demande de changer
+   l'automatisation et la carte, donc c'est une décision séparée.
+
+**Ce que la plateforme garantit.** Même porte que `number` (`enable_writes`), même communauté
+RW explicite, même verrou de client : une écriture ne croise jamais une scrutation. La valeur
+**renvoyée** par la carte est comparée à celle envoyée, puis publiée immédiatement en attendant
+la scrutation ; si la carte répond autre chose, l'entité lève et ne prétend pas avoir commuté.
+
+**Ce qui reste à faire au moment d'écrire ces lignes.** Le YAML n'est pas encore retiré : tant
+que les deux `switch` YAML vivent, ils occupent les `entity_id` et l'intégration ne peut pas
+les reprendre. Le basculement se fait en une passe : sauvegarde de `switch.yaml`, bloc commenté,
+fichiers 0.10.0 copiés, redémarrage, vérification que les deux entités existent **sous leurs
+anciens identifiants** et que l'automatisation HP pointe toujours sur la bonne. Rollback :
+restaurer `switch.yaml` et l'ancienne version de l'intégration, redémarrer.

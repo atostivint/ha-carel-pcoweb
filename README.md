@@ -244,17 +244,25 @@ elle-même plutôt que d'attendre une source constructeur.
 
 ## Sécurité et limites
 
-- **Écriture : un seul registre, derrière une porte.** Depuis la 0.9.0, l'intégration sait
-  écrire **le décalage parallèle de la courbe de chauffe** (`…9839.2.1.3.1.0`), et rien
-  d'autre. L'entité `number` n'est créée que si l'option **« Armer l'écriture »** est cochée,
-  la porte est fermée par défaut, et l'écriture utilise une **communauté SNMP d'écriture
-  distincte** de celle de la lecture. Le cycle de rafraîchissement, lui, ne fait que des `GET`
-  avec la communauté de lecture. Toute valeur écrite est **relue** sur le contrôleur avant
-  d'être publiée.
+- **Écriture : trois registres, derrière une porte.** Depuis la 0.9.0, l'intégration sait
+  écrire **le décalage parallèle de la courbe de chauffe** (`…9839.2.1.3.1.0`). Depuis la
+  0.10.0, elle reprend aussi les **deux interrupteurs SNMP** qui vivaient dans `switch.yaml` :
+  le **mode automatique** (`…9839.2.1.3.6.0`, `1` = Auto, `0` = arrêt) et la
+  **réinitialisation haute pression** (`…9839.2.1.1.79.0`, sens **inversé** : `turn_on` écrit
+  `0`, `turn_off` écrit `1`, comme le YAML d'origine). Les entités `number` et `switch`
+  n'existent que si l'option **« Armer l'écriture »** est cochée, la porte est fermée par
+  défaut, et l'écriture utilise une **communauté SNMP d'écriture distincte** de celle de la
+  lecture. Le cycle de rafraîchissement, lui, ne fait que des `GET` avec la communauté de
+  lecture. Toute valeur écrite est **relue** sur le contrôleur avant d'être publiée.
+- **Les `entity_id` du YAML sont conservés.** Les deux commutateurs reprennent
+  `switch.dimplex_switch_auto` et `switch.dimplex_switch_highpressure_reset`, pour que les
+  cartes du tableau de bord et l'automatisation « Alarme HP Dimplex » (`switch.turn_off`)
+  continuent de fonctionner sans modification. Une fois le YAML retiré, l'entité et son
+  historique suivent.
 - **Ce qui n'est pas écrivable.** La consigne retour (`…2.28.0`) est **calculée** par la
   régulation : elle se lit, elle ne s'écrit pas. Les autres réglages identifiés (consigne
-  ambiante, consigne fixe, hystérésis, mode) restent en lecture tant que leur écriture n'a pas
-  été testée.
+  ambiante, consigne fixe, hystérésis, changement de mode au-delà d'Auto/arrêt) restent en
+  lecture tant que leur écriture n'a pas été testée.
 - **Un seul échange à la fois.** Les deux cadences partagent un client sérialisé par
   un verrou : jamais deux requêtes simultanées sur la carte.
 - Les cadences sont bornées (plancher 10 s pour les valeurs vivantes).
@@ -271,8 +279,8 @@ elle-même plutôt que d'attendre une source constructeur.
 ## Développement
 
 ```bash
-# logique pure : 31 tests, aucun accès réseau, aucun Home Assistant requis
-python -m pytest tests/test_values.py -q
+# 41 tests, aucun accès réseau : logique pure + plateforme switch sur client factice
+python -m pytest tests -q
 
 # sonde manuelle en lecture seule sur un contrôleur réel
 python tests/live_probe.py 192.168.59.230 public

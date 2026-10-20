@@ -2,11 +2,37 @@
 
 from __future__ import annotations
 
+from homeassistant.config_entries import ConfigEntry
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from .const import DOMAIN, MANUFACTURER, MODEL, NAME, CarelVariable
+from .const import (
+    CONF_ENABLE_WRITES,
+    CONF_WRITE_COMMUNITY,
+    DEFAULT_ENABLE_WRITES,
+    DEFAULT_WRITE_COMMUNITY,
+    DOMAIN,
+    MANUFACTURER,
+    MODEL,
+    NAME,
+    CarelVariable,
+)
 from .coordinator import CarelPcoWebCoordinator
+
+
+def writes_enabled(entry: ConfigEntry) -> bool:
+    """L'écriture est-elle armée sur cette entrée de configuration ?
+
+    Fonction à part pour que la porte soit vérifiable en un seul endroit — et
+    testable sans Home Assistant. Partagée par `number` et `switch` : deux
+    portes distinctes finiraient par diverger.
+    """
+    return bool(entry.options.get(CONF_ENABLE_WRITES, DEFAULT_ENABLE_WRITES))
+
+
+def write_community(entry: ConfigEntry) -> str:
+    """Communauté RW de l'entrée (distincte de la communauté de lecture)."""
+    return entry.options.get(CONF_WRITE_COMMUNITY, DEFAULT_WRITE_COMMUNITY)
 
 
 class CarelPcoWebEntity(CoordinatorEntity[CarelPcoWebCoordinator]):

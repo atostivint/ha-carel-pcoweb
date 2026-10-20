@@ -369,6 +369,28 @@ class CarelVariable:
     number_max: float = 0.0
     number_step: float = 1.0
 
+    # Commutateur ÉCRIVABLE exposé en entité `switch` (0.10.0, 20/10/2026).
+    #
+    # Reprise exacte des deux interrupteurs YAML `platform: snmp` de
+    # `/config/switch.yaml`, qui écrivaient déjà avec la communauté RW `carel` :
+    #
+    #   * `dimplex.switch.auto`           `.3[6]`, `payload_on: 1`, `payload_off: 0` ;
+    #   * `dimplex.switch.highpressure.reset` `.1[79]`, `payload_on: 0`,
+    #     `payload_off: 1` — inversion VOULUE et conservée telle quelle.
+    #
+    # `switch_on_raw` sert à la fois d'état logique (« allumé ») et de valeur
+    # écrite par `turn_on` ; `switch_off_raw` de valeur écrite par `turn_off`.
+    # Les deux registres ne partagent donc pas la même convention, et c'est
+    # précisément pourquoi elle est portée par la donnée, pas par le code.
+    switch: bool = False
+    switch_on_raw: int = 1
+    switch_off_raw: int = 0
+    # `entity_id` du YAML d'origine. Il est réattribué à l'entité de
+    # l'intégration pour que les tableaux de bord et l'automatisation « Alarme HP
+    # Dimplex » (qui fait `switch.turn_off`) continuent de fonctionner sans être
+    # modifiés — un changement d'`entity_id` casserait les deux silencieusement.
+    legacy_entity_id: str | None = None
+
     @property
     def oids(self) -> tuple[str, ...]:
         """Tous les registres à lire pour cette variable."""
@@ -408,6 +430,24 @@ class CarelVariable:
         if raw is None:
             return None
         return str(raw).strip() in self.on_values
+
+    def is_switch_on(self, raw: Any) -> bool | None:
+        """État logique d'un commutateur écrivable, comparé à `switch_on_raw`.
+
+        On ne réutilise pas `on_values` : un `switch` n'a que deux états, et
+        l'égalité stricte à la valeur brute allumée évite qu'une valeur
+        inattendue (3, `No Such Instance`) passe pour « allumé ».
+        """
+        if raw is None:
+            return None
+        try:
+            return int(str(raw).strip()) == self.switch_on_raw
+        except (TypeError, ValueError):
+            return None
+
+    def switch_raw(self, turn_on: bool) -> int:
+        """Valeur brute à écrire pour allumer ou éteindre le commutateur."""
+        return self.switch_on_raw if turn_on else self.switch_off_raw
 
     def number_value(self, raw: Any) -> float | None:
         """Niveau d'un réglage `number`, à partir du registre brut.
@@ -835,6 +875,34 @@ VARIABLES: tuple[CarelVariable, ...] = (
        number=True, number_offset=19, number_min=-19, number_max=19, number_step=1),
 )
 
+# --- Commutateurs ÉCRIVABLES (0.10.0, 20/10/2026) --------------------------
+#
+# Ils ne sont PAS dans `VARIABLES` : ce sont des commandes, pas des grandeurs à
+# cataloguer, et leurs registres sont déjà lus par `mode` (`.3[6]`) et
+# `digital_79` (`.1[79]`). Les y remettre dupliquerait le même OID dans deux
+# variables et casserait le test d'unicité — à raison : on n'interroge jamais
+# deux fois la carte pour la même valeur.
+#
+# La porte d'écriture est la même que pour `number` : la plateforme `switch`
+# n'existe que si l'option `enable_writes` est cochée. Les valeurs brutes sont
+# celles du `switch.yaml` d'origine, vérifiées sur l'instance le 20/10/2026 :
+# `.3[6]` lisait `1` (mode Auto) et `.1[79]` lisait `0` (état de repos du reset
+# HP, donc « allumé » au sens du YAML inversé). Voir DECISIONS.md § 21.
+SWITCHES: tuple[CarelVariable, ...] = (
+    _v("auto_mode", "1.3.6.1.4.1.9839.2.1.3.6.0", "Automatic mode",
+       tier=TIER_FAST, switch=True,
+       switch_on_raw=1, switch_off_raw=0,
+       legacy_entity_id="switch.dimplex_switch_auto"),
+    _v("highpressure_reset", "1.3.6.1.4.1.9839.2.1.1.79.0",
+       "High pressure reset",
+       tier=TIER_SLOW, switch=True,
+       # INVERSE du précédent, comme le YAML d'origine : `turn_on` écrit 0 et
+       # `turn_off` écrit 1. Ne pas « corriger » sans changer l'automatisation
+       # « Alarme HP Dimplex », qui déclenche le reset par `switch.turn_off`.
+       switch_on_raw=0, switch_off_raw=1,
+       legacy_entity_id="switch.dimplex_switch_highpressure_reset"),
+)
+
 # --- Affectation des bornes du bornier N1 (0.4.0, 16/10/2026) --------------
 # Le bornier du WPM 2006 plus : `J5`, `J7` et `J8` portent les entrées
 # numériques `ID<n>` ; `J12` à `J18` portent les sorties à relais `NO<n>`.
@@ -874,6 +942,7 @@ TERMINALS: dict[str, tuple[str, str]] = {
 
 VARIABLES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in VARIABLES}
 VARIABLES_BY_OID: dict[str, CarelVariable] = {v.oid: v for v in VARIABLES}
+SWITCHES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in SWITCHES}
 
 # --- Bornier J8 du régulateur (0.7.0, 17/10/2026) ------------------------
 # Broche par broche, tel que la **documentation Carel du pCO3** le publie

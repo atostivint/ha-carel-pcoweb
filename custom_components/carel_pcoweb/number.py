@@ -30,32 +30,15 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from .client import CarelPcoWebError
 from .const import (
     CONF_ENABLE_WRITES,
-    CONF_WRITE_COMMUNITY,
-    DEFAULT_ENABLE_WRITES,
-    DEFAULT_WRITE_COMMUNITY,
     DOMAIN,
     VARIABLES,
     CarelVariable,
 )
-from .entity import CarelPcoWebEntity
+from .entity import CarelPcoWebEntity, write_community, writes_enabled
 
 _LOGGER = logging.getLogger(__name__)
 
 PARALLEL_UPDATES = 1
-
-
-def writes_enabled(entry: ConfigEntry) -> bool:
-    """L'écriture est-elle armée sur cette entrée de configuration ?
-
-    Fonction à part pour que la porte soit vérifiable en un seul endroit — et
-    testable sans Home Assistant.
-    """
-    return bool(entry.options.get(CONF_ENABLE_WRITES, DEFAULT_ENABLE_WRITES))
-
-
-def write_community(entry: ConfigEntry) -> str:
-    """Communauté RW de l'entrée (distincte de la communauté de lecture)."""
-    return entry.options.get(CONF_WRITE_COMMUNITY, DEFAULT_WRITE_COMMUNITY)
 
 
 async def async_setup_entry(

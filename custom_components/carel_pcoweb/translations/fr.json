@@ -36,6 +36,10 @@
     "number": {
       "heating_curve_shift": {"name": "Décalage courbe de chauffe"}
     },
+    "switch": {
+      "auto_mode": {"name": "Mode automatique"},
+      "highpressure_reset": {"name": "Réinitialisation haute pression"}
+    },
     "sensor": {
       "outside_temperature": {"name": "Température extérieure"},
       "circuit_setpoint": {"name": "Consigne retour circuit 1"},

@@ -1,5 +1,24 @@
 # Journal des changements
 
+## 0.10.0 — 2026-10-20
+
+**Les deux interrupteurs SNMP de `switch.yaml` passent dans l'intégration.**
+
+- Nouvelles entités `switch.dimplex_switch_auto` (`…9839.2.1.3.6.0`, `1` = Auto, `0` = arrêt)
+  et `switch.dimplex_switch_highpressure_reset` (`…9839.2.1.1.79.0`, sens **inversé** :
+  `turn_on` écrit `0`, `turn_off` écrit `1`). Mêmes OID, mêmes valeurs brutes, même
+  `entity_id` que le YAML d'origine — donc mêmes cartes et même automatisation HP, sans
+  modification.
+- Ces deux registres sont **déjà lus** par les capteurs `mode` et `digital_79` : la plateforme
+  `switch` ne coûte **aucune requête supplémentaire** par cycle.
+- Même porte d'écriture que `number` (`enable_writes`), même communauté RW distincte, même
+  verrou de client. La valeur renvoyée par la carte est comparée à celle envoyée puis publiée
+  en attendant la scrutation ; un refus lève au lieu de faire semblant.
+- Tests : 41, dont trois qui verrouillent les OID, les valeurs brutes, l'inversion du reset HP,
+  la réattribution des `entity_id` et l'absence de lecture supplémentaire, et quatre qui
+  exercent la plateforme `switch` sur un client SNMP factice (porte fermée, écritures,
+  communauté RW, refus déguisé).
+
 ## 0.9.5 — 2026-10-19
 
 **`.2[7]`, dernier registre analogique inexpliqué, devient observable.**

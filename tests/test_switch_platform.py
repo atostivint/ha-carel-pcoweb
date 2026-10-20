@@ -1,0 +1,269 @@
+"""La plateforme `switch` exercée sans Home Assistant, sur un client factice.
+
+Le dépôt n'embarque pas Home Assistant dans ses dépendances de test. Ce fichier
+installe donc le minimum de modules `homeassistant.*` que `switch.py` et
+`entity.py` importent, puis exécute la vraie plateforme contre un client SNMP
+factice. Ce qui est prouvé ici, par exécution :
+
+* la porte `enable_writes` est consultée **avant** toute création d'entité ;
+* les entités reprennent les `entity_id` du `switch.yaml` d'origine ;
+* `turn_on` / `turn_off` écrivent les valeurs brutes du YAML, avec la communauté
+  RW de l'entrée (et non celle de lecture) ;
+* une réponse du contrôleur différente de la demande lève, au lieu de publier un
+  état que la carte n'a pas pris.
+"""
+
+from __future__ import annotations
+
+import asyncio
+import importlib
+import sys
+import types
+from pathlib import Path
+
+PKG_DIR = (
+    Path(__file__).resolve().parents[1] / "custom_components" / "carel_pcoweb"
+)
+
+
+def _module(name: str) -> types.ModuleType:
+    module = types.ModuleType(name)
+    sys.modules[name] = module
+    return module
+
+
+_module("homeassistant")
+_module("homeassistant.components")
+_module("homeassistant.helpers")
+
+_core = _module("homeassistant.core")
+
+
+class HomeAssistant:  # noqa: D101 - substitut minimal
+    pass
+
+
+_core.HomeAssistant = HomeAssistant
+
+_config_entries = _module("homeassistant.config_entries")
+
+
+class ConfigEntry:  # noqa: D101 - substitut minimal
+    def __init__(self, entry_id: str, data: dict, options: dict) -> None:
+        self.entry_id = entry_id
+        self.data = data
+        self.options = options
+
+
+_config_entries.ConfigEntry = ConfigEntry
+
+_exceptions = _module("homeassistant.exceptions")
+
+
+class HomeAssistantError(Exception):
+    pass
+
+
+_exceptions.HomeAssistantError = HomeAssistantError
+
+_device_registry = _module("homeassistant.helpers.device_registry")
+
+
+class DeviceInfo(dict):  # noqa: D101 - substitut minimal
+    def __init__(self, **kwargs) -> None:
+        super().__init__(**kwargs)
+
+
+_device_registry.DeviceInfo = DeviceInfo
+
+_entity_platform = _module("homeassistant.helpers.entity_platform")
+_entity_platform.AddEntitiesCallback = object
+
+_update_coordinator = _module("homeassistant.helpers.update_coordinator")
+
+
+class _Subscriptable:
+    def __class_getitem__(cls, item):  # noqa: N805
+        return cls
+
+
+class CoordinatorEntity(_Subscriptable):  # noqa: D101 - substitut minimal
+    def __init__(self, coordinator) -> None:
+        self.coordinator = coordinator
+        self.hass = None
+
+    @property
+    def available(self) -> bool:
+        return True
+
+
+class UpdateFailed(Exception):
+    pass
+
+
+class DataUpdateCoordinator(_Subscriptable):  # noqa: D101 - substitut minimal
+    def __init__(self, hass, logger, name=None, update_interval=None) -> None:
+        self.hass = hass
+        self.data: dict = {}
+
+
+_update_coordinator.CoordinatorEntity = CoordinatorEntity
+_update_coordinator.DataUpdateCoordinator = DataUpdateCoordinator
+_update_coordinator.UpdateFailed = UpdateFailed
+
+_switch_component = _module("homeassistant.components.switch")
+
+
+class SwitchEntity(_Subscriptable):  # noqa: D101 - substitut minimal
+    entity_id = None
+
+    def async_write_ha_state(self) -> None:
+        self.state_written = True
+
+
+_switch_component.SwitchEntity = SwitchEntity
+
+_pkg = sys.modules.get("carel_under_test")
+if _pkg is None:
+    _pkg = types.ModuleType("carel_under_test")
+    sys.modules["carel_under_test"] = _pkg
+_pkg.__path__ = [str(PKG_DIR)]
+
+const = importlib.import_module("carel_under_test.const")
+switch_platform = importlib.import_module("carel_under_test.switch")
+
+
+class FakeClient:
+    """Client SNMP factice : enregistre les écritures, renvoie `accepted`."""
+
+    def __init__(self, accepted: int | None = None) -> None:
+        self.calls: list[tuple[str, int, str]] = []
+        self.accepted = accepted
+
+    async def async_set_int(self, oid: str, value: int, community: str) -> int:
+        self.calls.append((oid, value, community))
+        return value if self.accepted is None else self.accepted
+
+
+class FakeCoordinator:
+    def __init__(self, data: dict) -> None:
+        self.data = data
+        self.refreshed = 0
+
+    def raw(self, variable):
+        return self.data.get(variable.oid)
+
+    async def async_refresh(self) -> None:
+        self.refreshed += 1
+
+
+class FakeCoordinators:
+    def __init__(self, fast, slow) -> None:
+        self.fast = fast
+        self.slow = slow
+
+    def for_variable(self, variable):
+        return self.slow if variable.tier == const.TIER_SLOW else self.fast
+
+
+class FakeRuntime:
+    def __init__(self, client) -> None:
+        self.client = client
+        self.coordinators = FakeCoordinators(
+            FakeCoordinator({"1.3.6.1.4.1.9839.2.1.3.6.0": "1"}),
+            FakeCoordinator({"1.3.6.1.4.1.9839.2.1.1.79.0": "0"}),
+        )
+        self.description = "test"
+
+
+def _entry(**options) -> ConfigEntry:
+    return ConfigEntry(
+        "entry-1", {"host": "192.168.59.230"}, options
+    )
+
+
+def test_porte_fermee_ne_cree_aucune_entite():
+    """Sans `enable_writes`, la plateforme ne doit RIEN ajouter."""
+    runtime = FakeRuntime(FakeClient())
+    hass = types.SimpleNamespace(data={const.DOMAIN: {"entry-1": runtime}})
+    added = []
+
+    asyncio.run(
+        switch_platform.async_setup_entry(
+            hass, _entry(enable_writes=False), added.extend
+        )
+    )
+    assert added == []
+
+
+def test_deux_commutateurs_avec_les_entity_id_du_yaml():
+    """Porte ouverte : deux entités, sous les identifiants d'origine."""
+    runtime = FakeRuntime(FakeClient())
+    hass = types.SimpleNamespace(data={const.DOMAIN: {"entry-1": runtime}})
+    added = []
+
+    asyncio.run(
+        switch_platform.async_setup_entry(
+            hass,
+            _entry(enable_writes=True, write_community="carel"),
+            added.extend,
+        )
+    )
+    assert {entity.entity_id for entity in added} == {
+        "switch.dimplex_switch_auto",
+        "switch.dimplex_switch_highpressure_reset",
+    }
+
+
+def test_ecritures_et_communaute_rw():
+    """Valeurs brutes du YAML, communauté RW, puis rafraîchissement."""
+    client = FakeClient()
+    runtime = FakeRuntime(client)
+    hass = types.SimpleNamespace(data={const.DOMAIN: {"entry-1": runtime}})
+    entities: dict[str, object] = {}
+
+    asyncio.run(
+        switch_platform.async_setup_entry(
+            hass,
+            _entry(enable_writes=True, write_community="carel"),
+            lambda batch: entities.update({e.entity_id: e for e in batch}),
+        )
+    )
+    auto = entities["switch.dimplex_switch_auto"]
+    hp = entities["switch.dimplex_switch_highpressure_reset"]
+    assert auto.is_on is True  # .3[6] = 1
+    assert hp.is_on is True  # .1[79] = 0, convention inversée du YAML
+
+    asyncio.run(auto.async_turn_off())
+    asyncio.run(auto.async_turn_on())
+    asyncio.run(hp.async_turn_off())
+    asyncio.run(hp.async_turn_on())
+
+    assert client.calls == [
+        ("1.3.6.1.4.1.9839.2.1.3.6.0", 0, "carel"),
+        ("1.3.6.1.4.1.9839.2.1.3.6.0", 1, "carel"),
+        ("1.3.6.1.4.1.9839.2.1.1.79.0", 1, "carel"),
+        ("1.3.6.1.4.1.9839.2.1.1.79.0", 0, "carel"),
+    ]
+    assert runtime.coordinators.fast.refreshed == 2
+    assert runtime.coordinators.slow.refreshed == 2
+
+
+def test_reponse_differente_leve():
+    """Un `noError` sur une autre valeur est un refus déguisé : on lève."""
+    client = FakeClient(accepted=1)
+    runtime = FakeRuntime(client)
+    hass = types.SimpleNamespace(data={const.DOMAIN: {"entry-1": runtime}})
+    added = []
+    asyncio.run(
+        switch_platform.async_setup_entry(
+            hass, _entry(enable_writes=True), added.extend
+        )
+    )
+    auto = added[0]
+
+    try:
+        asyncio.run(auto.async_turn_off())
+    except HomeAssistantError:
+        return
+    raise AssertionError("une réponse différente de la demande n'a pas levé")

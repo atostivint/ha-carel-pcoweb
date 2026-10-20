@@ -32,6 +32,10 @@
     "number": {
       "heating_curve_shift": {"name": "Heating curve shift"}
     },
+    "switch": {
+      "auto_mode": {"name": "Automatic mode"},
+      "highpressure_reset": {"name": "High pressure reset"}
+    },
     "sensor": {
       "outside_temperature": {"name": "Outside temperature"},
       "circuit_setpoint": {"name": "Heating circuit 1 return setpoint"},

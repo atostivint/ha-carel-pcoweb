@@ -110,6 +110,61 @@ def test_decalage_de_courbe_ecrivable():
     assert const.RENAMED_KEYS["analog_11"] == "curve_shift_mirror"
 
 
+def test_commutateurs_repris_des_deux_switch_yaml():
+    """Les deux interrupteurs SNMP de `switch.yaml` ont un équivalent en code.
+
+    OID, valeurs écrites, sens et `entity_id` sont ceux du YAML relevé sur
+    l'instance le 20/10/2026 : `dimplex.switch.auto` sur `.3[6]` (1/0) et
+    `dimplex.switch.highpressure.reset` sur `.1[79]` (0/1, inversé).
+    """
+    assert [v.key for v in const.SWITCHES] == ["auto_mode", "highpressure_reset"]
+    assert all(v.switch for v in const.SWITCHES)
+
+    auto = const.SWITCHES_BY_KEY["auto_mode"]
+    assert auto.oid == "1.3.6.1.4.1.9839.2.1.3.6.0"
+    assert auto.oid == const.VARIABLES_BY_KEY["mode"].oid
+    assert (auto.switch_on_raw, auto.switch_off_raw) == (1, 0)
+    assert auto.legacy_entity_id == "switch.dimplex_switch_auto"
+    assert auto.tier == const.TIER_FAST
+
+    hp = const.SWITCHES_BY_KEY["highpressure_reset"]
+    assert hp.oid == "1.3.6.1.4.1.9839.2.1.1.79.0"
+    assert hp.oid == const.VARIABLES_BY_KEY["digital_79"].oid
+    assert (hp.switch_on_raw, hp.switch_off_raw) == (0, 1)
+    assert hp.legacy_entity_id == "switch.dimplex_switch_highpressure_reset"
+    assert hp.tier == const.TIER_SLOW
+
+
+def test_commutateurs_sans_lecture_supplementaire():
+    """Une commande ne coûte aucune requête : son registre est déjà lu.
+
+    Les commutateurs ne sont pas dans `VARIABLES` (ce ne sont pas des grandeurs
+    à cataloguer) ; leurs OID doivent donc déjà figurer dans l'étage de
+    scrutation qui les concerne. Sinon l'état du switch serait toujours
+    `unknown`, ou il faudrait une requête de plus par cycle.
+    """
+    for variable in const.SWITCHES:
+        assert variable.key not in const.VARIABLES_BY_KEY
+        assert variable.oid in const.oids_for_tier(variable.tier), variable.key
+
+
+def test_etat_et_valeur_ecrite_des_commutateurs():
+    """Le sens de chaque commutateur, y compris l'inversion du reset HP."""
+    auto = const.SWITCHES_BY_KEY["auto_mode"]
+    assert auto.is_switch_on("1") is True
+    assert auto.is_switch_on("0") is False
+    assert auto.is_switch_on(None) is None
+    assert auto.is_switch_on("No Such Instance") is None
+    assert auto.switch_raw(True) == 1
+    assert auto.switch_raw(False) == 0
+
+    hp = const.SWITCHES_BY_KEY["highpressure_reset"]
+    assert hp.is_switch_on("0") is True
+    assert hp.is_switch_on("1") is False
+    assert hp.switch_raw(True) == 0
+    assert hp.switch_raw(False) == 1
+
+
 def test_conversion_temperature():
     """Le contrôleur renvoie les températures multipliées par 10."""
     setpoint = const.VARIABLES_BY_KEY["circuit_setpoint"]
