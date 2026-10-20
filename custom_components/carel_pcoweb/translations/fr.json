@@ -37,7 +37,9 @@
       "heating_curve_shift": {"name": "Décalage courbe de chauffe"}
     },
     "switch": {
-      "auto_mode": {"name": "Mode automatique"},
+      "auto_mode": {"name": "Mode automatique"}
+    },
+    "button": {
       "highpressure_reset": {"name": "Réinitialisation haute pression"}
     },
     "sensor": {

@@ -385,6 +385,15 @@ class CarelVariable:
     switch: bool = False
     switch_on_raw: int = 1
     switch_off_raw: int = 0
+    # Bouton MOMENTANÉ (0.11.0, 20/10/2026) : une impulsion, pas un niveau.
+    #
+    # `button_pulse_raw` est écrit, puis `button_rest_raw` après une attente
+    # courte (voir `PULSE_SECONDS` dans `button.py`). C'est le modèle juste pour
+    # un ordre du type « réinitialiser » : l'ancien interrupteur YAML laissait la
+    # valeur active (1) écrite indéfiniment, ce qui n'est pas un bouton poussoir.
+    button: bool = False
+    button_pulse_raw: int = 1
+    button_rest_raw: int = 0
     # `entity_id` du YAML d'origine. Il est réattribué à l'entité de
     # l'intégration pour que les tableaux de bord et l'automatisation « Alarme HP
     # Dimplex » (qui fait `switch.turn_off`) continuent de fonctionner sans être
@@ -878,29 +887,38 @@ VARIABLES: tuple[CarelVariable, ...] = (
 # --- Commutateurs ÉCRIVABLES (0.10.0, 20/10/2026) --------------------------
 #
 # Ils ne sont PAS dans `VARIABLES` : ce sont des commandes, pas des grandeurs à
-# cataloguer, et leurs registres sont déjà lus par `mode` (`.3[6]`) et
-# `digital_79` (`.1[79]`). Les y remettre dupliquerait le même OID dans deux
-# variables et casserait le test d'unicité — à raison : on n'interroge jamais
-# deux fois la carte pour la même valeur.
+# cataloguer, et leurs registres sont déjà lus par `mode` (`.3[6]`). Les y
+# remettre dupliquerait le même OID dans deux variables et casserait le test
+# d'unicité — à raison : on n'interroge jamais deux fois la carte pour la même
+# valeur.
 #
 # La porte d'écriture est la même que pour `number` : la plateforme `switch`
-# n'existe que si l'option `enable_writes` est cochée. Les valeurs brutes sont
-# celles du `switch.yaml` d'origine, vérifiées sur l'instance le 20/10/2026 :
-# `.3[6]` lisait `1` (mode Auto) et `.1[79]` lisait `0` (état de repos du reset
-# HP, donc « allumé » au sens du YAML inversé). Voir DECISIONS.md § 21.
+# n'existe que si l'option `enable_writes` est cochée. La valeur brute est celle
+# du `switch.yaml` d'origine, vérifiée sur l'instance le 20/10/2026 : `.3[6]`
+# lisait `1` (mode Auto). Voir DECISIONS.md § 21.
 SWITCHES: tuple[CarelVariable, ...] = (
     _v("auto_mode", "1.3.6.1.4.1.9839.2.1.3.6.0", "Automatic mode",
        tier=TIER_FAST, switch=True,
        switch_on_raw=1, switch_off_raw=0,
        legacy_entity_id="switch.dimplex_switch_auto"),
+)
+
+# --- Boutons MOMENTANÉS (0.11.0, 20/10/2026) -------------------------------
+#
+# Le reset HP était un interrupteur YAML (`payload_on: 0`, `payload_off: 1`) :
+# `switch.turn_off` écrivait `1` et **rien ne remettait jamais `0`**. Un ordre
+# de réinitialisation est une impulsion, pas un niveau ; le bouton écrit donc la
+# valeur active, attend `PULSE_SECONDS`, puis remet la valeur de repos.
+#
+# Le registre `.1[79]` reste un emplacement « hors bornes » de la liste de
+# points : aucune source constructeur ne le nomme. Le geste reproduit donc
+# exactement ce que faisait l'automatisation historique (écrire `1`), en
+# ajoutant la remise à `0` qui manquait. Voir DECISIONS.md § 22.
+BUTTONS: tuple[CarelVariable, ...] = (
     _v("highpressure_reset", "1.3.6.1.4.1.9839.2.1.1.79.0",
        "High pressure reset",
-       tier=TIER_SLOW, switch=True,
-       # INVERSE du précédent, comme le YAML d'origine : `turn_on` écrit 0 et
-       # `turn_off` écrit 1. Ne pas « corriger » sans changer l'automatisation
-       # « Alarme HP Dimplex », qui déclenche le reset par `switch.turn_off`.
-       switch_on_raw=0, switch_off_raw=1,
-       legacy_entity_id="switch.dimplex_switch_highpressure_reset"),
+       tier=TIER_SLOW, button=True,
+       button_pulse_raw=1, button_rest_raw=0),
 )
 
 # --- Affectation des bornes du bornier N1 (0.4.0, 16/10/2026) --------------
@@ -943,6 +961,7 @@ TERMINALS: dict[str, tuple[str, str]] = {
 VARIABLES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in VARIABLES}
 VARIABLES_BY_OID: dict[str, CarelVariable] = {v.oid: v for v in VARIABLES}
 SWITCHES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in SWITCHES}
+BUTTONS_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in BUTTONS}
 
 # --- Bornier J8 du régulateur (0.7.0, 17/10/2026) ------------------------
 # Broche par broche, tel que la **documentation Carel du pCO3** le publie

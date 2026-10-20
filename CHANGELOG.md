@@ -1,5 +1,23 @@
 # Journal des changements
 
+## 0.11.0 — 2026-10-20
+
+**Le reset haute pression devient un bouton, pas un interrupteur.**
+
+- Le reset HP quitte la plateforme `switch` : nouvelle plateforme `button`, entité
+  `button.carel_pcoweb_reinitialisation_haute_pression`. Un appui écrit la valeur active (`1`)
+  sur `…9839.2.1.1.79.0`, attend `PULSE_SECONDS` (1 s), puis remet la valeur de repos (`0`).
+  L'ancien interrupteur YAML, lui, laissait `1` écrit indéfiniment.
+- Les deux écritures sont vérifiées sur la valeur **renvoyée** par la carte. Si la remise au
+  repos échoue, l'entité lève et dit explicitement que le registre est resté sur la valeur
+  active — pas de silence sur un ordre à moitié appliqué.
+- Conséquence assumée : un bouton ne peut pas reprendre `switch.dimplex_switch_highpressure_reset`.
+  L'automatisation « Alarme HP Dimplex » passe de `switch.turn_off` à `button.press`, et la
+  carte du tableau de bord pointe sur le bouton.
+- Le commutateur Auto est inchangé et garde son `entity_id`.
+- Tests : 45, dont quatre qui exercent la plateforme `button` sur un client factice (porte
+  fermée, impulsion 1 → 0, remise au repos ratée, communauté RW).
+
 ## 0.10.0 — 2026-10-20
 
 **Les deux interrupteurs SNMP de `switch.yaml` passent dans l'intégration.**

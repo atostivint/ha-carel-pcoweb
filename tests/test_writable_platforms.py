@@ -1,16 +1,17 @@
-"""La plateforme `switch` exercée sans Home Assistant, sur un client factice.
+"""Les plateformes `switch` et `button` exercées sans Home Assistant.
 
 Le dépôt n'embarque pas Home Assistant dans ses dépendances de test. Ce fichier
-installe donc le minimum de modules `homeassistant.*` que `switch.py` et
-`entity.py` importent, puis exécute la vraie plateforme contre un client SNMP
-factice. Ce qui est prouvé ici, par exécution :
+installe donc le minimum de modules `homeassistant.*` que `switch.py`,
+`button.py` et `entity.py` importent, puis exécute les vraies plateformes contre
+un client SNMP factice. Ce qui est prouvé ici, par exécution :
 
 * la porte `enable_writes` est consultée **avant** toute création d'entité ;
-* les entités reprennent les `entity_id` du `switch.yaml` d'origine ;
+* le commutateur Auto reprend son `entity_id` du `switch.yaml` d'origine ;
 * `turn_on` / `turn_off` écrivent les valeurs brutes du YAML, avec la communauté
   RW de l'entrée (et non celle de lecture) ;
+* le bouton reset HP envoie une **impulsion** (1 puis 0), et non un niveau ;
 * une réponse du contrôleur différente de la demande lève, au lieu de publier un
-  état que la carte n'a pas pris.
+  état que la carte n'a pas pris — y compris si la remise au repos échoue.
 """
 
 from __future__ import annotations
@@ -123,6 +124,15 @@ class SwitchEntity(_Subscriptable):  # noqa: D101 - substitut minimal
 
 _switch_component.SwitchEntity = SwitchEntity
 
+_button_component = _module("homeassistant.components.button")
+
+
+class ButtonEntity(_Subscriptable):  # noqa: D101 - substitut minimal
+    entity_id = None
+
+
+_button_component.ButtonEntity = ButtonEntity
+
 _pkg = sys.modules.get("carel_under_test")
 if _pkg is None:
     _pkg = types.ModuleType("carel_under_test")
@@ -131,6 +141,7 @@ _pkg.__path__ = [str(PKG_DIR)]
 
 const = importlib.import_module("carel_under_test.const")
 switch_platform = importlib.import_module("carel_under_test.switch")
+button_platform = importlib.import_module("carel_under_test.button")
 
 
 class FakeClient:
@@ -196,8 +207,8 @@ def test_porte_fermee_ne_cree_aucune_entite():
     assert added == []
 
 
-def test_deux_commutateurs_avec_les_entity_id_du_yaml():
-    """Porte ouverte : deux entités, sous les identifiants d'origine."""
+def test_commutateur_auto_avec_son_entity_id_du_yaml():
+    """Porte ouverte : un commutateur, sous l'identifiant d'origine."""
     runtime = FakeRuntime(FakeClient())
     hass = types.SimpleNamespace(data={const.DOMAIN: {"entry-1": runtime}})
     added = []
@@ -211,11 +222,10 @@ def test_deux_commutateurs_avec_les_entity_id_du_yaml():
     )
     assert {entity.entity_id for entity in added} == {
         "switch.dimplex_switch_auto",
-        "switch.dimplex_switch_highpressure_reset",
     }
 
 
-def test_ecritures_et_communaute_rw():
+def test_ecritures_du_commutateur_et_communaute_rw():
     """Valeurs brutes du YAML, communauté RW, puis rafraîchissement."""
     client = FakeClient()
     runtime = FakeRuntime(client)
@@ -230,23 +240,17 @@ def test_ecritures_et_communaute_rw():
         )
     )
     auto = entities["switch.dimplex_switch_auto"]
-    hp = entities["switch.dimplex_switch_highpressure_reset"]
     assert auto.is_on is True  # .3[6] = 1
-    assert hp.is_on is True  # .1[79] = 0, convention inversée du YAML
 
     asyncio.run(auto.async_turn_off())
     asyncio.run(auto.async_turn_on())
-    asyncio.run(hp.async_turn_off())
-    asyncio.run(hp.async_turn_on())
 
     assert client.calls == [
         ("1.3.6.1.4.1.9839.2.1.3.6.0", 0, "carel"),
         ("1.3.6.1.4.1.9839.2.1.3.6.0", 1, "carel"),
-        ("1.3.6.1.4.1.9839.2.1.1.79.0", 1, "carel"),
-        ("1.3.6.1.4.1.9839.2.1.1.79.0", 0, "carel"),
     ]
     assert runtime.coordinators.fast.refreshed == 2
-    assert runtime.coordinators.slow.refreshed == 2
+    assert runtime.coordinators.slow.refreshed == 0
 
 
 def test_reponse_differente_leve():
@@ -267,3 +271,70 @@ def test_reponse_differente_leve():
     except HomeAssistantError:
         return
     raise AssertionError("une réponse différente de la demande n'a pas levé")
+
+
+def test_bouton_porte_fermee_ne_cree_aucune_entite():
+    """Sans `enable_writes`, aucun bouton n'est exposé."""
+    runtime = FakeRuntime(FakeClient())
+    hass = types.SimpleNamespace(data={const.DOMAIN: {"entry-1": runtime}})
+    added = []
+
+    asyncio.run(
+        button_platform.async_setup_entry(
+            hass, _entry(enable_writes=False), added.extend
+        )
+    )
+    assert added == []
+
+
+def test_bouton_reset_hp_envoie_une_impulsion(monkeypatch):
+    """Une impulsion 1 → 0, pas un niveau laissé écrit."""
+    monkeypatch.setattr(button_platform, "PULSE_SECONDS", 0)
+    client = FakeClient()
+    runtime = FakeRuntime(client)
+    hass = types.SimpleNamespace(data={const.DOMAIN: {"entry-1": runtime}})
+    added = []
+
+    asyncio.run(
+        button_platform.async_setup_entry(
+            hass,
+            _entry(enable_writes=True, write_community="carel"),
+            added.extend,
+        )
+    )
+    assert len(added) == 1
+    bouton = added[0]
+
+    asyncio.run(bouton.async_press())
+
+    assert client.calls == [
+        ("1.3.6.1.4.1.9839.2.1.1.79.0", 1, "carel"),
+        ("1.3.6.1.4.1.9839.2.1.1.79.0", 0, "carel"),
+    ]
+    assert runtime.coordinators.slow.refreshed == 1
+
+
+def test_bouton_remise_au_repos_ratee_leve(monkeypatch):
+    """Si la remise à 0 échoue, l'erreur le dit au lieu de la taire."""
+    monkeypatch.setattr(button_platform, "PULSE_SECONDS", 0)
+
+    class Bloquant(FakeClient):
+        async def async_set_int(self, oid, value, community):
+            self.calls.append((oid, value, community))
+            return 1  # la carte refuse de redescendre
+
+    runtime = FakeRuntime(Bloquant())
+    hass = types.SimpleNamespace(data={const.DOMAIN: {"entry-1": runtime}})
+    added = []
+    asyncio.run(
+        button_platform.async_setup_entry(
+            hass, _entry(enable_writes=True), added.extend
+        )
+    )
+
+    try:
+        asyncio.run(added[0].async_press())
+    except HomeAssistantError as err:
+        assert "resté" in str(err)
+        return
+    raise AssertionError("une remise au repos ratée n'a pas levé")

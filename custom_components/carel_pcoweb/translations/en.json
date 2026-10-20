@@ -33,7 +33,9 @@
       "heating_curve_shift": {"name": "Heating curve shift"}
     },
     "switch": {
-      "auto_mode": {"name": "Automatic mode"},
+      "auto_mode": {"name": "Automatic mode"}
+    },
+    "button": {
       "highpressure_reset": {"name": "High pressure reset"}
     },
     "sensor": {

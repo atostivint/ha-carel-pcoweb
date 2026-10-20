@@ -1137,3 +1137,62 @@ ceux des registres lus (`.3[6]` = 1, `.1[79]` = 0). Le premier `turn_on`/`turn_o
 
 **Rollback.** Restaurer `switch.yaml` et `configuration.yaml`, remettre l'ancienne version de
 l'intégration (0.9.5) dans `/config/custom_components/carel_pcoweb`, redémarrer.
+
+---
+
+## 22. Le reset HP devient un bouton à impulsion — 0.11.0 (20/10/2026)
+
+**Le défaut du modèle précédent.** Le portage 0.10.0 avait reproduit fidèlement le YAML :
+`payload_on: 0`, `payload_off: 1`, donc `switch.turn_off` écrivait `1` sur `.1[79]` et
+**rien ne remettait jamais `0`**. Le registre restait dans l'état « ordre actif » jusqu'à une
+action ultérieure. Un interrupteur convient à un niveau maintenu ; un ordre de réinitialisation
+est une impulsion.
+
+**Ce qui est livré.**
+
+* Nouvelle plateforme `button`, table `BUTTONS` dans `const.py` : un appui écrit la valeur active
+  `1`, attend `PULSE_SECONDS` (1 s), puis écrit la valeur de repos `0`.
+* Les deux écritures sont vérifiées sur la valeur **renvoyée** par la carte. Si la remise au
+  repos échoue, l'entité lève et le message dit que le registre est resté sur la valeur active.
+* Même porte que `number`/`switch` (`enable_writes`), même communauté RW, même verrou client.
+  Aucune lecture supplémentaire : `.1[79]` est déjà lu par `digital_79`.
+* Le commutateur Auto est inchangé (même `entity_id`, mêmes valeurs).
+
+**Ce qui change hors de l'intégration, et pourquoi.** Un bouton ne peut pas reprendre
+`switch.dimplex_switch_highpressure_reset`. Deux consommateurs existaient, tous deux mis à jour
+dans la même passe :
+
+1. `automation.alarme_hp_dimplex` : `switch.turn_off` → `button.press` sur
+   `button.carel_pcoweb_reinitialisation_haute_pression` ; le délai de 16 h, la condition
+   « pompe M13 en marche » et l'incrément du compteur sont inchangés ;
+2. `dashboard-chauffage` : le badge « Reset HP » pointe sur le bouton ; l'entrée « Reset HP »
+   a été retirée du graphique d'historique (un bouton n'a pas d'état à tracer — la carte
+   « Défaut HP » reste dans le même graphique).
+
+**Ce qui reste non vérifié, et qui doit être dit.**
+
+* Le registre `.1[79]` est un emplacement **hors bornes** de la liste de points Dimplex :
+  aucune source constructeur ne le nomme. Le geste reproduit ce que faisait l'automatisation
+  historique (écrire `1`), en ajoutant la remise à `0` qui manquait — rien de plus.
+* `PULSE_SECONDS = 1 s` n'est **pas** une valeur constructeur. Elle couvre plusieurs cycles du
+  programme pCO, ce qui suffit si le déclenchement est sur niveau ; elle est inutile s'il est
+  sur front. Un essai réel, seul, dira si un cycle est manqué ; c'est la seule valeur à ajuster.
+* Aucun appui réel n'a été envoyé au contrôleur pendant la mise en service : le bouton est
+  créé, son état est `unknown`, l'automatisation est câblée. Le premier appui reste à faire.
+
+**Mise en service et vérifications (20/10/2026, 9 h 50).**
+
+* Sauvegarde `/config/backup-carelpcoweb-20261020-0910.tar.gz` (intégration + `automations.yaml`
+  + `.storage/lovelace.dashboard_chauffage`) ;
+* fichiers 0.11.0 copiés, `ha core check` passe, HA Core redémarré ;
+* vérifié par l'API REST : `button.carel_pcoweb_reinitialisation_haute_pression` existe
+  (`unknown`), `switch.dimplex_switch_auto` toujours `on`, `number` toujours `-16`,
+  `sensor.carel_pcoweb_mode_de_fonctionnement` toujours `Automatique` ;
+* `automations.yaml` ne contient plus aucune référence à l'ancien switch, et pointe sur
+  `button.press` ; le tableau de bord ne cite plus que le bouton ;
+* l'ancienne entité `switch.dimplex_switch_highpressure_reset` a été retirée du registre
+  (elle apparaît désormais dans `deleted_entities`, donc récupérable depuis l'interface) ;
+  aucune entité `unavailable` ne subsiste ;
+* journal : aucun avertissement `blocking call`, aucune erreur `carel_pcoweb`.
+
+**Rollback.** Restaurer l'archive ci-dessus, remettre l'intégration 0.9.5/0.10.0, redémarrer.
