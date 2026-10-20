@@ -1104,9 +1104,36 @@ RW explicite, même verrou de client : une écriture ne croise jamais une scruta
 **renvoyée** par la carte est comparée à celle envoyée, puis publiée immédiatement en attendant
 la scrutation ; si la carte répond autre chose, l'entité lève et ne prétend pas avoir commuté.
 
-**Ce qui reste à faire au moment d'écrire ces lignes.** Le YAML n'est pas encore retiré : tant
-que les deux `switch` YAML vivent, ils occupent les `entity_id` et l'intégration ne peut pas
-les reprendre. Le basculement se fait en une passe : sauvegarde de `switch.yaml`, bloc commenté,
-fichiers 0.10.0 copiés, redémarrage, vérification que les deux entités existent **sous leurs
-anciens identifiants** et que l'automatisation HP pointe toujours sur la bonne. Rollback :
-restaurer `switch.yaml` et l'ancienne version de l'intégration, redémarrer.
+**Mise en service (20/10/2026, 9 h 30).** Les deux `switch` YAML occupaient les `entity_id` :
+tant qu'ils vivaient, l'intégration n'aurait pas pu les reprendre. Le basculement a donc été
+fait en une passe, avec accord d'Alexandre :
+
+1. sauvegardes sur l'instance : `/config/switch.yaml.bak-20261020` et
+   `/config/configuration.yaml.bak-20261020-switch` ;
+2. `switch.yaml` entièrement commenté (avec la procédure de rollback en tête) et
+   `# switch: !include switch.yaml` commenté dans `configuration.yaml` — même traitement que
+   `sensors.yaml` et `commands.yaml` la veille ;
+3. fichiers 0.10.0 copiés dans `/config/custom_components/carel_pcoweb` (dont `switch.py`),
+   `ha core check` **passe**, puis redémarrage de Home Assistant Core (2026.10.2).
+
+**Vérifié après redémarrage, par l'API REST de Home Assistant :**
+
+* `switch.dimplex_switch_auto` = `on`, `switch.dimplex_switch_highpressure_reset` = `on` —
+  les deux **sous leurs `entity_id` d'origine**, aucun `_2` créé ;
+* le registre d'entités les porte bien en `unique_id`
+  `01M508AHKZB76N6B0MX73GCJJP_auto_mode` et `…_highpressure_reset`, plateforme
+  `carel_pcoweb` ;
+* `sensor.carel_pcoweb_mode_de_fonctionnement` = `Automatique` et
+  `number.carel_pcoweb_decalage_courbe_de_chauffe` = `-16` : aucune régression sur les
+  plateformes existantes ;
+* `automation.alarme_hp_dimplex` toujours active, et son `switch.turn_off` pointe toujours
+  sur `switch.dimplex_switch_highpressure_reset` — donc sur la nouvelle entité ;
+* plus aucun avertissement `blocking call` au démarrage : le chargement de `__SNMPv2-MIB`
+  par la plateforme `snmp` du cœur a disparu avec les deux switches YAML.
+
+Aucune écriture n'a été envoyée au contrôleur pendant ce basculement : les états publiés sont
+ceux des registres lus (`.3[6]` = 1, `.1[79]` = 0). Le premier `turn_on`/`turn_off` réel reste
+à faire par Alexandre, quand il veut.
+
+**Rollback.** Restaurer `switch.yaml` et `configuration.yaml`, remettre l'ancienne version de
+l'intégration (0.9.5) dans `/config/custom_components/carel_pcoweb`, redémarrer.
