@@ -126,6 +126,48 @@ def test_commutateur_auto_repris_du_yaml():
     assert auto.tier == const.TIER_FAST
 
 
+def test_selecteur_mode_partage_la_table_du_capteur():
+    """Le sélecteur de mode écrit le registre que le capteur `mode` lit déjà.
+
+    `.3[6]` est nommé `BA_aktiv` (« Betriebsmodus », R/W, 0…6) par la liste de
+    points Dimplex 08/2023 : c'est ce qui autorise l'écriture. Le sélecteur ne
+    crée aucune lecture supplémentaire, et sa table de libellés est celle du
+    capteur — pas une copie.
+    """
+    assert [v.key for v in const.SELECTS] == ["operating_mode"]
+    mode = const.SELECTS_BY_KEY["operating_mode"]
+    capteur = const.VARIABLES_BY_KEY["mode"]
+    assert mode.select is True
+    assert mode.oid == capteur.oid
+    assert mode.tier == const.TIER_FAST
+    assert mode.enums is capteur.enums
+    # une clé distincte du capteur : deux domaines, deux identifiants uniques
+    assert mode.key != capteur.key
+    # les options suivent l'ordre des codes bruts
+    assert mode.select_options == (
+        "Été",
+        "Automatique",
+        "Vacances",
+        "Fête",
+        "2e générateur de chaleur",
+    )
+    # sens code → libellé et libellé → code
+    assert mode.select_option("1") == "Automatique"
+    assert mode.select_option("0") == "Été"
+    assert mode.select_raw("Vacances") == 2
+    assert mode.select_raw("Fête") == 3
+    # un code non catalogué ne devient pas un libellé, et un libellé inconnu
+    # n'est jamais traduit en code
+    assert mode.select_option("6") is None
+    assert mode.select_option(None) is None
+    try:
+        mode.select_raw("Refroidissement")
+    except ValueError as err:
+        assert "inconnu" in str(err)
+    else:
+        raise AssertionError("un mode non catalogué a été accepté")
+
+
 def test_bouton_reset_hp_est_une_impulsion():
     """Le reset HP n'est plus un niveau : c'est une impulsion 1 → 0.
 
@@ -154,7 +196,7 @@ def test_commandes_sans_lecture_supplementaire():
     de scrutation qui les concerne. Sinon leur état serait toujours `unknown`,
     ou il faudrait une requête de plus par cycle.
     """
-    for variable in (*const.SWITCHES, *const.BUTTONS):
+    for variable in (*const.SWITCHES, *const.SELECTS, *const.BUTTONS):
         assert variable.key not in const.VARIABLES_BY_KEY
         assert variable.oid in const.oids_for_tier(variable.tier), variable.key
 

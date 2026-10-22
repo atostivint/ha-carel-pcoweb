@@ -133,6 +133,23 @@ class ButtonEntity(_Subscriptable):  # noqa: D101 - substitut minimal
 
 _button_component.ButtonEntity = ButtonEntity
 
+_select_component = _module("homeassistant.components.select")
+
+
+class SelectEntity(_Subscriptable):  # noqa: D101 - substitut minimal
+    entity_id = None
+
+    @property
+    def options(self):
+        """Comme `SelectEntity` de Home Assistant : les options déclarées."""
+        return self._attr_options
+
+    def async_write_ha_state(self) -> None:
+        self.state_written = True
+
+
+_select_component.SelectEntity = SelectEntity
+
 _pkg = sys.modules.get("carel_under_test")
 if _pkg is None:
     _pkg = types.ModuleType("carel_under_test")
@@ -142,6 +159,7 @@ _pkg.__path__ = [str(PKG_DIR)]
 const = importlib.import_module("carel_under_test.const")
 switch_platform = importlib.import_module("carel_under_test.switch")
 button_platform = importlib.import_module("carel_under_test.button")
+select_platform = importlib.import_module("carel_under_test.select")
 
 
 class FakeClient:
@@ -338,3 +356,90 @@ def test_bouton_remise_au_repos_ratee_leve(monkeypatch):
         assert "resté" in str(err)
         return
     raise AssertionError("une remise au repos ratée n'a pas levé")
+
+
+# --- Sélecteur de mode de fonctionnement -----------------------------------
+
+
+def _selects(entry_options, runtime=None, client=None):
+    """Construit les sélecteurs de la plateforme, comme le ferait Home Assistant."""
+    runtime = runtime or FakeRuntime(client or FakeClient())
+    hass = types.SimpleNamespace(data={const.DOMAIN: {"entry-1": runtime}})
+    added = []
+    asyncio.run(
+        select_platform.async_setup_entry(hass, _entry(**entry_options), added.extend)
+    )
+    return added, runtime
+
+
+def test_selecteur_porte_fermee_ne_cree_aucune_entite():
+    """Sans `enable_writes`, aucun sélecteur : la porte est la même partout."""
+    added, _ = _selects({"enable_writes": False})
+    assert added == []
+
+
+def test_selecteur_mode_expose_le_registre_deja_lu():
+    """Un seul sélecteur, sur le registre du capteur `mode`, avec ses options."""
+    added, _ = _selects({"enable_writes": True, "write_community": "carel"})
+    assert len(added) == 1
+    selecteur = added[0]
+    assert selecteur.variable.key == "operating_mode"
+    assert selecteur.variable.oid == "1.3.6.1.4.1.9839.2.1.3.6.0"
+    # mêmes libellés que le capteur, dans l'ordre des codes
+    assert selecteur.options == [
+        "Été",
+        "Automatique",
+        "Vacances",
+        "Fête",
+        "2e générateur de chaleur",
+    ]
+    # `.3[6]` = 1 sur le contrôleur factice : le sélecteur publie « Automatique »
+    assert selecteur.current_option == "Automatique"
+
+
+def test_selecteur_ecrit_le_code_du_mode_avec_la_communaute_rw():
+    """« Vacances » écrit 2, avec la communauté RW, puis rafraîchit l'étage rapide."""
+    client = FakeClient()
+    added, runtime = _selects(
+        {"enable_writes": True, "write_community": "carel"}, client=client
+    )
+    asyncio.run(added[0].async_select_option("Vacances"))
+
+    assert client.calls == [("1.3.6.1.4.1.9839.2.1.3.6.0", 2, "carel")]
+    assert runtime.coordinators.fast.refreshed == 1
+    assert runtime.coordinators.slow.refreshed == 0
+
+
+def test_selecteur_refuse_une_option_inconnue_sans_rien_envoyer():
+    """Un mode absent de la table ne part jamais vers le régulateur."""
+    client = FakeClient()
+    added, _ = _selects({"enable_writes": True}, client=client)
+
+    try:
+        asyncio.run(added[0].async_select_option("Refroidissement"))
+    except HomeAssistantError as err:
+        assert "inconnu" in str(err)
+        assert client.calls == []
+        return
+    raise AssertionError("une option inconnue n'a pas été refusée")
+
+
+def test_selecteur_reponse_differente_leve():
+    """Une carte qui répond un autre code n'a pas changé de mode : on lève."""
+    client = FakeClient(accepted=1)
+    added, _ = _selects({"enable_writes": True}, client=client)
+
+    try:
+        asyncio.run(added[0].async_select_option("Vacances"))
+    except HomeAssistantError as err:
+        assert "non appliqué" in str(err)
+        return
+    raise AssertionError("une réponse différente de la demande n'a pas levé")
+
+
+def test_selecteur_code_non_catalogue_reste_inconnu():
+    """Un code hors table (6, refroidissement) publie « inconnu », pas un libellé."""
+    runtime = FakeRuntime(FakeClient())
+    runtime.coordinators.fast.data["1.3.6.1.4.1.9839.2.1.3.6.0"] = "6"
+    added, _ = _selects({"enable_writes": True}, runtime=runtime)
+    assert added[0].current_option is None

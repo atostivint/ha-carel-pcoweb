@@ -1196,3 +1196,61 @@ dans la même passe :
 * journal : aucun avertissement `blocking call`, aucune erreur `carel_pcoweb`.
 
 **Rollback.** Restaurer l'archive ci-dessus, remettre l'intégration 0.9.5/0.10.0, redémarrer.
+
+---
+
+## 23. Le mode de fonctionnement passe en sélecteur — 0.12.0 (22/10/2026)
+
+**La demande.** « Dans le plugin Carel je ne vois pas de moyen de changer le mode de la PAC,
+c'est implémentable ? » Constat exact : l'intégration publiait le mode en **capteur**
+(`sensor.carel_pcoweb_mode_de_fonctionnement`, cinq valeurs) et ne le **commandait** que par
+`switch.dimplex_switch_auto` — un booléen, donc Auto (`1`) ou Été (`0`), rien d'autre.
+Vacances, Fête et 2e générateur n'avaient aucun chemin depuis Home Assistant.
+
+**Ce qui autorise l'écriture.** Le registre `.3[6]` est déjà écrit par le `switch` depuis la
+0.10.0 ; la question n'était donc pas « peut-on écrire ? » mais « quels codes ? ». La liste de
+points Glen Dimplex 08/2023 donne la réponse pour l'adresse H : `3,6` = `BA_aktiv`,
+« Betriebsmodus », **rw = 3 (lecture/écriture), bornes 0…6**. C'est la même source que celle
+qui a nommé les autres registres, et elle est cohérente avec le comportement observé
+(`1` = Auto).
+
+**Décisions.**
+
+1. **Nouvelle plateforme `select`**, un seul membre : `operating_mode`. Comme les
+   commutateurs et le bouton, il n'entre pas dans `VARIABLES` — ce n'est pas une grandeur à
+   cataloguer, et son registre est déjà lu par le capteur `mode`. Coût : **zéro requête
+   supplémentaire**.
+2. **Une seule table de libellés.** `MODE_ENUMS` sert au capteur *et* au sélecteur, et le
+   test vérifie l'identité de l'objet (`is`), pas seulement l'égalité. Deux copies auraient
+   fini par diverger, et l'utilisateur aurait vu deux sens pour un même code.
+3. **Clé distincte du capteur** (`operating_mode` et non `mode`) : deux entités de domaines
+   différents ne peuvent pas porter le même identifiant unique, et `entity_id` identiques
+   dans deux domaines seraient confondus à la lecture du tableau de bord.
+4. **Un code non catalogué rend « inconnu ».** Le refroidissement (sixième mode de la
+   notice) n'est pas inscrit : il demande un régulateur de rafraîchissement absent, et son
+   code n'a jamais été observé. Le sélecteur affiche donc `unknown` si la carte s'y trouve,
+   plutôt qu'un libellé deviné. `select_raw` refuse symétriquement tout libellé absent de la
+   table : aucun code non observé ne part vers le régulateur.
+5. **Le commutateur Auto reste.** Il écrit le même registre, mais des tableaux de bord et
+   l'automatisation « Alarme HP Dimplex » le citent, et il publie la même valeur lue. Le
+   sélecteur est la commande de référence ; l'interrupteur ne sait dire que deux des cinq
+   modes. Le retirer serait une décision séparée, avec migration des cartes.
+
+**Ce qui reste à confirmer — et comment.** Seul `1` = Automatique est *mesuré* (écran
+« Réglages > Mode de fonct. » photographié le 16/10/2026, registre lu au même instant). Les
+codes `0`, `2`, `3` et `4` sont ceux exposés jusqu'ici, sans observation directe ; la liste
+de points borne seulement la plage. Protocole de vérification, un mode à la fois, chauffage
+en marche normale :
+
+1. choisir un mode dans le sélecteur, puis relire `sensor.carel_pcoweb_mode_de_fonctionnement`
+   (il doit afficher le même libellé — deux entités, une seule lecture) ;
+2. regarder l'écran mural « Réglages > Mode de fonct. » **au même instant** : c'est lui qui
+   tranche le libellé, pas la table ;
+3. revenir en Automatique, et vérifier que le registre repasse à `1`.
+
+Tant que ce protocole n'a pas été fait pour `2`, `3` et `4`, leurs libellés restent une
+reprise de la documentation, pas une mesure — et c'est écrit dans `const.py`.
+
+**Rollback.** Aucun registre n'est modifié par le déploiement : la 0.12.0 ajoute une entité.
+Revenir à la 0.11.0 (fichiers + redémarrage) suffit ; le sélecteur disparaît, le mode courant
+reste celui du régulateur.

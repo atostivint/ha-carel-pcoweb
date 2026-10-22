@@ -1,6 +1,7 @@
 # Carel pCOWeb — pompe à chaleur Dimplex (Home Assistant)
 
-Intégration Home Assistant, **en lecture seule**, pour les pompes à chaleur Dimplex
+Intégration Home Assistant, **en lecture** et **écriture sur option** (quatre commandes,
+derrière une porte fermée par défaut), pour les pompes à chaleur Dimplex
 pilotées par un contrôleur **Carel pCOWeb** (agent SNMP propriétaire, OID entreprise
 `1.3.6.1.4.1.9839`).
 
@@ -70,6 +71,12 @@ vanne mélangeuse du circuit 2 (M22), chaudière fuel, alarme haute pression, al
 pression, blocage réseau (EVU), fin de dégivrage (E3), protections moteur compresseur et
 ventilateur, blocage externe, vanne mélangeuse du 2e générateur (ouverture et fermeture),
 deux digitaux sans libellé documenté.
+
+**1 sélecteur, 1 réglage, 1 commutateur, 1 bouton** (écriture armée seulement) — le
+**mode de fonctionnement** en `select` (Été, Automatique, Vacances, Fête, 2e générateur de
+chaleur), le décalage de courbe de chauffe en `number`, le mode automatique en `switch` et
+la réinitialisation haute pression en `button`. Voir *Sécurité et limites* plus bas : sans
+l'option « Armer l'écriture », ces quatre entités n'existent pas.
 
 Chaque libellé vient de **deux sources concordantes** quand elles existent : la liste de
 points officielle Glen Dimplex « Modbus RTU Anbindung » (08/2023, colonne `WPM_H`, valable
@@ -244,25 +251,34 @@ elle-même plutôt que d'attendre une source constructeur.
 
 ## Sécurité et limites
 
-- **Écriture : trois commandes, derrière une porte.** Depuis la 0.9.0, l'intégration sait
+- **Écriture : quatre commandes, derrière une porte.** Depuis la 0.9.0, l'intégration sait
   écrire **le décalage parallèle de la courbe de chauffe** (`…9839.2.1.3.1.0`). Depuis la
   0.10.0, elle reprend aussi le **mode automatique** qui vivait dans `switch.yaml`
   (`…9839.2.1.3.6.0`, `1` = Auto, `0` = arrêt). Depuis la 0.11.0, la **réinitialisation haute
   pression** (`…9839.2.1.1.79.0`) n'est plus un interrupteur mais un **bouton** : une impulsion
-  `1` puis retour à `0`, au lieu d'un niveau laissé écrit indéfiniment. Les entités `number`,
-  `switch` et `button` n'existent que si l'option **« Armer l'écriture »** est cochée, la porte
-  est fermée par défaut, et l'écriture utilise une **communauté SNMP d'écriture distincte** de
-  celle de la lecture. Le cycle de rafraîchissement, lui, ne fait que des `GET` avec la
-  communauté de lecture. Toute valeur écrite est **relue** sur le contrôleur.
+  `1` puis retour à `0`, au lieu d'un niveau laissé écrit indéfiniment. Depuis la 0.12.0, le
+  **mode de fonctionnement** complet est un **sélecteur** sur ce même registre `.3[6]` : cinq
+  modes au lieu de Auto/arrêt. Les entités `number`, `switch`, `select` et `button` n'existent
+  que si l'option **« Armer l'écriture »** est cochée, la porte est fermée par défaut, et
+  l'écriture utilise une **communauté SNMP d'écriture distincte** de celle de la lecture. Le
+  cycle de rafraîchissement, lui, ne fait que des `GET` avec la communauté de lecture. Toute
+  valeur écrite est **relue** sur le contrôleur.
 - **Les `entity_id` du YAML sont conservés là où c'est possible.** Le commutateur garde
   `switch.dimplex_switch_auto`, donc les cartes du tableau de bord continuent de fonctionner.
   Le reset HP devient `button.carel_pcoweb_reinitialisation_haute_pression` : un bouton ne peut
   pas reprendre le nom d'un interrupteur, l'automatisation « Alarme HP Dimplex » a donc été
   basculée de `switch.turn_off` vers `button.press`.
+- **Ce qui est écrivable, et à quel prix.** Le mode de fonctionnement est déclaré **R/W** par
+  la liste de points constructeur (`BA_aktiv`, bornes 0…6) : le sélecteur écrit donc les cinq
+  modes catalogués. Mais `1` = Automatique est la **seule** correspondance mesurée à l'afficheur ;
+  pour `0`, `2`, `3` et `4`, c'est la documentation qui parle. Un protocole de vérification
+  (choisir le mode, relire le capteur, lire l'écran mural au même instant, revenir en
+  Automatique) est décrit dans `DECISIONS.md` § 23. Le **refroidissement** n'est pas proposé :
+  son code n'a jamais été observé ici et le régulateur de rafraîchissement n'est pas installé.
 - **Ce qui n'est pas écrivable.** La consigne retour (`…2.28.0`) est **calculée** par la
   régulation : elle se lit, elle ne s'écrit pas. Les autres réglages identifiés (consigne
-  ambiante, consigne fixe, hystérésis, changement de mode au-delà d'Auto/arrêt) restent en
-  lecture tant que leur écriture n'a pas été testée.
+  ambiante, consigne fixe, hystérésis, durée des modes Vacances et Fête) restent en lecture
+  tant que leur écriture n'a pas été testée.
 - **Un seul échange à la fois.** Les deux cadences partagent un client sérialisé par
   un verrou : jamais deux requêtes simultanées sur la carte.
 - Les cadences sont bornées (plancher 10 s pour les valeurs vivantes).
@@ -279,7 +295,7 @@ elle-même plutôt que d'attendre une source constructeur.
 ## Développement
 
 ```bash
-# 45 tests, aucun accès réseau : logique pure + plateformes switch/button sur client factice
+# 52 tests, aucun accès réseau : logique pure + plateformes switch/button sur client factice
 python -m pytest tests -q
 
 # sonde manuelle en lecture seule sur un contrôleur réel

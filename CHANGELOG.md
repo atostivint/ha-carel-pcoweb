@@ -1,5 +1,29 @@
 # Journal des changements
 
+## 0.12.0 — 2026-10-22
+
+**Le mode de fonctionnement devient un sélecteur, pas seulement Auto/arrêt.**
+
+- Nouvelle plateforme `select`, entité `select.carel_pcoweb_mode_de_fonctionnement` :
+  cinq choix — Été, Automatique, Vacances, Fête, 2e générateur de chaleur. Elle écrit
+  `…9839.2.1.3.6.0` (`.3[6]`), le registre que la liste de points Dimplex 08/2023 nomme
+  `BA_aktiv` (« Betriebsmodus »), **R/W, bornes 0…6** — jusqu'ici seul le couple
+  Auto (`1`) / arrêt (`0`) était atteignable, par `switch.dimplex_switch_auto`.
+- Aucune requête supplémentaire : le registre est déjà lu par le capteur `mode` (étage
+  rapide). Les options du sélecteur sont tirées de la **table du capteur** ; les deux
+  entités ne peuvent donc pas diverger sur le sens d'un code.
+- Garde-fous identiques aux autres écritures : porte `enable_writes`, communauté RW
+  distincte, verrou partagé, valeur **renvoyée** par la carte comparée à la demande, puis
+  relue par la scrutation. Une option absente de la table est refusée **avant** tout envoi.
+- Un code non catalogué (le refroidissement) laisse le sélecteur « inconnu » au lieu de
+  fabriquer un libellé.
+- `switch.dimplex_switch_auto` est conservé tel quel : il écrit le même registre, les deux
+  entités lisent la même valeur, et les tableaux de bord existants continuent de marcher.
+  Le sélecteur est la commande de référence.
+- Tests : 52, dont sept nouveaux sur la plateforme `select` (porte fermée, options,
+  écriture du code avec la communauté RW, option inconnue refusée, réponse différente,
+  code non catalogué).
+
 ## 0.11.0 — 2026-10-20
 
 **Le reset haute pression devient un bouton, pas un interrupteur.**

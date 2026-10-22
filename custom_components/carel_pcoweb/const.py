@@ -399,6 +399,15 @@ class CarelVariable:
     # Dimplex » (qui fait `switch.turn_off`) continuent de fonctionner sans être
     # modifiés — un changement d'`entity_id` casserait les deux silencieusement.
     legacy_entity_id: str | None = None
+    # Sélecteur ÉCRIVABLE exposé en entité `select` (0.12.0, 22/10/2026).
+    #
+    # Le registre visé est le mode de fonctionnement du régulateur (`.3[6]`),
+    # que la liste de points Dimplex 08/2023 nomme `BA_aktiv` — « Betriebsmodus »,
+    # R/W, bornes 0…6. Il est donc écrivable, et c'est déjà par lui que
+    # `switch.yaml` changeait Auto/arrêt (`1`/`0`). Les options du sélecteur sont
+    # tirées de `enums` : le sélecteur et le capteur `mode` ne peuvent pas se
+    # contredire sur le sens d'un code, et aucun libellé n'est recopié.
+    select: bool = False
 
     @property
     def oids(self) -> tuple[str, ...]:
@@ -489,6 +498,50 @@ class CarelVariable:
             )
         return brut
 
+    @property
+    def select_options(self) -> tuple[str, ...]:
+        """Options d'un sélecteur, dans l'ordre des codes bruts.
+
+        Tirées de `enums` — la table qui sert déjà au capteur — pour qu'un seul
+        endroit décide du sens d'un code. L'ordre suit le code brut (0, 1, 2…),
+        pas l'ordre d'écriture du dictionnaire : c'est celui que le régulateur
+        parcourt avec sa touche « Modus ».
+        """
+        paires: list[tuple[int, str]] = []
+        for code, label in self.enums.items():
+            try:
+                paires.append((int(code), label))
+            except (TypeError, ValueError):
+                continue
+        return tuple(label for _, label in sorted(paires))
+
+    def select_option(self, raw: Any) -> str | None:
+        """Option affichée par un sélecteur, à partir du registre brut.
+
+        Un code absent de la table rend `None` (état « inconnu ») au lieu d'un
+        libellé inventé : si le régulateur est dans un mode non catalogué — le
+        refroidissement, par exemple — l'entité le dit au lieu de mentir.
+        """
+        option = self.convert(raw)
+        return option if isinstance(option, str) else None
+
+    def select_raw(self, option: str) -> int:
+        """Code brut à écrire pour l'option choisie.
+
+        Refuse une option qui n'est pas dans la table : c'est le garde-fou qui
+        empêche d'envoyer au régulateur un code jamais observé.
+        """
+        for code, label in self.enums.items():
+            if label == option:
+                try:
+                    return int(code)
+                except (TypeError, ValueError):
+                    break
+        raise ValueError(
+            f"{self.key}: mode inconnu « {option} » "
+            f"(attendu : {', '.join(self.select_options)})"
+        )
+
 
 def _v(key, oid, name, **kwargs) -> CarelVariable:
     return CarelVariable(key=key, oid=oid, name=name, **kwargs)
@@ -532,6 +585,23 @@ def _alarm_memory_reader(first_index: int) -> Callable[[dict[str, Any]], str | N
     return lire
 
 
+# Modes de fonctionnement du régulateur — table partagée par le capteur `mode`
+# et le sélecteur `operating_mode`.
+#
+# La SEULE correspondance mesurée est `1` = Automatique (écran « Réglages > Mode
+# de fonct. » photographié le 16/10/2026, registre lu au même instant). Les codes
+# `0`, `2`, `3` et `4` sont ceux exposés jusqu'ici, sans observation directe : le
+# sélecteur les écrit parce que la liste de points 08/2023 déclare `BA_aktiv`
+# R/W sur 0…6, mais leur libellé reste à confirmer à l'afficheur (voir
+# DECISIONS.md § 23). Un code non observé — le refroidissement — reste dehors.
+MODE_ENUMS: dict[str, str] = {
+    "0": "Été",
+    "1": "Automatique",
+    "2": "Vacances",
+    "3": "Fête",
+    "4": "2e générateur de chaleur",
+}
+
 # --- Table des variables (vérifiée sur le contrôleur le 15/10/2026) --------
 # Table "ang" (analogique, 1.3.6.1.4.1.9839.2.1.2) : températures stockées x10.
 # Table "dig" (digital,   1.3.6.1.4.1.9839.2.1.1) : 0/1 (0 = repos, 1 = marche).
@@ -561,10 +631,13 @@ VARIABLES: tuple[CarelVariable, ...] = (
     # régulateur de rafraîchissement raccordé, absent ici : son code n'est pas
     # vérifié et n'est donc PAS inscrit ci-dessous — un code deviné ferait passer
     # une supposition pour un fait.
+    #
+    # Cette table sert DEUX entités : le capteur `mode` (lecture) et le sélecteur
+    # `operating_mode` (écriture, plateforme `select`). Une seule table, donc un
+    # seul sens par code — recopier les libellés dans la plateforme aurait laissé
+    # deux endroits diverger.
     _v("mode", "1.3.6.1.4.1.9839.2.1.3.6.0", "Operating mode",
-       device_class="enum",
-       enums={"0": "Été", "1": "Automatique", "2": "Vacances", "3": "Fête",
-              "4": "2e générateur de chaleur"}),
+       device_class="enum", enums=MODE_ENUMS),
     _v("status_code", "1.3.6.1.4.1.9839.2.1.2.14.0", "Status code",
        device_class="enum", enums=STATUS_CODES),
     _v("fault_code", "1.3.6.1.4.1.9839.2.1.2.13.0", "Fault code",
@@ -903,6 +976,24 @@ SWITCHES: tuple[CarelVariable, ...] = (
        legacy_entity_id="switch.dimplex_switch_auto"),
 )
 
+# --- Sélecteurs ÉCRIVABLES (0.12.0, 22/10/2026) ----------------------------
+#
+# Le mode de fonctionnement complet, et pas seulement Auto/arrêt : la liste de
+# points Dimplex 08/2023 nomme `.3[6]` `BA_aktiv` (« Betriebsmodus »), R/W,
+# bornes 0…6, et le commutateur Auto écrit déjà sur ce registre (`1`/`0`).
+# Le sélecteur ajoute donc les modes Vacances, Fête et 2e générateur, que
+# `switch.yaml` n'exposait pas — sans nouvelle requête : le registre est déjà
+# lu par `mode` (étage rapide).
+#
+# Comme les commutateurs et le bouton, il n'est PAS dans `VARIABLES` (c'est une
+# commande, pas une grandeur) et n'existe que si l'option `enable_writes` est
+# cochée. Sa clé diffère de `mode` : deux entités de domaines différents ne
+# peuvent pas partager le même identifiant unique.
+SELECTS: tuple[CarelVariable, ...] = (
+    _v("operating_mode", "1.3.6.1.4.1.9839.2.1.3.6.0", "Operating mode",
+       tier=TIER_FAST, select=True, enums=MODE_ENUMS),
+)
+
 # --- Boutons MOMENTANÉS (0.11.0, 20/10/2026) -------------------------------
 #
 # Le reset HP était un interrupteur YAML (`payload_on: 0`, `payload_off: 1`) :
@@ -961,6 +1052,7 @@ TERMINALS: dict[str, tuple[str, str]] = {
 VARIABLES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in VARIABLES}
 VARIABLES_BY_OID: dict[str, CarelVariable] = {v.oid: v for v in VARIABLES}
 SWITCHES_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in SWITCHES}
+SELECTS_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in SELECTS}
 BUTTONS_BY_KEY: dict[str, CarelVariable] = {v.key: v for v in BUTTONS}
 
 # --- Bornier J8 du régulateur (0.7.0, 17/10/2026) ------------------------

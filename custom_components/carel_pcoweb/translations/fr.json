@@ -39,6 +39,9 @@
     "switch": {
       "auto_mode": {"name": "Mode automatique"}
     },
+    "select": {
+      "operating_mode": {"name": "Mode de fonctionnement"}
+    },
     "button": {
       "highpressure_reset": {"name": "Réinitialisation haute pression"}
     },

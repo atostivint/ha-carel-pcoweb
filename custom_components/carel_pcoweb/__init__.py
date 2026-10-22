@@ -1,4 +1,4 @@
-"""Intégration Carel pCOWeb (pompe à chaleur Dimplex) — lecture seule."""
+"""Intégration Carel pCOWeb (pompe à chaleur Dimplex) — lecture, écriture sur option."""
 
 from __future__ import annotations
 
@@ -34,6 +34,7 @@ PLATFORMS: list[Platform] = [
     Platform.BINARY_SENSOR,
     Platform.NUMBER,
     Platform.SWITCH,
+    Platform.SELECT,
     Platform.BUTTON,
 ]
 
